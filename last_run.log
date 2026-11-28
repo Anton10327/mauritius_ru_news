@@ -24,3 +24,13 @@ Skipped duplicate (Defimedia): Reza Uteem, ministre du Travail : «Avancer un mo
   leftovers fixed by GigaChat-3-Pro; still left: Ronde, Ops
 Posted (Defimedia): Подозрение в торговле 1,5 тоннами каннабиса: констебль Bhavish Dhruv Bhunjun был назначен следить за Dreamer
 LLM usage this run: 7 requests, 10363 tokens
+### check 3/5 at 03:06
+  dup: nothing new (Заявление губернатора Банка Маврикия о том, что нет мгновенного решения для борьбы с инфляцией и что повышение ставок не приведёт к росту экономики ил)
+Skipped duplicate (Le Mauricien): Conférence ICAEW/MCB — Priscilla Muthoora Thakoor (BoM) : « Pas de remède immédiat contre  == Картели: Комиссия по конкуренции продлевает на три месяца программу амнистии
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Dirigeant suspendu d’Air Mauritius : pots-de-vin de 5% sur l’alcool et ingérence dans le r == [Вечерний выпуск]: «Драгоценности, часы, багаж: серьёзные обвинения»
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Chagos : Jugnauth accuse Cox d’être contre la souveraineté de Maurice == Chagos: Pravind Jugnauth ставит под сомнение роль сэра Geoffrey Cox и упоминает более 25 м
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Ramgoolam : «Il ne faut pas s’attendre à une compensation salariale exagérée» == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
+LLM usage this run: 4 requests, 3611 tokens
