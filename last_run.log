@@ -11,3 +11,16 @@ Posted (Le Mauricien): Скаутинг | Зона Индийского океа
   not news (portrait/lifestyle): 28 et 29 novembre au Jardin Balfour - Festival Fruits, Fleurs et Légumes : deux jours de découvertes
 Skipped foreign news (Defimedia): 28 et 29 novembre au Jardin Balfour - Festival Fruits, Fleurs et Légumes : deux jours de découvertes
 LLM usage this run: 7 requests, 13342 tokens
+### check 2/5 at 03:02
+  not news (portrait/lifestyle): [Supplément spécial] Idées cadeaux : le plaisir de surprendre
+Skipped foreign news (Defimedia): [Supplément spécial] Idées cadeaux : le plaisir de surprendre
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Compensation salariale 2027 : des syndicats contestent le taux d’inflation de Statistics M == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Reza Uteem, ministre du Travail : «Avancer un montant à ce stade serait prématuré» == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
+  dup check: new (В статье впервые упоминается конкретное судно Dreamer и его перехват 19–20 октября у острова Ронде с подозрением на перевозку около 1,5 тонны каннабис)
+  proofread: констебль Bhavish Bhunjun → констебль Bhavish Dhruv Bhunjun; острова Ronde → острова Ронд; «Alcatraz» → «Алькатрас»; National Coast Guard → Национальная береговая охрана
+  foreign words left: Ronde, Ops
+  leftovers fixed by GigaChat-3-Pro; still left: Ronde, Ops
+Posted (Defimedia): Подозрение в торговле 1,5 тоннами каннабиса: констебль Bhavish Dhruv Bhunjun был назначен следить за Dreamer
+LLM usage this run: 7 requests, 10363 tokens
