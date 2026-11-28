@@ -49,3 +49,14 @@ Posted (Defimedia): У острова Бенитье: туристка тяже�
   proofread: 
 Posted (Defimedia): Отношения Маврикия и Индии: Ritish Ramful встретился с премьер-министром Индии Narendra Modi
 LLM usage this run: 10 requests, 14609 tokens
+### check 5/5 at 03:14
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Un couple arrêté après la découverte du corps d’un chauffeur de taxi de 85 ans retrouvé so == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
+  proofread: Arianne Navarre-Marie → Ариан Наварр-Мари; «Позор должен сменить сторону» → «Стыд должен сменить сторону»
+Posted (Defimedia): Arianne Navarre-Marie, заместитель премьер-министра: «Стыд должен сменить сторону»
+  dup check: new (В Bambous 27 ноября найден мужчина 32 лет с тяжелыми травмами после предполагаемого нападения двух человек; его состояние оценивается как серьезное, р)
+Posted (Defimedia): Bambous: 32-летнего мужчину с тяжёлыми травмами нашли у дороги
+  dup check: new ()
+  not news (portrait/lifestyle): En images : le Festival Fruits, Fleurs et Légumes au jardin Balfour !
+Skipped foreign news (Defimedia): En images : le Festival Fruits, Fleurs et Légumes au jardin Balfour !
+LLM usage this run: 8 requests, 10249 tokens
