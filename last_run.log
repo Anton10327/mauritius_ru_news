@@ -34,3 +34,18 @@ Skipped duplicate (Le Mauricien): Chagos : Jugnauth accuse Cox d’être contre
   dup: nothing new ()
 Skipped duplicate (Defimedia): Ramgoolam : «Il ne faut pas s’attendre à une compensation salariale exagérée» == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
 LLM usage this run: 4 requests, 3611 tokens
+### check 4/5 at 03:10
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Deux lois clés en réforme pour protéger quatre indemnités essentielles des travailleurs en == Ликвидация компаний: правительство хочет, чтобы долги работникам выплачивались раньше долг
+  dup check: new (Статья описывает тенденции потребления на Маврикии в период Black Friday: даты проведения акций (27 ноября), формат мероприятий (Black Friday Week и B)
+  not news (portrait/lifestyle): FIN D’ANNÉE — Tendances de consommation — Black Friday : du coup de folie au rituel d’achat
+Skipped foreign news (Le Mauricien): FIN D’ANNÉE — Tendances de consommation — Black Friday : du coup de folie au rituel d’achat
+  dup check: new (Туристка 36 лет тяжело ранена вином катера у острова Бенитьер; пострадавшая доставлена в больницу и переведена в клинику; шкипер задержан.)
+  proofread: у острова-о-Бенитье → у острова Бенитье
+  foreign words left: Bénitiers
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): У острова Бенитье: туристка тяжело ранена винтом катера
+  dup check: new (Министр иностранных дел Маврикия Ритиш Рамуль встретился с премьер-министром Индии Нарендрой Моди 27 ноября на полях заседания IORA. Обсуждалась предс)
+  proofread: 
+Posted (Defimedia): Отношения Маврикия и Индии: Ritish Ramful встретился с премьер-министром Индии Narendra Modi
+LLM usage this run: 10 requests, 14609 tokens
