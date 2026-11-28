@@ -48,3 +48,13 @@ Posted (Defimedia): Ликвидация компаний: правительс�
   proofread: edit rejected (changed numbers, names or length)
 Posted (Le Mauricien): КУЛЬТУРНЫЙ ТУРИЗМ | Министр Goondeea анонсировал — Рассматриваются сборы за посещение объектов наследия и музеев
 LLM usage this run: 9 requests, 16993 tokens
+### check 5/5 at 21:59
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Santé mentale | Latasman li inportan pou nou zanfan — Konekte : mettre les émotions au cœu == Картели: Комиссия по конкуренции продлевает на три месяца программу амнистии
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Dans un affidavit juré vendredi - MK : un cadre suspendu dénonce des «ingérences politique == [Вечерний выпуск]: «Драгоценности, часы, багаж: серьёзные обвинения»
+  not about Mauritius: Chine : les personnes âgées désormais plus nombreuses que les enfants parmi les personnes à charge
+Skipped foreign news (Le Mauricien): Chine : les personnes âgées désormais plus nombreuses que les enfants parmi les personnes à charge
+  dup: nothing new (Была разбита задняя дверь автомобиля Pravind Jugnauth во время митинга MSM в Triolet; рассматриваются версии взрыва петард или злонамеренного акта)
+Skipped duplicate (Defimedia): La vitre arrière du véhicule de Pravind Jugnauth brisée : pétarades ou acte malveillant ? == [В фотографиях] Митинг MSM в Triolet
+LLM usage this run: 4 requests, 6048 tokens
