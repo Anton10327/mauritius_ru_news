@@ -1,60 +1,13 @@
-### check 1/5 at 21:43
+### check 1/5 at 02:58
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Meurtre de la WPC Raghoo | 23 ans de prison à Meerkhan — L’appel du DPP contre la clémence == Убийство полицейской Dimple Raghoo: апелляция оставила в силе приговор к 23 годам тюрьмы W
+GigaChat balance: GigaChat 249,589,075, GigaChat-Ultra 44,333,982, GigaChat-Pro 35,317,994, GigaChat-Max 23,917,382; 325 days to go
+  dup check: new (Статья обсуждает связь между генетикой и депрессией на примере Маврикия, ссылаясь на данные ВОЗ о росте смертности от самоубийств (60% связаны с депре)
+  not news (portrait/lifestyle): [Blog] Maurice et la génétique : l'occasion manquée de comprendre la dépression
+Skipped foreign news (Defimedia): [Blog] Maurice et la génétique : l'occasion manquée de comprendre la dépression
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предложений, заявил Reza Uteem
-  dup check: new (Открытие первого магазина Krispy Kreme на Маврикии 26 ноября в Bagatelle Mall; присутствие более 400 человек на открытии и очереди с утра.)
-  foreign words left: Hot
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Krispy Kreme: знаменитая американская сеть пончиков открывается на Маврикии
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): COMPETITION COMMISSION OF MAURITIUS — Le TACAP Amnesty Programme prolongé de trois mois == Картели: Комиссия по конкуренции продлевает на три месяца программу амнистии
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Curepipe : des chauffeurs de taxi sous le choc après la mort de leur collègue Sadasivam Mo == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
-LLM usage this run: 8 requests, 11593 tokens
-### check 2/5 at 21:47
-  dup check: new (В статье упоминается новый факт: бывший руководитель Air Mauritius подал аффидевит в Верховный суд с обвинениями против Кена Ариана во вмешательстве в)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): [Вечерний выпуск]: «Драгоценности, часы, багаж: серьёзные обвинения»
-LLM error 500: {"status":500,"message":"","error_details":{"http_status":500,"user_message":"Internal Server Error"}}
-
-Google Translate failed: TooManyRequests
-Google Translate failed: TooManyRequests
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Пенсионная реформа: представление итогового доклада Комиссии экспертов
-Posted (Defimedia): На Маврикии готовят законопроект о защите информаторов
-  dup check: new (Pravind Jugnauth обвиняет Sir Geoffrey Cox в влиянии на выбор адвокатского кабинета и утверждает о выплате более 25 млн рупий этому кабинету; это новы)
-  proofread: 
-Posted (Defimedia): Chagos: Pravind Jugnauth ставит под сомнение роль сэра Geoffrey Cox и упоминает более 25 млн рупий, выплаченных юридической фирме
-LLM usage this run: 9 requests, 13902 tokens
-### check 3/5 at 21:51
-  dup check: new (Элоди Томас завершила лечение в Индии и возвращается на Маврикий на следующей неделе; ранее о её возвращении не сообщалось.)
-  proofread: Элоди Тома → Элоди Томас
-Posted (Defimedia): Élodie Thomas вернется на Маврикий на следующей неделе после лечения в Индии
-  proofread: «в продовольственном секторе» → «предприятиями продовольственного сектора»; «на бутилированную минеральную воду» → «бутилированную минеральную воду» (убрано лишнее слово); «от чрезмерных наценок» → «от чрезмерных наценок.» (добавлена точка); «Максимальные цены с НДС» → «Максимальные цены с учетом НД
-Posted (Defimedia): Введение предельных розничных цен на бутилированную минеральную воду в продовольственном секторе
-  dup check: new (Указано о введении специального отпуска для сотрудников государственных вузов с 28 декабря по 8 января и организации работы в этот период; это новое р)
-  proofread: 
-Posted (Defimedia): Высшее государственное образование: специальный отпуск с 28 декабря по 8 января, на местах будет работать сокращённая команда
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Camp-Caval : un couple arrêté après la découverte du corps d’un chauffeur de taxi de 85 an == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
-LLM usage this run: 9 requests, 12750 tokens
-### check 4/5 at 21:55
-  dup check: new (Статья рассказывает о роли бухгалтеров в борьбе с отмыванием денег на Маврикии после выхода страны из серого списка ФАТФ и ЕС, а также об адаптации чл)
-  not news (portrait/lifestyle): Ravin Seechurn : «Les comptables sont en première ligne dans la lutte contre le blanchiment d’argent
-Skipped foreign news (Defimedia): Ravin Seechurn : «Les comptables sont en première ligne dans la lutte contre le blanchiment d’argent
-  dup check: new (Подтверждение наличия вируса ящура (26 ноября 2026) и отрицательные тесты у 30 коров в карантине; ожидание результатов по серотипу до 28 ноября и отпр)
-Posted (Defimedia): Ящур: присутствие вируса подтверждено, у 30 коров в карантине тесты отрицательные
-  proofread: 
-Posted (Defimedia): Ликвидация компаний: правительство хочет, чтобы долги работникам выплачивались раньше долгов банкам
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): КУЛЬТУРНЫЙ ТУРИЗМ | Министр Goondeea анонсировал — Рассматриваются сборы за посещение объектов наследия и музеев
-LLM usage this run: 9 requests, 16993 tokens
-### check 5/5 at 21:59
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Santé mentale | Latasman li inportan pou nou zanfan — Konekte : mettre les émotions au cœu == Картели: Комиссия по конкуренции продлевает на три месяца программу амнистии
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Dans un affidavit juré vendredi - MK : un cadre suspendu dénonce des «ingérences politique == [Вечерний выпуск]: «Драгоценности, часы, багаж: серьёзные обвинения»
-  not about Mauritius: Chine : les personnes âgées désormais plus nombreuses que les enfants parmi les personnes à charge
-Skipped foreign news (Le Mauricien): Chine : les personnes âgées désormais plus nombreuses que les enfants parmi les personnes à charge
-  dup: nothing new (Была разбита задняя дверь автомобиля Pravind Jugnauth во время митинга MSM в Triolet; рассматриваются версии взрыва петард или злонамеренного акта)
-Skipped duplicate (Defimedia): La vitre arrière du véhicule de Pravind Jugnauth brisée : pétarades ou acte malveillant ? == [В фотографиях] Митинг MSM в Triolet
-LLM usage this run: 4 requests, 6048 tokens
+Posted (Le Mauricien): Скаутинг | Зона Индийского океана — новые стратегии в повестке региональных ассоциаций
+  dup check: new ()
+  not news (portrait/lifestyle): 28 et 29 novembre au Jardin Balfour - Festival Fruits, Fleurs et Légumes : deux jours de découvertes
+Skipped foreign news (Defimedia): 28 et 29 novembre au Jardin Balfour - Festival Fruits, Fleurs et Légumes : deux jours de découvertes
+LLM usage this run: 7 requests, 13342 tokens
