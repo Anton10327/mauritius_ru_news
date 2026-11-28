@@ -1,59 +1,12 @@
-### check 1/5 at 13:20
-New source Inside News: skipped backlog, posting newest only
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [En images] Compensation salariale 2027 : les consultations tripartites démarrent == Компенсация зарплат 2027: первый раунд трёхсторонних консультаций в эту пятницу
+### check 1/5 at 21:43
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): ASSISES | Meurtre de Reddy Mooneesawmy en 2022 — Jean Brandon Adolphe Joli acquitté == Убийство Soopramanien Mooneesawmy: время вердикта для Jean Brandon Adolphe Joli
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Camp-Caval : un chauffeur de taxi de 85 ans retrouvé mort, un couple arrêté == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
-LLM usage this run: 5 requests, 7230 tokens
-### check 2/5 at 13:24
-  dup check: new (Опубликован официальный календарь учебного года 2027: начало занятий для всех — 12 января; первый день (11 января) выделен под зачисление первоклассни)
-Posted (Le Mauricien): Начало учебного года 2027: занятия возобновятся 12 января
-  dup: nothing new (Упоминание о том, что в 2025 году клиенты MCB потратили Rs 1,9 млрд за сутки на Чёрную пятницу; информация о происхождении термина «Black Friday» и ег)
-Skipped duplicate (Defimedia): Black Friday : ses origines, les chiffres clés à Maurice et cinq réflexes avant de passer  == Превышение скорости или телефон за рулём: почти 28 000 водителей проверено
-  dup check: new (Жан-Мишель Ли-Шим вызван в FCC по подозрению в уклонении от уплаты налогов и отмывании денег; комиссия подала контр-афидавит 27 ноября 2026 года; он о)
-  proofread: «under warning» → «в качестве подозреваемого»
-Posted (Defimedia): Jean-Michel Lee-Shim вызвали в FCC: комиссия говорит о подозрениях в уклонении от уплаты налогов и отмывании денег
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Tripartites sur la compensation salariale : walk-out des syndicalistes Narendranath Gopee  == Компенсация зарплат 2027: первый раунд трёхсторонних консультаций в эту пятницу
-LLM usage this run: 8 requests, 10762 tokens
-### check 3/5 at 13:28
-  dup check: new (Снижение Road Tax для прицепов с Rs 21 500 до Rs 10 500 (более чем на 51%), изменение частоты техосмотра прицепов с трёх месяцев на шесть и пересмотр )
-  foreign words left: fitness
+Posted (Defimedia): Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предложений, заявил Reza Uteem
+  dup check: new (Открытие первого магазина Krispy Kreme на Маврикии 26 ноября в Bagatelle Mall; присутствие более 400 человек на открытии и очереди с утра.)
+  foreign words left: Hot
   leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Дорожный налог на прицепы снижен на 11 000 рупий, до 10 500 рупий
+Posted (Defimedia): Krispy Kreme: знаменитая американская сеть пончиков открывается на Маврикии
   dup: nothing new ()
-Skipped duplicate (Defimedia): « Au Cœur de l’Info » :- Compensation salariale 2027 : Quel compromis entre syndicats et p == Компенсация зарплат 2027: первый раунд трёхсторонних консультаций в эту пятницу
+Skipped duplicate (Le Mauricien): COMPETITION COMMISSION OF MAURITIUS — Le TACAP Amnesty Programme prolongé de trois mois == Картели: Комиссия по конкуренции продлевает на три месяца программу амнистии
   dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale 2027 : Haniff Peerun relève deux chiffres différents concernant le  == Компенсация зарплат 2027: первый раунд трёхсторонних консультаций в эту пятницу
-  dup check: new (Статья посвящена шантажу в интернете и распространению интимных изображений без согласия, а также угрозе 20 лет тюрьмы для авторов. Приводится мнение )
-Posted (Wazaa): Жертвы шантажа интимными изображениями: авторам онлайн-вымогательства грозит до 20 лет тюрьмы
-LLM usage this run: 9 requests, 11864 tokens
-### check 4/5 at 13:32
-  dup check: new (Le Conseil des ministres a décidé de changer la date du Seggae Day au 9 décembre (auparavant le 21 février).)
-  proofread: День сега (Seggae Day) → День сегги (Seggae Day); Mahendra Gondeea → Махен Гондеа
-Posted (Defimedia): День сегги (Seggae Day) теперь будет отмечаться 9 декабря
-  foreign words left: Bizin, redres, pei
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): [В фотографиях] Митинг MSM в Triolet
-  not news (portrait/lifestyle): Désiré Lan : “Mauritius already has a track record in delivering services internationally”
-Skipped foreign news (L'Express): Désiré Lan : “Mauritius already has a track record in delivering services internationally”
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Стипендии — Lottotech Olympic Scholarship: 2 млн рупий на поддержку восьми атлетов на пути в Лос-Анджелес-2028
-LLM usage this run: 9 requests, 14754 tokens
-### check 5/5 at 13:36
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): SAINT-MARTIN : Un piéton (65 ans) décède des suites d’un accident == Barkly: 65-летний мужчина скончался от полученных травм через 30 дней после того, как его 
-  dup check: new (Объявлена дата и подробности проведения Trail de Bois Chéri Saint Aubin 2026: мероприятие состоится 12 декабря с двумя дистанциями (5 км и 16 км), рег)
-  proofread: трейл → Трейл
-  foreign words left: de
-  leftovers fixed by GigaChat-3-Pro; still left: de
-Posted (Le Mauricien): Трейл Bois Chéri Saint Aubin 12 декабря — последнее горное приключение в 2026 году
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale 2027 : Pradeep Dursun appelle à la prudence face à une inflation de == Компенсация зарплат 2027: первый раунд трёхсторонних консультаций в эту пятницу
-  same headline as #43: [En images] Meeting du MSM à Triolet
-Skipped duplicate (Defimedia): Suivez en direct le meeting du MSM à Triolet == [В фотографиях] Митинг MSM в Triolet
-LLM usage this run: 6 requests, 6742 tokens
+Skipped duplicate (Defimedia): Curepipe : des chauffeurs de taxi sous le choc après la mort de leur collègue Sadasivam Mo == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
+LLM usage this run: 8 requests, 11593 tokens
