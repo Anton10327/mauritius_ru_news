@@ -10,3 +10,18 @@ Skipped duplicate (Le Mauricien): COMPETITION COMMISSION OF MAURITIUS — Le TAC
   dup: nothing new ()
 Skipped duplicate (Defimedia): Curepipe : des chauffeurs de taxi sous le choc après la mort de leur collègue Sadasivam Mo == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
 LLM usage this run: 8 requests, 11593 tokens
+### check 2/5 at 21:47
+  dup check: new (В статье упоминается новый факт: бывший руководитель Air Mauritius подал аффидевит в Верховный суд с обвинениями против Кена Ариана во вмешательстве в)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): [Вечерний выпуск]: «Драгоценности, часы, багаж: серьёзные обвинения»
+LLM error 500: {"status":500,"message":"","error_details":{"http_status":500,"user_message":"Internal Server Error"}}
+
+Google Translate failed: TooManyRequests
+Google Translate failed: TooManyRequests
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Пенсионная реформа: представление итогового доклада Комиссии экспертов
+Posted (Defimedia): На Маврикии готовят законопроект о защите информаторов
+  dup check: new (Pravind Jugnauth обвиняет Sir Geoffrey Cox в влиянии на выбор адвокатского кабинета и утверждает о выплате более 25 млн рупий этому кабинету; это новы)
+  proofread: 
+Posted (Defimedia): Chagos: Pravind Jugnauth ставит под сомнение роль сэра Geoffrey Cox и упоминает более 25 млн рупий, выплаченных юридической фирме
+LLM usage this run: 9 requests, 13902 tokens
