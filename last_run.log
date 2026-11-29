@@ -34,3 +34,16 @@ Skipped duplicate (Le Mauricien): MONDE DES PARIS : La FCC avance que l’enqu�
   not about Mauritius: Gaza : une frappe israélienne touche «de plein fouet» une clinique de Médecins sans frontières et tu
 Skipped foreign news (Defimedia): Gaza : une frappe israélienne touche «de plein fouet» une clinique de Médecins sans frontières et tu
 LLM usage this run: 8 requests, 12868 tokens
+### check 4/5 at 07:50
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Touriste allemande grièvement blessée : le skipper libéré sous caution == У острова Бенитье: туристка тяжело ранена винтом катера
+  dup check: new (Статья рассказывает о группе из пяти маврикийцев разных поколений (от 31 до 72 лет), которые вместе дошли до базового лагеря Эвереста. Это новое событ)
+  not news (portrait/lifestyle): Un rêve, trois générations : de 31 à 72 ans, ils ont marché ensemble jusqu’au pied de l’Everest
+Skipped foreign news (Defimedia): Un rêve, trois générations : de 31 à 72 ans, ils ont marché ensemble jusqu’au pied de l’Everest
+  dup check: new ()
+  not news (portrait/lifestyle): [DéfiXplik] Maurice face au risque d’une inflation plus élevée : ces scénarios pour comprendre ce qu
+Skipped foreign news (Defimedia): [DéfiXplik] Maurice face au risque d’une inflation plus élevée : ces scénarios pour comprendre ce qu
+  dup check: new (Статья рассказывает о борьбе отца за право видеться с сыном после развода и описывает детали судебного решения о праве на еженедельный час общения в п)
+  proofread: Plaines-Wilhems → Plaines-Wilhems (не склонять); Cour suprême → Верховный суд
+Posted (Defimedia): «Я хочу проводить время с сыном»: борьба отца за право видеть ребёнка
+LLM usage this run: 8 requests, 13639 tokens
