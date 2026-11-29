@@ -46,3 +46,15 @@ Posted (Defimedia): Утонул в Pereybère: отец 15-летнего по�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Benjamine Edouard : «Mo ti pe kriy o-sekour an silans» == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
 LLM usage this run: 8 requests, 10458 tokens
+### check 5/5 at 01:09
+  dup check: new (Статья сообщает о новых обвинениях в сексуальных домогательствах со стороны сотрудника государственного органа к 18-летней стажёрке, включая детали ин)
+Posted (Defimedia): Обвинения в домогательствах: 18-летняя стажёрка обвиняет сотрудника государственного учреждения
+  dup check: new (Статья рассказывает о личной драме Белинды, матери наркозависимого сына, её ощущении опасности в собственном доме и моральном давлении со стороны сына)
+  not news (portrait/lifestyle): Sous l’emprise de son fils toxicomane - Bélinda : «Je ne vis pas, je survis»
+Skipped foreign news (Defimedia): Sous l’emprise de son fils toxicomane - Bélinda : «Je ne vis pas, je survis»
+  dup check: new ()
+  not news (portrait/lifestyle): Saison des litchis : À D'Épinay, un verger où la récolte se vit en famille
+Skipped foreign news (L'Express): Saison des litchis : À D'Épinay, un verger où la récolte se vit en famille
+  same headline as #34: Près de l’île-aux-Bénitiers : une touriste grièvement blessée par l’hélice d’un 
+Skipped duplicate (Le Mauricien): Accident en mer au large du Morne : Une touriste allemande blessée par un bateau près de l == У острова Бенитье: туристка тяжело ранена винтом катера
+LLM usage this run: 7 requests, 13462 tokens
