@@ -1,65 +1,13 @@
-### check 1/5 at 16:36
+### check 1/5 at 00:53
 New source Inside News: skipped backlog, posting newest only
-New source Top FM: skipped backlog, posting newest only
-  dup check: new (Статья рассказывает о 22-летнем студенте Чохане Синуате из Моки, который выращивает более 200 арбузов и ананасы, совмещая учёбу на бухгалтера с фермер)
-  not news (portrait/lifestyle): Chohan Seenauth, 22 ans, fait pousser ses ambitions
-Skipped foreign news (Defimedia): Chohan Seenauth, 22 ans, fait pousser ses ambitions
-  dup check: new (Биньямин Нетаньяху предложил своему сопернику Гади Айзенкоту возглавить первым правительство национального единства и занять пост заместителя премьер-)
-  not about Mauritius: Israël : Netanyahu propose que son rival Gadi Eisenkot dirige en premier un gouvernement d’union nat
-Skipped foreign news (Defimedia): Israël : Netanyahu propose que son rival Gadi Eisenkot dirige en premier un gouvernement d’union nat
-  dup check: new (В статье говорится о предупреждении Ирана Ираку не становиться инструментом США в экономических вопросах и об усилении контроля на границе для борьбы )
-  not about Mauritius: Contrôles aux frontières : l’Iran met en garde l’Irak contre le risque de devenir un «instrument» de
-Skipped foreign news (Defimedia): Contrôles aux frontières : l’Iran met en garde l’Irak contre le risque de devenir un «instrument» de
-  dup check: new (Смертельный наезд на ребёнка в Baie-du-Tombeau: погиб 3-летний мальчик после столкновения со скутером; водитель не остановился и скрывается.)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скутер
-LLM usage this run: 9 requests, 17095 tokens
-### check 2/5 at 16:40
-  dup check: new (Землетрясение магнитудой 5 в районе Лос-Анджелеса; более 40 афтершоков; время основного толчка — около 9:30 по местному времени; активация пожарных сл)
-  not about Mauritius: Un séisme de magnitude 5 secoue la région de Los Angeles, plus de 40 répliques enregistrées
-Skipped foreign news (Le Mauricien): Un séisme de magnitude 5 secoue la région de Los Angeles, plus de 40 répliques enregistrées
-  dup: nothing new (Festival fruits, fleurs et légumes: vente de produits locaux au Jardin Balfour le 29 novembre; programme incluant conseils, dégustations, stands varié)
-Skipped duplicate (Defimedia): Festival fruits, fleurs et légumes : ce dimanche, venez remplir votre panier au jardin Bal == Rodrigues — на необитаемом островке Gombrany обнаружены 37 растений каннабиса
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): CUREPIPE — Séquestration et meurtre allégué : Sadasivam Moonoosamy (85 ans) retrouvé ligot == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Billet] Regarder, les yeux grands ouverts == Rodrigues — на необитаемом островке Gombrany обнаружены 37 растений каннабиса
-LLM usage this run: 5 requests, 7370 tokens
-### check 3/5 at 16:44
-  dup check: new (Статья посвящена новому отчету о финансировании устойчивого развития MCB Group за 2026 год с акцентом на солнечную энергию, электромобили и защиту био)
-  not news (portrait/lifestyle): [Écosphère] Du solaire à la biodiversité, le pari de la finance durable
-Skipped foreign news (Defimedia): [Écosphère] Du solaire à la biodiversité, le pari de la finance durable
-  dup check: new (В статье сообщается о предстоящем последнем в 2026 году рейсе MV Trochetia на Агалею (5 декабря), высокой конкуренции за места (более 200 заявок на 10)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): AGALEGA — Межостровное морское сообщение: MV Trochetia отправляется 5 декабря в последний рейс 2026 года
-  not news (portrait/lifestyle): Rashid Beeharry : A Proud Small Planter and Vegetable Seller
-Skipped foreign news (Defimedia): Rashid Beeharry : A Proud Small Planter and Vegetable Seller
-  dup check: new (Победитель конкурса Sega tipik на фестивале Sagam — группа Légendaire séga; второе место занял Enigmatique Dance Langage.)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: sega
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Фестиваль SAGAM — конкурс традиционного сейги: легендарная группа Légendaire séga заняла первое место
-LLM usage this run: 10 requests, 18408 tokens
-### check 4/5 at 16:48
-  dup check: new (В статье говорится о прогнозе, что к 20 января 2027 года пять из семи главных водохранилищ Маврикия могут стать неэксплуатируемыми при сохранении теку)
-Posted (Defimedia): Водный кризис: пять резервуаров могут перестать быть пригодными к эксплуатации к 20 января
   dup check: new ()
-  foreign words left: Constance, Festival
-  leftovers fixed by GigaChat-3-Pro; still left: Constance, Festival
-Posted (Le Mauricien): Ресторанный бизнес — Constance Festival Culinaire: юбилейное издание с 19 по 27 февраля 2027 года
+GigaChat balance: GigaChat-Ultra 44,237,491, GigaChat-Pro 35,243,832, GigaChat-Max 23,917,382, GigaChat 249,589,075; 324 days to go
+  not news (portrait/lifestyle): Me Mokshda Pertaub : «Une femme n’a pas à être forte pour être protégée»
+Skipped foreign news (Defimedia): Me Mokshda Pertaub : «Une femme n’a pas à être forte pour être protégée»
+  dup: nothing new (Заявление бабушки погибшего ребёнка о том, что он находился на тротуаре, а не на дороге; её критика обвинений в адрес матери ребёнка.)
+Skipped duplicate (Defimedia): Hit and run à Baie-du-Tombeau — La grand-mère de Mawell : «Il se trouvait sur le trottoir  == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
   dup: nothing new ()
-Skipped duplicate (Defimedia): Crise de l’eau : La CWA se prépare à réduire davantage les heures de distribution == Кризис воды: передышка зависит от декабрьских дождей
-  same headline as #46: Hit and run à Baie-du-Tombeau : un enfant de trois ans mortellement percuté par 
-Skipped duplicate (Defimedia): Hit and run à Baie-du-Tombeau : Mawell Daccoa, 3 ans, mortellement percuté par un scooter == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
-LLM usage this run: 8 requests, 13124 tokens
-### check 5/5 at 16:52
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Meurtre d’un chauffeur de taxi de 85 ans : le dernier trajet de Sada, sous les yeux de son == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
-  not news (portrait/lifestyle): ENTREPRISE — Oceano Jewels : L’éclat des perles mauriciennes au Caudan Waterfront
-Skipped foreign news (Le Mauricien): ENTREPRISE — Oceano Jewels : L’éclat des perles mauriciennes au Caudan Waterfront
-  dup check: new (Смерть Louis Stephane Bill (Gaté) в заключении 24 ноября; цитата дочери Mélissa о потере отца и её обращение к правосудию; детали ареста за кражу алюм)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Louis Bill скончался в заключении — его дочь Mélissa: «Я только что потеряла маму…»
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Baie-du-Tombeau : «Il a pris la vie de mon enfant en une fraction de seconde» == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
-LLM usage this run: 6 requests, 11106 tokens
+Skipped duplicate (Defimedia): Sanjana Gobin, psychologue clinicienne : «La violence invisible, c’est quand on commence à == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
+  not news (portrait/lifestyle): THÉÂTRE : « Zagaferger Digizefgef » : quand les animaux dénoncent les travers de la société
+Skipped foreign news (Le Mauricien): THÉÂTRE : « Zagaferger Digizefgef » : quand les animaux dénoncent les travers de la société
+LLM usage this run: 5 requests, 9682 tokens
