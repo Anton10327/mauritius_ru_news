@@ -52,3 +52,14 @@ Skipped duplicate (Defimedia): Crise de l’eau : La CWA se prépare à réduire
   same headline as #46: Hit and run à Baie-du-Tombeau : un enfant de trois ans mortellement percuté par 
 Skipped duplicate (Defimedia): Hit and run à Baie-du-Tombeau : Mawell Daccoa, 3 ans, mortellement percuté par un scooter == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
 LLM usage this run: 8 requests, 13124 tokens
+### check 5/5 at 16:52
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Meurtre d’un chauffeur de taxi de 85 ans : le dernier trajet de Sada, sous les yeux de son == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
+  not news (portrait/lifestyle): ENTREPRISE — Oceano Jewels : L’éclat des perles mauriciennes au Caudan Waterfront
+Skipped foreign news (Le Mauricien): ENTREPRISE — Oceano Jewels : L’éclat des perles mauriciennes au Caudan Waterfront
+  dup check: new (Смерть Louis Stephane Bill (Gaté) в заключении 24 ноября; цитата дочери Mélissa о потере отца и её обращение к правосудию; детали ареста за кражу алюм)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Louis Bill скончался в заключении — его дочь Mélissa: «Я только что потеряла маму…»
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Baie-du-Tombeau : «Il a pris la vie de mon enfant en une fraction de seconde» == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
+LLM usage this run: 6 requests, 11106 tokens
