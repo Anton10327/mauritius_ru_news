@@ -25,3 +25,18 @@ Skipped duplicate (Le Mauricien): CUREPIPE — Séquestration et meurtre allégu
   dup: nothing new ()
 Skipped duplicate (Defimedia): [Billet] Regarder, les yeux grands ouverts == Rodrigues — на необитаемом островке Gombrany обнаружены 37 растений каннабиса
 LLM usage this run: 5 requests, 7370 tokens
+### check 3/5 at 16:44
+  dup check: new (Статья посвящена новому отчету о финансировании устойчивого развития MCB Group за 2026 год с акцентом на солнечную энергию, электромобили и защиту био)
+  not news (portrait/lifestyle): [Écosphère] Du solaire à la biodiversité, le pari de la finance durable
+Skipped foreign news (Defimedia): [Écosphère] Du solaire à la biodiversité, le pari de la finance durable
+  dup check: new (В статье сообщается о предстоящем последнем в 2026 году рейсе MV Trochetia на Агалею (5 декабря), высокой конкуренции за места (более 200 заявок на 10)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): AGALEGA — Межостровное морское сообщение: MV Trochetia отправляется 5 декабря в последний рейс 2026 года
+  not news (portrait/lifestyle): Rashid Beeharry : A Proud Small Planter and Vegetable Seller
+Skipped foreign news (Defimedia): Rashid Beeharry : A Proud Small Planter and Vegetable Seller
+  dup check: new (Победитель конкурса Sega tipik на фестивале Sagam — группа Légendaire séga; второе место занял Enigmatique Dance Langage.)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: sega
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): Фестиваль SAGAM — конкурс традиционного сейги: легендарная группа Légendaire séga заняла первое место
+LLM usage this run: 10 requests, 18408 tokens
