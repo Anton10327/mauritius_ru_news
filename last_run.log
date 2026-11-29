@@ -1,59 +1,16 @@
-### check 1/5 at 07:38
-  dup check: new (Статья содержит новые высказывания и позицию адвоката Me Rubesh Doomun по поводу насилия в отношении женщин, а также его личный опыт и подход к реакци)
-  not about Mauritius: Violences envers les femmes : ne plus se taire entre hommes
-Skipped foreign news (Defimedia): Violences envers les femmes : ne plus se taire entre hommes
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Tour d’horizon : Inflation et compensation salariale == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-  dup: nothing new ()
-Skipped duplicate (Defimedia): À Curepipe : Sadasivam Moonoosamy, 85 ans, enlevé, séquestré, ligoté et tué == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Consultations — Compensation salariale — Tripartites : l’inflation estimée à 4,7% met le f == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-LLM usage this run: 5 requests, 7169 tokens
-### check 2/5 at 07:42
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Accident près de l’île-aux-Bénitiers : les premières sanctions tombent == У острова Бенитье: туристка тяжело ранена винтом катера
-  dup check: new (Статья описывает пять способов для бухгалтеров Маврикия бороться с отмыванием денег и финансированием терроризма. Приводится мнение Ravin Seechurn, пр)
-  not news (portrait/lifestyle): 5 façons pour les comptables mauriciens de lutter contre le blanchiment d’argent
-Skipped foreign news (Wazaa): 5 façons pour les comptables mauriciens de lutter contre le blanchiment d’argent
-  dup check: new (В новой статье описан новый инцидент: нападение с саблей на охранника тюрьмы GRNO при попытке задержать бывшего заключенного. Также упоминается усилен)
-  foreign words left: SIM-картами
-  leftovers fixed by GigaChat-3-Pro; still left: SIM-картами
-Posted (Defimedia): Тюрьма GRNO: надзиратель атакован саблей при попытке задержать бывшего заключённого
-  dup check: new ()
-  not news (portrait/lifestyle): U.S.-Africa Business Summit l Questions à... Kevin Ramkaloan :  «Maurice offre aux investisseurs amé
-Skipped foreign news (L'Express): U.S.-Africa Business Summit l Questions à... Kevin Ramkaloan :  «Maurice offre aux investisseurs amé
-LLM usage this run: 9 requests, 14510 tokens
-### check 3/5 at 07:46
-  dup check: new (Статья посвящена заявлению FMP о поддержке палестинского народа и призыву к действиям; в ней цитируются заявления представителей движения на конференц)
+### check 1/5 at 16:36
+New source Inside News: skipped backlog, posting newest only
+New source Top FM: skipped backlog, posting newest only
+  dup check: new (Статья рассказывает о 22-летнем студенте Чохане Синуате из Моки, который выращивает более 200 арбузов и ананасы, совмещая учёбу на бухгалтера с фермер)
+  not news (portrait/lifestyle): Chohan Seenauth, 22 ans, fait pousser ses ambitions
+Skipped foreign news (Defimedia): Chohan Seenauth, 22 ans, fait pousser ses ambitions
+  dup check: new (Биньямин Нетаньяху предложил своему сопернику Гади Айзенкоту возглавить первым правительство национального единства и занять пост заместителя премьер-)
+  not about Mauritius: Israël : Netanyahu propose que son rival Gadi Eisenkot dirige en premier un gouvernement d’union nat
+Skipped foreign news (Defimedia): Israël : Netanyahu propose que son rival Gadi Eisenkot dirige en premier un gouvernement d’union nat
+  dup check: new (В статье говорится о предупреждении Ирана Ираку не становиться инструментом США в экономических вопросах и об усилении контроля на границе для борьбы )
+  not about Mauritius: Contrôles aux frontières : l’Iran met en garde l’Irak contre le risque de devenir un «instrument» de
+Skipped foreign news (Defimedia): Contrôles aux frontières : l’Iran met en garde l’Irak contre le risque de devenir un «instrument» de
+  dup check: new (Смертельный наезд на ребёнка в Baie-du-Tombeau: погиб 3-летний мальчик после столкновения со скутером; водитель не остановился и скрывается.)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Палестина: FMP поднимает дипломатические и гуманитарные вопросы
-Posted (Defimedia): Смертельное ДТП — Shaktee: «Мой отец часто делал пожертвования нуждающимся детям»
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): MONDE DES PARIS : La FCC avance que l’enquête contre JMLS remonte au 18 mars 2025 == Jean-Michel Lee-Shim вызвали в FCC: комиссия говорит о подозрениях в уклонении от уплаты н
-  dup check: new (MSF сообщает о гибели двух своих сотрудников в результате израильского удара по клинике в Газе; общее число погибших сотрудников MSF достигло 17.)
-  not about Mauritius: Gaza : une frappe israélienne touche «de plein fouet» une clinique de Médecins sans frontières et tu
-Skipped foreign news (Defimedia): Gaza : une frappe israélienne touche «de plein fouet» une clinique de Médecins sans frontières et tu
-LLM usage this run: 8 requests, 12868 tokens
-### check 4/5 at 07:50
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Touriste allemande grièvement blessée : le skipper libéré sous caution == У острова Бенитье: туристка тяжело ранена винтом катера
-  dup check: new (Статья рассказывает о группе из пяти маврикийцев разных поколений (от 31 до 72 лет), которые вместе дошли до базового лагеря Эвереста. Это новое событ)
-  not news (portrait/lifestyle): Un rêve, trois générations : de 31 à 72 ans, ils ont marché ensemble jusqu’au pied de l’Everest
-Skipped foreign news (Defimedia): Un rêve, trois générations : de 31 à 72 ans, ils ont marché ensemble jusqu’au pied de l’Everest
-  dup check: new ()
-  not news (portrait/lifestyle): [DéfiXplik] Maurice face au risque d’une inflation plus élevée : ces scénarios pour comprendre ce qu
-Skipped foreign news (Defimedia): [DéfiXplik] Maurice face au risque d’une inflation plus élevée : ces scénarios pour comprendre ce qu
-  dup check: new (Статья рассказывает о борьбе отца за право видеться с сыном после развода и описывает детали судебного решения о праве на еженедельный час общения в п)
-  proofread: Plaines-Wilhems → Plaines-Wilhems (не склонять); Cour suprême → Верховный суд
-Posted (Defimedia): «Я хочу проводить время с сыном»: борьба отца за право видеть ребёнка
-LLM usage this run: 8 requests, 13639 tokens
-### check 5/5 at 07:54
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « DIMUN PE ROD LAPEY EXAZERE » == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): OPÉRATION MARADIVA, LAKAZ MAMA — Montres et bijoux en background — MK : Un affidavit explo == [Вечерний выпуск]: «Драгоценности, часы, багаж: серьёзные обвинения»
-  dup: nothing new (Назначение нового директора APEIM — Julien Quenette вместо Jocelyne Beesoon; его профессиональный путь и семейное происхождение.)
-Skipped duplicate (L'Express): Portrait l Julien Quenette, nouveau directeur de l’APEIM : Consolider et structurer l’asso == В столице: изъяты синтетические наркотики, героин и каннабис
-  dup: nothing new (Событие: 27 ноября в Roches-Noires изъято 47,95 кг листьев, подозреваемых в каннабисе; детали по весу каждого из четырёх мешков и время операции.)
-Skipped duplicate (Defimedia): Roches-Noires : 47,95 kg de cannabis saisis == В столице: изъяты синтетические наркотики, героин и каннабис
-LLM usage this run: 4 requests, 3539 tokens
+Posted (Defimedia): Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скутер
+LLM usage this run: 9 requests, 17095 tokens
