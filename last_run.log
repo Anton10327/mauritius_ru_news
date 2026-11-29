@@ -14,3 +14,14 @@ Skipped foreign news (Defimedia): Contrôles aux frontières : l’Iran met en g
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скутер
 LLM usage this run: 9 requests, 17095 tokens
+### check 2/5 at 16:40
+  dup check: new (Землетрясение магнитудой 5 в районе Лос-Анджелеса; более 40 афтершоков; время основного толчка — около 9:30 по местному времени; активация пожарных сл)
+  not about Mauritius: Un séisme de magnitude 5 secoue la région de Los Angeles, plus de 40 répliques enregistrées
+Skipped foreign news (Le Mauricien): Un séisme de magnitude 5 secoue la région de Los Angeles, plus de 40 répliques enregistrées
+  dup: nothing new (Festival fruits, fleurs et légumes: vente de produits locaux au Jardin Balfour le 29 novembre; programme incluant conseils, dégustations, stands varié)
+Skipped duplicate (Defimedia): Festival fruits, fleurs et légumes : ce dimanche, venez remplir votre panier au jardin Bal == Rodrigues — на необитаемом островке Gombrany обнаружены 37 растений каннабиса
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): CUREPIPE — Séquestration et meurtre allégué : Sadasivam Moonoosamy (85 ans) retrouvé ligot == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Billet] Regarder, les yeux grands ouverts == Rodrigues — на необитаемом островке Gombrany обнаружены 37 растений каннабиса
+LLM usage this run: 5 requests, 7370 tokens
