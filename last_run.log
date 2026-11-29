@@ -1,62 +1,11 @@
-### check 1/5 at 02:58
+### check 1/5 at 07:38
+  dup check: new (Статья содержит новые высказывания и позицию адвоката Me Rubesh Doomun по поводу насилия в отношении женщин, а также его личный опыт и подход к реакци)
+  not about Mauritius: Violences envers les femmes : ne plus se taire entre hommes
+Skipped foreign news (Defimedia): Violences envers les femmes : ne plus se taire entre hommes
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): Meurtre de la WPC Raghoo | 23 ans de prison à Meerkhan — L’appel du DPP contre la clémence == Убийство полицейской Dimple Raghoo: апелляция оставила в силе приговор к 23 годам тюрьмы W
-GigaChat balance: GigaChat 249,589,075, GigaChat-Ultra 44,333,982, GigaChat-Pro 35,317,994, GigaChat-Max 23,917,382; 325 days to go
-  dup check: new (Статья обсуждает связь между генетикой и депрессией на примере Маврикия, ссылаясь на данные ВОЗ о росте смертности от самоубийств (60% связаны с депре)
-  not news (portrait/lifestyle): [Blog] Maurice et la génétique : l'occasion manquée de comprendre la dépression
-Skipped foreign news (Defimedia): [Blog] Maurice et la génétique : l'occasion manquée de comprendre la dépression
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Скаутинг | Зона Индийского океана — новые стратегии в повестке региональных ассоциаций
-  dup check: new ()
-  not news (portrait/lifestyle): 28 et 29 novembre au Jardin Balfour - Festival Fruits, Fleurs et Légumes : deux jours de découvertes
-Skipped foreign news (Defimedia): 28 et 29 novembre au Jardin Balfour - Festival Fruits, Fleurs et Légumes : deux jours de découvertes
-LLM usage this run: 7 requests, 13342 tokens
-### check 2/5 at 03:02
-  not news (portrait/lifestyle): [Supplément spécial] Idées cadeaux : le plaisir de surprendre
-Skipped foreign news (Defimedia): [Supplément spécial] Idées cadeaux : le plaisir de surprendre
+Skipped duplicate (Le Mauricien): Tour d’horizon : Inflation et compensation salariale == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
   dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale 2027 : des syndicats contestent le taux d’inflation de Statistics M == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
+Skipped duplicate (Defimedia): À Curepipe : Sadasivam Moonoosamy, 85 ans, enlevé, séquestré, ligoté et tué == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
   dup: nothing new ()
-Skipped duplicate (Defimedia): Reza Uteem, ministre du Travail : «Avancer un montant à ce stade serait prématuré» == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-  dup check: new (В статье впервые упоминается конкретное судно Dreamer и его перехват 19–20 октября у острова Ронде с подозрением на перевозку около 1,5 тонны каннабис)
-  proofread: констебль Bhavish Bhunjun → констебль Bhavish Dhruv Bhunjun; острова Ronde → острова Ронд; «Alcatraz» → «Алькатрас»; National Coast Guard → Национальная береговая охрана
-  foreign words left: Ronde, Ops
-  leftovers fixed by GigaChat-3-Pro; still left: Ronde, Ops
-Posted (Defimedia): Подозрение в торговле 1,5 тоннами каннабиса: констебль Bhavish Dhruv Bhunjun был назначен следить за Dreamer
-LLM usage this run: 7 requests, 10363 tokens
-### check 3/5 at 03:06
-  dup: nothing new (Заявление губернатора Банка Маврикия о том, что нет мгновенного решения для борьбы с инфляцией и что повышение ставок не приведёт к росту экономики ил)
-Skipped duplicate (Le Mauricien): Conférence ICAEW/MCB — Priscilla Muthoora Thakoor (BoM) : « Pas de remède immédiat contre  == Картели: Комиссия по конкуренции продлевает на три месяца программу амнистии
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Dirigeant suspendu d’Air Mauritius : pots-de-vin de 5% sur l’alcool et ingérence dans le r == [Вечерний выпуск]: «Драгоценности, часы, багаж: серьёзные обвинения»
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Chagos : Jugnauth accuse Cox d’être contre la souveraineté de Maurice == Chagos: Pravind Jugnauth ставит под сомнение роль сэра Geoffrey Cox и упоминает более 25 м
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Ramgoolam : «Il ne faut pas s’attendre à une compensation salariale exagérée» == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-LLM usage this run: 4 requests, 3611 tokens
-### check 4/5 at 03:10
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Deux lois clés en réforme pour protéger quatre indemnités essentielles des travailleurs en == Ликвидация компаний: правительство хочет, чтобы долги работникам выплачивались раньше долг
-  dup check: new (Статья описывает тенденции потребления на Маврикии в период Black Friday: даты проведения акций (27 ноября), формат мероприятий (Black Friday Week и B)
-  not news (portrait/lifestyle): FIN D’ANNÉE — Tendances de consommation — Black Friday : du coup de folie au rituel d’achat
-Skipped foreign news (Le Mauricien): FIN D’ANNÉE — Tendances de consommation — Black Friday : du coup de folie au rituel d’achat
-  dup check: new (Туристка 36 лет тяжело ранена вином катера у острова Бенитьер; пострадавшая доставлена в больницу и переведена в клинику; шкипер задержан.)
-  proofread: у острова-о-Бенитье → у острова Бенитье
-  foreign words left: Bénitiers
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): У острова Бенитье: туристка тяжело ранена винтом катера
-  dup check: new (Министр иностранных дел Маврикия Ритиш Рамуль встретился с премьер-министром Индии Нарендрой Моди 27 ноября на полях заседания IORA. Обсуждалась предс)
-  proofread: 
-Posted (Defimedia): Отношения Маврикия и Индии: Ritish Ramful встретился с премьер-министром Индии Narendra Modi
-LLM usage this run: 10 requests, 14609 tokens
-### check 5/5 at 03:14
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Un couple arrêté après la découverte du corps d’un chauffeur de taxi de 85 ans retrouvé so == Подозрение на убийство в Curepipe: 85-летний таксист найден мёртвым, задержаны двое подозр
-  proofread: Arianne Navarre-Marie → Ариан Наварр-Мари; «Позор должен сменить сторону» → «Стыд должен сменить сторону»
-Posted (Defimedia): Arianne Navarre-Marie, заместитель премьер-министра: «Стыд должен сменить сторону»
-  dup check: new (В Bambous 27 ноября найден мужчина 32 лет с тяжелыми травмами после предполагаемого нападения двух человек; его состояние оценивается как серьезное, р)
-Posted (Defimedia): Bambous: 32-летнего мужчину с тяжёлыми травмами нашли у дороги
-  dup check: new ()
-  not news (portrait/lifestyle): En images : le Festival Fruits, Fleurs et Légumes au jardin Balfour !
-Skipped foreign news (Defimedia): En images : le Festival Fruits, Fleurs et Légumes au jardin Balfour !
-LLM usage this run: 8 requests, 10249 tokens
+Skipped duplicate (Le Mauricien): Consultations — Compensation salariale — Tripartites : l’inflation estimée à 4,7% met le f == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
+LLM usage this run: 5 requests, 7169 tokens
