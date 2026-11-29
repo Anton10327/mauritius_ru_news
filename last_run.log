@@ -9,3 +9,17 @@ Skipped duplicate (Defimedia): À Curepipe : Sadasivam Moonoosamy, 85 ans, enlev
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Consultations — Compensation salariale — Tripartites : l’inflation estimée à 4,7% met le f == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
 LLM usage this run: 5 requests, 7169 tokens
+### check 2/5 at 07:42
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Accident près de l’île-aux-Bénitiers : les premières sanctions tombent == У острова Бенитье: туристка тяжело ранена винтом катера
+  dup check: new (Статья описывает пять способов для бухгалтеров Маврикия бороться с отмыванием денег и финансированием терроризма. Приводится мнение Ravin Seechurn, пр)
+  not news (portrait/lifestyle): 5 façons pour les comptables mauriciens de lutter contre le blanchiment d’argent
+Skipped foreign news (Wazaa): 5 façons pour les comptables mauriciens de lutter contre le blanchiment d’argent
+  dup check: new (В новой статье описан новый инцидент: нападение с саблей на охранника тюрьмы GRNO при попытке задержать бывшего заключенного. Также упоминается усилен)
+  foreign words left: SIM-картами
+  leftovers fixed by GigaChat-3-Pro; still left: SIM-картами
+Posted (Defimedia): Тюрьма GRNO: надзиратель атакован саблей при попытке задержать бывшего заключённого
+  dup check: new ()
+  not news (portrait/lifestyle): U.S.-Africa Business Summit l Questions à... Kevin Ramkaloan :  «Maurice offre aux investisseurs amé
+Skipped foreign news (L'Express): U.S.-Africa Business Summit l Questions à... Kevin Ramkaloan :  «Maurice offre aux investisseurs amé
+LLM usage this run: 9 requests, 14510 tokens
