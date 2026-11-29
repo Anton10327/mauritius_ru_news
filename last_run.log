@@ -40,3 +40,15 @@ Skipped foreign news (Defimedia): Rashid Beeharry : A Proud Small Planter and Ve
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (Le Mauricien): Фестиваль SAGAM — конкурс традиционного сейги: легендарная группа Légendaire séga заняла первое место
 LLM usage this run: 10 requests, 18408 tokens
+### check 4/5 at 16:48
+  dup check: new (В статье говорится о прогнозе, что к 20 января 2027 года пять из семи главных водохранилищ Маврикия могут стать неэксплуатируемыми при сохранении теку)
+Posted (Defimedia): Водный кризис: пять резервуаров могут перестать быть пригодными к эксплуатации к 20 января
+  dup check: new ()
+  foreign words left: Constance, Festival
+  leftovers fixed by GigaChat-3-Pro; still left: Constance, Festival
+Posted (Le Mauricien): Ресторанный бизнес — Constance Festival Culinaire: юбилейное издание с 19 по 27 февраля 2027 года
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Crise de l’eau : La CWA se prépare à réduire davantage les heures de distribution == Кризис воды: передышка зависит от декабрьских дождей
+  same headline as #46: Hit and run à Baie-du-Tombeau : un enfant de trois ans mortellement percuté par 
+Skipped duplicate (Defimedia): Hit and run à Baie-du-Tombeau : Mawell Daccoa, 3 ans, mortellement percuté par un scooter == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
+LLM usage this run: 8 requests, 13124 tokens
