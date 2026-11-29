@@ -11,3 +11,15 @@ Skipped duplicate (Defimedia): Sanjana Gobin, psychologue clinicienne : «La vio
   not news (portrait/lifestyle): THÉÂTRE : « Zagaferger Digizefgef » : quand les animaux dénoncent les travers de la société
 Skipped foreign news (Le Mauricien): THÉÂTRE : « Zagaferger Digizefgef » : quand les animaux dénoncent les travers de la société
 LLM usage this run: 5 requests, 9682 tokens
+### check 2/5 at 00:57
+  proofread: в честь палестинского народа → посвящённую палестинскому народу
+  foreign words left: rue, de, la
+  leftovers fixed by GigaChat-3-Pro; still left: rue, de, la
+Posted (Defimedia): В Port-Louis открылась фотовыставка в память о палестинском народе
+  not about Mauritius: Livre : dans les pages de Deepa, une enfance sous le poids de la violence
+Skipped foreign news (Defimedia): Livre : dans les pages de Deepa, une enfance sous le poids de la violence
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Festival Fruits, Fleurs et Légumes : retour en images sur la journée de dimanche == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Hit and run à Baie-du-Tombeau : le motocycliste impliqué dans l’accident mortel de Mawell  == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
+LLM usage this run: 6 requests, 8264 tokens
