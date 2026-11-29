@@ -34,3 +34,15 @@ Skipped duplicate (Defimedia): [En images] Rideau sur la première édition du F
   not news (portrait/lifestyle): Sortir de l’emprise - Méline : «J’étais une brindille face à un baobab»
 Skipped foreign news (Defimedia): Sortir de l’emprise - Méline : «J’étais une brindille face à un baobab»
 LLM usage this run: 6 requests, 11640 tokens
+### check 4/5 at 01:05
+  dup check: new (Veekram Bhunjun, CEO de Bhunjun Group, déclare vouloir positionner Maurice comme alternative à l’Europe pour l'amarrage des yachts de luxe lors du U.S)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Veekram Bhunjun: «Мы хотим позиционировать Маврикий как альтернативу Европе для стоянки люксовых яхт»
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): NOVEMBRE NUMÉRIQUE — RV et Vidéo mapping : Une expérience inédite == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
+  dup check: new (Смерть подростка Jean Phillipe Moussa в Pereybère 29 ноября и призыв его отца Mikhail Perrine о помощи с транспортировкой тела на Родригес для похорон)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Утонул в Pereybère: отец 15-летнего подростка просит помочь доставить тело сына на Rodrigues
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Benjamine Edouard : «Mo ti pe kriy o-sekour an silans» == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
+LLM usage this run: 8 requests, 10458 tokens
