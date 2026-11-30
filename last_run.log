@@ -45,3 +45,15 @@ Skipped duplicate (L'Express): Kermesse de la fonction publique : La 31ᵉ édit
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Pont-Lardier: 28-летний водитель погиб после столкновения с рольставнями магазина
 LLM usage this run: 6 requests, 6569 tokens
+### check 5/5 at 06:46
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Mauritius
+  leftovers fixed by GigaChat-3-Pro; still left: Mauritius
+Posted (L'Express): «Маврикий 2050»: план развития будет доработан в 2027 году
+  dup: nothing new ()
+Skipped duplicate (L'Express): Parlement l Motion sur la délinquance juvénile et l’âge de la responsabilité pénale : Farh == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
+  dup: nothing new ()
+Skipped duplicate (L'Express): Parlement l Navin Ramgoolam : «un siège vide n’a jamais convaincu personne» == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
+  dup: nothing new ()
+Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce lundi 30 novembre 2026 == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
+LLM usage this run: 6 requests, 6619 tokens
