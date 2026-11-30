@@ -10,3 +10,15 @@ Skipped duplicate (Defimedia): Hit and run mortel à Baie-du-Tombeau - Le suspec
   not news (portrait/lifestyle): Hôtellerie 5-étoiles : Le «Trou-aux-Biches Beachcomber» s’est refait une beauté
 Skipped foreign news (L'Express): Hôtellerie 5-étoiles : Le «Trou-aux-Biches Beachcomber» s’est refait une beauté
 LLM usage this run: 7 requests, 11658 tokens
+### check 2/5 at 06:34
+  foreign words left: Anou
+  leftovers fixed by GigaChat-3-Pro; still left: Anou
+Posted (L'Express): «Давайте веселиться»: сега Rodrigues в центре внимания!
+  dup: nothing new ()
+Skipped duplicate (L'Express): Mo Kiltir : En mode «statu quo» == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
+  dup check: new ()
+  not news (portrait/lifestyle): [Reportagé] Poste-de-Flacq : Un bateau à la dérive
+Skipped foreign news (L'Express): [Reportagé] Poste-de-Flacq : Un bateau à la dérive
+  not about Mauritius: Mer Rouge : les Houthis menacent les ports saoudiens, le commerce mondial sous pression
+Skipped foreign news (Inside News): Mer Rouge : les Houthis menacent les ports saoudiens, le commerce mondial sous pression
+LLM usage this run: 7 requests, 11717 tokens
