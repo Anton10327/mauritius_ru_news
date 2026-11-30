@@ -26,3 +26,13 @@ Skipped foreign news (Defimedia): Législatives en Espagne : Pedro Sánchez reco
   not news (portrait/lifestyle): Emploi à Maurice et à l’étranger : les recrutements du 30 novembre 2026
 Skipped foreign news (Inside News): Emploi à Maurice et à l’étranger : les recrutements du 30 novembre 2026
 LLM usage this run: 9 requests, 13787 tokens
+### check 3/5 at 16:20
+  dup: nothing new ()
+Skipped duplicate (Inside News): Parents séparés : quels recours lorsqu’un droit de visite n’est pas respecté à Maurice ? == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Blog] Much ado about the leadership that turns vision into reality == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
+  proofread: 
+Posted (Wazaa): Двух бывших заместителей управляющего Банка Маврикия обвинили по делу о назначении гендиректора MIC
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : « MO PAN RESI DONN LI SO KADO LANWEL » == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
+LLM usage this run: 5 requests, 4989 tokens
