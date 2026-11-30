@@ -11,3 +11,18 @@ Skipped duplicate (Defimedia): Hit and run mortel à Baie-du-Tombeau : le scoote
   not news (portrait/lifestyle): Accident aux Bénitiers : la sécurité des excursions nautiques en question
 Skipped foreign news (Inside News): Accident aux Bénitiers : la sécurité des excursions nautiques en question
 LLM usage this run: 6 requests, 9970 tokens
+### check 2/5 at 16:16
+  dup check: new (В статье впервые упоминается имя обвиняемого Vignesh Singh Bholah и его заявление о невиновности с предоставлением алиби (нахождение в торговом центре)
+  proofread: L'Escalier → Л'Эскалье; Safe City → Сейф Сити
+  foreign words left: x
+  leftovers fixed by GigaChat-3-Pro; still left: x
+Posted (Defimedia): Убийство Kunal Bulloram: Vignesh Singh Bholah отрицает любую причастность
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Accidents de la route : Alain Jeannot plaide pour une présence policière accrue == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
+  dup check: new (Piotr Sánchez reconnaît sa défaite aux législatives espagnoles; PP et Vox obtiennent ensemble la majorité absolue avec 186 sièges sur 350 (PP: 134, Vo)
+  not about Mauritius: Législatives en Espagne : Pedro Sánchez reconnaît sa défaite, le Parti populaire et Vox obtiennent e
+Skipped foreign news (Defimedia): Législatives en Espagne : Pedro Sánchez reconnaît sa défaite, le Parti populaire et Vox obtiennent e
+  dup check: new (Список из 21 вакансии на 30 ноября 2026 года: 9 в госсекторе (включая три детальных объявления), 11 в частном секторе и одна международная кампания; с)
+  not news (portrait/lifestyle): Emploi à Maurice et à l’étranger : les recrutements du 30 novembre 2026
+Skipped foreign news (Inside News): Emploi à Maurice et à l’étranger : les recrutements du 30 novembre 2026
+LLM usage this run: 9 requests, 13787 tokens
