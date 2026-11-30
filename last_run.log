@@ -1,59 +1,13 @@
-### check 1/5 at 06:30
+### check 1/5 at 16:12
+New source Le Mauricien: skipped backlog, posting newest only
+  dup check: new (Запуск бесплатного портала обучения искусственному интеллекту на трёх языках (французский, английский и креольский) для всех уровней цифровой грамотно)
+  proofread: 
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Inside News): Искусственный интеллект: бесплатные курсы на трёх языках для маврикийцев
   dup: nothing new ()
-Skipped duplicate (L'Express): Portrait | Dr Reshmee Boodoo : Pour y voir plus clair == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
-  dup check: new (Попытка получить записи с камер видеонаблюдения центра дезинтоксикации Al Kahf для расследования убийства Стивена Иемпермала; ранее не упоминалось о т)
-  proofread: Steven Iyempermal → Стивен Иемпермаль; La-Caverne → Ла-Каверн; Al Kahf Centre → центр Al Kahf; Major Crime Investigation Team (MCIT) → Отдел по расследованию тяжких преступлений (MCIT); изображения с камер наблюдения → записи с камер видеонаблюдения; центр дезинтоксикации → реабилитационный центр; г
-Posted (Le Mauricien): Steven Iyempermal: MCIT разыскивает записи CCTV из центра реабилитации
-  dup: nothing new (Арест подозреваемого Jason Christopher Hansley Anazor и его цитата после задержания)
-Skipped duplicate (Defimedia): Hit and run mortel à Baie-du-Tombeau - Le suspect : «Sa ler la mo ti bwar lalkol et mo pan == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
-  dup check: new (Отель Trou-aux-Biches Beachcomber Golf Resort and Spa после 5 месяцев реновации с 15 октября вновь открыл свои двери; обновлены ресторан L’Oasis, рест)
-  not news (portrait/lifestyle): Hôtellerie 5-étoiles : Le «Trou-aux-Biches Beachcomber» s’est refait une beauté
-Skipped foreign news (L'Express): Hôtellerie 5-étoiles : Le «Trou-aux-Biches Beachcomber» s’est refait une beauté
-LLM usage this run: 7 requests, 11658 tokens
-### check 2/5 at 06:34
-  foreign words left: Anou
-  leftovers fixed by GigaChat-3-Pro; still left: Anou
-Posted (L'Express): «Давайте веселиться»: сега Rodrigues в центре внимания!
+Skipped duplicate (Defimedia): Météo : des averses orageuses attendues ce lundi == Погода на Маврикии: до 33 °C в этот понедельник, ливни на севере и востоке
   dup: nothing new ()
-Skipped duplicate (L'Express): Mo Kiltir : En mode «statu quo» == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
-  dup check: new ()
-  not news (portrait/lifestyle): [Reportagé] Poste-de-Flacq : Un bateau à la dérive
-Skipped foreign news (L'Express): [Reportagé] Poste-de-Flacq : Un bateau à la dérive
-  not about Mauritius: Mer Rouge : les Houthis menacent les ports saoudiens, le commerce mondial sous pression
-Skipped foreign news (Inside News): Mer Rouge : les Houthis menacent les ports saoudiens, le commerce mondial sous pression
-LLM usage this run: 7 requests, 11717 tokens
-### check 3/5 at 06:38
-  proofread: вторая гонка → второе соревнование; возраст участников составил → возраст участников составлял
-  foreign words left: Cross-Country, and, Poudre-d’Or
-  leftovers fixed by GigaChat-3-Pro; still left: Cross-Country, and
-Posted (L'Express): «Кросс-кантри и шоссейная гонка 2026»: 341 бегун принял участие
-  dup: nothing new ()
-Skipped duplicate (L'Express): Amit Bakhirta : «Les plus fragiles ne doivent pas devenir la variable d’ajustement» == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-  not news (portrait/lifestyle): «Aventures en droit et en politique : Marc Hein plaide coupable
-Skipped foreign news (L'Express): «Aventures en droit et en politique : Marc Hein plaide coupable
-  dup check: new ()
-Posted (Inside News): Погода на Маврикии: до 33 °C в этот понедельник, ливни на севере и востоке
-LLM usage this run: 8 requests, 10543 tokens
-### check 4/5 at 06:42
-  dup: nothing new ()
-Skipped duplicate (L'Express): Meeting du MSM à Triolet :  Pravind Jugnauth évoque « deux années de deuil » == [В фотографиях] Митинг MSM в Triolet
-  not news (portrait/lifestyle): Interview l Stephan Karghoo : «Nou ena tandans panse ki kiltir kreol se zis seki folklorik»
-Skipped foreign news (L'Express): Interview l Stephan Karghoo : «Nou ena tandans panse ki kiltir kreol se zis seki folklorik»
-  dup: nothing new ()
-Skipped duplicate (L'Express): Kermesse de la fonction publique : La 31ᵉ édition attend près de 100 000 visiteurs au Gymk == В Vacoas прошла 31-я Кермесса госслужащих
-  dup check: new (Смерть 28-летнего мужчины после столкновения с металлическим занавесом магазина в Pont-Lardier; подробности аварии и смерти (время, место, транспортир)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Pont-Lardier: 28-летний водитель погиб после столкновения с рольставнями магазина
-LLM usage this run: 6 requests, 6569 tokens
-### check 5/5 at 06:46
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Mauritius
-  leftovers fixed by GigaChat-3-Pro; still left: Mauritius
-Posted (L'Express): «Маврикий 2050»: план развития будет доработан в 2027 году
-  dup: nothing new ()
-Skipped duplicate (L'Express): Parlement l Motion sur la délinquance juvénile et l’âge de la responsabilité pénale : Farh == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
-  dup: nothing new ()
-Skipped duplicate (L'Express): Parlement l Navin Ramgoolam : «un siège vide n’a jamais convaincu personne» == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
-  dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce lundi 30 novembre 2026 == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
-LLM usage this run: 6 requests, 6619 tokens
+Skipped duplicate (Defimedia): Hit and run mortel à Baie-du-Tombeau : le scooter saisi, le suspect en détention == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
+  not news (portrait/lifestyle): Accident aux Bénitiers : la sécurité des excursions nautiques en question
+Skipped foreign news (Inside News): Accident aux Bénitiers : la sécurité des excursions nautiques en question
+LLM usage this run: 6 requests, 9970 tokens
