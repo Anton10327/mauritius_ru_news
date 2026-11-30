@@ -34,3 +34,14 @@ Skipped foreign news (L'Express): «Aventures en droit et en politique : Marc He
   dup check: new ()
 Posted (Inside News): Погода на Маврикии: до 33 °C в этот понедельник, ливни на севере и востоке
 LLM usage this run: 8 requests, 10543 tokens
+### check 4/5 at 06:42
+  dup: nothing new ()
+Skipped duplicate (L'Express): Meeting du MSM à Triolet :  Pravind Jugnauth évoque « deux années de deuil » == [В фотографиях] Митинг MSM в Triolet
+  not news (portrait/lifestyle): Interview l Stephan Karghoo : «Nou ena tandans panse ki kiltir kreol se zis seki folklorik»
+Skipped foreign news (L'Express): Interview l Stephan Karghoo : «Nou ena tandans panse ki kiltir kreol se zis seki folklorik»
+  dup: nothing new ()
+Skipped duplicate (L'Express): Kermesse de la fonction publique : La 31ᵉ édition attend près de 100 000 visiteurs au Gymk == В Vacoas прошла 31-я Кермесса госслужащих
+  dup check: new (Смерть 28-летнего мужчины после столкновения с металлическим занавесом магазина в Pont-Lardier; подробности аварии и смерти (время, место, транспортир)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Pont-Lardier: 28-летний водитель погиб после столкновения с рольставнями магазина
+LLM usage this run: 6 requests, 6569 tokens
