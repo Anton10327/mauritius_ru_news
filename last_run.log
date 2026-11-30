@@ -47,3 +47,17 @@ Skipped duplicate (Defimedia): Pluviométrie : de nouvelles précipitations jusq
   dup: nothing new ()
 Skipped duplicate (Defimedia): Compensation salariale 2027 : les syndicats défendent leurs revendications == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
 LLM usage this run: 6 requests, 10296 tokens
+### check 5/5 at 16:28
+  dup check: new (Инцидент с 19-летним водителем на рельсах метро в Rose-Hill; положительный тест на алкоголь; пассажир доставлен в полицию; водитель освобождён под зал)
+  proofread: Weekend Court → Weekend Court (название суда не склоняется); Роуз-Хилл → Роуз-Хилл (латиница Rose-Hill — без изменений)
+  foreign words left: Court
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): Rose-Hill: положительный тест на алкоголь, 19-летний водитель завершил заезд на рельсах метро
+  dup check: new (Пять бывших сотрудников Terra Milling Ltd подали иск в Верховный суд с требованием пересмотреть отказ Министерства труда в выплате пособия по безработ)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Отказ в пособии по безработице: пятеро бывших сотрудников Terra Milling Ltd обращаются в Верховный суд
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Compensation salariale 2027 : Business Mauritius met en garde contre une hausse difficilem == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
+  not news (portrait/lifestyle): Agents pénitentiaires : qui protège ceux qui assurent la sécurité de nos prisons ?
+Skipped foreign news (Inside News): Agents pénitentiaires : qui protège ceux qui assurent la sécurité de nos prisons ?
+LLM usage this run: 9 requests, 13417 tokens
