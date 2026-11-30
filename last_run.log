@@ -1,60 +1,12 @@
-### check 1/5 at 00:53
-New source Inside News: skipped backlog, posting newest only
-  dup check: new ()
-GigaChat balance: GigaChat-Ultra 44,237,491, GigaChat-Pro 35,243,832, GigaChat-Max 23,917,382, GigaChat 249,589,075; 324 days to go
-  not news (portrait/lifestyle): Me Mokshda Pertaub : «Une femme n’a pas à être forte pour être protégée»
-Skipped foreign news (Defimedia): Me Mokshda Pertaub : «Une femme n’a pas à être forte pour être protégée»
-  dup: nothing new (Заявление бабушки погибшего ребёнка о том, что он находился на тротуаре, а не на дороге; её критика обвинений в адрес матери ребёнка.)
-Skipped duplicate (Defimedia): Hit and run à Baie-du-Tombeau — La grand-mère de Mawell : «Il se trouvait sur le trottoir  == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
+### check 1/5 at 06:30
   dup: nothing new ()
-Skipped duplicate (Defimedia): Sanjana Gobin, psychologue clinicienne : «La violence invisible, c’est quand on commence à == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
-  not news (portrait/lifestyle): THÉÂTRE : « Zagaferger Digizefgef » : quand les animaux dénoncent les travers de la société
-Skipped foreign news (Le Mauricien): THÉÂTRE : « Zagaferger Digizefgef » : quand les animaux dénoncent les travers de la société
-LLM usage this run: 5 requests, 9682 tokens
-### check 2/5 at 00:57
-  proofread: в честь палестинского народа → посвящённую палестинскому народу
-  foreign words left: rue, de, la
-  leftovers fixed by GigaChat-3-Pro; still left: rue, de, la
-Posted (Defimedia): В Port-Louis открылась фотовыставка в память о палестинском народе
-  not about Mauritius: Livre : dans les pages de Deepa, une enfance sous le poids de la violence
-Skipped foreign news (Defimedia): Livre : dans les pages de Deepa, une enfance sous le poids de la violence
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Festival Fruits, Fleurs et Légumes : retour en images sur la journée de dimanche == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Hit and run à Baie-du-Tombeau : le motocycliste impliqué dans l’accident mortel de Mawell  == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
-LLM usage this run: 6 requests, 8264 tokens
-### check 3/5 at 01:01
-  not about Mauritius: Violence envers les femmes : le respect se construit dès l’enfance
-Skipped foreign news (Defimedia): Violence envers les femmes : le respect se construit dès l’enfance
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): В Vacoas прошла 31-я Кермесса госслужащих
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [En images] Rideau sur la première édition du Festival Fruits, Fleurs et Légumes == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
-  dup check: new ()
-  not news (portrait/lifestyle): Sortir de l’emprise - Méline : «J’étais une brindille face à un baobab»
-Skipped foreign news (Defimedia): Sortir de l’emprise - Méline : «J’étais une brindille face à un baobab»
-LLM usage this run: 6 requests, 11640 tokens
-### check 4/5 at 01:05
-  dup check: new (Veekram Bhunjun, CEO de Bhunjun Group, déclare vouloir positionner Maurice comme alternative à l’Europe pour l'amarrage des yachts de luxe lors du U.S)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Veekram Bhunjun: «Мы хотим позиционировать Маврикий как альтернативу Европе для стоянки люксовых яхт»
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): NOVEMBRE NUMÉRIQUE — RV et Vidéo mapping : Une expérience inédite == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
-  dup check: new (Смерть подростка Jean Phillipe Moussa в Pereybère 29 ноября и призыв его отца Mikhail Perrine о помощи с транспортировкой тела на Родригес для похорон)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Утонул в Pereybère: отец 15-летнего подростка просит помочь доставить тело сына на Rodrigues
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Benjamine Edouard : «Mo ti pe kriy o-sekour an silans» == ДефиЭксПлик | 46 млрд рупий за девять месяцев: что Маврикий импортирует, чтобы прокормитьс
-LLM usage this run: 8 requests, 10458 tokens
-### check 5/5 at 01:09
-  dup check: new (Статья сообщает о новых обвинениях в сексуальных домогательствах со стороны сотрудника государственного органа к 18-летней стажёрке, включая детали ин)
-Posted (Defimedia): Обвинения в домогательствах: 18-летняя стажёрка обвиняет сотрудника государственного учреждения
-  dup check: new (Статья рассказывает о личной драме Белинды, матери наркозависимого сына, её ощущении опасности в собственном доме и моральном давлении со стороны сына)
-  not news (portrait/lifestyle): Sous l’emprise de son fils toxicomane - Bélinda : «Je ne vis pas, je survis»
-Skipped foreign news (Defimedia): Sous l’emprise de son fils toxicomane - Bélinda : «Je ne vis pas, je survis»
-  dup check: new ()
-  not news (portrait/lifestyle): Saison des litchis : À D'Épinay, un verger où la récolte se vit en famille
-Skipped foreign news (L'Express): Saison des litchis : À D'Épinay, un verger où la récolte se vit en famille
-  same headline as #34: Près de l’île-aux-Bénitiers : une touriste grièvement blessée par l’hélice d’un 
-Skipped duplicate (Le Mauricien): Accident en mer au large du Morne : Une touriste allemande blessée par un bateau près de l == У острова Бенитье: туристка тяжело ранена винтом катера
-LLM usage this run: 7 requests, 13462 tokens
+Skipped duplicate (L'Express): Portrait | Dr Reshmee Boodoo : Pour y voir plus clair == Тюрьма в Beau-Bassin: двух охранников застали с сигаретами, спрятанными в ведрах с краской
+  dup check: new (Попытка получить записи с камер видеонаблюдения центра дезинтоксикации Al Kahf для расследования убийства Стивена Иемпермала; ранее не упоминалось о т)
+  proofread: Steven Iyempermal → Стивен Иемпермаль; La-Caverne → Ла-Каверн; Al Kahf Centre → центр Al Kahf; Major Crime Investigation Team (MCIT) → Отдел по расследованию тяжких преступлений (MCIT); изображения с камер наблюдения → записи с камер видеонаблюдения; центр дезинтоксикации → реабилитационный центр; г
+Posted (Le Mauricien): Steven Iyempermal: MCIT разыскивает записи CCTV из центра реабилитации
+  dup: nothing new (Арест подозреваемого Jason Christopher Hansley Anazor и его цитата после задержания)
+Skipped duplicate (Defimedia): Hit and run mortel à Baie-du-Tombeau - Le suspect : «Sa ler la mo ti bwar lalkol et mo pan == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
+  dup check: new (Отель Trou-aux-Biches Beachcomber Golf Resort and Spa после 5 месяцев реновации с 15 октября вновь открыл свои двери; обновлены ресторан L’Oasis, рест)
+  not news (portrait/lifestyle): Hôtellerie 5-étoiles : Le «Trou-aux-Biches Beachcomber» s’est refait une beauté
+Skipped foreign news (L'Express): Hôtellerie 5-étoiles : Le «Trou-aux-Biches Beachcomber» s’est refait une beauté
+LLM usage this run: 7 requests, 11658 tokens
