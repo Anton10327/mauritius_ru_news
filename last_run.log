@@ -22,3 +22,15 @@ Skipped foreign news (L'Express): [Reportagé] Poste-de-Flacq : Un bateau à la 
   not about Mauritius: Mer Rouge : les Houthis menacent les ports saoudiens, le commerce mondial sous pression
 Skipped foreign news (Inside News): Mer Rouge : les Houthis menacent les ports saoudiens, le commerce mondial sous pression
 LLM usage this run: 7 requests, 11717 tokens
+### check 3/5 at 06:38
+  proofread: вторая гонка → второе соревнование; возраст участников составил → возраст участников составлял
+  foreign words left: Cross-Country, and, Poudre-d’Or
+  leftovers fixed by GigaChat-3-Pro; still left: Cross-Country, and
+Posted (L'Express): «Кросс-кантри и шоссейная гонка 2026»: 341 бегун принял участие
+  dup: nothing new ()
+Skipped duplicate (L'Express): Amit Bakhirta : «Les plus fragiles ne doivent pas devenir la variable d’ajustement» == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
+  not news (portrait/lifestyle): «Aventures en droit et en politique : Marc Hein plaide coupable
+Skipped foreign news (L'Express): «Aventures en droit et en politique : Marc Hein plaide coupable
+  dup check: new ()
+Posted (Inside News): Погода на Маврикии: до 33 °C в этот понедельник, ливни на севере и востоке
+LLM usage this run: 8 requests, 10543 tokens
