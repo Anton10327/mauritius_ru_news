@@ -1,63 +1,11 @@
-### check 1/5 at 16:12
-New source Le Mauricien: skipped backlog, posting newest only
-  dup check: new (Запуск бесплатного портала обучения искусственному интеллекту на трёх языках (французский, английский и креольский) для всех уровней цифровой грамотно)
-  proofread: 
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Inside News): Искусственный интеллект: бесплатные курсы на трёх языках для маврикийцев
+### check 1/5 at 06:34
+New source Inside News: skipped backlog, posting newest only
+GigaChat balance: GigaChat-Ultra 44,153,023, GigaChat-Pro 35,179,699, GigaChat-Max 23,917,382, GigaChat 249,589,075; 323 days to go
+Posted (Defimedia): Насилие на гендерной почве: «Законов недостаточно, если не меняются менталитет и поведение», — говорит адвокат Satyajit Boolell
   dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : des averses orageuses attendues ce lundi == Погода на Маврикии: до 33 °C в этот понедельник, ливни на севере и востоке
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Hit and run mortel à Baie-du-Tombeau : le scooter saisi, le suspect en détention == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
-  not news (portrait/lifestyle): Accident aux Bénitiers : la sécurité des excursions nautiques en question
-Skipped foreign news (Inside News): Accident aux Bénitiers : la sécurité des excursions nautiques en question
-LLM usage this run: 6 requests, 9970 tokens
-### check 2/5 at 16:16
-  dup check: new (В статье впервые упоминается имя обвиняемого Vignesh Singh Bholah и его заявление о невиновности с предоставлением алиби (нахождение в торговом центре)
-  proofread: L'Escalier → Л'Эскалье; Safe City → Сейф Сити
-  foreign words left: x
-  leftovers fixed by GigaChat-3-Pro; still left: x
-Posted (Defimedia): Убийство Kunal Bulloram: Vignesh Singh Bholah отрицает любую причастность
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Accidents de la route : Alain Jeannot plaide pour une présence policière accrue == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
-  dup check: new (Piotr Sánchez reconnaît sa défaite aux législatives espagnoles; PP et Vox obtiennent ensemble la majorité absolue avec 186 sièges sur 350 (PP: 134, Vo)
-  not about Mauritius: Législatives en Espagne : Pedro Sánchez reconnaît sa défaite, le Parti populaire et Vox obtiennent e
-Skipped foreign news (Defimedia): Législatives en Espagne : Pedro Sánchez reconnaît sa défaite, le Parti populaire et Vox obtiennent e
-  dup check: new (Список из 21 вакансии на 30 ноября 2026 года: 9 в госсекторе (включая три детальных объявления), 11 в частном секторе и одна международная кампания; с)
-  not news (portrait/lifestyle): Emploi à Maurice et à l’étranger : les recrutements du 30 novembre 2026
-Skipped foreign news (Inside News): Emploi à Maurice et à l’étranger : les recrutements du 30 novembre 2026
-LLM usage this run: 9 requests, 13787 tokens
-### check 3/5 at 16:20
-  dup: nothing new ()
-Skipped duplicate (Inside News): Parents séparés : quels recours lorsqu’un droit de visite n’est pas respecté à Maurice ? == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Blog] Much ado about the leadership that turns vision into reality == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-  proofread: 
-Posted (Wazaa): Двух бывших заместителей управляющего Банка Маврикия обвинили по делу о назначении гендиректора MIC
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « MO PAN RESI DONN LI SO KADO LANWEL » == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
-LLM usage this run: 5 requests, 4989 tokens
-### check 4/5 at 16:24
-  dup check: new (Объявлено о проведении U.S.–Africa Business Summit на Маврикии с 6 по 9 декабря; ожидается около 3000 участников, включая глав государств и министров;)
-  proofread: «вторичный дом» → «специальный выпуск»; Prem Sewpaul (латиница) → Prem Sewpaul; Ritish Ramful (латиница) → Ritish Ramful; Aadil Ameер Meea (латиница) → Aadil Ameer Meea; Arif Currimjee (латиница) → Arif Currimjee
-Posted (Defimedia): «В центре новостей»: саммит «США — Африка» на Маврикии: что страна действительно получит?
-  not about Mauritius: Alaska : une alerte au tsunami déclenchée après un violent séisme de magnitude 7,4
-Skipped foreign news (Defimedia): Alaska : une alerte au tsunami déclenchée après un violent séisme de magnitude 7,4
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Pluviométrie : de nouvelles précipitations jusqu’à mardi == Погода на Маврикии: до 33 °C в этот понедельник, ливни на севере и востоке
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale 2027 : les syndicats défendent leurs revendications == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-LLM usage this run: 6 requests, 10296 tokens
-### check 5/5 at 16:28
-  dup check: new (Инцидент с 19-летним водителем на рельсах метро в Rose-Hill; положительный тест на алкоголь; пассажир доставлен в полицию; водитель освобождён под зал)
-  proofread: Weekend Court → Weekend Court (название суда не склоняется); Роуз-Хилл → Роуз-Хилл (латиница Rose-Hill — без изменений)
-  foreign words left: Court
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Rose-Hill: положительный тест на алкоголь, 19-летний водитель завершил заезд на рельсах метро
-  dup check: new (Пять бывших сотрудников Terra Milling Ltd подали иск в Верховный суд с требованием пересмотреть отказ Министерства труда в выплате пособия по безработ)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Отказ в пособии по безработице: пятеро бывших сотрудников Terra Milling Ltd обращаются в Верховный суд
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale 2027 : Business Mauritius met en garde contre une hausse difficilem == Компенсация зарплат: у профсоюзов и работодателей есть время до 4 декабря для подачи предл
-  not news (portrait/lifestyle): Agents pénitentiaires : qui protège ceux qui assurent la sécurité de nos prisons ?
-Skipped foreign news (Inside News): Agents pénitentiaires : qui protège ceux qui assurent la sécurité de nos prisons ?
-LLM usage this run: 9 requests, 13417 tokens
+Skipped duplicate (Defimedia): Compensation salariale 2027 - Manisha Dookhony : «La réponse réside moins dans le quantum  == Тюрьма GRNO: надзиратель атакован саблей при попытке задержать бывшего заключённого
+Posted (Defimedia): Ящур: предварительные результаты выявили вирус типа SAT 1
+  dup check: new (Статья рассказывает о мероприятии Real Fresh Fruits на ярмарке в Balfour: высокий интерес публики несмотря на погоду, благодарность Radio Plus и коман)
+  proofread: в Balfour → на Balfour
+Posted (Defimedia): Real Fresh Fruits: свежесть и здоровое питание в центре внимания на Balfour
+LLM usage this run: 8 requests, 13563 tokens
