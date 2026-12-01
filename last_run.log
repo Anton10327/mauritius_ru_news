@@ -41,3 +41,14 @@ Skipped foreign news (Defimedia): FAREI : quand l’agriculture séduit les futu
   dup: nothing new ()
 Skipped duplicate (Defimedia): Hit and run mortel à Baie-du-Tombeau : derniers adieux au petit Mawell Daccoa == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
 LLM usage this run: 6 requests, 8329 tokens
+### check 5/5 at 06:50
+  not news (portrait/lifestyle): Nonico : à la découverte d’un fruit méconnu
+Skipped foreign news (Defimedia): Nonico : à la découverte d’un fruit méconnu
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Vidéo] Dernier hommage au petit Mawell Daccoa == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
+  dup check: new (История о матери четверых детей Luisianne Milazar, которая заботится о сыне с параличом и эпилепсией после четырёх операций (включая по поводу пупочно)
+  not news (portrait/lifestyle): Luisianne Milazar, 48 ans : « Mon fils souffre, mais je ne peux pas abandonner mon combat ! »
+Skipped foreign news (Defimedia): Luisianne Milazar, 48 ans : « Mon fils souffre, mais je ne peux pas abandonner mon combat ! »
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Defimedia): Calebasses: изъято 708 граммов каннабиса у фитнес-тренера
+LLM usage this run: 6 requests, 8906 tokens
