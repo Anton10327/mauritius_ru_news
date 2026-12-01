@@ -13,3 +13,13 @@ Skipped duplicate (Wazaa): Suspect de 26 ans arrêté, scooter saisi dans un dé
   proofread: водохранилища → водохранилищ
 Posted (Wazaa): Пять водохранилищ Маврикия могут остаться без пригодной для использования воды к январю
 LLM usage this run: 8 requests, 11554 tokens
+### check 2/5 at 23:57
+  dup check: new (В статье приведены новые официальные данные о количестве детей младше 10 лет (127 837), числе начальных школ (увеличение с 319 до 352) и количестве уч)
+Posted (Wazaa): 127 837 детей младше 10 лет: как снижение рождаемости меняет школы Маврикия
+  dup: nothing new ()
+Skipped duplicate (L'Express): Emirates emmène une équipe de télévision américaine à Maurice == «В центре новостей»: саммит «США — Африка» на Маврикии: что страна действительно получит?
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Задержка зарплат на три месяца спровоцировала забастовку 95 работников Sotravic в Mare-Chicose
+  dup check: new (Объявлена новая метеорологическая тревога: сильные дожди и риск штормов на Маврикии до среды 10:00, с указанием времени начала (с 16:00 вторника) и пр)
+Posted (Wazaa): Предупреждение о сильных дождях на Маврикии до среды 10:00, риск штормов
+LLM usage this run: 9 requests, 14110 tokens
