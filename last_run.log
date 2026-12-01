@@ -1,54 +1,15 @@
-### check 1/5 at 06:34
+### check 1/5 at 23:53
+New source Defimedia: skipped backlog, posting newest only
+New source Le Mauricien: skipped backlog, posting newest only
 New source Inside News: skipped backlog, posting newest only
-GigaChat balance: GigaChat-Ultra 44,153,023, GigaChat-Pro 35,179,699, GigaChat-Max 23,917,382, GigaChat 249,589,075; 323 days to go
-Posted (Defimedia): Насилие на гендерной почве: «Законов недостаточно, если не меняются менталитет и поведение», — говорит адвокат Satyajit Boolell
   dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale 2027 - Manisha Dookhony : «La réponse réside moins dans le quantum  == Тюрьма GRNO: надзиратель атакован саблей при попытке задержать бывшего заключённого
-Posted (Defimedia): Ящур: предварительные результаты выявили вирус типа SAT 1
-  dup check: new (Статья рассказывает о мероприятии Real Fresh Fruits на ярмарке в Balfour: высокий интерес публики несмотря на погоду, благодарность Radio Plus и коман)
-  proofread: в Balfour → на Balfour
-Posted (Defimedia): Real Fresh Fruits: свежесть и здоровое питание в центре внимания на Balfour
-LLM usage this run: 8 requests, 13563 tokens
-### check 2/5 at 06:38
-Posted (Defimedia): Pointe-aux-Canonniers: пропала 78-летняя туристка из Франции
-  dup check: new (В статье говорится о 40% росте спроса на электроэнергию в Маврикии и его связи с использованием кондиционеров, а также о возможных проблемах для элект)
+Skipped duplicate (Wazaa): Coach sportif placé en détention provisoire après saisie de cannabis d’un million de roupi == Calebasses: изъято 708 граммов каннабиса у фитнес-тренера
+  dup check: new (Запуск первого национального сетевого мониторинга мангровых зарослей с 18 участками на шести прибрежных локациях; идентификация и измерение более 1100)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Электроэнергия: рост спроса на 40%
-  dup check: new (Статья рассказывает о продвижении местных продуктов и специй на стенде AMB во время мероприятия. Упоминаются конкретные продукты (картофель, лук, чесн)
-  not news (portrait/lifestyle): AMB : produits du terroir et épices en promotion sur le stand
-Skipped foreign news (Defimedia): AMB : produits du terroir et épices en promotion sur le stand
+Posted (Wazaa): Университет Маврикия запускает первую национальную сеть из 18 участков мониторинга мангровых лесов
   dup: nothing new ()
-Skipped duplicate (Defimedia): Khalil Elahee : « Il faut apprendre à mieux utiliser les climatiseurs » == Электроэнергия: рост спроса на 40%
-LLM usage this run: 8 requests, 12594 tokens
-### check 3/5 at 06:42
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Averses orageuses et chaleur de 33°C : une masse d’air instable balaie la région == Погода на Маврикии: до 33 °C в этот понедельник, ливни на севере и востоке
-Posted (Defimedia): Водоснабжение: ожидается доклад сингапурских специалистов на этой неделе
-  dup: nothing new ()
-Skipped duplicate (L'Express): U.S.-Africa Business Summit l Questions à... Gervais Gua : «La véritable réussite d’une ba == «В центре новостей»: саммит «США — Африка» на Маврикии: что страна действительно получит?
-  dup check: new (Подозреваемый Jason Anazor задержан и помещён под стражу; он предстал перед судом в понедельник. Его скутер изъят для экспертизы.)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Смертельный наезд и побег в Baie-du-Tombeau: Jason Anazor предстал перед судом
-LLM usage this run: 7 requests, 9315 tokens
-### check 4/5 at 06:46
-  dup check: new (IPCC объявила о начале публичных слушаний по пяти жалобам на действия полиции и обратилась к свидетелям. В списке заявителей — Jean Raquel Jolicoeur, )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Дела Laurette, Bissessur, Sabapati и Jolicoeur: комиссия по жалобам на полицию призывает свидетелей
-  not news (portrait/lifestyle): Effectifs scolaires : les salles de classe à l’épreuve du recul démographique
-Skipped foreign news (Defimedia): Effectifs scolaires : les salles de classe à l’épreuve du recul démographique
-  not news (portrait/lifestyle): FAREI : quand l’agriculture séduit les futurs retraités
-Skipped foreign news (Defimedia): FAREI : quand l’agriculture séduit les futurs retraités
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Hit and run mortel à Baie-du-Tombeau : derniers adieux au petit Mawell Daccoa == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
-LLM usage this run: 6 requests, 8329 tokens
-### check 5/5 at 06:50
-  not news (portrait/lifestyle): Nonico : à la découverte d’un fruit méconnu
-Skipped foreign news (Defimedia): Nonico : à la découverte d’un fruit méconnu
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Vidéo] Dernier hommage au petit Mawell Daccoa == Смертельный наезд с последующим бегством в Baie-du-Tombeau: трёхлетнего ребёнка сбил скуте
-  dup check: new (История о матери четверых детей Luisianne Milazar, которая заботится о сыне с параличом и эпилепсией после четырёх операций (включая по поводу пупочно)
-  not news (portrait/lifestyle): Luisianne Milazar, 48 ans : « Mon fils souffre, mais je ne peux pas abandonner mon combat ! »
-Skipped foreign news (Defimedia): Luisianne Milazar, 48 ans : « Mon fils souffre, mais je ne peux pas abandonner mon combat ! »
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Defimedia): Calebasses: изъято 708 граммов каннабиса у фитнес-тренера
-LLM usage this run: 6 requests, 8906 tokens
+Skipped duplicate (Wazaa): Suspect de 26 ans arrêté, scooter saisi dans un délit de fuite mortel impliquant un enfant == Смертельный наезд и побег в Baie-du-Tombeau: Jason Anazor предстал перед судом
+  dup check: new (Пять из семи основных водохранилищ Маврикия могут остаться без пригодной для использования воды к 20 января 2027 года; водозабор в Ла-Ферме может быть)
+  proofread: водохранилища → водохранилищ
+Posted (Wazaa): Пять водохранилищ Маврикия могут остаться без пригодной для использования воды к январю
+LLM usage this run: 8 requests, 11554 tokens
