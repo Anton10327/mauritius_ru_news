@@ -23,3 +23,15 @@ Posted (Wazaa): Задержка зарплат на три месяца спр�
   dup check: new (Объявлена новая метеорологическая тревога: сильные дожди и риск штормов на Маврикии до среды 10:00, с указанием времени начала (с 16:00 вторника) и пр)
 Posted (Wazaa): Предупреждение о сильных дождях на Маврикии до среды 10:00, риск штормов
 LLM usage this run: 9 requests, 14110 tokens
+### check 3/5 at 00:01
+  dup: nothing new ()
+Skipped duplicate (L'Express): Raju Jaddoo : «Ne laissons pas passer cette occasion unique de faire impression» == «В центре новостей»: саммит «США — Африка» на Маврикии: что страна действительно получит?
+GigaChat balance: GigaChat-Ultra 44,108,649, GigaChat-Pro 35,146,891, GigaChat-Max 23,917,382, GigaChat 249,589,075; 322 days to go
+  dup: nothing new (Задержание плантира за незаконное использование питьевой воды и проведение тестов на источник воды; упоминание о штрафах до 50 000 рупий по регламенту)
+Skipped duplicate (L'Express): Utilisation abusive de l’eau potable : un planteur épinglé dans le Sud == В Port-Louis открылась фотовыставка в память о палестинском народе
+  not news (portrait/lifestyle): Fêtes de fin d’année : Les bons réflexes pour éviter les pièges à l’achat
+Skipped foreign news (L'Express): Fêtes de fin d’année : Les bons réflexes pour éviter les pièges à l’achat
+  dup check: new (Смертный приговор гражданину Маврикия Ганешану Ирлену был отменён и заменён на 17 лет тюрьмы по решению апелляционного суда Саудовской Аравии; ранее в)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Маврикиец избежал обезглавливания: суд Саудовской Аравии заменил смертный приговор на 17 лет тюрьмы
+LLM usage this run: 6 requests, 9116 tokens
