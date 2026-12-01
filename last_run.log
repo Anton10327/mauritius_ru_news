@@ -46,3 +46,14 @@ Skipped duplicate (L'Express): National Crime Agency : Chetan Baboolall met en g
   dup: nothing new ()
 Skipped duplicate (L'Express): Éducation | Pascale Desvaux : «J’aurais souhaité une reconnaissance du travail accompli» == В Port-Louis открылась фотовыставка в память о палестинском народе
 LLM usage this run: 6 requests, 9704 tokens
+### check 5/5 at 00:09
+  not news (portrait/lifestyle): ExPLOI : Cinq territoires mobilisés contre la pollution plastique dans l’océan Indien
+Skipped foreign news (L'Express): ExPLOI : Cinq territoires mobilisés contre la pollution plastique dans l’océan Indien
+  proofread: «National Council» → Национальный совет; Arvin Boolell → Арвин Булер
+Posted (L'Express): Синяя экономика: Национальный совет для реализации стратегии до 2035 года
+Posted (L'Express): [Документ] Пенсия по старости: комиссия рекомендует систему, основанную на доходах
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Dodo’s
+  leftovers fixed by GigaChat-3-Pro; still left: Dodo’s
+Posted (L'Express): 40 лет MFDC: девять фильмов награждены на премии Awards 2026
+LLM usage this run: 8 requests, 15102 tokens
