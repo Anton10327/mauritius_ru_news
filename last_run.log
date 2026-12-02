@@ -21,3 +21,13 @@ Skipped foreign news (Defimedia): Israël : Gadi Eisenkot se rapproche d’un ac
   not about Mauritius: Cisjordanie occupée : le Canada condamne les attaques de colons israéliens contre des églises
 Skipped foreign news (Defimedia): Cisjordanie occupée : le Canada condamne les attaques de colons israéliens contre des églises
 LLM usage this run: 6 requests, 13210 tokens
+### check 3/5 at 20:06
+Posted (Defimedia): Нарушения на Ближнем Востоке: на Маврикии есть запасы основных товаров на три месяца и молока — на два
+  dup check: new (В статье впервые указаны конкретные суммы ежемесячной indemnité de risque для полицейских по категориям (Rs 2080 и Rs 1500) и перечислены подразделени)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Полиция: пересмотрена надбавка за риск
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Валютный рынок: новые меры для поддержки рупии
+  dup check: new (В статье приведены новые данные о росте задолженности домохозяйств на Маврикии: в октябре 2026 года долг составил 222,96 млрд рупий, что превышает зад)
+Posted (Wazaa): Потребительские кредиты на Маврикии подскочили на 12,6% на фоне роста стоимости жизни
+LLM usage this run: 10 requests, 18833 tokens
