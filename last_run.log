@@ -10,3 +10,14 @@ Posted (L'Express): На обложке Business Magazine | Деловой са�
   dup: nothing new ()
 Skipped duplicate (Wazaa): MSIRI Dévoile une Nouvelle Variété de Canne à Sucre et des Sucres de Spécialité Devant une == Real Fresh Fruits: свежесть и здоровое питание в центре внимания на Balfour
 LLM usage this run: 8 requests, 12308 tokens
+### check 2/5 at 20:02
+  not about Mauritius: Warren Buffett, le légendaire investisseur américain qui a bâti Berkshire Hathaway, est mort à 96 an
+Skipped foreign news (Defimedia): Warren Buffett, le légendaire investisseur américain qui a bâti Berkshire Hathaway, est mort à 96 an
+  dup check: new (Предупреждение о сильных дождях было отменено (levé) в утреннем бюллетене 2 декабря; также даны новые прогнозы на день: утром ожидается преимущественн)
+  proofread: 
+Posted (Defimedia): Маврикий: предупреждение о сильных дождях отменено
+  not about Mauritius: Israël : Gadi Eisenkot se rapproche d’un accord pour former un gouvernement sans Netanyahu
+Skipped foreign news (Defimedia): Israël : Gadi Eisenkot se rapproche d’un accord pour former un gouvernement sans Netanyahu
+  not about Mauritius: Cisjordanie occupée : le Canada condamne les attaques de colons israéliens contre des églises
+Skipped foreign news (Defimedia): Cisjordanie occupée : le Canada condamne les attaques de colons israéliens contre des églises
+LLM usage this run: 6 requests, 13210 tokens
