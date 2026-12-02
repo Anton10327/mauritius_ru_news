@@ -1,59 +1,12 @@
-### check 1/5 at 23:53
-New source Defimedia: skipped backlog, posting newest only
+### check 1/5 at 19:58
 New source Le Mauricien: skipped backlog, posting newest only
 New source Inside News: skipped backlog, posting newest only
+  dup check: new (В статье сообщается о новом действии: адвокат Rama Valayden направил 1 декабря электронное письмо в DPP с запросом разъяснений по расследованию смерти)
+  proofread: DPP → генпрокурор
+Posted (Defimedia): Дела Kanakiah и Kistnen: адвокат Rama Valayden требует разъяснений от генпрокурора
+  proofread: соцсетях → социальных сетях
+Posted (Wazaa): Женщину атаковал крупный хищник в вольере парка на западе острова, вирусные видео инцидента распространяются в соцсетях
+Posted (L'Express): На обложке Business Magazine | Деловой саммит США–Африка: открывается новая глава для Америки и Африки
   dup: nothing new ()
-Skipped duplicate (Wazaa): Coach sportif placé en détention provisoire après saisie de cannabis d’un million de roupi == Calebasses: изъято 708 граммов каннабиса у фитнес-тренера
-  dup check: new (Запуск первого национального сетевого мониторинга мангровых зарослей с 18 участками на шести прибрежных локациях; идентификация и измерение более 1100)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Университет Маврикия запускает первую национальную сеть из 18 участков мониторинга мангровых лесов
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Suspect de 26 ans arrêté, scooter saisi dans un délit de fuite mortel impliquant un enfant == Смертельный наезд и побег в Baie-du-Tombeau: Jason Anazor предстал перед судом
-  dup check: new (Пять из семи основных водохранилищ Маврикия могут остаться без пригодной для использования воды к 20 января 2027 года; водозабор в Ла-Ферме может быть)
-  proofread: водохранилища → водохранилищ
-Posted (Wazaa): Пять водохранилищ Маврикия могут остаться без пригодной для использования воды к январю
-LLM usage this run: 8 requests, 11554 tokens
-### check 2/5 at 23:57
-  dup check: new (В статье приведены новые официальные данные о количестве детей младше 10 лет (127 837), числе начальных школ (увеличение с 319 до 352) и количестве уч)
-Posted (Wazaa): 127 837 детей младше 10 лет: как снижение рождаемости меняет школы Маврикия
-  dup: nothing new ()
-Skipped duplicate (L'Express): Emirates emmène une équipe de télévision américaine à Maurice == «В центре новостей»: саммит «США — Африка» на Маврикии: что страна действительно получит?
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Задержка зарплат на три месяца спровоцировала забастовку 95 работников Sotravic в Mare-Chicose
-  dup check: new (Объявлена новая метеорологическая тревога: сильные дожди и риск штормов на Маврикии до среды 10:00, с указанием времени начала (с 16:00 вторника) и пр)
-Posted (Wazaa): Предупреждение о сильных дождях на Маврикии до среды 10:00, риск штормов
-LLM usage this run: 9 requests, 14110 tokens
-### check 3/5 at 00:01
-  dup: nothing new ()
-Skipped duplicate (L'Express): Raju Jaddoo : «Ne laissons pas passer cette occasion unique de faire impression» == «В центре новостей»: саммит «США — Африка» на Маврикии: что страна действительно получит?
-GigaChat balance: GigaChat-Ultra 44,108,649, GigaChat-Pro 35,146,891, GigaChat-Max 23,917,382, GigaChat 249,589,075; 322 days to go
-  dup: nothing new (Задержание плантира за незаконное использование питьевой воды и проведение тестов на источник воды; упоминание о штрафах до 50 000 рупий по регламенту)
-Skipped duplicate (L'Express): Utilisation abusive de l’eau potable : un planteur épinglé dans le Sud == В Port-Louis открылась фотовыставка в память о палестинском народе
-  not news (portrait/lifestyle): Fêtes de fin d’année : Les bons réflexes pour éviter les pièges à l’achat
-Skipped foreign news (L'Express): Fêtes de fin d’année : Les bons réflexes pour éviter les pièges à l’achat
-  dup check: new (Смертный приговор гражданину Маврикия Ганешану Ирлену был отменён и заменён на 17 лет тюрьмы по решению апелляционного суда Саудовской Аравии; ранее в)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Маврикиец избежал обезглавливания: суд Саудовской Аравии заменил смертный приговор на 17 лет тюрьмы
-LLM usage this run: 6 requests, 9116 tokens
-### check 4/5 at 00:05
-  dup check: new (Премьер-министр Навин Рамгулам выступил в Национальной ассамблее с защитой восьми законопроектов о создании Национального агентства по борьбе с престу)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Национальное собрание: Navin Ramgoolam защищает создание Национального агентства по борьбе с преступностью без политического вмешательства
-  not news (portrait/lifestyle): Journée internationale | Handicap invisible : derrière l’inclusion, l’inlassable combat des parents
-Skipped foreign news (L'Express): Journée internationale | Handicap invisible : derrière l’inclusion, l’inlassable combat des parents
-  dup: nothing new ()
-Skipped duplicate (L'Express): National Crime Agency : Chetan Baboolall met en garde contre une concentration excessive d == Национальное собрание: Navin Ramgoolam защищает создание Национального агентства по борьбе
-  dup: nothing new ()
-Skipped duplicate (L'Express): Éducation | Pascale Desvaux : «J’aurais souhaité une reconnaissance du travail accompli» == В Port-Louis открылась фотовыставка в память о палестинском народе
-LLM usage this run: 6 requests, 9704 tokens
-### check 5/5 at 00:09
-  not news (portrait/lifestyle): ExPLOI : Cinq territoires mobilisés contre la pollution plastique dans l’océan Indien
-Skipped foreign news (L'Express): ExPLOI : Cinq territoires mobilisés contre la pollution plastique dans l’océan Indien
-  proofread: «National Council» → Национальный совет; Arvin Boolell → Арвин Булер
-Posted (L'Express): Синяя экономика: Национальный совет для реализации стратегии до 2035 года
-Posted (L'Express): [Документ] Пенсия по старости: комиссия рекомендует систему, основанную на доходах
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Dodo’s
-  leftovers fixed by GigaChat-3-Pro; still left: Dodo’s
-Posted (L'Express): 40 лет MFDC: девять фильмов награждены на премии Awards 2026
-LLM usage this run: 8 requests, 15102 tokens
+Skipped duplicate (Wazaa): MSIRI Dévoile une Nouvelle Variété de Canne à Sucre et des Sucres de Spécialité Devant une == Real Fresh Fruits: свежесть и здоровое питание в центре внимания на Balfour
+LLM usage this run: 8 requests, 12308 tokens
