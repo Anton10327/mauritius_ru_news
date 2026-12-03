@@ -40,3 +40,17 @@ Posted (L'Express): FCC: Jean-Michel Lee Shim вновь допрошен, ег�
   leftovers fixed by GigaChat-3-Pro; still left: Udis, Companies
 Posted (L'Express): Крупный ритейл: Pick and Buy, Udis и Seven Seven — в лидерах несмотря на турбулентность
 LLM usage this run: 9 requests, 14460 tokens
+### check 4/5 at 22:12
+  dup check: new (Запуск 20-й международной креольской недели на Маврикии (14–20 декабря) и 27-й креольской недели Родригеса (28 ноября – 7 декабря).)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Kiltir, amenn, linite
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (L'Express): Фестивали креольской культуры: Маврикий запускает 20-е издание, Rodrigues уже бьёт в барабаны
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Итоги работы министерств: Shakeel Mohamed — есть прогресс, но задача обеспечить крышей остаётся
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Публикация в еженедельнике: жалоба за оскорбление Ассамблеи направлена генпрокурору
+  dup check: new (Премьер-министр Маврикия объявил о планах создания культурного пространства в аэропорту Sir Seewoosagur Ramgoolam в рамках расширения терминала; AML и)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Расширение аэропорта: вскоре появится новое маврикийское культурное пространство
+LLM usage this run: 11 requests, 18084 tokens
