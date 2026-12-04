@@ -23,3 +23,12 @@ Posted (Le Mauricien): Дело элоди томас — троих полиц�
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Météo Maurice – Vendredi 4 décembre == Погода: временами ливни и до 33 °C на побережье
 LLM usage this run: 6 requests, 9035 tokens
+### check 3/5 at 13:46
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): ГАНДБОЛ — 30-й Кубок африканских клубов Индийского океана: «Мы на своём месте», — заявил DTN Renaud Fabre
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Journée internationale du guépard - Après l’attaque à Casela, des ONG réclament la fin des == Туристка ранена гепардом: Casela изложила свою версию
+  not about Mauritius: BERTRAND, a évolué en forte tempête tropicale
+Skipped foreign news (Le Mauricien): BERTRAND, a évolué en forte tempête tropicale
+Posted (Le Mauricien): Финансовые услуги — уже 25 лет: FSC хочет повысить эффективность, не жертвуя строгостью
+LLM usage this run: 6 requests, 11536 tokens
