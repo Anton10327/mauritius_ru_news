@@ -12,3 +12,14 @@ Skipped duplicate (Defimedia): 18e édition de l’US-Africa Business Summit - M
   proofread: «Bertrand» → «Берран»
 Posted (Defimedia): Погода: временами ливни и до 33 °C на побережье
 LLM usage this run: 9 requests, 15001 tokens
+### check 2/5 at 13:42
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): NCG — SÉCURITÉ ET SURVEILLANCE MARITIME : Les stations AIS passent de 4 à 10 avec l’appui  == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Marché des changes — Pénurie : Le PM cible la rétention des devises par des opérateurs == Валютный рынок: новые меры для поддержки рупии
+  dup check: new (В статье впервые упоминается новое судебное действие: защита требует снять временное обвинение в «Culpable Omission» против сержанта Dayven Guranna и )
+  proofread: «Culpable Omission» → «Culpной бездеятельности»; «генпрокуратура» → «генпрокуратура» (оставлено); «IPCC» → «комиссия по жалобам на полицию»; «Cour de District de Rose-Hill» → «Окружной суд Роз-Хилла»
+Posted (Le Mauricien): Дело элоди томас — троих полицейских обвиняют в «Culpable Omission»: защита требует снятия предварительных обвинений
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Météo Maurice – Vendredi 4 décembre == Погода: временами ливни и до 33 °C на побережье
+LLM usage this run: 6 requests, 9035 tokens
