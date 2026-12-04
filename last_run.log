@@ -47,3 +47,15 @@ Posted (Defimedia): Операция ADsu: двое подозреваемых �
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Омбудсмен по финансовым услугам: почти год вакансии — ни одной жалобы не рассмотрено
 LLM usage this run: 11 requests, 14693 tokens
+### check 5/5 at 13:54
+  proofread: «credits» → «кредитов»
+  foreign words left: credits
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): Частное среднее образование: Arvind Bhojun, президент UPSEE, уволен с должности учителя
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): La caricature du Mauricien du 2 décembre 2026 == Финансовые услуги — уже 25 лет: FSC хочет повысить эффективность, не жертвуя строгостью
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): La caricature du Mauricien du 3 décembre 2026 == Дела Kanakiah и Kistnen: адвокат Rama Valayden требует разъяснений от генпрокурора
+  dup: nothing new ()
+Skipped duplicate (Defimedia): STC : denrées du quotidien et gamme Smatch == Дела Kanakiah и Kistnen: адвокат Rama Valayden требует разъяснений от генпрокурора
+LLM usage this run: 6 requests, 8248 tokens
