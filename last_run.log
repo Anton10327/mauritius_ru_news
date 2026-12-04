@@ -32,3 +32,18 @@ Skipped duplicate (Defimedia): Journée internationale du guépard - Après l’
 Skipped foreign news (Le Mauricien): BERTRAND, a évolué en forte tempête tropicale
 Posted (Le Mauricien): Финансовые услуги — уже 25 лет: FSC хочет повысить эффективность, не жертвуя строгостью
 LLM usage this run: 6 requests, 11536 tokens
+### check 4/5 at 13:50
+  dup: nothing new (В статье упоминается интервью с директором MSAW о мерах по контролю популяции бездомных собак на Маврикии и возможность привлечения международной помо)
+Skipped duplicate (Defimedia): Chiens errants à Maurice : le New York Times consacre un reportage aux attaques et aux dif == Дела Kanakiah и Kistnen: адвокат Rama Valayden требует разъяснений от генпрокурора
+  proofread: Четеан Бабулалл → Четан Бабулалл
+  foreign words left: YouTube-канале
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): В центре новостей: гость программы в эту пятницу — Chetan Baboolall
+  dup check: new (Арест двух подозреваемых в операции Adsu по изъятию наркотиков на сумму 40 млн рупий; подробности о количестве и типе изъятых веществ (6 кг гашиша, 6 )
+  foreign words left: ADsu, Adsu
+  leftovers fixed by GigaChat-3-Pro; still left: ADsu
+Posted (Defimedia): Операция ADsu: двое подозреваемых задержаны, изъяты наркотики на сумму около 40 млн рупий
+  dup check: new (В статье сообщается о том, что в течение почти года не обрабатывалось ни одной жалобы из-за вакантности поста омбудсмена по финансовым услугам; новый )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Омбудсмен по финансовым услугам: почти год вакансии — ни одной жалобы не рассмотрено
+LLM usage this run: 11 requests, 14693 tokens
