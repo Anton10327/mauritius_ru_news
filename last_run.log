@@ -1,67 +1,14 @@
-### check 1/5 at 22:00
-New source Defimedia: skipped backlog, posting newest only
-New source Le Mauricien: skipped backlog, posting newest only
+### check 1/5 at 13:38
 New source Inside News: skipped backlog, posting newest only
-  not about Mauritius: NMH finalise l’acquisition du Resort Zuri Zanzibar 5 étoiles
-Skipped foreign news (Wazaa): NMH finalise l’acquisition du Resort Zuri Zanzibar 5 étoiles
-GigaChat balance: GigaChat-Ultra 44,041,936, GigaChat-Pro 35,111,730, GigaChat-Max 23,917,382, GigaChat 249,589,075; 321 days to go
-  dup check: new (США и Маврикий расширили сеть морского наблюдения: установлено новое оборудование стоимостью 25 000 долларов США (примерно 1,18 млн рупий), количество)
-  proofread: в рамках инициативы по безопасности на 25 000 долларов → в рамках инициативы на 25 000 долларов
-Posted (Wazaa): США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
-  dup check: new (Фермер на юге страны оштрафован на 200 000 рупий за незаконное использование питьевой воды для орошения; инцидент произошёл 1 декабря 2026 года, полиц)
-  proofread: Agriculteur du Sud → Фермер на юге
-  foreign words left: Anti-Fraud, Unit, Dry, Regulations
-  leftovers fixed by GigaChat-3-Pro; still left: Anti-Fraud, Unit, Dry, Regulations
-Posted (Wazaa): Фермер на юге Маврикия рискует штрафом в 200 000 рупий за незаконный полив питьевой водой
-  same headline as #15: Perturbations au Moyen-Orient : Maurice dispose de trois mois de stocks de produ
-Skipped duplicate (Wazaa): L’Île Maurice dispose de trois mois d’approvisionnements essentiels face aux perturbations == Нарушения на Ближнем Востоке: на Маврикии есть запасы основных товаров на три месяца и мол
-LLM usage this run: 8 requests, 14188 tokens
-### check 2/5 at 22:04
-  dup check: new (Соглашение между Маврикием и США о признании аккредитации WSCUC для ускорения доступа к 100 университетам США; официальное признание стандартов аккред)
+  dup check: new (Арест трёх подозреваемых по делу о краже медных кабелей на сумму 300 000 рупий с объекта WMA в Рош-Буа; признание всех троих во время допроса сотрудни)
+GigaChat balance: GigaChat-Ultra 44,000,110, GigaChat-Pro 35,079,687, GigaChat-Max 23,917,382, GigaChat 249,589,075; 320 days to go
   proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Маврикий и США подписали историческое соглашение для ускорения доступа к 100 американским университетам
-  dup check: new (Цена на золото упала ниже 170 000 рупий за унцию из-за ожиданий повышения процентных ставок ФРС США; это третье подряд снижение цен на золото.)
-  not about Mauritius: Or chute sous les 170 000 Rs l’once dans l’attente d’une hausse des taux d’intérêt américains
-Skipped foreign news (Wazaa): Or chute sous les 170 000 Rs l’once dans l’attente d’une hausse des taux d’intérêt américains
-  dup check: new (Правительство Маврикия разрабатывает специальный закон для защиты информаторов от репрессий на рабочем месте; проект закона обсуждался на заседании Со)
-  proofread: канцелярии премьер-министра → канцелярия премьер-министра
-Posted (Wazaa): Маврикий разрабатывает специальный закон для защиты информаторов от преследований на работе
+Posted (Wazaa): Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
+  proofread: «чёрная дыра» → «чёрную дыру»; Ashok Prayag → Ashok Prayag (без изменений)
+Posted (Wazaa): Шокирующий доклад выявил недофинансированную «чёрную дыру» в 178 млрд рупий в государственных пенсиях
   dup: nothing new ()
-Skipped duplicate (L'Express): U.S.-Africa Business Summit : Landscope a mis les bouchées doubles pour accueillir 2 500 d == На обложке Business Magazine | Деловой саммит США–Африка: открывается новая глава для Амер
-LLM usage this run: 9 requests, 15528 tokens
-### check 3/5 at 22:08
-  dup check: new (Alerte jaune du CEB maintenue jusqu’au 3 décembre; demande d’électricité atteint 520 MW (capacité de production attendue: 556 MW); réunion au ministèr)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Жёлтое предупреждение CEB продлено до 3 декабря на фоне роста спроса на электроэнергию до 520 МВт
-  dup: nothing new ()
-Skipped duplicate (L'Express): U.S.-Africa Business Summit  l Questions à... Vishal Joyram : «Maurice peut devenir un ter == На обложке Business Magazine | Деловой саммит США–Африка: открывается новая глава для Амер
-Posted (L'Express): FCC: Jean-Michel Lee Shim вновь допрошен, его компьютеры направлены на анализ
-  foreign words left: Udis, Companies
-  leftovers fixed by GigaChat-3-Pro; still left: Udis, Companies
-Posted (L'Express): Крупный ритейл: Pick and Buy, Udis и Seven Seven — в лидерах несмотря на турбулентность
-LLM usage this run: 9 requests, 14460 tokens
-### check 4/5 at 22:12
-  dup check: new (Запуск 20-й международной креольской недели на Маврикии (14–20 декабря) и 27-й креольской недели Родригеса (28 ноября – 7 декабря).)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Kiltir, amenn, linite
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Фестивали креольской культуры: Маврикий запускает 20-е издание, Rodrigues уже бьёт в барабаны
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Итоги работы министерств: Shakeel Mohamed — есть прогресс, но задача обеспечить крышей остаётся
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Публикация в еженедельнике: жалоба за оскорбление Ассамблеи направлена генпрокурору
-  dup check: new (Премьер-министр Маврикия объявил о планах создания культурного пространства в аэропорту Sir Seewoosagur Ramgoolam в рамках расширения терминала; AML и)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Расширение аэропорта: вскоре появится новое маврикийское культурное пространство
-LLM usage this run: 11 requests, 18084 tokens
-### check 5/5 at 22:16
-  dup check: new (Кладбище Сент-Мартин стало первым неевропейским объектом в Европейской сети мест памяти о Холокосте (ESHEM), что является новым международным признани)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Память о Холокосте: кладбище Saint-Martin вошло в европейскую сеть
-  not news (portrait/lifestyle): Geet Gawai : Le défi de la transmission d’un patrimoine
-Skipped foreign news (L'Express): Geet Gawai : Le défi de la transmission d’un patrimoine
-  proofread: Vipin Naugah → Випин Науг
-Posted (L'Express): «Competition Commission»: программа TACAP продлена до февраля 2027 года
-  dup: nothing new ()
-Skipped duplicate (L'Express): PQs l Importations : réserves suffisantes pour tenir trois mois == Нарушения на Ближнем Востоке: на Маврикии есть запасы основных товаров на три месяца и мол
-LLM usage this run: 7 requests, 13217 tokens
+Skipped duplicate (Defimedia): 18e édition de l’US-Africa Business Summit - Maurice-États-Unis : le grand saut vers les m == На обложке Business Magazine | Деловой саммит США–Африка: открывается новая глава для Амер
+  dup check: new ()
+  proofread: «Bertrand» → «Берран»
+Posted (Defimedia): Погода: временами ливни и до 33 °C на побережье
+LLM usage this run: 9 requests, 15001 tokens
