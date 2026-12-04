@@ -25,3 +25,16 @@ Posted (Defimedia): Местные власти — Local Rate: вновь вс�
   proofread: в лагуне Перебера → в лагуне Перебер
 Posted (Defimedia): Pereybère: в лагуне замечены медузы, купание не рекомендуется
 LLM usage this run: 10 requests, 16134 tokens
+### check 3/5 at 22:31
+  dup check: new (В статье рассказывается о полицейском Адхарше Хёррипуле, который был уволен после положительного теста на каннабис. Это новое событие с новыми участни)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Уволен из полиции после положительного теста на каннабис — Adarsh Hurrypaul: «Я ничего не курил, я не понимаю этот отчёт»
+  proofread: 
+Posted (Defimedia): Мошенничество в интернете: пожилые люди особенно уязвимы
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Africa, Asia
+  leftovers fixed by GigaChat-3-Pro; still left: Africa, Asia
+Posted (L'Express): Veemal Gungadin: «Укрепить устойчивость нашей связности и позиционирование Маврикия между континентами»
+  proofread: «La bataille contre les dérives d’Internet et de la technologie est perdue si nous ne sensibilisons pas nos jeunes» → «Битва против злоупотреблений в интернете и технологиях будет проиграна, если мы не просветим нашу молодежь»; Me Satyajit Boolell : ... → Председатель Human Rights Commission Сатьяжи
+Posted (Defimedia): Satyajit Boolell: «Битва против злоупотреблений в интернете и технологиях будет проиграна, если мы не просветим нашу молодежь»
+LLM usage this run: 10 requests, 16965 tokens
