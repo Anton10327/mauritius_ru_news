@@ -49,3 +49,20 @@ Posted (Defimedia): Metro Express: продлённые часы работы в
   dup: nothing new ()
 Skipped duplicate (Defimedia): Grand-Baie : Rs 65 millions de drogue saisies, deux suspects épinglés == Операция ADsu: двое подозреваемых задержаны, изъяты наркотики на сумму около 40 млн рупий
 LLM usage this run: 9 requests, 12782 tokens
+### check 5/5 at 22:39
+  dup: nothing new ()
+Skipped duplicate (Defimedia): 18e édition de l’US-Africa Business Summit - Nousrath Bhugeloo : «Il ne s'agit pas de simp == Veemal Gungadin: «Укрепить устойчивость нашей связности и позиционирование Маврикия между 
+  dup check: new (STC представила 5 субсидированных товаров на фестивале Fruits, Flowers and Vegetables; среди них — мука, рис для пайков и басмати. Это первое упоминан)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: and, lait, alouda
+  leftovers fixed by GigaChat-3-Pro; still left: and
+Posted (Wazaa): Государственная торговая корпорация представила 5 субсидируемых основных продуктов на Фестивале сада
+  dup check: new (Дорожно-транспортное происшествие с летальным исходом (гибель автомобилиста) в Rivière-des-Créoles 3 декабря; время и место аварии; информация о начал)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Inside
+  leftovers fixed by GigaChat-3-Pro; still left: Inside
+Posted (Inside News): Трагедия в Rivière-des-Créoles: столкновение автомобиля и автобуса унесло жизнь водителя
+  dup check: new (Организация мероприятия Force Vive de Flic-en-Flac в поддержку палестинцев 29 ноября; заявление президента ассоциации о целях и мотивации события.)
+  proofread: Flic-en-Flac → во Флик-ан-Флаке
+Posted (Defimedia): Ассоциация Force Vive de Flic-en-Flac: день солидарности с палестинским народом
+LLM usage this run: 12 requests, 13429 tokens
