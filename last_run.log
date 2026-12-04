@@ -1,61 +1,16 @@
-### check 1/5 at 13:38
-New source Inside News: skipped backlog, posting newest only
-  dup check: new (Арест трёх подозреваемых по делу о краже медных кабелей на сумму 300 000 рупий с объекта WMA в Рош-Буа; признание всех троих во время допроса сотрудни)
-GigaChat balance: GigaChat-Ultra 44,000,110, GigaChat-Pro 35,079,687, GigaChat-Max 23,917,382, GigaChat 249,589,075; 320 days to go
+### check 1/5 at 22:23
+New source Le Mauricien: skipped backlog, posting newest only
   proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
-  proofread: «чёрная дыра» → «чёрную дыру»; Ashok Prayag → Ashok Prayag (без изменений)
-Posted (Wazaa): Шокирующий доклад выявил недофинансированную «чёрную дыру» в 178 млрд рупий в государственных пенсиях
-  dup: nothing new ()
-Skipped duplicate (Defimedia): 18e édition de l’US-Africa Business Summit - Maurice-États-Unis : le grand saut vers les m == На обложке Business Magazine | Деловой саммит США–Африка: открывается новая глава для Амер
-  dup check: new ()
-  proofread: «Bertrand» → «Берран»
-Posted (Defimedia): Погода: временами ливни и до 33 °C на побережье
-LLM usage this run: 9 requests, 15001 tokens
-### check 2/5 at 13:42
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): NCG — SÉCURITÉ ET SURVEILLANCE MARITIME : Les stations AIS passent de 4 à 10 avec l’appui  == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Marché des changes — Pénurie : Le PM cible la rétention des devises par des opérateurs == Валютный рынок: новые меры для поддержки рупии
-  dup check: new (В статье впервые упоминается новое судебное действие: защита требует снять временное обвинение в «Culpable Omission» против сержанта Dayven Guranna и )
-  proofread: «Culpable Omission» → «Culpной бездеятельности»; «генпрокуратура» → «генпрокуратура» (оставлено); «IPCC» → «комиссия по жалобам на полицию»; «Cour de District de Rose-Hill» → «Окружной суд Роз-Хилла»
-Posted (Le Mauricien): Дело элоди томас — троих полицейских обвиняют в «Culpable Omission»: защита требует снятия предварительных обвинений
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Météo Maurice – Vendredi 4 décembre == Погода: временами ливни и до 33 °C на побережье
-LLM usage this run: 6 requests, 9035 tokens
-### check 3/5 at 13:46
+  foreign words left: Minister
+  leftovers fixed by GigaChat-3-Pro; still left: Minister
+Posted (Defimedia): Международный день: Ashok Subron объявил о пересмотре критериев для получения пенсии по инвалидности
+  dup check: new (В статье приводится мнение адвоката Me Kailash Trilochun о возможных последствиях статьи 77 National Crime Agency Bill для свободы прессы и работы жур)
+  foreign words left: ur, de, l’Info
+  leftovers fixed by GigaChat-3-Pro; still left: ur, de, l’Info
+Posted (Defimedia): Адвокат Me Kailash Trilochun: «Полномочия NCA могут задушить разоблачения, представляющие общественный интерес»
+  dup check: new (В новой статье сообщается о начале расследования полицией по подозрению в подделке выписки оценок студентом Университета Маврикия. Это отдельное событ)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): ГАНДБОЛ — 30-й Кубок африканских клубов Индийского океана: «Мы на своём месте», — заявил DTN Renaud Fabre
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Journée internationale du guépard - Après l’attaque à Casela, des ONG réclament la fin des == Туристка ранена гепардом: Casela изложила свою версию
-  not about Mauritius: BERTRAND, a évolué en forte tempête tropicale
-Skipped foreign news (Le Mauricien): BERTRAND, a évolué en forte tempête tropicale
-Posted (Le Mauricien): Финансовые услуги — уже 25 лет: FSC хочет повысить эффективность, не жертвуя строгостью
-LLM usage this run: 6 requests, 11536 tokens
-### check 4/5 at 13:50
-  dup: nothing new (В статье упоминается интервью с директором MSAW о мерах по контролю популяции бездомных собак на Маврикии и возможность привлечения международной помо)
-Skipped duplicate (Defimedia): Chiens errants à Maurice : le New York Times consacre un reportage aux attaques et aux dif == Дела Kanakiah и Kistnen: адвокат Rama Valayden требует разъяснений от генпрокурора
-  proofread: Четеан Бабулалл → Четан Бабулалл
-  foreign words left: YouTube-канале
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): В центре новостей: гость программы в эту пятницу — Chetan Baboolall
-  dup check: new (Арест двух подозреваемых в операции Adsu по изъятию наркотиков на сумму 40 млн рупий; подробности о количестве и типе изъятых веществ (6 кг гашиша, 6 )
-  foreign words left: ADsu, Adsu
-  leftovers fixed by GigaChat-3-Pro; still left: ADsu
-Posted (Defimedia): Операция ADsu: двое подозреваемых задержаны, изъяты наркотики на сумму около 40 млн рупий
-  dup check: new (В статье сообщается о том, что в течение почти года не обрабатывалось ни одной жалобы из-за вакантности поста омбудсмена по финансовым услугам; новый )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Омбудсмен по финансовым услугам: почти год вакансии — ни одной жалобы не рассмотрено
-LLM usage this run: 11 requests, 14693 tokens
-### check 5/5 at 13:54
-  proofread: «credits» → «кредитов»
-  foreign words left: credits
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Частное среднее образование: Arvind Bhojun, президент UPSEE, уволен с должности учителя
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): La caricature du Mauricien du 2 décembre 2026 == Финансовые услуги — уже 25 лет: FSC хочет повысить эффективность, не жертвуя строгостью
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): La caricature du Mauricien du 3 décembre 2026 == Дела Kanakiah и Kistnen: адвокат Rama Valayden требует разъяснений от генпрокурора
-  dup: nothing new ()
-Skipped duplicate (Defimedia): STC : denrées du quotidien et gamme Smatch == Дела Kanakiah и Kistnen: адвокат Rama Valayden требует разъяснений от генпрокурора
-LLM usage this run: 6 requests, 8248 tokens
+Posted (Defimedia): Университет Маврикия: студент подозревается в подделке выписки с оценками
+  not about Mauritius: Island Fruit Bar : la fraîcheur des fruits pressés aux vertus ciblées
+Skipped foreign news (Defimedia): Island Fruit Bar : la fraîcheur des fruits pressés aux vertus ciblées
+LLM usage this run: 11 requests, 16663 tokens
