@@ -14,3 +14,14 @@ Posted (Defimedia): Университет Маврикия: студент по
   not about Mauritius: Island Fruit Bar : la fraîcheur des fruits pressés aux vertus ciblées
 Skipped foreign news (Defimedia): Island Fruit Bar : la fraîcheur des fruits pressés aux vertus ciblées
 LLM usage this run: 11 requests, 16663 tokens
+### check 2/5 at 22:27
+  dup check: new (Министр жилищного строительства и земельных вопросов Shakeel Mohamed анонсировал внедрение системы «Digital Twin» для планирования проектов в секторе )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Shakeel Mohamed: «Цифровой двойник скоро станет реальностью на Маврикии»
+  dup check: new (Арест женщины за нападение на полицейскую в Grand-Baie 2 декабря; подробности инцидента и травмы сотрудницы полиции; дата судебного заседания (4 декаб)
+Posted (Defimedia): Grand-Baie: 25-летняя женщина арестована после нападения на сотрудницу полиции при исполнении
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Местные власти — Local Rate: вновь всплыли счета за 2022 год
+  proofread: в лагуне Перебера → в лагуне Перебер
+Posted (Defimedia): Pereybère: в лагуне замечены медузы, купание не рекомендуется
+LLM usage this run: 10 requests, 16134 tokens
