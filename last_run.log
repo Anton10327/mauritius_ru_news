@@ -10,3 +10,15 @@ Posted (Inside News): Маврикий: запущен новый цифрово
   dup: nothing new ()
 Skipped duplicate (Defimedia): [Info Soirée] : « Muhammad Altaaf Hussein Futloo condamné en Cour suprême » == Суд присяжных: Muhammad Altaaf Hussein Futloo приговорён к 30 годам тюрьмы за убийство мат
 LLM usage this run: 10 requests, 18099 tokens
+### check 2/5 at 13:17
+  dup check: new (Соглашение о воздушных перевозках (BASA) между Маврикием и Кот-д’Ивуаром будет подписано на полях саммита US-Africa Business Summit 2026; соглашение н)
+Posted (Defimedia): Маврикий и Кот-д’Ивуар готовятся подписать двустороннее соглашение о воздушных перевозках
+  dup check: new (В статье упоминается создание экспертного комитета для разработки инвестиционного плана France 2050 и обсуждаются его возможные промышленные приоритет)
+  not about Mauritius: France 2050 : un nouveau plan d’investissement en réflexion, quels enjeux pour l’industrie ?
+Skipped foreign news (Inside News): France 2050 : un nouveau plan d’investissement en réflexion, quels enjeux pour l’industrie ?
+  dup check: new (Установлены максимальные цены на минеральную воду в закусочных, фастфудах и ресторанах: 25 рупий за 50 мл, 35 рупий за литр и 40 рупий за 1,5 литра; м)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Минеральная вода: цены ограничены в закусочных, фастфудах и ресторанах с понедельника
+  dup check: new (Запуск новой национальной платформы Cyber@86999 для борьбы с киберпреступностью на Маврикии и Родригесе с 10 декабря 2026 года; замена существующего с)
+Posted (Defimedia): Кибербезопасность: запуск национальной платформы Cyber@86999 10 декабря
+LLM usage this run: 11 requests, 17071 tokens
