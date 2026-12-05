@@ -24,3 +24,16 @@ Posted (Le Mauricien): Высшее образование: размещение
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Éducation — Onde de choc dans le secondaire privé : Arvind Bhojun radié du registre des en == Частное среднее образование: Arvind Bhojun, президент UPSEE, уволен с должности учителя
 LLM usage this run: 10 requests, 15676 tokens
+### check 3/5 at 22:17
+  dup check: new (В статье упоминается недавнее повышение Банком Маврикия ключевой ставки до 5% и реакция коммерческих банков на это решение. Также обсуждается влияние )
+  foreign words left: Botswana
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): [Блог] Банкир-гражданин: почему бы и нет?
+  dup check: new (Министерство здравоохранения и благополучия Маврикия объявило о планах усилить предложение специализированных услуг по лечению бесплодия за счёт привл)
+Posted (Inside News): Фертильность: Маврикий хочет приблизить специализированную помощь парам
+  dup check: new (Статья рассказывает о молодых предпринимателях в Гане, которые пытаются перерабатывать какао-бобы в шоколад и сталкиваются с тарифными барьерами на эк)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Блог: Саммит США–Африка: миллиарды алчности, крохи богатства
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): ENSEIGNEMENT SUPÉRIEUR — Coopération Maurice-Afrique du Sud : L’Université de Pretoria s’i == Высшее образование: размещение американских университетов на Маврикии упростят
+LLM usage this run: 11 requests, 15976 tokens
