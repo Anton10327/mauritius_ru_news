@@ -10,3 +10,16 @@ Skipped foreign news (Defimedia): Ebola en RDC : le bilan atteint 6 209 morts po
   dup: nothing new ()
 Skipped duplicate (Inside News): Relevé de notes suspect à l’Université de Maurice : une affaire qui interroge la confiance == Университет Маврикия: студент подозревается в подделке выписки с оценками
 LLM usage this run: 5 requests, 9355 tokens
+### check 2/5 at 05:17
+  dup check: new (Alerte aux méduses dans les lagons de Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments et Balaclava ce vendredi 4 décembre; recommandation d'éviter la)
+  proofread: в лагунах Mont-Choisy → в лагунах Mont-Choisy; на общественном пляже Trou-aux-Biches → на общественном пляже Trou-aux-Biches; а также в Pointe-aux-Piments и Balaclava → а также в Pointe-aux-Piments и Balaclava
+Posted (Defimedia): Предупреждение о медузах в Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments и Balaclava
+  dup check: new (Снижение срока заключения бывшего президента Южной Кореи Yoon Suk Yeol с 30 до 23 лет по апелляции; также снижены сроки бывшему министру обороны и экс)
+  not about Mauritius: Corée du Sud : la peine de l’ex-président Yoon Suk Yeol ramenée à 23 ans de prison en appel
+Skipped foreign news (Defimedia): Corée du Sud : la peine de l’ex-président Yoon Suk Yeol ramenée à 23 ans de prison en appel
+  dup check: new (Верховный суд отклонил просьбу бывшего министра здравоохранения доктора Калеша Джагутпала о его исключении из списка ответчиков по иску Олеси Пыданнах)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Арест Olesya Pydannah: Верховный суд отказался исключить Kailesh Jagutpal из числа ответчиков
+  dup: nothing new ()
+Skipped duplicate (Inside News): Sommet États-Unis–Afrique : que peut réellement gagner l’économie mauricienne ? == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
+LLM usage this run: 9 requests, 15310 tokens
