@@ -10,3 +10,17 @@ Skipped foreign news (Le Mauricien): DIOCÈSE DE PORT-LOUIS — Une église pour
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (Le Mauricien): КИБЕРБЕЗОПАСНОСТЬ: 87% африканских компаний планируют увеличить бюджеты
 LLM usage this run: 6 requests, 11833 tokens
+### check 2/5 at 22:13
+  dup check: new (Moody’s поставило Маврикий на первое место по прибыльности банков среди офшорных юрисдикций (впереди Кипра и Мальты) и отметило риски, связанные с фин)
+Posted (Defimedia): Финансовые центры: Moody’s ставит Маврикий на первое место по прибыльности банков, опережая Кипр и Malte
+  dup check: new (Статья посвящена инвестициям в недвижимость на Маврикии и обсуждает вопросы налогообложения, правового регулирования, финансирования и передачи наслед)
+  not news (portrait/lifestyle): Fiscalité et patrimoine - Investir dans l’immobilier à Maurice : ce qu’il faut savoir
+Skipped foreign news (Defimedia): Fiscalité et patrimoine - Investir dans l’immobilier à Maurice : ce qu’il faut savoir
+  dup check: new (Подписан протокол о сотрудничестве между HEC и WSCUC для ускорения открытия американских университетов на Маврикии; это открывает новые перспективы ак)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Chargé, d’Affaires
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): Высшее образование: размещение американских университетов на Маврикии упростят
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Éducation — Onde de choc dans le secondaire privé : Arvind Bhojun radié du registre des en == Частное среднее образование: Arvind Bhojun, президент UPSEE, уволен с должности учителя
+LLM usage this run: 10 requests, 15676 tokens
