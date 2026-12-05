@@ -1,62 +1,12 @@
-### check 1/5 at 05:13
-  not about Mauritius: Gaza : le comité d’urgence hivernale déclare les sites de déplacés «zones sinistrées»
-Skipped foreign news (Defimedia): Gaza : le comité d’urgence hivernale déclare les sites de déplacés «zones sinistrées»
-GigaChat balance: GigaChat-Ultra 43,922,025, GigaChat-Pro 35,021,631, GigaChat-Max 23,917,382, GigaChat 249,589,075; 319 days to go
-  dup: nothing new ()
-Skipped duplicate (Inside News): Électricité à Maurice : pourquoi l’alerte jaune du CEB appelle à la vigilance == Жёлтое предупреждение CEB продлено до 3 декабря на фоне роста спроса на электроэнергию до 
-  dup check: new ()
-  not about Mauritius: Ebola en RDC : le bilan atteint 6 209 morts pour 12 550 cas confirmés
-Skipped foreign news (Defimedia): Ebola en RDC : le bilan atteint 6 209 morts pour 12 550 cas confirmés
-  dup: nothing new ()
-Skipped duplicate (Inside News): Relevé de notes suspect à l’Université de Maurice : une affaire qui interroge la confiance == Университет Маврикия: студент подозревается в подделке выписки с оценками
-LLM usage this run: 5 requests, 9355 tokens
-### check 2/5 at 05:17
-  dup check: new (Alerte aux méduses dans les lagons de Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments et Balaclava ce vendredi 4 décembre; recommandation d'éviter la)
-  proofread: в лагунах Mont-Choisy → в лагунах Mont-Choisy; на общественном пляже Trou-aux-Biches → на общественном пляже Trou-aux-Biches; а также в Pointe-aux-Piments и Balaclava → а также в Pointe-aux-Piments и Balaclava
-Posted (Defimedia): Предупреждение о медузах в Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments и Balaclava
-  dup check: new (Снижение срока заключения бывшего президента Южной Кореи Yoon Suk Yeol с 30 до 23 лет по апелляции; также снижены сроки бывшему министру обороны и экс)
-  not about Mauritius: Corée du Sud : la peine de l’ex-président Yoon Suk Yeol ramenée à 23 ans de prison en appel
-Skipped foreign news (Defimedia): Corée du Sud : la peine de l’ex-président Yoon Suk Yeol ramenée à 23 ans de prison en appel
-  dup check: new (Верховный суд отклонил просьбу бывшего министра здравоохранения доктора Калеша Джагутпала о его исключении из списка ответчиков по иску Олеси Пыданнах)
+### check 1/5 at 13:13
+  dup check: new (Starlink утверждает, что выполнил все требования безопасности Индии и ожидает финальных разрешений на запуск; также упоминается локальное хранение дан)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Арест Olesya Pydannah: Верховный суд отказался исключить Kailesh Jagutpal из числа ответчиков
+Posted (Defimedia): Спутниковый интернет: Starlink заявляет о выполнении требований безопасности в Индии — как обстоят дела на Маврикии?
+Bad LLM answer from GigaChat-3-Ultra: Expecting ',' delimiter: line 34 column 6 (char 586); raw: {"choices":[{"message":{"content":"{\n  \"mauritius\": true,\n  \"news\": true,\n  \"names\": [\n    {\n      \"orig\": \"Vishal Shibchurn\",\n      \"type\": \"person\",\n      \"ru\": \"\"\n    },\n    {\n      \"orig\": \"Maheswaree Shibchurn\",\n      \"type\": \"person\",\n      \"ru\": \"\"\n 
+  written by GigaChat-2-Max
+Posted (Defimedia): Дело о выращивании каннабиса: семья Shibchurn оправдана судом
+  dup check: new (Объявлен запуск нового правительственного цифрового проекта ADAS на Маврикии 3 декабря 2026 года для повышения цифровой инклюзии; инициатива реализует)
+Posted (Inside News): Маврикий: запущен новый цифровой сервис ADAS для упрощения доступа к онлайн-услугам
   dup: nothing new ()
-Skipped duplicate (Inside News): Sommet États-Unis–Afrique : que peut réellement gagner l’économie mauricienne ? == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
-LLM usage this run: 9 requests, 15310 tokens
-### check 3/5 at 05:21
-  dup check: new (Le Bureau du Médiateur des Services Financiers a traité 1 403 dossiers au cours de l'exercice 2025-2026 (573 compagnies d'assurance, 245 banques, 585 )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Медиатор урегулировал 1 403 финансовых спора, оставив 795 дел на активном рассмотрении
-  proofread: шестидневный курс → шестидневный курс (без изменений); около 40 участников → около 40 участников (без изменений); психодуховные аспекты → психодуховные аспекты (без изменений); Aleeyah Lallmahomed → Aleeyah Lallmahomed (имя не требует перевода)
-Posted (Defimedia): Насилие на гендерной основе: Совет религий делает ставку на обучение
-  dup check: new (Фальшивая тревога о бомбе в Tribeca Mall была инициирована 8-летним мальчиком, который использовал телефон своей матери; мать и ребёнок были доставлен)
-Posted (Defimedia): Ложная тревога в Tribeca Mall: причиной звонка оказался восьмилетний мальчик
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Cyclone Bertrand : le système n’influencera pas le temps à Maurice et à Rodrigues au cours == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
-LLM usage this run: 9 requests, 12685 tokens
-### check 4/5 at 05:25
-  dup: nothing new ()
-Skipped duplicate (Wazaa): La police émet un avertissement urgent sur les méduses dans quatre lagunes côtières popula == Предупреждение о медузах в Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments и Balaclava
-  dup check: new (Текущий уровень заполнения водохранилищ — 43% (было 67% год назад), снижение запасов воды на 22 млн м³ за год. Конкретные данные по Mare-aux-Vacoas: о)
-Posted (Defimedia): Резервуары: уровень заполнения упал до 43%
-  not news (portrait/lifestyle): 4 décembre 1767 : la tempête qui a frappé le port de Port-Louis
-Skipped foreign news (Inside News): 4 décembre 1767 : la tempête qui a frappé le port de Port-Louis
-Posted (Defimedia): La Gaulette: мужчина около 60 лет утонул
-LLM usage this run: 7 requests, 11389 tokens
-### check 5/5 at 05:29
-  dup check: new (Le gouvernement veut porter de 60 à 240 jours le délai d’émission des writs of election pour les prochaines élections villageoises; cette mesure excep)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: writs, of, election
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Местные выборы: правительство Маврикия хочет увеличить срок издания «извещений о выборах» с 60 до 240 дней, голосование намечено не позднее августа 2027 года
-  dup check: new (В статье сообщается о первой встрече межминистерского комитета по реализации 290 рекомендаций Комиссии «Правда и справедливость», назначены ответствен)
-  foreign words left: et
-  leftovers fixed by GigaChat-3-Pro; still left: et
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Inside News): Наследие, память и земельная справедливость: через 15 лет после доклада — на каком этапе 290 рекомендаций?
-  same headline as #20: Au Cœur de l’Info : Chetan Baboolall, l’invité de l’émission ce vendredi
-Skipped duplicate (Defimedia): « Au Cœur de l’Info » : Chetan Baboolall, l’invité de l’émission ce vendredi == В центре новостей: гость программы в эту пятницу — Chetan Baboolall
-  dup check: new (Объявлено о проведении US-Africa Business Summit с 6 по 9 декабря 2026 года на Маврикии и участии более 2000 делегатов из 29 африканских стран и США; )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-LLM usage this run: 11 requests, 14740 tokens
+Skipped duplicate (Defimedia): [Info Soirée] : « Muhammad Altaaf Hussein Futloo condamné en Cour suprême » == Суд присяжных: Muhammad Altaaf Hussein Futloo приговорён к 30 годам тюрьмы за убийство мат
+LLM usage this run: 10 requests, 18099 tokens
