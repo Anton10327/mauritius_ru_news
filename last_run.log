@@ -34,3 +34,12 @@ Posted (Defimedia): Ложная тревога в Tribeca Mall: причино�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Cyclone Bertrand : le système n’influencera pas le temps à Maurice et à Rodrigues au cours == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
 LLM usage this run: 9 requests, 12685 tokens
+### check 4/5 at 05:25
+  dup: nothing new ()
+Skipped duplicate (Wazaa): La police émet un avertissement urgent sur les méduses dans quatre lagunes côtières popula == Предупреждение о медузах в Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments и Balaclava
+  dup check: new (Текущий уровень заполнения водохранилищ — 43% (было 67% год назад), снижение запасов воды на 22 млн м³ за год. Конкретные данные по Mare-aux-Vacoas: о)
+Posted (Defimedia): Резервуары: уровень заполнения упал до 43%
+  not news (portrait/lifestyle): 4 décembre 1767 : la tempête qui a frappé le port de Port-Louis
+Skipped foreign news (Inside News): 4 décembre 1767 : la tempête qui a frappé le port de Port-Louis
+Posted (Defimedia): La Gaulette: мужчина около 60 лет утонул
+LLM usage this run: 7 requests, 11389 tokens
