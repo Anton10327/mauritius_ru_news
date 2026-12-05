@@ -43,3 +43,20 @@ Posted (Defimedia): Резервуары: уровень заполнения у
 Skipped foreign news (Inside News): 4 décembre 1767 : la tempête qui a frappé le port de Port-Louis
 Posted (Defimedia): La Gaulette: мужчина около 60 лет утонул
 LLM usage this run: 7 requests, 11389 tokens
+### check 5/5 at 05:29
+  dup check: new (Le gouvernement veut porter de 60 à 240 jours le délai d’émission des writs of election pour les prochaines élections villageoises; cette mesure excep)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: writs, of, election
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): Местные выборы: правительство Маврикия хочет увеличить срок издания «извещений о выборах» с 60 до 240 дней, голосование намечено не позднее августа 2027 года
+  dup check: new (В статье сообщается о первой встрече межминистерского комитета по реализации 290 рекомендаций Комиссии «Правда и справедливость», назначены ответствен)
+  foreign words left: et
+  leftovers fixed by GigaChat-3-Pro; still left: et
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Inside News): Наследие, память и земельная справедливость: через 15 лет после доклада — на каком этапе 290 рекомендаций?
+  same headline as #20: Au Cœur de l’Info : Chetan Baboolall, l’invité de l’émission ce vendredi
+Skipped duplicate (Defimedia): « Au Cœur de l’Info » : Chetan Baboolall, l’invité de l’émission ce vendredi == В центре новостей: гость программы в эту пятницу — Chetan Baboolall
+  dup check: new (Объявлено о проведении US-Africa Business Summit с 6 по 9 декабря 2026 года на Маврикии и участии более 2000 делегатов из 29 африканских стран и США; )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+LLM usage this run: 11 requests, 14740 tokens
