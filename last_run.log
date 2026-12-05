@@ -23,3 +23,14 @@ Posted (Defimedia): Арест Olesya Pydannah: Верховный суд отк
   dup: nothing new ()
 Skipped duplicate (Inside News): Sommet États-Unis–Afrique : que peut réellement gagner l’économie mauricienne ? == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
 LLM usage this run: 9 requests, 15310 tokens
+### check 3/5 at 05:21
+  dup check: new (Le Bureau du Médiateur des Services Financiers a traité 1 403 dossiers au cours de l'exercice 2025-2026 (573 compagnies d'assurance, 245 banques, 585 )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Медиатор урегулировал 1 403 финансовых спора, оставив 795 дел на активном рассмотрении
+  proofread: шестидневный курс → шестидневный курс (без изменений); около 40 участников → около 40 участников (без изменений); психодуховные аспекты → психодуховные аспекты (без изменений); Aleeyah Lallmahomed → Aleeyah Lallmahomed (имя не требует перевода)
+Posted (Defimedia): Насилие на гендерной основе: Совет религий делает ставку на обучение
+  dup check: new (Фальшивая тревога о бомбе в Tribeca Mall была инициирована 8-летним мальчиком, который использовал телефон своей матери; мать и ребёнок были доставлен)
+Posted (Defimedia): Ложная тревога в Tribeca Mall: причиной звонка оказался восьмилетний мальчик
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Cyclone Bertrand : le système n’influencera pas le temps à Maurice et à Rodrigues au cours == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
+LLM usage this run: 9 requests, 12685 tokens
