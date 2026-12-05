@@ -1,64 +1,12 @@
-### check 1/5 at 13:13
-  dup check: new (Starlink утверждает, что выполнил все требования безопасности Индии и ожидает финальных разрешений на запуск; также упоминается локальное хранение дан)
+### check 1/5 at 22:09
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Météo : des averses à l’est et au sud ce matin, puis dans l’ouest cet après-midi == Погода: временами ливни и до 33 °C на побережье
+  not news (portrait/lifestyle): Sorties en mer pendant les fêtes : les règles de sécurité à vérifier avant d’embarquer
+Skipped foreign news (Inside News): Sorties en mer pendant les fêtes : les règles de sécurité à vérifier avant d’embarquer
+  not news (portrait/lifestyle): DIOCÈSE DE PORT-LOUIS — Une église pour aujourd’hui et pour demain : Deux projets en voie de réalisa
+Skipped foreign news (Le Mauricien): DIOCÈSE DE PORT-LOUIS — Une église pour aujourd’hui et pour demain : Deux projets en voie de réalisa
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Спутниковый интернет: Starlink заявляет о выполнении требований безопасности в Индии — как обстоят дела на Маврикии?
-Bad LLM answer from GigaChat-3-Ultra: Expecting ',' delimiter: line 34 column 6 (char 586); raw: {"choices":[{"message":{"content":"{\n  \"mauritius\": true,\n  \"news\": true,\n  \"names\": [\n    {\n      \"orig\": \"Vishal Shibchurn\",\n      \"type\": \"person\",\n      \"ru\": \"\"\n    },\n    {\n      \"orig\": \"Maheswaree Shibchurn\",\n      \"type\": \"person\",\n      \"ru\": \"\"\n 
-  written by GigaChat-2-Max
-Posted (Defimedia): Дело о выращивании каннабиса: семья Shibchurn оправдана судом
-  dup check: new (Объявлен запуск нового правительственного цифрового проекта ADAS на Маврикии 3 декабря 2026 года для повышения цифровой инклюзии; инициатива реализует)
-Posted (Inside News): Маврикий: запущен новый цифровой сервис ADAS для упрощения доступа к онлайн-услугам
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « Muhammad Altaaf Hussein Futloo condamné en Cour suprême » == Суд присяжных: Muhammad Altaaf Hussein Futloo приговорён к 30 годам тюрьмы за убийство мат
-LLM usage this run: 10 requests, 18099 tokens
-### check 2/5 at 13:17
-  dup check: new (Соглашение о воздушных перевозках (BASA) между Маврикием и Кот-д’Ивуаром будет подписано на полях саммита US-Africa Business Summit 2026; соглашение н)
-Posted (Defimedia): Маврикий и Кот-д’Ивуар готовятся подписать двустороннее соглашение о воздушных перевозках
-  dup check: new (В статье упоминается создание экспертного комитета для разработки инвестиционного плана France 2050 и обсуждаются его возможные промышленные приоритет)
-  not about Mauritius: France 2050 : un nouveau plan d’investissement en réflexion, quels enjeux pour l’industrie ?
-Skipped foreign news (Inside News): France 2050 : un nouveau plan d’investissement en réflexion, quels enjeux pour l’industrie ?
-  dup check: new (Установлены максимальные цены на минеральную воду в закусочных, фастфудах и ресторанах: 25 рупий за 50 мл, 35 рупий за литр и 40 рупий за 1,5 литра; м)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Минеральная вода: цены ограничены в закусочных, фастфудах и ресторанах с понедельника
-  dup check: new (Запуск новой национальной платформы Cyber@86999 для борьбы с киберпреступностью на Маврикии и Родригесе с 10 декабря 2026 года; замена существующего с)
-Posted (Defimedia): Кибербезопасность: запуск национальной платформы Cyber@86999 10 декабря
-LLM usage this run: 11 requests, 17071 tokens
-### check 3/5 at 13:21
-Duplicate check GigaChat-3-Pro failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Condamné à 30 ans de prison pour avoir poignardé mortellement sa mère lors d’une dispute l == Суд присяжных: Muhammad Altaaf Hussein Futloo приговорён к 30 годам тюрьмы за убийство мат
-  dup check: new (La Banque de Maurice a publié un communiqué ce vendredi 4 décembre 2026 pour alerter contre les entités frauduleuses 'MAURITIUS UNITÉ BANK' et 'ONE BA)
-LLM request failed (GigaChat-3-Ultra): ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-  foreign words left: Bank
-  leftovers fixed by qwen/qwen3.8-27b; still left: none
-Posted (Defimedia): Ложные кредиты и банки: Банк Маврикия предупреждает о мошеннических схемах «Mauritius Unité BANK» и «ONE BANK»
-  written by qwen/qwen3.8-27b
-  not about Mauritius: Voyager en Europe avec un passeport numérique : ce que le projet européen changerait pour les Mauric
-Skipped foreign news (Inside News): Voyager en Europe avec un passeport numérique : ce que le projet européen changerait pour les Mauric
-LLM per-minute limit, waiting 7s
-  written by qwen/qwen3.8-27b
-  not about Mauritius: Un pont géant pour permettre aux animaux de traverser Los Angeles en toute sécurité
-Skipped foreign news (Le Mauricien): Un pont géant pour permettre aux animaux de traverser Los Angeles en toute sécurité
-LLM usage this run: 7 requests, 12735 tokens
-### check 4/5 at 13:25
-  not about Mauritius: France : deux mises en examen dans le dossier des frais de campagne du RN
-Skipped foreign news (Inside News): France : deux mises en examen dans le dossier des frais de campagne du RN
-  dup check: new (Объявлены новые строгие правила для электросамокатов и электровелосипедов на дорогах Маврикия: требования к регистрации, страхованию и ограничениям дв)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Три новых строгих правила для электросамокатов и электровелосипедов на дорогах Маврикия
-  not news (portrait/lifestyle): Savora : des saveurs salées et rafraîchissantes
-Skipped foreign news (Defimedia): Savora : des saveurs salées et rafraîchissantes
-  not news (portrait/lifestyle): Hortiflora Garden Ltd : les orchidées Phalaenopsis en vedette sur le stand
-Skipped foreign news (Defimedia): Hortiflora Garden Ltd : les orchidées Phalaenopsis en vedette sur le stand
-LLM usage this run: 6 requests, 12787 tokens
-### check 5/5 at 13:29
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): La météo de ce samedi 5 décembre == Погода: временами ливни и до 33 °C на побережье
-  dup: nothing new ()
-Skipped duplicate (Inside News): Météo Maurice du 5 décembre : jusqu’à 33 °C et des averses le matin et la nuit == Погода: временами ливни и до 33 °C на побережье
-  dup: nothing new ()
-Skipped duplicate (Defimedia): The Face Palette : «Nou pe rann nou zardin vivan» == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Collision mortelle : conducteur de 40 ans décède, jeune passager grièvement blessé == Трагедия в Rivière-des-Créoles: столкновение автомобиля и автобуса унесло жизнь водителя
-LLM usage this run: 4 requests, 4561 tokens
+  foreign words left: PwC
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): КИБЕРБЕЗОПАСНОСТЬ: 87% африканских компаний планируют увеличить бюджеты
+LLM usage this run: 6 requests, 11833 tokens
