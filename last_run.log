@@ -22,3 +22,22 @@ Posted (Defimedia): Минеральная вода: цены ограничен
   dup check: new (Запуск новой национальной платформы Cyber@86999 для борьбы с киберпреступностью на Маврикии и Родригесе с 10 декабря 2026 года; замена существующего с)
 Posted (Defimedia): Кибербезопасность: запуск национальной платформы Cyber@86999 10 декабря
 LLM usage this run: 11 requests, 17071 tokens
+### check 3/5 at 13:21
+Duplicate check GigaChat-3-Pro failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Condamné à 30 ans de prison pour avoir poignardé mortellement sa mère lors d’une dispute l == Суд присяжных: Muhammad Altaaf Hussein Futloo приговорён к 30 годам тюрьмы за убийство мат
+  dup check: new (La Banque de Maurice a publié un communiqué ce vendredi 4 décembre 2026 pour alerter contre les entités frauduleuses 'MAURITIUS UNITÉ BANK' et 'ONE BA)
+LLM request failed (GigaChat-3-Ultra): ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+  written by qwen/qwen3.8-27b
+  proofread by qwen/qwen3.8-27b
+  foreign words left: Bank
+  leftovers fixed by qwen/qwen3.8-27b; still left: none
+Posted (Defimedia): Ложные кредиты и банки: Банк Маврикия предупреждает о мошеннических схемах «Mauritius Unité BANK» и «ONE BANK»
+  written by qwen/qwen3.8-27b
+  not about Mauritius: Voyager en Europe avec un passeport numérique : ce que le projet européen changerait pour les Mauric
+Skipped foreign news (Inside News): Voyager en Europe avec un passeport numérique : ce que le projet européen changerait pour les Mauric
+LLM per-minute limit, waiting 7s
+  written by qwen/qwen3.8-27b
+  not about Mauritius: Un pont géant pour permettre aux animaux de traverser Los Angeles en toute sécurité
+Skipped foreign news (Le Mauricien): Un pont géant pour permettre aux animaux de traverser Los Angeles en toute sécurité
+LLM usage this run: 7 requests, 12735 tokens
