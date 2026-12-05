@@ -47,3 +47,14 @@ Posted (Le Mauricien): Водный кризис: пять скважин для
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Metro Express : jusqu’à Rs 17 milliards de dettes et un déficit annuel pouvant atteindre R == Metro Express: продлённые часы работы в период новогодних праздников
 LLM usage this run: 7 requests, 10606 tokens
+### check 5/5 at 22:25
+  dup check: new (Введено обязательное ежемесячное предоставление информации о резидентах и сотрудниках домов ухода в совет по регулированию; увеличены невозмещаемые сб)
+Posted (Le Mauricien): Дома престарелых: обязательная ежемесячная отчётность и повышение лицензионных сборов
+  not news (portrait/lifestyle): Normes IFRS : l’expertise internationale au rendez-vous des professionnels mauriciens
+Skipped foreign news (Defimedia): Normes IFRS : l’expertise internationale au rendez-vous des professionnels mauriciens
+  not about Mauritius: [Supplément Spécial] Idées cadeaux : surprendre, séduire et faire plaisir
+Skipped foreign news (Defimedia): [Supplément Spécial] Idées cadeaux : surprendre, séduire et faire plaisir
+  dup check: new (Обещание премьер-министра внедрить цифровую систему для ускорения прохождения формальностей в аэропорту к 2027 году и призыв к инновациям, диверсифика)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): 50-летие La Pirogue: длинные очереди в аэропорту скоро станут «воспоминанием», обещает Ramgoolam
+LLM usage this run: 8 requests, 15038 tokens
