@@ -1,68 +1,12 @@
-### check 1/5 at 22:23
-New source Le Mauricien: skipped backlog, posting newest only
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Minister
-  leftovers fixed by GigaChat-3-Pro; still left: Minister
-Posted (Defimedia): Международный день: Ashok Subron объявил о пересмотре критериев для получения пенсии по инвалидности
-  dup check: new (В статье приводится мнение адвоката Me Kailash Trilochun о возможных последствиях статьи 77 National Crime Agency Bill для свободы прессы и работы жур)
-  foreign words left: ur, de, l’Info
-  leftovers fixed by GigaChat-3-Pro; still left: ur, de, l’Info
-Posted (Defimedia): Адвокат Me Kailash Trilochun: «Полномочия NCA могут задушить разоблачения, представляющие общественный интерес»
-  dup check: new (В новой статье сообщается о начале расследования полицией по подозрению в подделке выписки оценок студентом Университета Маврикия. Это отдельное событ)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Университет Маврикия: студент подозревается в подделке выписки с оценками
-  not about Mauritius: Island Fruit Bar : la fraîcheur des fruits pressés aux vertus ciblées
-Skipped foreign news (Defimedia): Island Fruit Bar : la fraîcheur des fruits pressés aux vertus ciblées
-LLM usage this run: 11 requests, 16663 tokens
-### check 2/5 at 22:27
-  dup check: new (Министр жилищного строительства и земельных вопросов Shakeel Mohamed анонсировал внедрение системы «Digital Twin» для планирования проектов в секторе )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Shakeel Mohamed: «Цифровой двойник скоро станет реальностью на Маврикии»
-  dup check: new (Арест женщины за нападение на полицейскую в Grand-Baie 2 декабря; подробности инцидента и травмы сотрудницы полиции; дата судебного заседания (4 декаб)
-Posted (Defimedia): Grand-Baie: 25-летняя женщина арестована после нападения на сотрудницу полиции при исполнении
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Местные власти — Local Rate: вновь всплыли счета за 2022 год
-  proofread: в лагуне Перебера → в лагуне Перебер
-Posted (Defimedia): Pereybère: в лагуне замечены медузы, купание не рекомендуется
-LLM usage this run: 10 requests, 16134 tokens
-### check 3/5 at 22:31
-  dup check: new (В статье рассказывается о полицейском Адхарше Хёррипуле, который был уволен после положительного теста на каннабис. Это новое событие с новыми участни)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Уволен из полиции после положительного теста на каннабис — Adarsh Hurrypaul: «Я ничего не курил, я не понимаю этот отчёт»
-  proofread: 
-Posted (Defimedia): Мошенничество в интернете: пожилые люди особенно уязвимы
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Africa, Asia
-  leftovers fixed by GigaChat-3-Pro; still left: Africa, Asia
-Posted (L'Express): Veemal Gungadin: «Укрепить устойчивость нашей связности и позиционирование Маврикия между континентами»
-  proofread: «La bataille contre les dérives d’Internet et de la technologie est perdue si nous ne sensibilisons pas nos jeunes» → «Битва против злоупотреблений в интернете и технологиях будет проиграна, если мы не просветим нашу молодежь»; Me Satyajit Boolell : ... → Председатель Human Rights Commission Сатьяжи
-Posted (Defimedia): Satyajit Boolell: «Битва против злоупотреблений в интернете и технологиях будет проиграна, если мы не просветим нашу молодежь»
-LLM usage this run: 10 requests, 16965 tokens
-### check 4/5 at 22:35
-  dup check: new (Muhammad Altaaf Hussein Futloo a été condamné à 30 ans de prison pour avoir tué sa mère le 13 février 2021; jugement rendu ce vendredi 4 décembre par )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Суд присяжных: Muhammad Altaaf Hussein Futloo приговорён к 30 годам тюрьмы за убийство матери
-Posted (Wazaa): Торговый центр Cœur de Ville Flacq объявляет о масштабном расширении с 11 новыми магазинами
-  dup check: new (Metro Express продлевает часы работы с 18 декабря по 3 января: последний трамвай в ночь на 24 декабря будет до 00:30; расписание первых и последних ре)
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Defimedia): Metro Express: продлённые часы работы в период новогодних праздников
+### check 1/5 at 05:13
+  not about Mauritius: Gaza : le comité d’urgence hivernale déclare les sites de déplacés «zones sinistrées»
+Skipped foreign news (Defimedia): Gaza : le comité d’urgence hivernale déclare les sites de déplacés «zones sinistrées»
+GigaChat balance: GigaChat-Ultra 43,922,025, GigaChat-Pro 35,021,631, GigaChat-Max 23,917,382, GigaChat 249,589,075; 319 days to go
   dup: nothing new ()
-Skipped duplicate (Defimedia): Grand-Baie : Rs 65 millions de drogue saisies, deux suspects épinglés == Операция ADsu: двое подозреваемых задержаны, изъяты наркотики на сумму около 40 млн рупий
-LLM usage this run: 9 requests, 12782 tokens
-### check 5/5 at 22:39
+Skipped duplicate (Inside News): Électricité à Maurice : pourquoi l’alerte jaune du CEB appelle à la vigilance == Жёлтое предупреждение CEB продлено до 3 декабря на фоне роста спроса на электроэнергию до 
+  dup check: new ()
+  not about Mauritius: Ebola en RDC : le bilan atteint 6 209 morts pour 12 550 cas confirmés
+Skipped foreign news (Defimedia): Ebola en RDC : le bilan atteint 6 209 morts pour 12 550 cas confirmés
   dup: nothing new ()
-Skipped duplicate (Defimedia): 18e édition de l’US-Africa Business Summit - Nousrath Bhugeloo : «Il ne s'agit pas de simp == Veemal Gungadin: «Укрепить устойчивость нашей связности и позиционирование Маврикия между 
-  dup check: new (STC представила 5 субсидированных товаров на фестивале Fruits, Flowers and Vegetables; среди них — мука, рис для пайков и басмати. Это первое упоминан)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: and, lait, alouda
-  leftovers fixed by GigaChat-3-Pro; still left: and
-Posted (Wazaa): Государственная торговая корпорация представила 5 субсидируемых основных продуктов на Фестивале сада
-  dup check: new (Дорожно-транспортное происшествие с летальным исходом (гибель автомобилиста) в Rivière-des-Créoles 3 декабря; время и место аварии; информация о начал)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Inside
-  leftovers fixed by GigaChat-3-Pro; still left: Inside
-Posted (Inside News): Трагедия в Rivière-des-Créoles: столкновение автомобиля и автобуса унесло жизнь водителя
-  dup check: new (Организация мероприятия Force Vive de Flic-en-Flac в поддержку палестинцев 29 ноября; заявление президента ассоциации о целях и мотивации события.)
-  proofread: Flic-en-Flac → во Флик-ан-Флаке
-Posted (Defimedia): Ассоциация Force Vive de Flic-en-Flac: день солидарности с палестинским народом
-LLM usage this run: 12 requests, 13429 tokens
+Skipped duplicate (Inside News): Relevé de notes suspect à l’Université de Maurice : une affaire qui interroge la confiance == Университет Маврикия: студент подозревается в подделке выписки с оценками
+LLM usage this run: 5 requests, 9355 tokens
