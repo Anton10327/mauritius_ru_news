@@ -41,3 +41,14 @@ LLM per-minute limit, waiting 7s
   not about Mauritius: Un pont géant pour permettre aux animaux de traverser Los Angeles en toute sécurité
 Skipped foreign news (Le Mauricien): Un pont géant pour permettre aux animaux de traverser Los Angeles en toute sécurité
 LLM usage this run: 7 requests, 12735 tokens
+### check 4/5 at 13:25
+  not about Mauritius: France : deux mises en examen dans le dossier des frais de campagne du RN
+Skipped foreign news (Inside News): France : deux mises en examen dans le dossier des frais de campagne du RN
+  dup check: new (Объявлены новые строгие правила для электросамокатов и электровелосипедов на дорогах Маврикия: требования к регистрации, страхованию и ограничениям дв)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Три новых строгих правила для электросамокатов и электровелосипедов на дорогах Маврикия
+  not news (portrait/lifestyle): Savora : des saveurs salées et rafraîchissantes
+Skipped foreign news (Defimedia): Savora : des saveurs salées et rafraîchissantes
+  not news (portrait/lifestyle): Hortiflora Garden Ltd : les orchidées Phalaenopsis en vedette sur le stand
+Skipped foreign news (Defimedia): Hortiflora Garden Ltd : les orchidées Phalaenopsis en vedette sur le stand
+LLM usage this run: 6 requests, 12787 tokens
