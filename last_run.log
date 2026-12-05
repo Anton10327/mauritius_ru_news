@@ -52,3 +52,13 @@ Skipped foreign news (Defimedia): Savora : des saveurs salées et rafraîchissan
   not news (portrait/lifestyle): Hortiflora Garden Ltd : les orchidées Phalaenopsis en vedette sur le stand
 Skipped foreign news (Defimedia): Hortiflora Garden Ltd : les orchidées Phalaenopsis en vedette sur le stand
 LLM usage this run: 6 requests, 12787 tokens
+### check 5/5 at 13:29
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): La météo de ce samedi 5 décembre == Погода: временами ливни и до 33 °C на побережье
+  dup: nothing new ()
+Skipped duplicate (Inside News): Météo Maurice du 5 décembre : jusqu’à 33 °C et des averses le matin et la nuit == Погода: временами ливни и до 33 °C на побережье
+  dup: nothing new ()
+Skipped duplicate (Defimedia): The Face Palette : «Nou pe rann nou zardin vivan» == США и Маврикий расширяют сеть морского наблюдения в рамках инициативы на 25 000 долларов
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Collision mortelle : conducteur de 40 ans décède, jeune passager grièvement blessé == Трагедия в Rivière-des-Créoles: столкновение автомобиля и автобуса унесло жизнь водителя
+LLM usage this run: 4 requests, 4561 tokens
