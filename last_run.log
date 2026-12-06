@@ -49,3 +49,17 @@ Posted (Defimedia): Ад пары из-за насилия сына-нарком
   dup: nothing new ()
 Skipped duplicate (Defimedia): [Info Soirée] : « Paul Bérenger : Reforme pension fin mishandled » == Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
 LLM usage this run: 8 requests, 11855 tokens
+### check 5/5 at 11:38
+  dup check: new ()
+  proofread: Tribeca Mall → Торговый центр Tribeca
+  foreign words left: Tribeca
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): Четверг: Ложная тревога о взрывном устройстве в торговом центре Трайбека с участием 8-летнего ребёнка
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Sommet États-Unis–Afrique à Maurice : Allison Hooker à la tête d’une délégation américaine == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+  dup check: new (Операция ADSU 5 декабря в Chasée Dayot, Grand-Bassin: уничтожено 1099 растений каннабиса на двух участках (26 и 1073 растения), никто не задержан, рас)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): ADSU: уничтожено 1 099 кустов конопли в Chasée Dayot, Grand-Bassin
+  dup: nothing new ()
+Skipped duplicate (Inside News): Météo Maurice : jusqu’à 34 °C et des averses attendues ce dimanche == Погода: временами ливни и до 33 °C на побережье
+LLM usage this run: 9 requests, 10740 tokens
