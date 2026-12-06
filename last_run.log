@@ -1,60 +1,14 @@
-### check 1/5 at 22:09
+### check 1/5 at 04:05
+New source Inside News: skipped backlog, posting newest only
   dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : des averses à l’est et au sud ce matin, puis dans l’ouest cet après-midi == Погода: временами ливни и до 33 °C на побережье
-  not news (portrait/lifestyle): Sorties en mer pendant les fêtes : les règles de sécurité à vérifier avant d’embarquer
-Skipped foreign news (Inside News): Sorties en mer pendant les fêtes : les règles de sécurité à vérifier avant d’embarquer
-  not news (portrait/lifestyle): DIOCÈSE DE PORT-LOUIS — Une église pour aujourd’hui et pour demain : Deux projets en voie de réalisa
-Skipped foreign news (Le Mauricien): DIOCÈSE DE PORT-LOUIS — Une église pour aujourd’hui et pour demain : Deux projets en voie de réalisa
+Skipped duplicate (Defimedia): Chetan Baboolall souhaite plus de temps pour les PNQ à l’Assemblée nationale == В центре новостей: гость программы в эту пятницу — Chetan Baboolall
+GigaChat balance: GigaChat-Max 23,914,733, GigaChat 249,589,075, GigaChat-Ultra 43,816,743, GigaChat-Pro 34,945,021; 318 days to go
+  dup check: new (В статье приведены новые данные о налоговых поступлениях и субсидиях на топливо за III квартал 2026 года: налоговые сборы выросли на Rs 34 млн по срав)
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: PwC
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): КИБЕРБЕЗОПАСНОСТЬ: 87% африканских компаний планируют увеличить бюджеты
-LLM usage this run: 6 requests, 11833 tokens
-### check 2/5 at 22:13
-  dup check: new (Moody’s поставило Маврикий на первое место по прибыльности банков среди офшорных юрисдикций (впереди Кипра и Мальты) и отметило риски, связанные с фин)
-Posted (Defimedia): Финансовые центры: Moody’s ставит Маврикий на первое место по прибыльности банков, опережая Кипр и Malte
-  dup check: new (Статья посвящена инвестициям в недвижимость на Маврикии и обсуждает вопросы налогообложения, правового регулирования, финансирования и передачи наслед)
-  not news (portrait/lifestyle): Fiscalité et patrimoine - Investir dans l’immobilier à Maurice : ce qu’il faut savoir
-Skipped foreign news (Defimedia): Fiscalité et patrimoine - Investir dans l’immobilier à Maurice : ce qu’il faut savoir
-  dup check: new (Подписан протокол о сотрудничестве между HEC и WSCUC для ускорения открытия американских университетов на Маврикии; это открывает новые перспективы ак)
+Posted (Defimedia): Топливо: государство собрало 3,3 млрд рупий налогов и потратило более миллиарда на субсидии
+  dup: nothing new (Запуск образовательной программы «Dream Big — Make It Happen» для молодежи 9–19 лет в 193 центрах (56 Social Welfare Centres и 137 Community Centres) )
+Skipped duplicate (Le Mauricien): Sciences et loisirs : des activités éducatives pour les jeunes dans 193 centres == Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
+  dup check: new (В новой статье говорится о предполагаемом импорте 1,5 тонны каннабиса на судне Dreamer и перечислены имена капитана и членов экипажа, а также двух дру)
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Chargé, d’Affaires
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Высшее образование: размещение американских университетов на Маврикии упростят
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Éducation — Onde de choc dans le secondaire privé : Arvind Bhojun radié du registre des en == Частное среднее образование: Arvind Bhojun, президент UPSEE, уволен с должности учителя
-LLM usage this run: 10 requests, 15676 tokens
-### check 3/5 at 22:17
-  dup check: new (В статье упоминается недавнее повышение Банком Маврикия ключевой ставки до 5% и реакция коммерческих банков на это решение. Также обсуждается влияние )
-  foreign words left: Botswana
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): [Блог] Банкир-гражданин: почему бы и нет?
-  dup check: new (Министерство здравоохранения и благополучия Маврикия объявило о планах усилить предложение специализированных услуг по лечению бесплодия за счёт привл)
-Posted (Inside News): Фертильность: Маврикий хочет приблизить специализированную помощь парам
-  dup check: new (Статья рассказывает о молодых предпринимателях в Гане, которые пытаются перерабатывать какао-бобы в шоколад и сталкиваются с тарифными барьерами на эк)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Блог: Саммит США–Африка: миллиарды алчности, крохи богатства
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): ENSEIGNEMENT SUPÉRIEUR — Coopération Maurice-Afrique du Sud : L’Université de Pretoria s’i == Высшее образование: размещение американских университетов на Маврикии упростят
-LLM usage this run: 11 requests, 15976 tokens
-### check 4/5 at 22:21
-  dup check: new ()
-  not news (portrait/lifestyle): Boni de fin d’année : comment préparer un recours en cas de non-paiement
-Skipped foreign news (Inside News): Boni de fin d’année : comment préparer un recours en cas de non-paiement
-  proofread: 
-Posted (Defimedia): Частная медицина на Маврикии: 57 компаний с оборотом 22,32 млрд рупий
-Posted (Le Mauricien): Водный кризис: пять скважин для усиления водоснабжения в декабре
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Metro Express : jusqu’à Rs 17 milliards de dettes et un déficit annuel pouvant atteindre R == Metro Express: продлённые часы работы в период новогодних праздников
-LLM usage this run: 7 requests, 10606 tokens
-### check 5/5 at 22:25
-  dup check: new (Введено обязательное ежемесячное предоставление информации о резидентах и сотрудниках домов ухода в совет по регулированию; увеличены невозмещаемые сб)
-Posted (Le Mauricien): Дома престарелых: обязательная ежемесячная отчётность и повышение лицензионных сборов
-  not news (portrait/lifestyle): Normes IFRS : l’expertise internationale au rendez-vous des professionnels mauriciens
-Skipped foreign news (Defimedia): Normes IFRS : l’expertise internationale au rendez-vous des professionnels mauriciens
-  not about Mauritius: [Supplément Spécial] Idées cadeaux : surprendre, séduire et faire plaisir
-Skipped foreign news (Defimedia): [Supplément Spécial] Idées cadeaux : surprendre, séduire et faire plaisir
-  dup check: new (Обещание премьер-министра внедрить цифровую систему для ускорения прохождения формальностей в аэропорту к 2027 году и призыв к инновациям, диверсифика)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): 50-летие La Pirogue: длинные очереди в аэропорту скоро станут «воспоминанием», обещает Ramgoolam
-LLM usage this run: 8 requests, 15038 tokens
+Posted (Defimedia): Предполагаемый импорт 1,5 тонны каннабиса на судне Dreamer: FCC нацелена на активы подозреваемых из Таиланда
+LLM usage this run: 8 requests, 13324 tokens
