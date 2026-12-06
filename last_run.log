@@ -33,3 +33,16 @@ Skipped duplicate (Le Mauricien): MODE DE TRANSPORT ALTERNATIF : Metro Express 
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): MODE DE TRANSPORT ALTERNATIF : Metro Express étend ses horaires pour les fêtes de fin d’an == Metro Express: продлённые часы работы в период новогодних праздников
 LLM usage this run: 4 requests, 3987 tokens
+### check 4/5 at 20:43
+  not news (portrait/lifestyle): Vivio Figaro, Assistant Rector and Author : “Mauritianism is Expressed Through Respect, Solidarity a
+Skipped foreign news (Defimedia): Vivio Figaro, Assistant Rector and Author : “Mauritianism is Expressed Through Respect, Solidarity a
+  dup check: new (Назначение David Sauvage председателем Just Transition Commission на 6 месяцев; обоснование его кандидатуры и упоминание о предстоящей эволюции структ)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Just Transition Commission: David Sauvage назначен на шесть месяцев
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Mаврикийская
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): ФИНАНСОВЫЕ УСЛУГИ — Управление фондами: опыт Trident Trust Mauritius отмечен наградами
+  not about Mauritius: Comment les Seychelles ont transformé leur dette en bouclier pour l’océan
+Skipped foreign news (Defimedia): Comment les Seychelles ont transformé leur dette en bouclier pour l’océan
+LLM usage this run: 8 requests, 14720 tokens
