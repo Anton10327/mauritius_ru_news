@@ -51,3 +51,14 @@ Skipped duplicate (Defimedia): Dr Ramdenee sur l’US-Africa Business Summit : 
   leftovers fixed by GigaChat-3-Pro; still left: Nord
 Posted (Le Mauricien): Port-Louis: полиция с трудом пытается выдворить сезонных торговцев с улицы Десфорж
 LLM usage this run: 9 requests, 11575 tokens
+### check 5/5 at 04:21
+  dup check: new (Смерть Сулеймана Патела и его деятельность в последние годы жизни)
+  not news (portrait/lifestyle): NÉCROLOGIE : Sulaiman Patel, plus qu’une impression dans la presse
+Skipped foreign news (Le Mauricien): NÉCROLOGIE : Sulaiman Patel, plus qu’une impression dans la presse
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Национальное агентство по борьбе с преступностью — разбор парламентских дебатов
+  dup: nothing new ()
+Skipped duplicate (L'Express): U.S.-Africa Business Summit l Questions to... Sola Adegbesan : “Africa must turn commercia == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): US–Africa Business Summit 2026 :Conseil des Religions “Aucune nation ne peut prospérer seu == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+LLM usage this run: 6 requests, 8567 tokens
