@@ -24,3 +24,16 @@ Skipped foreign news (Defimedia): Chine : 26 morts dans un incendie survenu dans
   proofread: Cour suprême → Верховный суд; Cour d’appel civile → Гражданский апелляционный суд; Privy Council → Судебный комитет Тайного совета; Me Mohammad Ismaail Caunhye → Мохаммад Исмаил Кауне
 Posted (Defimedia): Спор вокруг бренда «Badinage Merven»: SMS Pariaz Ltd не получила разрешение на обращение в Судебный комитет Тайного совета
 LLM usage this run: 8 requests, 13531 tokens
+### check 3/5 at 04:13
+  dup: nothing new ()
+Skipped duplicate (L'Express): U.S.-Africa Business Summit  Questions à... Anupah Makoond : «Investir dans la recherche b == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+  dup check: new (Статья рассказывает о страданиях другой семьи в связи с токсикоманией сына и его агрессивным поведением дома; это новый случай, не связанный напрямую )
+  not news (portrait/lifestyle): Le calvaire d’un couple face à la violence de son fils toxicomane
+Skipped foreign news (Defimedia): Le calvaire d’un couple face à la violence de son fils toxicomane
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Réforme des pensions : Bérenger demande au GM de clarifier ses intentions après le rapport == Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Kiltir
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): Фестиваль креольской культуры: семь дней празднований в честь 20-го выпуска
+LLM usage this run: 7 requests, 7626 tokens
