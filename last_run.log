@@ -1,64 +1,16 @@
-### check 1/5 at 04:05
-New source Inside News: skipped backlog, posting newest only
+### check 1/5 at 11:22
   dup: nothing new ()
-Skipped duplicate (Defimedia): Chetan Baboolall souhaite plus de temps pour les PNQ à l’Assemblée nationale == В центре новостей: гость программы в эту пятницу — Chetan Baboolall
-GigaChat balance: GigaChat-Max 23,914,733, GigaChat 249,589,075, GigaChat-Ultra 43,816,743, GigaChat-Pro 34,945,021; 318 days to go
-  dup check: new (В статье приведены новые данные о налоговых поступлениях и субсидиях на топливо за III квартал 2026 года: налоговые сборы выросли на Rs 34 млн по срав)
+Skipped duplicate (Defimedia): Eau : point de répit pour nos réservoirs malgré les récentes pluies == Резервуары: уровень заполнения упал до 43%
+  dup check: new (Статья сообщает о гибели 15-летнего Филиппа Муссы в результате утопления на Перейбере и его похоронах на Родригесе; упоминается его мечта переехать на)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Топливо: государство собрало 3,3 млрд рупий налогов и потратило более миллиарда на субсидии
-  dup: nothing new (Запуск образовательной программы «Dream Big — Make It Happen» для молодежи 9–19 лет в 193 центрах (56 Social Welfare Centres и 137 Community Centres) )
-Skipped duplicate (Le Mauricien): Sciences et loisirs : des activités éducatives pour les jeunes dans 193 centres == Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
-  dup check: new (В новой статье говорится о предполагаемом импорте 1,5 тонны каннабиса на судне Dreamer и перечислены имена капитана и членов экипажа, а также двух дру)
+  foreign words left: Jean
+  leftovers fixed by GigaChat-3-Pro; still left: Jean
+Posted (Defimedia): Жан в Péreybère: 15-летний Philipé Moussa мечтал переехать на Маврикий после учёбы
+  dup: nothing new ()
+Skipped duplicate (L'Express): U.S.-Africa Business Summit l Questions à... Marcelo Aleman : «Maurice peut aujourd’hui de == Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
+  dup check: new (Airlink ouvre un bureau à Maurice et lance une liaison directe entre Cape Town et Maurice deux fois par semaine; c'est la première desserte de la comp)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Предполагаемый импорт 1,5 тонны каннабиса на судне Dreamer: FCC нацелена на активы подозреваемых из Таиланда
-LLM usage this run: 8 requests, 13324 tokens
-### check 2/5 at 04:09
-  dup check: new (Объявлено о партнёрстве между Маврикием и Google: 5000 профессиональных сертификатов будут доступны на острове; Совет министров одобрил протокол согла)
-  proofread: 
-Posted (Le Mauricien): Цифровое обучение: на Маврикии планируется 5 000 профессиональных сертификатов Google
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Moody’s classe l’Île Maurice en tête des trois hubs insulaires pour les marges bénéficiair == Финансовые центры: Moody’s ставит Маврикий на первое место по прибыльности банков, опережа
-  not about Mauritius: Chine : 26 morts dans un incendie survenu dans un tunnel autoroutier dans l’est du pays
-Skipped foreign news (Defimedia): Chine : 26 morts dans un incendie survenu dans un tunnel autoroutier dans l’est du pays
-  dup check: new (SMS Pariaz Ltd не удалось получить разрешение на апелляцию в Privy Council по делу о марке 'Badinage Merven', что является новым событием. Ранее было )
-  proofread: Cour suprême → Верховный суд; Cour d’appel civile → Гражданский апелляционный суд; Privy Council → Судебный комитет Тайного совета; Me Mohammad Ismaail Caunhye → Мохаммад Исмаил Кауне
-Posted (Defimedia): Спор вокруг бренда «Badinage Merven»: SMS Pariaz Ltd не получила разрешение на обращение в Судебный комитет Тайного совета
-LLM usage this run: 8 requests, 13531 tokens
-### check 3/5 at 04:13
-  dup: nothing new ()
-Skipped duplicate (L'Express): U.S.-Africa Business Summit  Questions à... Anupah Makoond : «Investir dans la recherche b == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  dup check: new (Статья рассказывает о страданиях другой семьи в связи с токсикоманией сына и его агрессивным поведением дома; это новый случай, не связанный напрямую )
-  not news (portrait/lifestyle): Le calvaire d’un couple face à la violence de son fils toxicomane
-Skipped foreign news (Defimedia): Le calvaire d’un couple face à la violence de son fils toxicomane
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Réforme des pensions : Bérenger demande au GM de clarifier ses intentions après le rapport == Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Kiltir
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Фестиваль креольской культуры: семь дней празднований в честь 20-го выпуска
-LLM usage this run: 7 requests, 7626 tokens
-### check 4/5 at 04:17
-  dup check: new (Марсель Лэнни Ноэ заявляет о желании рассказать о вкладе Маврикия в борьбу за независимость США в 1776 году и приводит факт о размере исключительной э)
-  not news (portrait/lifestyle): Marcel Lindsay Noé, créateur d’événements : «Je veux faire connaître la contribution de Maurice à la
-Skipped foreign news (Defimedia): Marcel Lindsay Noé, créateur d’événements : «Je veux faire connaître la contribution de Maurice à la
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Pouce, Signaux
-  leftovers fixed by GigaChat-3-Pro; still left: Pouce, Signaux
-Posted (Defimedia): Изменение климата: определены три объекта для защиты столицы с опорой на природу
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Dr Ramdenee sur l’US-Africa Business Summit : «Les projets doivent être pensés, financés e == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  foreign words left: Nord
-  leftovers fixed by GigaChat-3-Pro; still left: Nord
-Posted (Le Mauricien): Port-Louis: полиция с трудом пытается выдворить сезонных торговцев с улицы Десфорж
-LLM usage this run: 9 requests, 11575 tokens
-### check 5/5 at 04:21
-  dup check: new (Смерть Сулеймана Патела и его деятельность в последние годы жизни)
-  not news (portrait/lifestyle): NÉCROLOGIE : Sulaiman Patel, plus qu’une impression dans la presse
-Skipped foreign news (Le Mauricien): NÉCROLOGIE : Sulaiman Patel, plus qu’une impression dans la presse
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Национальное агентство по борьбе с преступностью — разбор парламентских дебатов
-  dup: nothing new ()
-Skipped duplicate (L'Express): U.S.-Africa Business Summit l Questions to... Sola Adegbesan : “Africa must turn commercia == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): US–Africa Business Summit 2026 :Conseil des Religions “Aucune nation ne peut prospérer seu == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-LLM usage this run: 6 requests, 8567 tokens
+  foreign words left: Moka, Office, Vivéa, Lead
+  leftovers fixed by GigaChat-3-Pro; still left: Moka, Office, Vivéa, Lead
+Posted (Le Mauricien): РЕГИОНАЛЬНОЕ АВИАСООБЩЕНИЕ: Airlink укрепляет своё присутствие на Маврикии
+LLM usage this run: 10 requests, 14331 tokens
