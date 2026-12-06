@@ -38,3 +38,14 @@ Skipped duplicate (Defimedia): Casela : Kalahari, le guépard impliqué dans l�
   not news (portrait/lifestyle): Délit de fuite tragique - Charlène : «Mo garson ti mo soutien, li kin sov mwa»
 Skipped foreign news (Defimedia): Délit de fuite tragique - Charlène : «Mo garson ti mo soutien, li kin sov mwa»
 LLM usage this run: 7 requests, 10387 tokens
+### check 4/5 at 11:34
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): GRAND-BAIE | Rs 65 M de drogue Une cargaison avec l’inscription « Afghanistan » saisie par == Операция ADsu: двое подозреваемых задержаны, изъяты наркотики на сумму около 40 млн рупий
+  dup check: new (Лидер PMSD Xavier-Luc Duval призвал немедленно изменить закон для разрешения параллельного импорта товаров в ответ на рост цен и тяжёлое положение сем)
+  proofread: Xavier-Luc Duval → Ксавье-Люк Дюваль; PMSD → PMSD (название партии); Port-Louis → Порт-Луи
+Posted (Defimedia): Рост цен: Xavier-Luc Duval требует изменить закон для разрешения параллельного импорта
+  dup check: new (Статья рассказывает о личной драме семьи с сыном-наркоманом: отец избегает дома, мать описывает 10 лет страданий и безуспешные попытки лечения. Это но)
+Posted (Defimedia): Ад пары из-за насилия сына-наркомана: «Я сбегаю из собственного дома и ночую на автобусной остановке»
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : « Paul Bérenger : Reforme pension fin mishandled » == Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
+LLM usage this run: 8 requests, 11855 tokens
