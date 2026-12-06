@@ -14,3 +14,15 @@ Skipped duplicate (L'Express): U.S.-Africa Business Summit l Questions à... Mar
   leftovers fixed by GigaChat-3-Pro; still left: Moka, Office, Vivéa, Lead
 Posted (Le Mauricien): РЕГИОНАЛЬНОЕ АВИАСООБЩЕНИЕ: Airlink укрепляет своё присутствие на Маврикии
 LLM usage this run: 10 requests, 14331 tokens
+### check 2/5 at 11:26
+  not about Mauritius: Manchester United v Coventry: "ABSOLUTE WIN"
+Skipped foreign news (Defimedia): Manchester United v Coventry: "ABSOLUTE WIN"
+  dup check: new (Инцидент с нападением гепарда на туристку 23 ноября и реакция Graeme Bristow; подробности о травме, действиях персонала и комментарии основателя.)
+  proofread: 
+Posted (Defimedia): Туристка ранена гепардом — Graeme Bristow: «Мы берем на себя ответственность, безопасность остается нашим приоритетом»
+  dup check: new (Статья рассказывает о личной истории Sucheeta Ramen — потере матери и мужа из-за рака и её собственном диагнозе. Это новый факт: ранее не публиковалис)
+  not news (portrait/lifestyle): Sucheeta Ramen : «Après avoir perdu ma mère et mon mari au cancer, je veux me battre pour vivre»
+Skipped foreign news (Defimedia): Sucheeta Ramen : «Après avoir perdu ma mère et mon mari au cancer, je veux me battre pour vivre»
+  dup: nothing new ()
+Skipped duplicate (L'Express): Table ronde l Entrepreneuriat féminin en Afrique : L’accès aux capitaux au cœur des échang == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+LLM usage this run: 7 requests, 12823 tokens
