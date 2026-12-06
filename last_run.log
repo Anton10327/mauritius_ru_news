@@ -34,3 +34,14 @@ Posted (Defimedia): Roche-Bois: он угрожал матери и напал �
   dup: nothing new (В статье описывается образовательная программа STEM Racing (ранее F1 in Schools), поддерживаемая Формулой 1 и реализуемая в более чем 60 странах. На М)
 Skipped duplicate (Defimedia): Dream Big – Make It Happen : la Formule 1 comme tremplin vers les métiers de demain == Предупреждение о медузах в Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments и Balaclava
 LLM usage this run: 7 requests, 8580 tokens
+### check 4/5 at 03:07
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Eau, électricité et port : les talons d’Achille du développement mauricien == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+  dup check: new (Объявление о новой годовой программе обучения актерскому мастерству от ассоциации Porteurs d’Images с участием режиссера David Constantin и актера Thi)
+  not news (portrait/lifestyle): MÉTIERS : Porteurs d’Images propose une formation d’une année au jeu d’acteur
+Skipped foreign news (Le Mauricien): MÉTIERS : Porteurs d’Images propose une formation d’une année au jeu d’acteur
+  dup: nothing new ()
+Skipped duplicate (L'Express): Craig Halbmaier : «Vous verrez de grandes annonces, dont d’importants investissements amér == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+  dup: nothing new (Назначение нового исполнительного директора APEIM Julien Quenette и его первые комментарии о наследии предшественницы Jocelyne Beesoon.)
+Skipped duplicate (Defimedia): Dr Julien Quenette, nouveau directeur exécutif de l’APEIM : «L’inclusion ne doit pas condu == Предупреждение о медузах в Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments и Balaclava
+LLM usage this run: 5 requests, 5622 tokens
