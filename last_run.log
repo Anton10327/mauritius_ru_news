@@ -12,3 +12,15 @@ Skipped duplicate (Le Mauricien): Sciences et loisirs : des activités éducati
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Предполагаемый импорт 1,5 тонны каннабиса на судне Dreamer: FCC нацелена на активы подозреваемых из Таиланда
 LLM usage this run: 8 requests, 13324 tokens
+### check 2/5 at 04:09
+  dup check: new (Объявлено о партнёрстве между Маврикием и Google: 5000 профессиональных сертификатов будут доступны на острове; Совет министров одобрил протокол согла)
+  proofread: 
+Posted (Le Mauricien): Цифровое обучение: на Маврикии планируется 5 000 профессиональных сертификатов Google
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Moody’s classe l’Île Maurice en tête des trois hubs insulaires pour les marges bénéficiair == Финансовые центры: Moody’s ставит Маврикий на первое место по прибыльности банков, опережа
+  not about Mauritius: Chine : 26 morts dans un incendie survenu dans un tunnel autoroutier dans l’est du pays
+Skipped foreign news (Defimedia): Chine : 26 morts dans un incendie survenu dans un tunnel autoroutier dans l’est du pays
+  dup check: new (SMS Pariaz Ltd не удалось получить разрешение на апелляцию в Privy Council по делу о марке 'Badinage Merven', что является новым событием. Ранее было )
+  proofread: Cour suprême → Верховный суд; Cour d’appel civile → Гражданский апелляционный суд; Privy Council → Судебный комитет Тайного совета; Me Mohammad Ismaail Caunhye → Мохаммад Исмаил Кауне
+Posted (Defimedia): Спор вокруг бренда «Badinage Merven»: SMS Pariaz Ltd не получила разрешение на обращение в Судебный комитет Тайного совета
+LLM usage this run: 8 requests, 13531 tokens
