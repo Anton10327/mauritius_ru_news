@@ -1,65 +1,11 @@
-### check 1/5 at 11:22
+### check 1/5 at 20:31
+New source Inside News: skipped backlog, posting newest only
+  not news (portrait/lifestyle): Young Bros : les Mauriciens cultivent leur intérêt pour le jardinage
+Skipped foreign news (Defimedia): Young Bros : les Mauriciens cultivent leur intérêt pour le jardinage
+  not news (portrait/lifestyle): Z-Edge : la personnalisation au service de la créativité
+Skipped foreign news (Defimedia): Z-Edge : la personnalisation au service de la créativité
   dup: nothing new ()
-Skipped duplicate (Defimedia): Eau : point de répit pour nos réservoirs malgré les récentes pluies == Резервуары: уровень заполнения упал до 43%
-  dup check: new (Статья сообщает о гибели 15-летнего Филиппа Муссы в результате утопления на Перейбере и его похоронах на Родригесе; упоминается его мечта переехать на)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Jean
-  leftovers fixed by GigaChat-3-Pro; still left: Jean
-Posted (Defimedia): Жан в Péreybère: 15-летний Philipé Moussa мечтал переехать на Маврикий после учёбы
-  dup: nothing new ()
-Skipped duplicate (L'Express): U.S.-Africa Business Summit l Questions à... Marcelo Aleman : «Maurice peut aujourd’hui de == Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
-  dup check: new (Airlink ouvre un bureau à Maurice et lance une liaison directe entre Cape Town et Maurice deux fois par semaine; c'est la première desserte de la comp)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Moka, Office, Vivéa, Lead
-  leftovers fixed by GigaChat-3-Pro; still left: Moka, Office, Vivéa, Lead
-Posted (Le Mauricien): РЕГИОНАЛЬНОЕ АВИАСООБЩЕНИЕ: Airlink укрепляет своё присутствие на Маврикии
-LLM usage this run: 10 requests, 14331 tokens
-### check 2/5 at 11:26
-  not about Mauritius: Manchester United v Coventry: "ABSOLUTE WIN"
-Skipped foreign news (Defimedia): Manchester United v Coventry: "ABSOLUTE WIN"
-  dup check: new (Инцидент с нападением гепарда на туристку 23 ноября и реакция Graeme Bristow; подробности о травме, действиях персонала и комментарии основателя.)
-  proofread: 
-Posted (Defimedia): Туристка ранена гепардом — Graeme Bristow: «Мы берем на себя ответственность, безопасность остается нашим приоритетом»
-  dup check: new (Статья рассказывает о личной истории Sucheeta Ramen — потере матери и мужа из-за рака и её собственном диагнозе. Это новый факт: ранее не публиковалис)
-  not news (portrait/lifestyle): Sucheeta Ramen : «Après avoir perdu ma mère et mon mari au cancer, je veux me battre pour vivre»
-Skipped foreign news (Defimedia): Sucheeta Ramen : «Après avoir perdu ma mère et mon mari au cancer, je veux me battre pour vivre»
-  dup: nothing new ()
-Skipped duplicate (L'Express): Table ronde l Entrepreneuriat féminin en Afrique : L’accès aux capitaux au cœur des échang == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-LLM usage this run: 7 requests, 12823 tokens
-### check 3/5 at 11:30
-  foreign words left: Travellers
-  leftovers fixed by GigaChat-3-Pro; still left: Travellers
-Posted (Le Mauricien): Ресторан Le Fangourin в L'Aventure du Sucre представил новое меню
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): VIOLENCES BASÉES SUR LE GENRE – National Human Rights Commission Appel aux jeunes à deveni == Насилие на гендерной основе: Совет религий делает ставку на обучение
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Casela : Kalahari, le guépard impliqué dans l’attaque d’une touriste, ne sera pas euthanas == Туристка ранена гепардом — Graeme Bristow: «Мы берем на себя ответственность, безопасность
-  dup check: new ()
-  not news (portrait/lifestyle): Délit de fuite tragique - Charlène : «Mo garson ti mo soutien, li kin sov mwa»
-Skipped foreign news (Defimedia): Délit de fuite tragique - Charlène : «Mo garson ti mo soutien, li kin sov mwa»
-LLM usage this run: 7 requests, 10387 tokens
-### check 4/5 at 11:34
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): GRAND-BAIE | Rs 65 M de drogue Une cargaison avec l’inscription « Afghanistan » saisie par == Операция ADsu: двое подозреваемых задержаны, изъяты наркотики на сумму около 40 млн рупий
-  dup check: new (Лидер PMSD Xavier-Luc Duval призвал немедленно изменить закон для разрешения параллельного импорта товаров в ответ на рост цен и тяжёлое положение сем)
-  proofread: Xavier-Luc Duval → Ксавье-Люк Дюваль; PMSD → PMSD (название партии); Port-Louis → Порт-Луи
-Posted (Defimedia): Рост цен: Xavier-Luc Duval требует изменить закон для разрешения параллельного импорта
-  dup check: new (Статья рассказывает о личной драме семьи с сыном-наркоманом: отец избегает дома, мать описывает 10 лет страданий и безуспешные попытки лечения. Это но)
-Posted (Defimedia): Ад пары из-за насилия сына-наркомана: «Я сбегаю из собственного дома и ночую на автобусной остановке»
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « Paul Bérenger : Reforme pension fin mishandled » == Полиция задержала трёх подозреваемых в краже электрических кабелей на сумму 300 000 рупий
-LLM usage this run: 8 requests, 11855 tokens
-### check 5/5 at 11:38
-  dup check: new ()
-  proofread: Tribeca Mall → Торговый центр Tribeca
-  foreign words left: Tribeca
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Четверг: Ложная тревога о взрывном устройстве в торговом центре Трайбека с участием 8-летнего ребёнка
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Sommet États-Unis–Afrique à Maurice : Allison Hooker à la tête d’une délégation américaine == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  dup check: new (Операция ADSU 5 декабря в Chasée Dayot, Grand-Bassin: уничтожено 1099 растений каннабиса на двух участках (26 и 1073 растения), никто не задержан, рас)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): ADSU: уничтожено 1 099 кустов конопли в Chasée Dayot, Grand-Bassin
-  dup: nothing new ()
-Skipped duplicate (Inside News): Météo Maurice : jusqu’à 34 °C et des averses attendues ce dimanche == Погода: временами ливни и до 33 °C на побережье
-LLM usage this run: 9 requests, 10740 tokens
+Skipped duplicate (Le Mauricien): Météo Maurice – Averses attendues dans plusieurs régions ce dimanche == Международный день: Ashok Subron объявил о пересмотре критериев для получения пенсии по ин
+  not about Mauritius: PAKISTAN – Huit otages tués lors d’une attaque contre un important site minier
+Skipped foreign news (Le Mauricien): PAKISTAN – Huit otages tués lors d’une attaque contre un important site minier
+LLM usage this run: 4 requests, 9615 tokens
