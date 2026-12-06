@@ -1,60 +1,14 @@
-### check 1/5 at 20:31
-New source Inside News: skipped backlog, posting newest only
-  not news (portrait/lifestyle): Young Bros : les Mauriciens cultivent leur intérêt pour le jardinage
-Skipped foreign news (Defimedia): Young Bros : les Mauriciens cultivent leur intérêt pour le jardinage
-  not news (portrait/lifestyle): Z-Edge : la personnalisation au service de la créativité
-Skipped foreign news (Defimedia): Z-Edge : la personnalisation au service de la créativité
+### check 1/5 at 02:55
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): Météo Maurice – Averses attendues dans plusieurs régions ce dimanche == Международный день: Ashok Subron объявил о пересмотре критериев для получения пенсии по ин
-  not about Mauritius: PAKISTAN – Huit otages tués lors d’une attaque contre un important site minier
-Skipped foreign news (Le Mauricien): PAKISTAN – Huit otages tués lors d’une attaque contre un important site minier
-LLM usage this run: 4 requests, 9615 tokens
-### check 2/5 at 20:35
-  dup check: new (В статье описано новое событие: в Plaines-Wilhems пятеро мужчин разгромили фастфуд после ошибки с заказом (получили говядину вместо курицы), ущерб оце)
+Skipped duplicate (Defimedia): Sommet des affaires États-Unis–Afrique : Maurice mise sur les investissements, la croissan == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+GigaChat balance: GigaChat-Ultra 43,716,330, GigaChat-Pro 34,867,075, GigaChat-Max 23,914,733, GigaChat 249,589,075; 317 days to go
+  dup check: new (В статье впервые упоминается задержание Leticia Gateaux по делу об убийстве Sadasivam Moonoosamy и её заявление о том, что она не участвовала в нападе)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): В районе Plaines-Wilhems: ресторан быстрого питания подвергся вандализму из-за ошибки в заказе
-  dup check: new (Установлена новая дата празднования Дня сегге — 9 декабря вместо прежней 21 февраля; решение принято после консультаций с семьёй Kaya и артистами и од)
+Posted (Defimedia): Убийство 85-летнего Sadasivam Moonoosamy: Leticia Gateaux отрицает участие в нападении
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: регgae
+  foreign words left: Rodrigues
   leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): ПАТРИМОНИЙ МУЗЫКИ: День регги теперь будет отмечаться 9 декабря
+Posted (Defimedia): Фаворитизм, конфликты интересов и злоупотребление полномочиями: FCC привлекает госслужащих для выявления зон риска
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): Eau minérale : des prix plafonds de Rs 25 à Rs 40 dans les établissements de restauration == Минеральная вода: цены ограничены в закусочных, фастфудах и ресторанах с понедельника
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): US-Africa Business Summit 2 800 participants attendus pour le sommet == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-LLM usage this run: 9 requests, 13370 tokens
-### check 3/5 at 20:39
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Bonto : des rayons des supermarchés au jardin Balfour == Государственная торговая корпорация представила 5 субсидируемых основных продуктов на Фест
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Rendez-vous économique majeur à Pailles - 18e sommet États-Unis-Afrique : plus de 2 000 dé == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): MODE DE TRANSPORT ALTERNATIF : Metro Express étend ses horaires pour les fêtes de fin d’an == Metro Express: продлённые часы работы в период новогодних праздников
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): MODE DE TRANSPORT ALTERNATIF : Metro Express étend ses horaires pour les fêtes de fin d’an == Metro Express: продлённые часы работы в период новогодних праздников
-LLM usage this run: 4 requests, 3987 tokens
-### check 4/5 at 20:43
-  not news (portrait/lifestyle): Vivio Figaro, Assistant Rector and Author : “Mauritianism is Expressed Through Respect, Solidarity a
-Skipped foreign news (Defimedia): Vivio Figaro, Assistant Rector and Author : “Mauritianism is Expressed Through Respect, Solidarity a
-  dup check: new (Назначение David Sauvage председателем Just Transition Commission на 6 месяцев; обоснование его кандидатуры и упоминание о предстоящей эволюции структ)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Just Transition Commission: David Sauvage назначен на шесть месяцев
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Mаврикийская
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): ФИНАНСОВЫЕ УСЛУГИ — Управление фондами: опыт Trident Trust Mauritius отмечен наградами
-  not about Mauritius: Comment les Seychelles ont transformé leur dette en bouclier pour l’océan
-Skipped foreign news (Defimedia): Comment les Seychelles ont transformé leur dette en bouclier pour l’océan
-LLM usage this run: 8 requests, 14720 tokens
-### check 5/5 at 20:47
-  dup check: new (Выпуск трёх новых сортов пива Manawa Specials с 28 ноября на месяц; вдохновение — Новая Зеландия и маврикийская культура.)
-Posted (Le Mauricien): Потребление — Конец года: Manawa Specials задаёт тон маврикийскому лету
-  dup check: new (Арестованы два новых подозреваемых в наркотрафике (Mathieu Ruben Goindoo и Jean Kervin Harvey), изъято 12 кг каннабиса и гашиша и 104 000 семян; их за)
-  proofread: на 65 млн рупий → стоимостью 65 млн рупий
-Posted (Defimedia): Изъятие наркотиков на 65 млн рупий: от Grand-Baie до Port-Louis по следу сети торговцев
-  dup check: new (Арест двух охранников в Бо-Бассин с почти 400 сигаретами и 800 листами бумаги для скручивания; подозреваемый Дайлен Чокупермаал (прозвище Маме 100), р)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Сигареты в тюрьме: «Mamé 100» снова в центре внимания
-  dup check: new (Назначение Samuel Maujean CEO AMM и Made in Moris; он ранее был Deputy Chief Operations Officer, 33 года, присоединился к AMM в феврале 2021.)
-Posted (Le Mauricien): Местная промышленность: Samuel Maujean назначен CEO AMM и Made in Moris
-LLM usage this run: 12 requests, 21662 tokens
+Skipped duplicate (Le Mauricien): 18 th US-AFRICA BUSINESS SUMMIT :Les bouchées doubles pour le rendez-vous de Maurice == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+LLM usage this run: 8 requests, 11438 tokens
