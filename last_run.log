@@ -26,3 +26,15 @@ Skipped foreign news (Defimedia): Sucheeta Ramen : «Après avoir perdu ma mère
   dup: nothing new ()
 Skipped duplicate (L'Express): Table ronde l Entrepreneuriat féminin en Afrique : L’accès aux capitaux au cœur des échang == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
 LLM usage this run: 7 requests, 12823 tokens
+### check 3/5 at 11:30
+  foreign words left: Travellers
+  leftovers fixed by GigaChat-3-Pro; still left: Travellers
+Posted (Le Mauricien): Ресторан Le Fangourin в L'Aventure du Sucre представил новое меню
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): VIOLENCES BASÉES SUR LE GENRE – National Human Rights Commission Appel aux jeunes à deveni == Насилие на гендерной основе: Совет религий делает ставку на обучение
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Casela : Kalahari, le guépard impliqué dans l’attaque d’une touriste, ne sera pas euthanas == Туристка ранена гепардом — Graeme Bristow: «Мы берем на себя ответственность, безопасность
+  dup check: new ()
+  not news (portrait/lifestyle): Délit de fuite tragique - Charlène : «Mo garson ti mo soutien, li kin sov mwa»
+Skipped foreign news (Defimedia): Délit de fuite tragique - Charlène : «Mo garson ti mo soutien, li kin sov mwa»
+LLM usage this run: 7 requests, 10387 tokens
