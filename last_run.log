@@ -9,3 +9,17 @@ Skipped duplicate (Le Mauricien): Météo Maurice – Averses attendues dans plu
   not about Mauritius: PAKISTAN – Huit otages tués lors d’une attaque contre un important site minier
 Skipped foreign news (Le Mauricien): PAKISTAN – Huit otages tués lors d’une attaque contre un important site minier
 LLM usage this run: 4 requests, 9615 tokens
+### check 2/5 at 20:35
+  dup check: new (В статье описано новое событие: в Plaines-Wilhems пятеро мужчин разгромили фастфуд после ошибки с заказом (получили говядину вместо курицы), ущерб оце)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): В районе Plaines-Wilhems: ресторан быстрого питания подвергся вандализму из-за ошибки в заказе
+  dup check: new (Установлена новая дата празднования Дня сегге — 9 декабря вместо прежней 21 февраля; решение принято после консультаций с семьёй Kaya и артистами и од)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: регgae
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): ПАТРИМОНИЙ МУЗЫКИ: День регги теперь будет отмечаться 9 декабря
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Eau minérale : des prix plafonds de Rs 25 à Rs 40 dans les établissements de restauration == Минеральная вода: цены ограничены в закусочных, фастфудах и ресторанах с понедельника
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): US-Africa Business Summit 2 800 participants attendus pour le sommet == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
+LLM usage this run: 9 requests, 13370 tokens
