@@ -23,3 +23,14 @@ Skipped duplicate (Le Mauricien): ÉVÉNEMENT | 20e édition Le Festival interna
   not news (portrait/lifestyle): Krishnen Oothendee, le diplômé en économie qui a choisi le séga
 Skipped foreign news (Defimedia): Krishnen Oothendee, le diplômé en économie qui a choisi le séga
 LLM usage this run: 7 requests, 11727 tokens
+### check 3/5 at 08:13
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : « KAN OU ENN PER DE FAMI, LI BOULVERSAN » == В районе Plaines-Wilhems: ресторан быстрого питания подвергся вандализму из-за ошибки в за
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Mawell, 3 ans, mortellement percuté par un scooter : retour sur le drame de Baie-du-Tombea == Маврикий: трёхлетний Mawell Daccoa погиб в ДТП — «Он был необыкновенным ребёнком, он был у
+  not news (portrait/lifestyle): Camp Bangladesh : À l’ombre du Pouce
+Skipped foreign news (L'Express): Camp Bangladesh : À l’ombre du Pouce
+  dup check: new (Европейская комиссия 3 декабря представила предварительные выводы о мерах Meta по защите пользователей Facebook и Instagram от мошеннической рекламы. )
+  not about Mauritius: Publicités frauduleuses : Facebook et Instagram dans le viseur de l’Europe
+Skipped foreign news (Inside News): Publicités frauduleuses : Facebook et Instagram dans le viseur de l’Europe
+LLM usage this run: 5 requests, 8212 tokens
