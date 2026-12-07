@@ -1,63 +1,16 @@
-### check 1/5 at 08:05
+### check 1/5 at 19:07
+New source Le Mauricien: skipped backlog, posting newest only
+New source Inside News: skipped backlog, posting newest only
+  dup check: new (Прогноз сильных дождей на Маврикии до 20:00 7 декабря; предупреждение о грозах и возможных ливнях в юго-восточных районах и центральном плато.)
+  proofread: во второй половине дня ожидаются ливни → во второй половине дня ожидаются сильные дожди
+Posted (Defimedia): Погода: предупреждение о сильных ливнях действует до 20:00
+  dup check: new (Описаны конкретные меры по ограничению движения и временным изменениям на дорогах в связи с саммитом США–Африка: временные односторонние полосы (contr)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Интервью: Jean Raymond Boulle, заместитель председателя Corporate Council on Africa
-  dup check: new (В новой статье описывается случай с публикацией фото ребёнка в TikTok и подозрением на продажу изображений, а также реакция отца и открытие расследова)
-Posted (Defimedia): Социальные сети — семейные фотографии: интимная жизнь детей оказалась раскрыта
-  dup check: new (В статье сообщается о решении Верховного суда по иску Олеси Пыданьны против Кэйлеша Джагутпала и других лиц за незаконный арест; указано, что суд оста)
+Posted (Defimedia): Саммит «Бизнес США–Африка»: ограничения движения до среды
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: hôpital
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): ВЕРХОВНЫЙ СУД | Иск о возмещении ущерба за произвольный арест: экс-министр Kailesh Jagutpal остаётся в деле
+  foreign words left: and, Association
+  leftovers fixed by GigaChat-3-Pro; still left: and, Association
+Posted (Defimedia): Здравоохранение: врачи больниц будут работать в Mediclinics
   dup: nothing new ()
-Skipped duplicate (Defimedia): Noyade à Péreybère - Paco, 15 ans : ces vacances à Maurice qui devaient changer sa vie == Жан в Péreybère: 15-летний Philipé Moussa мечтал переехать на Маврикий после учёбы
-LLM usage this run: 10 requests, 16472 tokens
-### check 2/5 at 08:09
-  dup check: new (Статья рассказывает о гибели трёхлетнего мальчика Мавелла Даккоа в результате наезда скутера 28 ноября и реакции семьи; это новое событие с новыми пос)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Маврикий: трёхлетний Mawell Daccoa погиб в ДТП — «Он был необыкновенным ребёнком, он был уникальным», рассказывает семья
-  not about Mauritius: Paul Sullivan : “American companies have a unique opportunity to ensure that infrastructure investme
-Skipped foreign news (L'Express): Paul Sullivan : “American companies have a unique opportunity to ensure that infrastructure investme
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): ÉVÉNEMENT | 20e édition Le Festival international kreol de retour du 14 au 20 == Фестиваль креольской культуры: семь дней празднований в честь 20-го выпуска
-  dup check: new ()
-  not news (portrait/lifestyle): Krishnen Oothendee, le diplômé en économie qui a choisi le séga
-Skipped foreign news (Defimedia): Krishnen Oothendee, le diplômé en économie qui a choisi le séga
-LLM usage this run: 7 requests, 11727 tokens
-### check 3/5 at 08:13
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « KAN OU ENN PER DE FAMI, LI BOULVERSAN » == В районе Plaines-Wilhems: ресторан быстрого питания подвергся вандализму из-за ошибки в за
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Mawell, 3 ans, mortellement percuté par un scooter : retour sur le drame de Baie-du-Tombea == Маврикий: трёхлетний Mawell Daccoa погиб в ДТП — «Он был необыкновенным ребёнком, он был у
-  not news (portrait/lifestyle): Camp Bangladesh : À l’ombre du Pouce
-Skipped foreign news (L'Express): Camp Bangladesh : À l’ombre du Pouce
-  dup check: new (Европейская комиссия 3 декабря представила предварительные выводы о мерах Meta по защите пользователей Facebook и Instagram от мошеннической рекламы. )
-  not about Mauritius: Publicités frauduleuses : Facebook et Instagram dans le viseur de l’Europe
-Skipped foreign news (Inside News): Publicités frauduleuses : Facebook et Instagram dans le viseur de l’Europe
-LLM usage this run: 5 requests, 8212 tokens
-### check 4/5 at 08:17
-  dup: nothing new ()
-Skipped duplicate (L'Express): Parlement : Les débats sur la «National Crime Agency» reprennent ce mardi == Национальное агентство по борьбе с преступностью — разбор парламентских дебатов
-  dup check: new ()
-  not news (portrait/lifestyle): «Seeds for the Future» : De Shenzhen aux technologies de demain
-Skipped foreign news (L'Express): «Seeds for the Future» : De Shenzhen aux technologies de demain
-  not news (portrait/lifestyle): Emploi à Maurice : comment repérer les vraies offres et postuler
-Skipped foreign news (Inside News): Emploi à Maurice : comment repérer les vraies offres et postuler
-  dup check: new (Сир Ланка на встрече министров IORA в Нью-Дели 27 ноября подтвердила поддержку Индии и Маврикию в рамках троицы организации; министр иностранных дел В)
-  proofread: edit rejected (changed numbers, names or length)
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Inside News): Шри-Ланка подтвердила поддержку Индии и Маврикия в «тройке» Ассоциации регионального сотрудничества Индийского океана
-LLM usage this run: 7 requests, 10229 tokens
-### check 5/5 at 08:21
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: in, France
-  leftovers fixed by GigaChat-3-Pro; still left: in, France
-Posted (L'Express): Angelo Gopee включён в 57-е издание справочника «Who’s Who in France»
-  dup: nothing new ()
-Skipped duplicate (L'Express): 50 ans de «La Pirogue» : Navin Ramgoolam appelle le tourisme à ne pas se reposer sur ses l == 50-летие La Pirogue: длинные очереди в аэропорту скоро станут «воспоминанием», обещает Ram
-  dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Inside News): Ипотечные кредиты на Маврикии: почему введение потолка ставок не рассматривается
-  dup: nothing new (Прогноз погоды на 7 декабря: температура до 34°C, возможны локальные дожди и неспокойное море; в Порт-Луи ожидается особенно жаркая погода.)
-Skipped duplicate (Inside News): Météo Maurice : jusqu’à 34 °C et une mer agitée ce lundi == Спутниковый интернет: Starlink заявляет о выполнении требований безопасности в Индии — как
-LLM usage this run: 8 requests, 9127 tokens
+Skipped duplicate (Defimedia): Sommet États-Unis–Afrique à Pailles : les organisateurs visent 4,5 milliards de dollars de == Саммит «Бизнес США–Африка»: ограничения движения до среды
+LLM usage this run: 10 requests, 14533 tokens
