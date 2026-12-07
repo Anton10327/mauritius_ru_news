@@ -34,3 +34,16 @@ Skipped foreign news (L'Express): Camp Bangladesh : À l’ombre du Pouce
   not about Mauritius: Publicités frauduleuses : Facebook et Instagram dans le viseur de l’Europe
 Skipped foreign news (Inside News): Publicités frauduleuses : Facebook et Instagram dans le viseur de l’Europe
 LLM usage this run: 5 requests, 8212 tokens
+### check 4/5 at 08:17
+  dup: nothing new ()
+Skipped duplicate (L'Express): Parlement : Les débats sur la «National Crime Agency» reprennent ce mardi == Национальное агентство по борьбе с преступностью — разбор парламентских дебатов
+  dup check: new ()
+  not news (portrait/lifestyle): «Seeds for the Future» : De Shenzhen aux technologies de demain
+Skipped foreign news (L'Express): «Seeds for the Future» : De Shenzhen aux technologies de demain
+  not news (portrait/lifestyle): Emploi à Maurice : comment repérer les vraies offres et postuler
+Skipped foreign news (Inside News): Emploi à Maurice : comment repérer les vraies offres et postuler
+  dup check: new (Сир Ланка на встрече министров IORA в Нью-Дели 27 ноября подтвердила поддержку Индии и Маврикию в рамках троицы организации; министр иностранных дел В)
+  proofread: edit rejected (changed numbers, names or length)
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Inside News): Шри-Ланка подтвердила поддержку Индии и Маврикия в «тройке» Ассоциации регионального сотрудничества Индийского океана
+LLM usage this run: 7 requests, 10229 tokens
