@@ -1,60 +1,13 @@
-### check 1/5 at 02:55
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Sommet des affaires États-Unis–Afrique : Maurice mise sur les investissements, la croissan == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-GigaChat balance: GigaChat-Ultra 43,716,330, GigaChat-Pro 34,867,075, GigaChat-Max 23,914,733, GigaChat 249,589,075; 317 days to go
-  dup check: new (В статье впервые упоминается задержание Leticia Gateaux по делу об убийстве Sadasivam Moonoosamy и её заявление о том, что она не участвовала в нападе)
+### check 1/5 at 08:05
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Убийство 85-летнего Sadasivam Moonoosamy: Leticia Gateaux отрицает участие в нападении
+Posted (Le Mauricien): Интервью: Jean Raymond Boulle, заместитель председателя Corporate Council on Africa
+  dup check: new (В новой статье описывается случай с публикацией фото ребёнка в TikTok и подозрением на продажу изображений, а также реакция отца и открытие расследова)
+Posted (Defimedia): Социальные сети — семейные фотографии: интимная жизнь детей оказалась раскрыта
+  dup check: new (В статье сообщается о решении Верховного суда по иску Олеси Пыданьны против Кэйлеша Джагутпала и других лиц за незаконный арест; указано, что суд оста)
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Rodrigues
+  foreign words left: hôpital
   leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Фаворитизм, конфликты интересов и злоупотребление полномочиями: FCC привлекает госслужащих для выявления зон риска
+Posted (Le Mauricien): ВЕРХОВНЫЙ СУД | Иск о возмещении ущерба за произвольный арест: экс-министр Kailesh Jagutpal остаётся в деле
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): 18 th US-AFRICA BUSINESS SUMMIT :Les bouchées doubles pour le rendez-vous de Maurice == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-LLM usage this run: 8 requests, 11438 tokens
-### check 2/5 at 02:59
-  foreign words left: Hospital
-  leftovers fixed by GigaChat-3-Pro; still left: Hospital
-Posted (Le Mauricien): Между Cluny и Mare-Chicose грузовик с отходами сорвался в овраг, водитель получил травмы
-  dup: nothing new ()
-Skipped duplicate (L'Express): Dhaneshwar Damry : «Les secteurs privé et public doivent travailler main dans la main» == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  dup check: new (Опубликован официальный отчёт министерства финансов Маврикия о категориях компаний с наибольшим риском отмывания денег и финансирования терроризма за )
-Posted (Defimedia): Отмывание денег: три категории компаний, особенно подверженных риску на Маврикии
-  dup: nothing new (Выставка Riaz Auladin «Port-Louis, Mémoires d’une capitale» в Institut de Maurice с 6 декабря по 30 ноября; представлено 24 работы о столице Маврикия.)
-Skipped duplicate (Le Mauricien): EXPOSITION A L’Institut de Maurice : Riaz Auladin présente « Mémoires d’une capitale » == Предупреждение о медузах в Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments и Balaclava
-LLM usage this run: 8 requests, 11881 tokens
-### check 3/5 at 03:03
-  dup: nothing new ()
-Skipped duplicate (L'Express): Arnaud Lagesse : «C’est dans cinq ou dix ans que nous pourrons mesurer la portée des oppor == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  proofread: 
-Posted (Defimedia): Air Mauritius: несколько рейсов перенесены, ожидаются перебои на межостровных направлениях
-  dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Roche-Bois: он угрожал матери и напал на полицейского
-  dup: nothing new (В статье описывается образовательная программа STEM Racing (ранее F1 in Schools), поддерживаемая Формулой 1 и реализуемая в более чем 60 странах. На М)
-Skipped duplicate (Defimedia): Dream Big – Make It Happen : la Formule 1 comme tremplin vers les métiers de demain == Предупреждение о медузах в Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments и Balaclava
-LLM usage this run: 7 requests, 8580 tokens
-### check 4/5 at 03:07
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Eau, électricité et port : les talons d’Achille du développement mauricien == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  dup check: new (Объявление о новой годовой программе обучения актерскому мастерству от ассоциации Porteurs d’Images с участием режиссера David Constantin и актера Thi)
-  not news (portrait/lifestyle): MÉTIERS : Porteurs d’Images propose une formation d’une année au jeu d’acteur
-Skipped foreign news (Le Mauricien): MÉTIERS : Porteurs d’Images propose une formation d’une année au jeu d’acteur
-  dup: nothing new ()
-Skipped duplicate (L'Express): Craig Halbmaier : «Vous verrez de grandes annonces, dont d’importants investissements amér == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  dup: nothing new (Назначение нового исполнительного директора APEIM Julien Quenette и его первые комментарии о наследии предшественницы Jocelyne Beesoon.)
-Skipped duplicate (Defimedia): Dr Julien Quenette, nouveau directeur exécutif de l’APEIM : «L’inclusion ne doit pas condu == Предупреждение о медузах в Mont-Choisy, Trou-aux-Biches, Pointe-aux-Piments и Balaclava
-LLM usage this run: 5 requests, 5622 tokens
-### check 5/5 at 03:11
-  dup: nothing new ()
-Skipped duplicate (L'Express): U.S.-Africa Business Summit 2026 : Dans les starting blocks…sur le green == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Truth and Justice Commission | Première réunion du comité interministériel 290 recommandat == Наследие, память и земельная справедливость: через 15 лет после доклада — на каком этапе 2
-  dup check: new ()
-Bad LLM answer from GigaChat-3-Ultra: Extra data: line 1 column 505 (char 504); raw: {"choices":[{"message":{"content":"{\"mauritius\": true, \"news\": false, \"names\": [{\"orig\": \"Carolyn Desvaux de Marigny\", \"type\": \"person\", \"ru\": \"\"}, {\"orig\": \"Equal Opportunities Commission\", \"type\": \"org\", \"ru\": \"\"}, {\"orig\": \"Equal Opportunities Tribunal\", \"type\"
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Carolyn Desvaux de Marigny, présidente de l’Equal Opportunities Commission : «Le quota n’est pas un 
-Skipped foreign news (Defimedia): Carolyn Desvaux de Marigny, présidente de l’Equal Opportunities Commission : «Le quota n’est pas un 
-  dup: nothing new ()
-Skipped duplicate (L'Express): David Martial : «L’immobilier et les infrastructures seront des leviers essentiels pour at == Саммит US-Africa Business Summit: на Маврикии ожидают более 2000 делегатов
-LLM usage this run: 6 requests, 7802 tokens
+Skipped duplicate (Defimedia): Noyade à Péreybère - Paco, 15 ans : ces vacances à Maurice qui devaient changer sa vie == Жан в Péreybère: 15-летний Philipé Moussa мечтал переехать на Маврикий после учёбы
+LLM usage this run: 10 requests, 16472 tokens
