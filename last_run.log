@@ -49,3 +49,15 @@ Posted (Defimedia): AGOA: Navin Ramgoolam призывает оперативн�
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (L'Express): Турнир по гольфу Афразия: дела начинаются и на зелёном поле
 LLM usage this run: 8 requests, 12443 tokens
+### check 5/5 at 19:23
+  dup: nothing new (Заявление Gilbert Espitalier-Noël о том, что Маврикий должен стать инвестиционной платформой и перечисление трёх преимуществ Африки (демография, разно)
+Skipped duplicate (Defimedia): Gilbert Espitalier-Noël, Group CEO d’ER Group : «Maurice doit être une plateforme d’invest == КИБЕРБЕЗОПАСНОСТЬ: 87% африканских компаний планируют увеличить бюджеты
+  dup check: new (В статье цитируется Me Marc Hein о значении U.S.-Africa Business Summit для Маврикия и ожиданиях от него. Это новый контекст (международный экономичес)
+  proofread: U.S.-Africa Business Summit → Саммит деловых связей США – Африка
+Posted (Defimedia): Адвокат Marc Hein, GOSK и председатель Juristconsult Chambers: «Открыть нашу экономику не означает распродать наш суверенитет»
+  dup check: new (Министр Патрик Ассирвадэн объяснил причину отключения электричества на саммите США–Африка: отключение произошло из-за срабатывания внутреннего автомат)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Отключение света в SVICC: причиной стал внутренний автомат, заявил Patrick Assirvaden
+  dup: nothing new ()
+Skipped duplicate (Defimedia): US-Africa Business Summit 2026 : le SVICC présente ses excuses après le black-out en plein == AGOA: Navin Ramgoolam призывает оперативно начать диалог о периоде после 2028 года
+LLM usage this run: 8 requests, 12025 tokens
