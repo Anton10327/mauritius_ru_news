@@ -37,3 +37,15 @@ Posted (Defimedia): Mamy Ravatomanga: ордер на заморозку акт�
   proofread: Financial Crimes Commission → Financial Crimes Commission; United Nations Office on Drugs and Crime → Управление ООН по наркотикам и преступности; Union européenne → Европейский союз; Union africaine → Африканский союз; Transparency Mauritius → Transparency Mauritius
 Posted (Defimedia): Финансирование партий: FCC хочет заложить основу будущего закона
 LLM usage this run: 8 requests, 14043 tokens
+### check 4/5 at 19:19
+  dup: nothing new ()
+Skipped duplicate (Defimedia): U.S.-Africa Business Summit : 4,5 Md de dollars de transactions attendues pour cette 18e é == Интервью: Jean Raymond Boulle, заместитель председателя Corporate Council on Africa
+  dup: nothing new ()
+Skipped duplicate (Defimedia): U.S.-Africa Business Summit : Les trois priorités d’Arnaud Lagesse, Group CEO d’IBL et pré == КИБЕРБЕЗОПАСНОСТЬ: 87% африканских компаний планируют увеличить бюджеты
+  dup check: new (Призыв премьер-министра Рамгулама к началу диалога о будущем торговых отношений между США и Африкой после 2028 года; упоминание о том, что решение о п)
+Posted (Defimedia): AGOA: Navin Ramgoolam призывает оперативно начать диалог о периоде после 2028 года
+  proofread: Dhaneshwar Damry → Dhaneshwar Damry (имя не меняется); Vincent Rogers → Vincent Rogers (имя не меняется); Arnaud Lippens → Arnaud Lippens (имя не меняется); Vishal Kumar Joyram → Vishal Kumar Joyram (имя не меняется); Mont-Choisy Le Golf → Mont-Choisy Le Golf (название места не меняется); Afrasia Ba
+  foreign words left: Afrasia
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (L'Express): Турнир по гольфу Афразия: дела начинаются и на зелёном поле
+LLM usage this run: 8 requests, 12443 tokens
