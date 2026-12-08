@@ -39,3 +39,15 @@ Skipped duplicate (L'Express): «U.S-Africa Business Summit» : représentants d
   proofread: edit rejected (changed numbers, names or length)
 Posted (L'Express): «Декриптаз Турф» | Дело Менелая: тренеру Arveen Nagadoo засчитан звонок, комиссары вновь под прицелом
 LLM usage this run: 5 requests, 5470 tokens
+### check 5/5 at 20:03
+  dup: nothing new ()
+Skipped duplicate (L'Express): Fléau social : Nous n’avons qu’une vie, pourquoi la laisser gâcher par la drogue ? == В районе Plaines-Wilhems: ресторан быстрого питания подвергся вандализму из-за ошибки в за
+  not about Mauritius: BLACK-OUT : Gérer l'énergie au quotidien
+Skipped foreign news (L'Express): BLACK-OUT : Gérer l'énergie au quotidien
+Posted (L'Express): [Лайв] Парламент: заседание, на котором доминируют восемь законопроектов, включая конституционную реформу и борьбу с преступностью
+  dup check: new (Coca-Cola планирует инвестировать 50 миллионов долларов на Маврикии в течение трёх лет; соглашение подписано во время US-Africa Business Summit 2026 м)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Africa
+  leftovers fixed by GigaChat-3-Pro; still left: Africa
+Posted (Defimedia): Coca-Cola планирует инвестировать 50 миллионов долларов на Маврикии в течение трёх лет
+LLM usage this run: 8 requests, 12414 tokens
