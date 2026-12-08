@@ -1,56 +1,14 @@
-### check 1/5 at 08:20
-  not news (portrait/lifestyle): [Blog] Mauritius Must Think Beyond Hosting the U.S.–Africa Business Summit
-Skipped foreign news (Defimedia): [Blog] Mauritius Must Think Beyond Hosting the U.S.–Africa Business Summit
-GigaChat balance: GigaChat 249,589,075, GigaChat-Ultra 43,625,012, GigaChat-Pro 34,795,763, GigaChat-Max 23,911,880; 316 days to go
+### check 1/5 at 19:47
+New source Defimedia: skipped backlog, posting newest only
+New source Le Mauricien: skipped backlog, posting newest only
+New source Inside News: skipped backlog, posting newest only
+New source Wazaa: skipped backlog, posting newest only
   dup: nothing new ()
-Skipped duplicate (Defimedia): Nishi Kichenin, Group CEO de JurisTax : «Ce que le monde achète, c’est une garantie» == Саммит «Бизнес США–Африка»: ограничения движения до среды
+Skipped duplicate (L'Express): «U.S.-Africa Business Summit 2026» : L’île veut devenir la porte d’entrée des capitaux amé == «Саммит США–Африка 2026»: официальный старт в Пайе
   dup: nothing new ()
-Skipped duplicate (L'Express): Rajen Narsinghen, «junior minister» aux Affaires étrangères : «important de dégager une st == Турнир по гольфу Афразия: дела начинаются и на зелёном поле
-  dup check: new (Объявлено о шести американских проектах на Маврикии общей стоимостью почти 300 миллионов долларов; глава делегации США Allison Hooker рассказала о нов)
-  proofread: SVICC → SVICC (оставить как есть, так как это аббревиатура названия места); "взаимное процветание" → "взаимное процветание" (перевод корректен); AGOA → AGOA (название программы оставлено латиницей)
-Posted (Defimedia): Саммит США — Африка: шесть американских проектов почти на 300 млн долларов на Маврикии, объявила глава делегации США
-LLM usage this run: 6 requests, 8987 tokens
-### check 2/5 at 08:24
-  dup: nothing new ()
-Skipped duplicate (Defimedia): U.S.–Africa Business Summit : la première journée en images == Саммит США — Африка: шесть американских проектов почти на 300 млн долларов на Маврикии, об
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Blog] The US-Africa Business Summit in Mauritius: Economic Diplomacy & the African Human  == Жан в Péreybère: 15-летний Philipé Moussa мечтал переехать на Маврикий после учёбы
-  dup check: new (В новой статье сообщается о задержании 27-летнего Арбааза Алли Нобибукса по прозвищу «Ти-Тото», подозреваемого в краже мотоцикла стоимостью 164 000 ру)
-Posted (Defimedia): После кражи в торговом центре: рецидивист Ti-Toto якобы перепродал детали угнанного мотоцикла
-  dup check: new (В статье упоминается начало саммита 7 декабря и перечислены основные события первого дня: выступления Navin Ramgoolam и Allison Hooker, панели по цепо)
+Skipped duplicate (L'Express): Allison Hooker : «Notre politique africaine a un objectif clair, la prospérité mutuelle» == «Саммит США–Африка 2026»: официальный старт в Пайе
   proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): «Саммит США–Африка 2026»: официальный старт в Пайе
-LLM usage this run: 8 requests, 13903 tokens
-### check 3/5 at 08:28
-  dup check: new (Статья рассказывает о мастер-классе по IFRS, который проходит 7 декабря в отеле Hennessy и организован Le Défi Training School совместно с AKS Global )
-  not news (portrait/lifestyle): Normes IFRS : en images, la masterclass de Steve Collings organisée par Le Défi Training School
-Skipped foreign news (Defimedia): Normes IFRS : en images, la masterclass de Steve Collings organisée par Le Défi Training School
+Posted (Wazaa): Профсоюзный лидер Chidanand Rughoobar возвращается на работу в Банк Маврикия после годичной приостановки
   dup: nothing new ()
-Skipped duplicate (Wazaa): Médecins hospitaliers prennent le relais pour assurer la couverture des Mediclinics pendan == Здравоохранение: врачи больниц будут работать в Mediclinics
-  dup: nothing new (Цитата и позиция CEO Mauritius Telecom о необходимости перехода Африки от потребителя к создателю технологий; акцент на развитии собственной интеллект)
-Skipped duplicate (Defimedia): «Le continent africain doit passer de consommateur à créateur de technologies», affirme le == «Саммит США–Африка 2026»: официальный старт в Пайе
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Santé : le manque de personnel fragilise la décentralisation et les infrastructures == Здравоохранение: врачи больниц будут работать в Mediclinics
-LLM usage this run: 5 requests, 6384 tokens
-### check 4/5 at 08:32
-  dup: nothing new ()
-Skipped duplicate (L'Express): Diplomatie économique : 48 hauts responsables américains à Maurice, Washington veut accélé == Саммит США — Африка: шесть американских проектов почти на 300 млн долларов на Маврикии, об
-  dup check: new (Подписаны шесть соглашений между DFC и Африканским банком развития для институционального партнёрства; это конкретизация сотрудничества в рамках самми)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Саммит «США — Африка»: DFC и Африканский банк развития подписали шесть соглашений
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Joanna Bérenger : «Déplacer certains médecins ne règle pas un problème structurel» == Здравоохранение: врачи больниц будут работать в Mediclinics
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Детский суд — половые отношения с несовершеннолетней: обвиняемому назначено 10 лет тюрьмы
-LLM usage this run: 7 requests, 8645 tokens
-### check 5/5 at 08:36
-  dup check: new (L'ONU a lancé un appel de fonds de 37 milliards de dollars pour venir en aide à 148 millions de personnes en 2027, soit une hausse de 4 milliards par )
-  not about Mauritius: Aide humanitaire : l’ONU sollicite 37 milliards de dollars pour 2027
-Skipped foreign news (Defimedia): Aide humanitaire : l’ONU sollicite 37 milliards de dollars pour 2027
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Электроэнергия: CEB объявил «желтую тревогу», спрос может достичь 530 МВт сегодня вечером
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Hausse du Key Rate : les banques réajustent leurs taux, jusqu’à 8,45 % sur les emprunts == Ипотечные кредиты на Маврикии: почему введение потолка ставок не рассматривается
-  dup check: new (Министр промышленности и ПМС Маврикия Аадил Амир Мииа заявил о желании заключить постоянное двустороннее торговое соглашение с США, выходящее за рамки)
-Posted (Defimedia): Экспорт: Маврикий хочет постоянное торговое соглашение с США
-LLM usage this run: 8 requests, 13738 tokens
+Skipped duplicate (L'Express): Joseph Asunka: “The ones most likely to leave are often the most educated, the people Maur == В районе Plaines-Wilhems: ресторан быстрого питания подвергся вандализму из-за ошибки в за
+LLM usage this run: 5 requests, 7639 tokens
