@@ -10,3 +10,14 @@ Skipped duplicate (L'Express): Rajen Narsinghen, «junior minister» aux Affaire
   proofread: SVICC → SVICC (оставить как есть, так как это аббревиатура названия места); "взаимное процветание" → "взаимное процветание" (перевод корректен); AGOA → AGOA (название программы оставлено латиницей)
 Posted (Defimedia): Саммит США — Африка: шесть американских проектов почти на 300 млн долларов на Маврикии, объявила глава делегации США
 LLM usage this run: 6 requests, 8987 tokens
+### check 2/5 at 08:24
+  dup: nothing new ()
+Skipped duplicate (Defimedia): U.S.–Africa Business Summit : la première journée en images == Саммит США — Африка: шесть американских проектов почти на 300 млн долларов на Маврикии, об
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Blog] The US-Africa Business Summit in Mauritius: Economic Diplomacy & the African Human  == Жан в Péreybère: 15-летний Philipé Moussa мечтал переехать на Маврикий после учёбы
+  dup check: new (В новой статье сообщается о задержании 27-летнего Арбааза Алли Нобибукса по прозвищу «Ти-Тото», подозреваемого в краже мотоцикла стоимостью 164 000 ру)
+Posted (Defimedia): После кражи в торговом центре: рецидивист Ti-Toto якобы перепродал детали угнанного мотоцикла
+  dup check: new (В статье упоминается начало саммита 7 декабря и перечислены основные события первого дня: выступления Navin Ramgoolam и Allison Hooker, панели по цепо)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): «Саммит США–Африка 2026»: официальный старт в Пайе
+LLM usage this run: 8 requests, 13903 tokens
