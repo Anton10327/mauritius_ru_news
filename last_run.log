@@ -29,3 +29,13 @@ Skipped duplicate (L'Express): Tournoi de golf d’AfrAsia Bank : La légende de
 Posted (L'Express): Отчёт министерств | Ajay Gunness: часть проектов продвигается, но не все
 Posted (L'Express): Реформа пенсий: CTSP выступает против интеграции «Portable Retirement Gratuity Fund» и «National Savings Fund»
 LLM usage this run: 6 requests, 10486 tokens
+### check 4/5 at 19:59
+  not news (portrait/lifestyle): Ketan Kumar Singh Maharye : un jeune talent aux multiples facettes
+Skipped foreign news (L'Express): Ketan Kumar Singh Maharye : un jeune talent aux multiples facettes
+  dup: nothing new ()
+Skipped duplicate (L'Express): «U.S.-Africa Business Summit 2026» : Les temps forts de la première journée == «Саммит США–Африка 2026»: официальный старт в Пайе
+  dup: nothing new ()
+Skipped duplicate (L'Express): «U.S-Africa Business Summit» : représentants de différents pays et participants aux panels == «Саммит США–Африка 2026»: официальный старт в Пайе
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): «Декриптаз Турф» | Дело Менелая: тренеру Arveen Nagadoo засчитан звонок, комиссары вновь под прицелом
+LLM usage this run: 5 requests, 5470 tokens
