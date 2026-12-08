@@ -1,63 +1,12 @@
-### check 1/5 at 19:07
-New source Le Mauricien: skipped backlog, posting newest only
-New source Inside News: skipped backlog, posting newest only
-  dup check: new (Прогноз сильных дождей на Маврикии до 20:00 7 декабря; предупреждение о грозах и возможных ливнях в юго-восточных районах и центральном плато.)
-  proofread: во второй половине дня ожидаются ливни → во второй половине дня ожидаются сильные дожди
-Posted (Defimedia): Погода: предупреждение о сильных ливнях действует до 20:00
-  dup check: new (Описаны конкретные меры по ограничению движения и временным изменениям на дорогах в связи с саммитом США–Африка: временные односторонние полосы (contr)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Саммит «Бизнес США–Африка»: ограничения движения до среды
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: and, Association
-  leftovers fixed by GigaChat-3-Pro; still left: and, Association
-Posted (Defimedia): Здравоохранение: врачи больниц будут работать в Mediclinics
+### check 1/5 at 08:20
+  not news (portrait/lifestyle): [Blog] Mauritius Must Think Beyond Hosting the U.S.–Africa Business Summit
+Skipped foreign news (Defimedia): [Blog] Mauritius Must Think Beyond Hosting the U.S.–Africa Business Summit
+GigaChat balance: GigaChat 249,589,075, GigaChat-Ultra 43,625,012, GigaChat-Pro 34,795,763, GigaChat-Max 23,911,880; 316 days to go
   dup: nothing new ()
-Skipped duplicate (Defimedia): Sommet États-Unis–Afrique à Pailles : les organisateurs visent 4,5 milliards de dollars de == Саммит «Бизнес США–Африка»: ограничения движения до среды
-LLM usage this run: 10 requests, 14533 tokens
-### check 2/5 at 19:11
+Skipped duplicate (Defimedia): Nishi Kichenin, Group CEO de JurisTax : «Ce que le monde achète, c’est une garantie» == Саммит «Бизнес США–Африка»: ограничения движения до среды
   dup: nothing new ()
-Skipped duplicate (Wazaa): Trois jours de restrictions de circulation majeures touchent Port-Louis et Pailles jusqu’à == Саммит «Бизнес США–Африка»: ограничения движения до среды
-  dup: nothing new ()
-Skipped duplicate (Defimedia): US-Africa Business Summit - Au cœur de l’info : émission spéciale ce lundi == Саммит «Бизнес США–Африка»: ограничения движения до среды
-  not about Mauritius: Israël : Gadi Eisenkot se dit prêt à former un gouvernement
-Skipped foreign news (Defimedia): Israël : Gadi Eisenkot se dit prêt à former un gouvernement
-  dup check: new (Конкретные сроки тюремного заключения для матери Аяана (16 месяцев), врача (6 месяцев) и полицейского (18 месяцев); признание их виновными в препятств)
-  proofread: Аяан → Аян
-Posted (Defimedia): Смерть маленького Ayaan: его мать, врач и полицейский приговорены к тюремному заключению
-LLM usage this run: 6 requests, 10016 tokens
-### check 3/5 at 19:15
-  same headline as #51: Mort du petit Ayaan : sa mère, une doctoresse et un policier condamnés à la pris
-Skipped duplicate (Defimedia): Mort du petit Ayaan : la prison pour sa mère, une doctoresse et un policier == Смерть маленького Ayaan: его мать, врач и полицейский приговорены к тюремному заключению
-  dup check: new (Предупреждение FSC о Tsemah Capital и его инвестиционном фонде; описание деятельности компании на сайте.)
-  proofread: 
-Posted (Defimedia): FSC предупреждает о Tsemah Capital и её инвестиционном фонде
-  proofread: ордер на заморозку → ордер на заморозку
-Posted (Defimedia): Mamy Ravatomanga: ордер на заморозку активов продлён на двенадцать месяцев
-  dup check: new (FCC (Financial Crimes Commission) планирует разработать закон о финансировании политических партий; 38 представителей политических сил приняли участие)
-  proofread: Financial Crimes Commission → Financial Crimes Commission; United Nations Office on Drugs and Crime → Управление ООН по наркотикам и преступности; Union européenne → Европейский союз; Union africaine → Африканский союз; Transparency Mauritius → Transparency Mauritius
-Posted (Defimedia): Финансирование партий: FCC хочет заложить основу будущего закона
-LLM usage this run: 8 requests, 14043 tokens
-### check 4/5 at 19:19
-  dup: nothing new ()
-Skipped duplicate (Defimedia): U.S.-Africa Business Summit : 4,5 Md de dollars de transactions attendues pour cette 18e é == Интервью: Jean Raymond Boulle, заместитель председателя Corporate Council on Africa
-  dup: nothing new ()
-Skipped duplicate (Defimedia): U.S.-Africa Business Summit : Les trois priorités d’Arnaud Lagesse, Group CEO d’IBL et pré == КИБЕРБЕЗОПАСНОСТЬ: 87% африканских компаний планируют увеличить бюджеты
-  dup check: new (Призыв премьер-министра Рамгулама к началу диалога о будущем торговых отношений между США и Африкой после 2028 года; упоминание о том, что решение о п)
-Posted (Defimedia): AGOA: Navin Ramgoolam призывает оперативно начать диалог о периоде после 2028 года
-  proofread: Dhaneshwar Damry → Dhaneshwar Damry (имя не меняется); Vincent Rogers → Vincent Rogers (имя не меняется); Arnaud Lippens → Arnaud Lippens (имя не меняется); Vishal Kumar Joyram → Vishal Kumar Joyram (имя не меняется); Mont-Choisy Le Golf → Mont-Choisy Le Golf (название места не меняется); Afrasia Ba
-  foreign words left: Afrasia
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Турнир по гольфу Афразия: дела начинаются и на зелёном поле
-LLM usage this run: 8 requests, 12443 tokens
-### check 5/5 at 19:23
-  dup: nothing new (Заявление Gilbert Espitalier-Noël о том, что Маврикий должен стать инвестиционной платформой и перечисление трёх преимуществ Африки (демография, разно)
-Skipped duplicate (Defimedia): Gilbert Espitalier-Noël, Group CEO d’ER Group : «Maurice doit être une plateforme d’invest == КИБЕРБЕЗОПАСНОСТЬ: 87% африканских компаний планируют увеличить бюджеты
-  dup check: new (В статье цитируется Me Marc Hein о значении U.S.-Africa Business Summit для Маврикия и ожиданиях от него. Это новый контекст (международный экономичес)
-  proofread: U.S.-Africa Business Summit → Саммит деловых связей США – Африка
-Posted (Defimedia): Адвокат Marc Hein, GOSK и председатель Juristconsult Chambers: «Открыть нашу экономику не означает распродать наш суверенитет»
-  dup check: new (Министр Патрик Ассирвадэн объяснил причину отключения электричества на саммите США–Африка: отключение произошло из-за срабатывания внутреннего автомат)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Отключение света в SVICC: причиной стал внутренний автомат, заявил Patrick Assirvaden
-  dup: nothing new ()
-Skipped duplicate (Defimedia): US-Africa Business Summit 2026 : le SVICC présente ses excuses après le black-out en plein == AGOA: Navin Ramgoolam призывает оперативно начать диалог о периоде после 2028 года
-LLM usage this run: 8 requests, 12025 tokens
+Skipped duplicate (L'Express): Rajen Narsinghen, «junior minister» aux Affaires étrangères : «important de dégager une st == Турнир по гольфу Афразия: дела начинаются и на зелёном поле
+  dup check: new (Объявлено о шести американских проектах на Маврикии общей стоимостью почти 300 миллионов долларов; глава делегации США Allison Hooker рассказала о нов)
+  proofread: SVICC → SVICC (оставить как есть, так как это аббревиатура названия места); "взаимное процветание" → "взаимное процветание" (перевод корректен); AGOA → AGOA (название программы оставлено латиницей)
+Posted (Defimedia): Саммит США — Африка: шесть американских проектов почти на 300 млн долларов на Маврикии, объявила глава делегации США
+LLM usage this run: 6 requests, 8987 tokens
