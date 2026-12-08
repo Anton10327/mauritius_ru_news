@@ -43,3 +43,14 @@ Skipped duplicate (Defimedia): Joanna Bérenger : «Déplacer certains médecins
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Детский суд — половые отношения с несовершеннолетней: обвиняемому назначено 10 лет тюрьмы
 LLM usage this run: 7 requests, 8645 tokens
+### check 5/5 at 08:36
+  dup check: new (L'ONU a lancé un appel de fonds de 37 milliards de dollars pour venir en aide à 148 millions de personnes en 2027, soit une hausse de 4 milliards par )
+  not about Mauritius: Aide humanitaire : l’ONU sollicite 37 milliards de dollars pour 2027
+Skipped foreign news (Defimedia): Aide humanitaire : l’ONU sollicite 37 milliards de dollars pour 2027
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Электроэнергия: CEB объявил «желтую тревогу», спрос может достичь 530 МВт сегодня вечером
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Hausse du Key Rate : les banques réajustent leurs taux, jusqu’à 8,45 % sur les emprunts == Ипотечные кредиты на Маврикии: почему введение потолка ставок не рассматривается
+  dup check: new (Министр промышленности и ПМС Маврикия Аадил Амир Мииа заявил о желании заключить постоянное двустороннее торговое соглашение с США, выходящее за рамки)
+Posted (Defimedia): Экспорт: Маврикий хочет постоянное торговое соглашение с США
+LLM usage this run: 8 requests, 13738 tokens
