@@ -11,3 +11,16 @@ Posted (Defimedia): [Вечерний выпуск]: «Мы хотим знат�
   dup: nothing new ()
 Skipped duplicate (Inside News): Vision 2050 : la Banque africaine de développement s’intéresse au rôle régional de Maurice == Саммит «США — Африка»: DFC и Африканский банк развития подписали шесть соглашений
 LLM usage this run: 8 requests, 13547 tokens
+### check 2/5 at 05:32
+  foreign words left: Employees
+  leftovers fixed by GigaChat-3-Pro; still left: Employees
+Posted (L'Express): Парламент | PSEA-UPSEE: отношения между властью и профсоюзом в центре внимания срочного вопроса
+  not news (portrait/lifestyle): Portrait | Suman Pooroosutton-Ramdhun : la beauté comme signature, la passion comme moteur
+Skipped foreign news (L'Express): Portrait | Suman Pooroosutton-Ramdhun : la beauté comme signature, la passion comme moteur
+  foreign words left: AfroBasket
+  leftovers fixed by GigaChat-3-Pro; still left: AfroBasket
+Posted (Le Mauricien): Отборочный турнир зоны 7 к чемпионату AfroBasket U16 2027 — Bernard Nuchadee: «Нашим молодым игрокам нужны соревнования такого уровня»
+  dup check: new (Соглашение о покупке и инвестициях на 105 млн долларов для World Knits; сумма сделки — 10 млн долларов за компанию плюс обязательство инвестировать ещ)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Американская группа заключает сделку по покупке и инвестициям на 105 млн долларов в World Knits
+LLM usage this run: 10 requests, 16485 tokens
