@@ -1,59 +1,13 @@
-### check 1/5 at 05:28
-  not news (portrait/lifestyle): Focus | Réparer des bicyclettes : Une passion qui roule pour Sunil Bendol
-Skipped foreign news (L'Express): Focus | Réparer des bicyclettes : Une passion qui roule pour Sunil Bendol
-GigaChat balance: GigaChat 249,589,075, GigaChat-Ultra 43,576,688, GigaChat-Pro 34,746,109, GigaChat-Max 23,911,880; 315 days to go
-  dup check: new (Mauritius Telecom подписал соглашение о конфиденциальности (NDA) с Google для укрепления цифровых мощностей Маврикия; CEO Mauritius Telecom Veemal Gun)
+### check 1/5 at 17:32
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+New source Inside News: skipped backlog, posting newest only
+  dup check: new (Создание нового комитета экспертов высокого уровня между Маврикием и Мозамбиком для развития сотрудничества в различных секторах (энергия, туризм, зан)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Mauritius Telecom: партнёрство с Google для укрепления цифровых возможностей Маврикия
-  dup check: new (Объявлен выкуп World Knits американскими инвесторами до 25 декабря и обещание сохранить рабочие места; подписано соглашение между правительством Маври)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): [Вечерний выпуск]: «Мы хотим знать, сколько рабочих мест будет сохранено»
+Posted (Wazaa): Маврикий и Мозамбик договорились о создании комитета экспертов высокого уровня, пока премьер-министр проводит встречи на саммите
   dup: nothing new ()
-Skipped duplicate (Inside News): Vision 2050 : la Banque africaine de développement s’intéresse au rôle régional de Maurice == Саммит «США — Африка»: DFC и Африканский банк развития подписали шесть соглашений
-LLM usage this run: 8 requests, 13547 tokens
-### check 2/5 at 05:32
-  foreign words left: Employees
-  leftovers fixed by GigaChat-3-Pro; still left: Employees
-Posted (L'Express): Парламент | PSEA-UPSEE: отношения между властью и профсоюзом в центре внимания срочного вопроса
-  not news (portrait/lifestyle): Portrait | Suman Pooroosutton-Ramdhun : la beauté comme signature, la passion comme moteur
-Skipped foreign news (L'Express): Portrait | Suman Pooroosutton-Ramdhun : la beauté comme signature, la passion comme moteur
-  foreign words left: AfroBasket
-  leftovers fixed by GigaChat-3-Pro; still left: AfroBasket
-Posted (Le Mauricien): Отборочный турнир зоны 7 к чемпионату AfroBasket U16 2027 — Bernard Nuchadee: «Нашим молодым игрокам нужны соревнования такого уровня»
-  dup check: new (Соглашение о покупке и инвестициях на 105 млн долларов для World Knits; сумма сделки — 10 млн долларов за компанию плюс обязательство инвестировать ещ)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Американская группа заключает сделку по покупке и инвестициям на 105 млн долларов в World Knits
-LLM usage this run: 10 requests, 16485 tokens
-### check 3/5 at 05:36
+Skipped duplicate (Defimedia): Météo : Maurice sous veille de fortes pluies jusqu’à 20 h == Погода: предупреждение о сильных ливнях действует до 20:00
+  not about Mauritius: Ligue des champions : Manchester United et Leipzig se quittent sur un nul après un déploiement de sé
+Skipped foreign news (Defimedia): Ligue des champions : Manchester United et Leipzig se quittent sur un nul après un déploiement de sé
   dup: nothing new ()
-Skipped duplicate (L'Express): Sous les jupes de la démographie == Интервью: Jean Raymond Boulle, заместитель председателя Corporate Council on Africa
-  dup: nothing new ()
-Skipped duplicate (L'Express): Le champagne coule, la bureaucratie mousse == Интервью: Jean Raymond Boulle, заместитель председателя Corporate Council on Africa
-  not about Mauritius: Verdict intégral sur les manquements de Manchester City aux règles financières : tout ce qu’il faut 
-Skipped foreign news (Defimedia): Verdict intégral sur les manquements de Manchester City aux règles financières : tout ce qu’il faut 
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Немецкое исследовательское судно «Maria S. Merian» начинает экспедицию в Индийском океане: Маврикий — отправная точка научной миссии
-LLM usage this run: 5 requests, 9383 tokens
-### check 4/5 at 05:40
-  not news (portrait/lifestyle): Les enseignements de l’édition 2026 du Top 100 Companies
-Skipped foreign news (L'Express): Les enseignements de l’édition 2026 du Top 100 Companies
-  dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Moody’s: Маврикий проходит проверку на бюджетную достоверность
-  dup check: new ()
-  not news (portrait/lifestyle): «Facettes de l’île Maurice» : Une exposition réussie, en l’absence de tout soutien institutionnel
-Skipped foreign news (L'Express): «Facettes de l’île Maurice» : Une exposition réussie, en l’absence de tout soutien institutionnel
-  not about Mauritius: Golden Globes 2027 : Léa Seydoux et Virginie Efira parmi les nommées
-Skipped foreign news (Inside News): Golden Globes 2027 : Léa Seydoux et Virginie Efira parmi les nommées
-LLM usage this run: 7 requests, 15218 tokens
-### check 5/5 at 05:44
-  dup check: new (Статья сообщает о новых правилах крупнейших банков США (Citi, JPMorgan, Bank of America) относительно ответственности клиентов за действия сторонних A)
-  not about Mauritius: Your AI agent, your loss
-Skipped foreign news (L'Express): Your AI agent, your loss
-  not news (portrait/lifestyle): Focus : A flat tax regime
-Skipped foreign news (L'Express): Focus : A flat tax regime
-  dup check: new (В статье утверждается о корректировке ВВП Маврикия за 2024 год: первоначальное снижение до 698 млрд рупий в декабре 2024 года было отменено под давлен)
-Posted (L'Express): Политика ВВП: две корректировки, никакого сокрытия
-  not news (portrait/lifestyle): Hidden Disabilities Sunflower | Nadjah Abbasakoor : «Le calendrier 2027 sera consacré à la santé men
-Skipped foreign news (L'Express): Hidden Disabilities Sunflower | Nadjah Abbasakoor : «Le calendrier 2027 sera consacré à la santé men
-LLM usage this run: 7 requests, 10385 tokens
+Skipped duplicate (Defimedia): Contrôles routiers : plus de 1 300 contraventions en 48 heures et du cannabis saisi à Baga == Bagatelle Mall: изъято 102,4 грамма каннабиса и 9 000 рупий, задержаны двое мужчин
+LLM usage this run: 6 requests, 9995 tokens
