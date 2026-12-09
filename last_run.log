@@ -46,3 +46,14 @@ Skipped foreign news (L'Express): «Facettes de l’île Maurice» : Une exposit
   not about Mauritius: Golden Globes 2027 : Léa Seydoux et Virginie Efira parmi les nommées
 Skipped foreign news (Inside News): Golden Globes 2027 : Léa Seydoux et Virginie Efira parmi les nommées
 LLM usage this run: 7 requests, 15218 tokens
+### check 5/5 at 05:44
+  dup check: new (Статья сообщает о новых правилах крупнейших банков США (Citi, JPMorgan, Bank of America) относительно ответственности клиентов за действия сторонних A)
+  not about Mauritius: Your AI agent, your loss
+Skipped foreign news (L'Express): Your AI agent, your loss
+  not news (portrait/lifestyle): Focus : A flat tax regime
+Skipped foreign news (L'Express): Focus : A flat tax regime
+  dup check: new (В статье утверждается о корректировке ВВП Маврикия за 2024 год: первоначальное снижение до 698 млрд рупий в декабре 2024 года было отменено под давлен)
+Posted (L'Express): Политика ВВП: две корректировки, никакого сокрытия
+  not news (portrait/lifestyle): Hidden Disabilities Sunflower | Nadjah Abbasakoor : «Le calendrier 2027 sera consacré à la santé men
+Skipped foreign news (L'Express): Hidden Disabilities Sunflower | Nadjah Abbasakoor : «Le calendrier 2027 sera consacré à la santé men
+LLM usage this run: 7 requests, 10385 tokens
