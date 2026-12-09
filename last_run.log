@@ -50,3 +50,15 @@ Skipped duplicate (Defimedia): U.S.–Africa Business Summit 2026 – Me Marc He
   proofread: на Родригес → на остров Родригес
 Posted (Defimedia): Air Mauritius: рейс MK 116 на Rodrigues совершил разворот из-за технической неисправности
 LLM usage this run: 8 requests, 11667 tokens
+### check 5/5 at 17:48
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup check: new (В статье впервые упоминается конкретная двусторонняя встреча между министром Маврикия и Египта на саммите, обсуждается возможность заключения MoU для )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Саммит «США — Африка»: Маврикий и Египет изучают новые направления экономического сотрудничества
+  dup: nothing new (Gervais Gua утверждает, что у Африки нет проблемы с капиталом, а есть проблема с его мобилизацией для финансирования развития. Он отмечает, что потоки)
+Skipped duplicate (Defimedia): Gervais Gua : «L’Afrique n’a pas un problème de capital, mais de mobilisation du capital» == Погода: предупреждение о сильных ливнях действует до 20:00
+  dup check: new (Me Rama Valayden предлагает внести в Конституцию право доступа к информации и установить срок ответа властей 30 дней; он направил два текста (проект п)
+Posted (Defimedia): Доступ к информации: адвокат Rama Valayden предлагает изменить Конституцию
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Audit national des enseignants : scandale après la perte de la licence d’enseignement du l == Парламент | PSEA-UPSEE: отношения между властью и профсоюзом в центре внимания срочного во
+LLM usage this run: 8 requests, 13075 tokens
