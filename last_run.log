@@ -34,3 +34,15 @@ Skipped foreign news (Defimedia): Verdict intégral sur les manquements de Manch
   proofread: edit rejected (changed numbers, names or length)
 Posted (L'Express): Немецкое исследовательское судно «Maria S. Merian» начинает экспедицию в Индийском океане: Маврикий — отправная точка научной миссии
 LLM usage this run: 5 requests, 9383 tokens
+### check 4/5 at 05:40
+  not news (portrait/lifestyle): Les enseignements de l’édition 2026 du Top 100 Companies
+Skipped foreign news (L'Express): Les enseignements de l’édition 2026 du Top 100 Companies
+  dup check: new ()
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Moody’s: Маврикий проходит проверку на бюджетную достоверность
+  dup check: new ()
+  not news (portrait/lifestyle): «Facettes de l’île Maurice» : Une exposition réussie, en l’absence de tout soutien institutionnel
+Skipped foreign news (L'Express): «Facettes de l’île Maurice» : Une exposition réussie, en l’absence de tout soutien institutionnel
+  not about Mauritius: Golden Globes 2027 : Léa Seydoux et Virginie Efira parmi les nommées
+Skipped foreign news (Inside News): Golden Globes 2027 : Léa Seydoux et Virginie Efira parmi les nommées
+LLM usage this run: 7 requests, 15218 tokens
