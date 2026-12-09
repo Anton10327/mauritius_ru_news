@@ -23,3 +23,17 @@ Skipped duplicate (Wazaa): Plus de 1 300 amendes routières délivrées à trave
   dup check: new (В статье впервые раскрываются конкретные суммы вознаграждений топ-менеджеров Банка Маврикия и его дочерних компаний за 2025–2026 финансовый год: Rs 48)
 Posted (Defimedia): В Банке Маврикия и его дочерних структурах выплаты директорам и руководителям составили 48,99 млн рупий
 LLM usage this run: 7 requests, 12591 tokens
+### check 3/5 at 17:40
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup check: new (В статье впервые упоминается о двух семьях (Sam Nelson и Mathias Habib), обвиняющих чат-боты в смерти их сыновей, с конкретными именами, возрастом жер)
+  not about Mauritius: États-Unis et Liban - Intelligence artificielle : deux familles mettent en cause des chatbots après 
+Skipped foreign news (Defimedia): États-Unis et Liban - Intelligence artificielle : deux familles mettent en cause des chatbots après 
+  dup check: new (Объявлено о денежной премии в Rs 50 000 для победителей категории «Disque de l’année» по séga и bhojpuri; премия суммируется за победы на нескольких р)
+Bad LLM answer from GigaChat-3-Ultra: Expecting value: line 1 column 111 (char 110); raw: {"choices":[{"message":{"content":"{\"mauritius\": true, \"news\": true, \"names\": [{\"orig\": \"Mahen Goondeea\", \"type\": \"person\", \"ru\": \"\"}], \"title\": «Диск года»: премия в 50 000 рупий для победителей в категориях сега и бходжпури\", \"summary\": \"Министр искусств и культуры Mahen Go
+  written by GigaChat-2-Max
+Posted (Defimedia): Победители конкурса «Диск года» получат премию в размере 50 тысяч рупий
+  dup check: new (Указаны новые даты и условия регистрации в католических колледжах для поступления в 7 класс (11 декабря 2025 года), а также критерии отбора по результ)
+Posted (Defimedia): Регистрация в католические колледжи 11 декабря: в день объявления результатов PSAC
+  dup: nothing new (Укрепление экономических связей с Кот-д’Ивуаром и Ботсваной; обсуждение расширения партнерств в сфере финансовых услуг; подготовка к U.S.-Africa Busin)
+Skipped duplicate (Defimedia): Diplomatie économique : Maurice renforce ses partenariats  avec la Côte d’Ivoire et le Bot == Погода: предупреждение о сильных ливнях действует до 20:00
+LLM usage this run: 10 requests, 17208 tokens
