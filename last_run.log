@@ -11,3 +11,15 @@ Skipped foreign news (Defimedia): Ligue des champions : Manchester United et Lei
   dup: nothing new ()
 Skipped duplicate (Defimedia): Contrôles routiers : plus de 1 300 contraventions en 48 heures et du cannabis saisi à Baga == Bagatelle Mall: изъято 102,4 грамма каннабиса и 9 000 рупий, задержаны двое мужчин
 LLM usage this run: 6 requests, 9995 tokens
+### check 2/5 at 17:36
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup check: new (Amédée Darga, управляющий директор StraConsult, на Саммите США — Африка призывает маврикийские компании быть смелее и активнее инвестировать в Африку,)
+  not news (portrait/lifestyle): Amédée Darga : «Il y a un manque d’ambition des moyennes entreprises pour l’Afrique»
+Skipped foreign news (Defimedia): Amédée Darga : «Il y a un manque d’ambition des moyennes entreprises pour l’Afrique»
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Au Cœur de l’Info - U.S.-Africa Business Summit : quelles retombées concrètes pour l’écono == Погода: предупреждение о сильных ливнях действует до 20:00
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Plus de 1 300 amendes routières délivrées à travers l’Île Maurice lors des contrôles de tr == Bagatelle Mall: изъято 102,4 грамма каннабиса и 9 000 рупий, задержаны двое мужчин
+  dup check: new (В статье впервые раскрываются конкретные суммы вознаграждений топ-менеджеров Банка Маврикия и его дочерних компаний за 2025–2026 финансовый год: Rs 48)
+Posted (Defimedia): В Банке Маврикия и его дочерних структурах выплаты директорам и руководителям составили 48,99 млн рупий
+LLM usage this run: 7 requests, 12591 tokens
