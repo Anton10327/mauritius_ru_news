@@ -1,53 +1,13 @@
-### check 1/5 at 19:47
-New source Defimedia: skipped backlog, posting newest only
-New source Le Mauricien: skipped backlog, posting newest only
-New source Inside News: skipped backlog, posting newest only
-New source Wazaa: skipped backlog, posting newest only
-  dup: nothing new ()
-Skipped duplicate (L'Express): «U.S.-Africa Business Summit 2026» : L’île veut devenir la porte d’entrée des capitaux amé == «Саммит США–Африка 2026»: официальный старт в Пайе
-  dup: nothing new ()
-Skipped duplicate (L'Express): Allison Hooker : «Notre politique africaine a un objectif clair, la prospérité mutuelle» == «Саммит США–Африка 2026»: официальный старт в Пайе
+### check 1/5 at 05:28
+  not news (portrait/lifestyle): Focus | Réparer des bicyclettes : Une passion qui roule pour Sunil Bendol
+Skipped foreign news (L'Express): Focus | Réparer des bicyclettes : Une passion qui roule pour Sunil Bendol
+GigaChat balance: GigaChat 249,589,075, GigaChat-Ultra 43,576,688, GigaChat-Pro 34,746,109, GigaChat-Max 23,911,880; 315 days to go
+  dup check: new (Mauritius Telecom подписал соглашение о конфиденциальности (NDA) с Google для укрепления цифровых мощностей Маврикия; CEO Mauritius Telecom Veemal Gun)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Профсоюзный лидер Chidanand Rughoobar возвращается на работу в Банк Маврикия после годичной приостановки
-  dup: nothing new ()
-Skipped duplicate (L'Express): Joseph Asunka: “The ones most likely to leave are often the most educated, the people Maur == В районе Plaines-Wilhems: ресторан быстрого питания подвергся вандализму из-за ошибки в за
-LLM usage this run: 5 requests, 7639 tokens
-### check 2/5 at 19:51
-  dup: nothing new ()
-Skipped duplicate (L'Express): Câble MAAC : Le pays se branche sur l’Afrique et l’Asie == «Саммит США–Африка 2026»: официальный старт в Пайе
-Posted (L'Express): Дело о чемоданах: адвокат Raouf Gulbul требует снять запрет на выезд с Pravind Jugnauth
-Posted (L'Express): Bagatelle Mall: изъято 102,4 грамма каннабиса и 9 000 рупий, задержаны двое мужчин
-  dup: nothing new ()
-Skipped duplicate (L'Express): Blue Mesh AI veut donner aux entreprises le contrôle de leur propre intelligence artificie == «Саммит США–Африка 2026»: официальный старт в Пайе
-LLM usage this run: 6 requests, 10261 tokens
-### check 3/5 at 19:55
-  dup: nothing new ()
-Skipped duplicate (L'Express): «New Frontiers, Shared Prosperity: The Future of U.S.- Africa Trade» ; Aadil Ameer Meea pl == Экспорт: Маврикий хочет постоянное торговое соглашение с США
-  dup: nothing new ()
-Skipped duplicate (L'Express): Tournoi de golf d’AfrAsia Bank : La légende de Manchester United, Andy Cole, débarque à Ma == Турнир по гольфу Афразия: дела начинаются и на зелёном поле
+Posted (Defimedia): Mauritius Telecom: партнёрство с Google для укрепления цифровых возможностей Маврикия
+  dup check: new (Объявлен выкуп World Knits американскими инвесторами до 25 декабря и обещание сохранить рабочие места; подписано соглашение между правительством Маври)
   proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Отчёт министерств | Ajay Gunness: часть проектов продвигается, но не все
-Posted (L'Express): Реформа пенсий: CTSP выступает против интеграции «Portable Retirement Gratuity Fund» и «National Savings Fund»
-LLM usage this run: 6 requests, 10486 tokens
-### check 4/5 at 19:59
-  not news (portrait/lifestyle): Ketan Kumar Singh Maharye : un jeune talent aux multiples facettes
-Skipped foreign news (L'Express): Ketan Kumar Singh Maharye : un jeune talent aux multiples facettes
+Posted (Defimedia): [Вечерний выпуск]: «Мы хотим знать, сколько рабочих мест будет сохранено»
   dup: nothing new ()
-Skipped duplicate (L'Express): «U.S.-Africa Business Summit 2026» : Les temps forts de la première journée == «Саммит США–Африка 2026»: официальный старт в Пайе
-  dup: nothing new ()
-Skipped duplicate (L'Express): «U.S-Africa Business Summit» : représentants de différents pays et participants aux panels == «Саммит США–Африка 2026»: официальный старт в Пайе
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): «Декриптаз Турф» | Дело Менелая: тренеру Arveen Nagadoo засчитан звонок, комиссары вновь под прицелом
-LLM usage this run: 5 requests, 5470 tokens
-### check 5/5 at 20:03
-  dup: nothing new ()
-Skipped duplicate (L'Express): Fléau social : Nous n’avons qu’une vie, pourquoi la laisser gâcher par la drogue ? == В районе Plaines-Wilhems: ресторан быстрого питания подвергся вандализму из-за ошибки в за
-  not about Mauritius: BLACK-OUT : Gérer l'énergie au quotidien
-Skipped foreign news (L'Express): BLACK-OUT : Gérer l'énergie au quotidien
-Posted (L'Express): [Лайв] Парламент: заседание, на котором доминируют восемь законопроектов, включая конституционную реформу и борьбу с преступностью
-  dup check: new (Coca-Cola планирует инвестировать 50 миллионов долларов на Маврикии в течение трёх лет; соглашение подписано во время US-Africa Business Summit 2026 м)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Africa
-  leftovers fixed by GigaChat-3-Pro; still left: Africa
-Posted (Defimedia): Coca-Cola планирует инвестировать 50 миллионов долларов на Маврикии в течение трёх лет
-LLM usage this run: 8 requests, 12414 tokens
+Skipped duplicate (Inside News): Vision 2050 : la Banque africaine de développement s’intéresse au rôle régional de Maurice == Саммит «США — Африка»: DFC и Африканский банк развития подписали шесть соглашений
+LLM usage this run: 8 requests, 13547 tokens
