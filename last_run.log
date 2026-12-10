@@ -1,68 +1,15 @@
-### check 1/5 at 08:33
-New source Le Mauricien: skipped backlog, posting newest only
+### check 1/5 at 00:10
+New source Defimedia: skipped backlog, posting newest only
 New source Inside News: skipped backlog, posting newest only
-  dup check: new (В новой статье говорится о повторном запросе адвоката об исключении временного обвинения против Тевина Ситхана по закону ICTA и о показаниях инспектор)
-GigaChat balance: GigaChat-Max 23,909,544, GigaChat 249,589,075, GigaChat-Ultra 43,505,228, GigaChat-Pro 34,693,253; 314 days to go
-Posted (Defimedia): Суд в Curepipe: Tevin Sithanen вновь требует снять предварительное обвинение
-  dup check: new (Совершена новая операция ADSU в Rose-Belle: изъято 3748 таблеток психотропов и Rs 38175 наличными; арестованы два новых подозреваемых (Nawshad Khaidoo)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Подозрение в торговле психотропными веществами: спецподразделение ADSU из Rose-Belle изъяло 3748 таблеток и 38 175 рупий
   dup: nothing new ()
-Skipped duplicate (Defimedia): US-Africa Business Summit – Dhaneshwar Damry : «C’est une conférence exceptionnelle avec u == Саммит «США — Африка»: Маврикий и Египет изучают новые направления экономического сотрудни
-  dup check: new (Назначение нового Deputy CEO и Chief Operating Officer Mauritius Telecom — Fabrice Andréy, его профессиональный опыт и преемственность на посту после )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Mauritius Telecom: Fabrice Andréy назначен заместителем CEO и операционным директором
-LLM usage this run: 10 requests, 15293 tokens
-### check 2/5 at 08:37
+Skipped duplicate (Wazaa): Mauritius Telecom nomme un vétéran de 30 ans chez Orange comme nouveau directeur général d == Mauritius Telecom: Fabrice Andréy назначен заместителем CEO и операционным директором
+GigaChat balance: GigaChat-Pro 34,661,619, GigaChat-Max 23,909,544, GigaChat 249,589,075, GigaChat-Ultra 43,472,019; 313 days to go
   dup: nothing new ()
-Skipped duplicate (Defimedia): Disque de l’année 2026 : Rs 350 000 pour récompenser les artistes locaux == Победители конкурса «Диск года» получат премию в размере 50 тысяч рупий
-  dup check: new (В статье говорится о совместной работе правительства и университетов Маврикия над развитием компетенций для привлечения инвесторов на саммите US-Afric)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Саммит US-Africa Business Summit 2026: Маврикий делает ставку на развитие навыков для привлечения инвесторов
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Saisies de Rs 114 millions et de Rs 220 millions : la FCC rejette les critiques sur ses en == Профсоюзный лидер Chidanand Rughoobar возвращается на работу в Банк Маврикия после годично
-  dup: nothing new ()
-Skipped duplicate (Defimedia): US-Africa Business Summit : des entreprises malgaches plaident pour un cadre commercial pl == Саммит «США — Африка»: Маврикий и Египет изучают новые направления экономического сотрудни
-LLM usage this run: 6 requests, 8666 tokens
-### check 3/5 at 08:41
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): FCC запускает масштабный опрос государственных учреждений до января 2027 года
-  dup: nothing new ()
-Skipped duplicate (Defimedia): US-Africa Business Summit : Absa Bank Mauritius fait le bilan de sa participation == Саммит «США — Африка»: Маврикий и Египет изучают новые направления экономического сотрудни
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Скончался 46-летний Cherry Jean Roger, находившийся под стражей по делу об убийстве
-  dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Nawaz Noorbux: «Пресса — не противник FCC. Мы союзники в борьбе с коррупцией»
-LLM usage this run: 8 requests, 13312 tokens
-### check 4/5 at 08:45
-  same subject as #28: us-africa business summit 2026
-Skipped duplicate (Defimedia): US-Africa Business Summit 2026 : «Un grand succès car il a placé Maurice au centre du mond == Саммит US-Africa Business Summit 2026: Маврикий делает ставку на развитие навыков для прив
-  dup: nothing new ()
-Skipped duplicate (Defimedia): U.S.-Africa Business Summit : 1 milliard de dollars d’accords annoncés pour Maurice == Саммит «США — Африка»: Маврикий и Египет изучают новые направления экономического сотрудни
-  dup check: new (Установлен крайний срок (июнь 2027) для завершения и передачи всех дел high-profile от FCC к DPP; объявлено о пересмотре методов работы FCC с акцентом)
-  proofread: «high-profile» → «высокого профиля»; "Réduit Triangle" → "Рёдью-Трайангл"
-  foreign words left: high-profile
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): FCC: все дела категории «высокого профиля» должны быть завершены и переданы DPP к июню 2027 года, объявил Sanjay Dawoodarry
-  dup check: new (Объявлено о 5,9 млрд долларов сделок и соглашений на саммите U.S.–Africa Business Summit; министр иностранных дел Dhananjay Ramful уточнил, что для Ма)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Google
-  leftovers fixed by GigaChat-3-Pro; still left: Google
-Posted (Defimedia): ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
-LLM usage this run: 9 requests, 13182 tokens
-### check 5/5 at 08:49
-  dup check: new (Сотрудники Casinos de Maurice протестуют против приватизации и требуют прозрачности; профсоюз CEU планирует дальнейшие акции, включая митинг у парламе)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Казино Маврикия: сотрудники требуют большей прозрачности по проекту приватизации
-  dup check: new (Речь идет о новом событии: адвокаты Арвинда Бхуджуна подадут апелляцию 18 декабря против решения PSEA об отзыве его статуса учителя; несколько профсою)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Employees
-  leftovers fixed by GigaChat-3-Pro; still left: Employees
-Posted (Defimedia): Отзыв статуса учителя у Arvind Bhojun: профсоюзы мобилизуются и готовится апелляция
-  dup check: new (Встреча премьер-министра Маврикия с заместителем премьер-министра Уганды и передача поздравлений от президента Уганды — это новое событие в двусторонн)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Маврикий и Уганда намерены укрепить двустороннее сотрудничество
-  proofread: 
-Posted (Defimedia): Метео: предупреждение о сильных дождях на Маврикии отменено
-LLM usage this run: 12 requests, 15467 tokens
+Skipped duplicate (Wazaa): Suspect de meurtre âgé de 46 ans meurt à l’hôpital deux jours après son transfert médical  == Скончался 46-летний Cherry Jean Roger, находившийся под стражей по делу об убийстве
+  dup check: new (Объявление о шести новых зонах ограничения скорости в Quatre Bornes с конкретными сроками начала и окончания работ (середина января — конец марта 2027)
+  proofread: Osman Mahomed → Осман Махомед; "Unité de Gestion du Trafic et de la Sécurité Routière" (TMRSU) → "Управление дорожным движением и дорожной безопасностью"; "Stéphanie Anquetil" → "Стефани Анке
+Posted (Wazaa): Министр анонсировал шесть новых «лежачих полицейских» на дорогах в Quatre-Bornes в ближайшее время
+  dup check: new (Комиссия по границам континентального шельфа (CLCS) при ООН одобрила расширение континентального шельфа Маврикия на 147 000 км² за пределами 200-мильн)
+  proofread: Navin Ramgoolam → Навин Рамгулам; Dianette Henriette-Manan -> Дианетта Анриетте-Манан; Alliance de Libération — Rodrigues -> Альянс освобождения — Родригес
+Posted (Le Mauricien): Премьер-министр отвечает в парламенте: признан континентальный шельф площадью 147 000 км² вокруг Rodrigues
+LLM usage this run: 8 requests, 12777 tokens
