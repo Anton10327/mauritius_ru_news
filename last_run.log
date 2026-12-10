@@ -1,64 +1,15 @@
-### check 1/5 at 17:32
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+### check 1/5 at 08:33
+New source Le Mauricien: skipped backlog, posting newest only
 New source Inside News: skipped backlog, posting newest only
-  dup check: new (Создание нового комитета экспертов высокого уровня между Маврикием и Мозамбиком для развития сотрудничества в различных секторах (энергия, туризм, зан)
+  dup check: new (В новой статье говорится о повторном запросе адвоката об исключении временного обвинения против Тевина Ситхана по закону ICTA и о показаниях инспектор)
+GigaChat balance: GigaChat-Max 23,909,544, GigaChat 249,589,075, GigaChat-Ultra 43,505,228, GigaChat-Pro 34,693,253; 314 days to go
+Posted (Defimedia): Суд в Curepipe: Tevin Sithanen вновь требует снять предварительное обвинение
+  dup check: new (Совершена новая операция ADSU в Rose-Belle: изъято 3748 таблеток психотропов и Rs 38175 наличными; арестованы два новых подозреваемых (Nawshad Khaidoo)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Маврикий и Мозамбик договорились о создании комитета экспертов высокого уровня, пока премьер-министр проводит встречи на саммите
+Posted (Defimedia): Подозрение в торговле психотропными веществами: спецподразделение ADSU из Rose-Belle изъяло 3748 таблеток и 38 175 рупий
   dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : Maurice sous veille de fortes pluies jusqu’à 20 h == Погода: предупреждение о сильных ливнях действует до 20:00
-  not about Mauritius: Ligue des champions : Manchester United et Leipzig se quittent sur un nul après un déploiement de sé
-Skipped foreign news (Defimedia): Ligue des champions : Manchester United et Leipzig se quittent sur un nul après un déploiement de sé
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Contrôles routiers : plus de 1 300 contraventions en 48 heures et du cannabis saisi à Baga == Bagatelle Mall: изъято 102,4 грамма каннабиса и 9 000 рупий, задержаны двое мужчин
-LLM usage this run: 6 requests, 9995 tokens
-### check 2/5 at 17:36
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup check: new (Amédée Darga, управляющий директор StraConsult, на Саммите США — Африка призывает маврикийские компании быть смелее и активнее инвестировать в Африку,)
-  not news (portrait/lifestyle): Amédée Darga : «Il y a un manque d’ambition des moyennes entreprises pour l’Afrique»
-Skipped foreign news (Defimedia): Amédée Darga : «Il y a un manque d’ambition des moyennes entreprises pour l’Afrique»
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Au Cœur de l’Info - U.S.-Africa Business Summit : quelles retombées concrètes pour l’écono == Погода: предупреждение о сильных ливнях действует до 20:00
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Plus de 1 300 amendes routières délivrées à travers l’Île Maurice lors des contrôles de tr == Bagatelle Mall: изъято 102,4 грамма каннабиса и 9 000 рупий, задержаны двое мужчин
-  dup check: new (В статье впервые раскрываются конкретные суммы вознаграждений топ-менеджеров Банка Маврикия и его дочерних компаний за 2025–2026 финансовый год: Rs 48)
-Posted (Defimedia): В Банке Маврикия и его дочерних структурах выплаты директорам и руководителям составили 48,99 млн рупий
-LLM usage this run: 7 requests, 12591 tokens
-### check 3/5 at 17:40
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup check: new (В статье впервые упоминается о двух семьях (Sam Nelson и Mathias Habib), обвиняющих чат-боты в смерти их сыновей, с конкретными именами, возрастом жер)
-  not about Mauritius: États-Unis et Liban - Intelligence artificielle : deux familles mettent en cause des chatbots après 
-Skipped foreign news (Defimedia): États-Unis et Liban - Intelligence artificielle : deux familles mettent en cause des chatbots après 
-  dup check: new (Объявлено о денежной премии в Rs 50 000 для победителей категории «Disque de l’année» по séga и bhojpuri; премия суммируется за победы на нескольких р)
-Bad LLM answer from GigaChat-3-Ultra: Expecting value: line 1 column 111 (char 110); raw: {"choices":[{"message":{"content":"{\"mauritius\": true, \"news\": true, \"names\": [{\"orig\": \"Mahen Goondeea\", \"type\": \"person\", \"ru\": \"\"}], \"title\": «Диск года»: премия в 50 000 рупий для победителей в категориях сега и бходжпури\", \"summary\": \"Министр искусств и культуры Mahen Go
-  written by GigaChat-2-Max
-Posted (Defimedia): Победители конкурса «Диск года» получат премию в размере 50 тысяч рупий
-  dup check: new (Указаны новые даты и условия регистрации в католических колледжах для поступления в 7 класс (11 декабря 2025 года), а также критерии отбора по результ)
-Posted (Defimedia): Регистрация в католические колледжи 11 декабря: в день объявления результатов PSAC
-  dup: nothing new (Укрепление экономических связей с Кот-д’Ивуаром и Ботсваной; обсуждение расширения партнерств в сфере финансовых услуг; подготовка к U.S.-Africa Busin)
-Skipped duplicate (Defimedia): Diplomatie économique : Maurice renforce ses partenariats  avec la Côte d’Ivoire et le Bot == Погода: предупреждение о сильных ливнях действует до 20:00
-LLM usage this run: 10 requests, 17208 tokens
-### check 4/5 at 17:44
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup check: new (В статье впервые сообщается о чистой прибыли Банка Маврикия в размере 5 млрд рупий за финансовый год, завершившийся 30 июня 2026 года (ранее публикова)
-  proofread: 
-Posted (Defimedia): Финансовый отчет: Банк Маврикия зафиксировал чистую прибыль в 5 млрд рупий
-  dup: nothing new (Сумма ожидаемых сделок — более 5 млрд долларов; число участников — свыше 2500 человек, включая около 50 высокопоставленных представителей США.)
-Skipped duplicate (Defimedia): U.S.-Africa Business Summit : plus de 5 milliards de dollars de transactions attendus == «Саммит США–Африка 2026»: официальный старт в Пайе
-  dup: nothing new ()
-Skipped duplicate (Defimedia): U.S.–Africa Business Summit 2026 – Me Marc Hein, SC, G.O.S.K. : « Les avantages ne sont pa == Адвокат Marc Hein, GOSK и председатель Juristconsult Chambers: «Открыть нашу экономику не 
-  dup check: new (Инцидент с рейсом MK 116 Air Mauritius в Родригес: самолёт вернулся из-за технической неисправности, пассажиры высажены и будут отправлены следующим д)
-  proofread: на Родригес → на остров Родригес
-Posted (Defimedia): Air Mauritius: рейс MK 116 на Rodrigues совершил разворот из-за технической неисправности
-LLM usage this run: 8 requests, 11667 tokens
-### check 5/5 at 17:48
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup check: new (В статье впервые упоминается конкретная двусторонняя встреча между министром Маврикия и Египта на саммите, обсуждается возможность заключения MoU для )
+Skipped duplicate (Defimedia): US-Africa Business Summit – Dhaneshwar Damry : «C’est une conférence exceptionnelle avec u == Саммит «США — Африка»: Маврикий и Египет изучают новые направления экономического сотрудни
+  dup check: new (Назначение нового Deputy CEO и Chief Operating Officer Mauritius Telecom — Fabrice Andréy, его профессиональный опыт и преемственность на посту после )
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Саммит «США — Африка»: Маврикий и Египет изучают новые направления экономического сотрудничества
-  dup: nothing new (Gervais Gua утверждает, что у Африки нет проблемы с капиталом, а есть проблема с его мобилизацией для финансирования развития. Он отмечает, что потоки)
-Skipped duplicate (Defimedia): Gervais Gua : «L’Afrique n’a pas un problème de capital, mais de mobilisation du capital» == Погода: предупреждение о сильных ливнях действует до 20:00
-  dup check: new (Me Rama Valayden предлагает внести в Конституцию право доступа к информации и установить срок ответа властей 30 дней; он направил два текста (проект п)
-Posted (Defimedia): Доступ к информации: адвокат Rama Valayden предлагает изменить Конституцию
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Audit national des enseignants : scandale après la perte de la licence d’enseignement du l == Парламент | PSEA-UPSEE: отношения между властью и профсоюзом в центре внимания срочного во
-LLM usage this run: 8 requests, 13075 tokens
+Posted (Defimedia): Mauritius Telecom: Fabrice Andréy назначен заместителем CEO и операционным директором
+LLM usage this run: 10 requests, 15293 tokens
