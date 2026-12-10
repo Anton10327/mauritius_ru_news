@@ -35,3 +35,19 @@ Posted (Defimedia): Скончался 46-летний Cherry Jean Roger, нах
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Nawaz Noorbux: «Пресса — не противник FCC. Мы союзники в борьбе с коррупцией»
 LLM usage this run: 8 requests, 13312 tokens
+### check 4/5 at 08:45
+  same subject as #28: us-africa business summit 2026
+Skipped duplicate (Defimedia): US-Africa Business Summit 2026 : «Un grand succès car il a placé Maurice au centre du mond == Саммит US-Africa Business Summit 2026: Маврикий делает ставку на развитие навыков для прив
+  dup: nothing new ()
+Skipped duplicate (Defimedia): U.S.-Africa Business Summit : 1 milliard de dollars d’accords annoncés pour Maurice == Саммит «США — Африка»: Маврикий и Египет изучают новые направления экономического сотрудни
+  dup check: new (Установлен крайний срок (июнь 2027) для завершения и передачи всех дел high-profile от FCC к DPP; объявлено о пересмотре методов работы FCC с акцентом)
+  proofread: «high-profile» → «высокого профиля»; "Réduit Triangle" → "Рёдью-Трайангл"
+  foreign words left: high-profile
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): FCC: все дела категории «высокого профиля» должны быть завершены и переданы DPP к июню 2027 года, объявил Sanjay Dawoodarry
+  dup check: new (Объявлено о 5,9 млрд долларов сделок и соглашений на саммите U.S.–Africa Business Summit; министр иностранных дел Dhananjay Ramful уточнил, что для Ма)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Google
+  leftovers fixed by GigaChat-3-Pro; still left: Google
+Posted (Defimedia): ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
+LLM usage this run: 9 requests, 13182 tokens
