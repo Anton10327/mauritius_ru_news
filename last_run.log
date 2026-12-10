@@ -39,3 +39,13 @@ Skipped foreign news (Le Mauricien): La « revenge dress » de Lady Diana vend
   proofread: edit rejected (changed numbers, names or length)
 Posted (Wazaa): Сержант полиции Gowtamsing Taukoor освобождён под залог после стрельбы в Camp-Levieux
 LLM usage this run: 11 requests, 19094 tokens
+### check 4/5 at 00:22
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Ruling de la cour de Rose-Hill – Le sergent Taukoor remis en liberté conditionnelle == Сержант полиции Gowtamsing Taukoor освобождён под залог после стрельбы в Camp-Levieux
+  not about Mauritius: Éthiopie – Un féminicide qui suscite l’émotion : l’athlète Firehiwot Gesese tuée par son mari
+Skipped foreign news (Le Mauricien): Éthiopie – Un féminicide qui suscite l’émotion : l’athlète Firehiwot Gesese tuée par son mari
+  dup: nothing new (Количество прибывших туристов за месяц (136 855) и с начала года (1 328 369), а также процентный рост (+6,2% за месяц, +4,07% за 11 месяцев).)
+Skipped duplicate (Le Mauricien): Arrivées touristiques : Le cap des 1,3 million de visiteurs franchi == Доходы от туризма на Маврикии выросли на 16,4 %, достигнув 94,52 млрд рупий за первые деся
+  dup check: new (Переезд детского сада Ti Pouce в новые помещения в Helvétia (Moka), открытие обновлённых яслей и детсада для детей от 3 месяцев до 5 лет; партнёрство )
+Posted (Le Mauricien): Дошкольное образование: Ti Pouce открывается в Helvétia
+LLM usage this run: 6 requests, 10730 tokens
