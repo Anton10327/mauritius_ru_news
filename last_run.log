@@ -13,3 +13,16 @@ Posted (Wazaa): Министр анонсировал шесть новых «л
   proofread: Navin Ramgoolam → Навин Рамгулам; Dianette Henriette-Manan -> Дианетта Анриетте-Манан; Alliance de Libération — Rodrigues -> Альянс освобождения — Родригес
 Posted (Le Mauricien): Премьер-министр отвечает в парламенте: признан континентальный шельф площадью 147 000 км² вокруг Rodrigues
 LLM usage this run: 8 requests, 12777 tokens
+### check 2/5 at 00:14
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Île Maurice reçoit un investissement potentiel d’un milliard de dollars au sommet États-Un == ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Banque de Maurice | Suspendu depuis août 2025 — Rughoobur réintègre son poste d’Analyst == Суд в Curepipe: Tevin Sithanen вновь требует снять предварительное обвинение
+  dup check: new (Создание новой платформы REDM, объединяющей 33 девелопера недвижимости Маврикия для диалога с правительством и продвижения устойчивых практик.)
+  proofread: Trente-trois dÃ©veloppeurs immobiliers mauriciens → Тридцать три маврикийских застройщика
+Posted (Le Mauricien): Недвижимость — запуск REDM, объединяющей девелоперов Маврикия
+  proofread: «Un enfant (4 ans) mordu par un singe» → «4-летнего ребёнка укусила обезьяна»; «sa grand-mère (66 ans) a expliqué à la police qu'elle nettoyait la maison pendant que le petit jouait sous la véranda.» → «Sa grand-mère (66 ans) объяснила полиции, что она убиралась в доме, пока внук играл под верандой.
+  foreign words left: Л’Escalier, Л’Escalier, Л’Escalier, Mediclinic
+  leftovers fixed by GigaChat-3-Pro; still left: Mediclinic
+Posted (Le Mauricien): В Л’Эскалье — 4-летнего ребёнка укусила обезьяна
+LLM usage this run: 8 requests, 11724 tokens
