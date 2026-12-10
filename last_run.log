@@ -26,3 +26,16 @@ Posted (Le Mauricien): Недвижимость — запуск REDM, объе�
   leftovers fixed by GigaChat-3-Pro; still left: Mediclinic
 Posted (Le Mauricien): В Л’Эскалье — 4-летнего ребёнка укусила обезьяна
 LLM usage this run: 8 requests, 11724 tokens
+### check 3/5 at 00:18
+  dup check: new (В новой статье сообщается о предполагаемом двойном изнасиловании в Махебурге с участием 47-летней американки-военнослужащей. Это новое событие, не свя)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Mahébourg — 47-летняя американская военнослужащая заявляет о двойном изнасиловании в гостевом доме
+  dup check: new (Доходы от туризма на Маврикии за 10 месяцев 2026 года составили 94,52 млрд рупий (+16,4% к аналогичному периоду 2025 года), что выше показателей каждо)
+Posted (Wazaa): Доходы от туризма на Маврикии выросли на 16,4 %, достигнув 94,52 млрд рупий за первые десять месяцев 2026 года
+  dup check: new (Продажа платья Lady Diana на аукционе за 5,8 млн долларов)
+  not about Mauritius: La « revenge dress » de Lady Diana vendue aux enchères pour 5,8 millions de dollars
+Skipped foreign news (Le Mauricien): La « revenge dress » de Lady Diana vendue aux enchères pour 5,8 millions de dollars
+  dup check: new (Сержант полиции Таукор освобождён под залог после стрельбы в Camp-Levieux; указаны сумма залога (250 000 рупий), поручительство (500 000 рупий) и усло)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Сержант полиции Gowtamsing Taukoor освобождён под залог после стрельбы в Camp-Levieux
+LLM usage this run: 11 requests, 19094 tokens
