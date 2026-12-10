@@ -49,3 +49,16 @@ Skipped duplicate (Le Mauricien): Arrivées touristiques : Le cap des 1,3 milli
   dup check: new (Переезд детского сада Ti Pouce в новые помещения в Helvétia (Moka), открытие обновлённых яслей и детсада для детей от 3 месяцев до 5 лет; партнёрство )
 Posted (Le Mauricien): Дошкольное образование: Ti Pouce открывается в Helvétia
 LLM usage this run: 6 requests, 10730 tokens
+### check 5/5 at 00:26
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain  == Mauritius Telecom: партнёрство с Google для укрепления цифровых возможностей Маврикия
+  dup: nothing new ()
+Skipped duplicate (L'Express): Washington annonce 27 milliards de dollars et 36 accords conclus avec des pays africains == ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
+  dup check: new (Объявлено о заключении сделок и соглашений на сумму 5,9 млрд долларов США в рамках 18-го саммита US-Africa Business Summit; министр иностранных дел Ма)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: US-Africa
+  leftovers fixed by GigaChat-3-Pro; still left: US-Africa
+Posted (Le Mauricien): Экономика и дипломатия — 18-й саммит US-Africa Business Summit завершился обязательствами на 1 млрд долларов для Маврикия
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Banque de Maurice : Un bénéfice net record de Rs 35,78 milliards pour l’exercice 2025-26 == Финансовый отчет: Банк Маврикия зафиксировал чистую прибыль в 5 млрд рупий
+LLM usage this run: 7 requests, 8142 tokens
