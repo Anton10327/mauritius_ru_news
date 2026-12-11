@@ -1,64 +1,20 @@
-### check 1/5 at 00:10
-New source Defimedia: skipped backlog, posting newest only
+### check 1/5 at 14:23
+New source Le Mauricien: skipped backlog, posting newest only
 New source Inside News: skipped backlog, posting newest only
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Mauritius Telecom nomme un vétéran de 30 ans chez Orange comme nouveau directeur général d == Mauritius Telecom: Fabrice Andréy назначен заместителем CEO и операционным директором
-GigaChat balance: GigaChat-Pro 34,661,619, GigaChat-Max 23,909,544, GigaChat 249,589,075, GigaChat-Ultra 43,472,019; 313 days to go
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Suspect de meurtre âgé de 46 ans meurt à l’hôpital deux jours après son transfert médical  == Скончался 46-летний Cherry Jean Roger, находившийся под стражей по делу об убийстве
-  dup check: new (Объявление о шести новых зонах ограничения скорости в Quatre Bornes с конкретными сроками начала и окончания работ (середина января — конец марта 2027)
-  proofread: Osman Mahomed → Осман Махомед; "Unité de Gestion du Trafic et de la Sécurité Routière" (TMRSU) → "Управление дорожным движением и дорожной безопасностью"; "Stéphanie Anquetil" → "Стефани Анке
-Posted (Wazaa): Министр анонсировал шесть новых «лежачих полицейских» на дорогах в Quatre-Bornes в ближайшее время
-  dup check: new (Комиссия по границам континентального шельфа (CLCS) при ООН одобрила расширение континентального шельфа Маврикия на 147 000 км² за пределами 200-мильн)
-  proofread: Navin Ramgoolam → Навин Рамгулам; Dianette Henriette-Manan -> Дианетта Анриетте-Манан; Alliance de Libération — Rodrigues -> Альянс освобождения — Родригес
-Posted (Le Mauricien): Премьер-министр отвечает в парламенте: признан континентальный шельф площадью 147 000 км² вокруг Rodrigues
-LLM usage this run: 8 requests, 12777 tokens
-### check 2/5 at 00:14
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice reçoit un investissement potentiel d’un milliard de dollars au sommet États-Un == ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Banque de Maurice | Suspendu depuis août 2025 — Rughoobur réintègre son poste d’Analyst == Суд в Curepipe: Tevin Sithanen вновь требует снять предварительное обвинение
-  dup check: new (Создание новой платформы REDM, объединяющей 33 девелопера недвижимости Маврикия для диалога с правительством и продвижения устойчивых практик.)
-  proofread: Trente-trois dÃ©veloppeurs immobiliers mauriciens → Тридцать три маврикийских застройщика
-Posted (Le Mauricien): Недвижимость — запуск REDM, объединяющей девелоперов Маврикия
-  proofread: «Un enfant (4 ans) mordu par un singe» → «4-летнего ребёнка укусила обезьяна»; «sa grand-mère (66 ans) a expliqué à la police qu'elle nettoyait la maison pendant que le petit jouait sous la véranda.» → «Sa grand-mère (66 ans) объяснила полиции, что она убиралась в доме, пока внук играл под верандой.
-  foreign words left: Л’Escalier, Л’Escalier, Л’Escalier, Mediclinic
-  leftovers fixed by GigaChat-3-Pro; still left: Mediclinic
-Posted (Le Mauricien): В Л’Эскалье — 4-летнего ребёнка укусила обезьяна
-LLM usage this run: 8 requests, 11724 tokens
-### check 3/5 at 00:18
-  dup check: new (В новой статье сообщается о предполагаемом двойном изнасиловании в Махебурге с участием 47-летней американки-военнослужащей. Это новое событие, не свя)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Mahébourg — 47-летняя американская военнослужащая заявляет о двойном изнасиловании в гостевом доме
-  dup check: new (Доходы от туризма на Маврикии за 10 месяцев 2026 года составили 94,52 млрд рупий (+16,4% к аналогичному периоду 2025 года), что выше показателей каждо)
-Posted (Wazaa): Доходы от туризма на Маврикии выросли на 16,4 %, достигнув 94,52 млрд рупий за первые десять месяцев 2026 года
-  dup check: new (Продажа платья Lady Diana на аукционе за 5,8 млн долларов)
-  not about Mauritius: La « revenge dress » de Lady Diana vendue aux enchères pour 5,8 millions de dollars
-Skipped foreign news (Le Mauricien): La « revenge dress » de Lady Diana vendue aux enchères pour 5,8 millions de dollars
-  dup check: new (Сержант полиции Таукор освобождён под залог после стрельбы в Camp-Levieux; указаны сумма залога (250 000 рупий), поручительство (500 000 рупий) и усло)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Сержант полиции Gowtamsing Taukoor освобождён под залог после стрельбы в Camp-Levieux
-LLM usage this run: 11 requests, 19094 tokens
-### check 4/5 at 00:22
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Ruling de la cour de Rose-Hill – Le sergent Taukoor remis en liberté conditionnelle == Сержант полиции Gowtamsing Taukoor освобождён под залог после стрельбы в Camp-Levieux
-  not about Mauritius: Éthiopie – Un féminicide qui suscite l’émotion : l’athlète Firehiwot Gesese tuée par son mari
-Skipped foreign news (Le Mauricien): Éthiopie – Un féminicide qui suscite l’émotion : l’athlète Firehiwot Gesese tuée par son mari
-  dup: nothing new (Количество прибывших туристов за месяц (136 855) и с начала года (1 328 369), а также процентный рост (+6,2% за месяц, +4,07% за 11 месяцев).)
-Skipped duplicate (Le Mauricien): Arrivées touristiques : Le cap des 1,3 million de visiteurs franchi == Доходы от туризма на Маврикии выросли на 16,4 %, достигнув 94,52 млрд рупий за первые деся
-  dup check: new (Переезд детского сада Ti Pouce в новые помещения в Helvétia (Moka), открытие обновлённых яслей и детсада для детей от 3 месяцев до 5 лет; партнёрство )
-Posted (Le Mauricien): Дошкольное образование: Ti Pouce открывается в Helvétia
-LLM usage this run: 6 requests, 10730 tokens
-### check 5/5 at 00:26
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain  == Mauritius Telecom: партнёрство с Google для укрепления цифровых возможностей Маврикия
-  dup: nothing new ()
-Skipped duplicate (L'Express): Washington annonce 27 milliards de dollars et 36 accords conclus avec des pays africains == ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
-  dup check: new (Объявлено о заключении сделок и соглашений на сумму 5,9 млрд долларов США в рамках 18-го саммита US-Africa Business Summit; министр иностранных дел Ма)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: US-Africa
-  leftovers fixed by GigaChat-3-Pro; still left: US-Africa
-Posted (Le Mauricien): Экономика и дипломатия — 18-й саммит US-Africa Business Summit завершился обязательствами на 1 млрд долларов для Маврикия
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Banque de Maurice : Un bénéfice net record de Rs 35,78 milliards pour l’exercice 2025-26 == Финансовый отчет: Банк Маврикия зафиксировал чистую прибыль в 5 млрд рупий
-LLM usage this run: 7 requests, 8142 tokens
+  dup check: new (В статье впервые сообщается о падении на 3,4% как курса рупии Маврикия, так и фондового индекса страны за период с января по ноябрь 2026 года; это нов)
+  proofread: падение валюты и акций → падение валюты и акций
+  foreign words left: Maroc, Tanzanie
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Wazaa): Маврикий: падение валюты и акций на 3,4% с января по ноябрь 2026 года на фоне расхождения африканских рынков
+  dup check: new (Central Electricity Board (CEB) увеличит мощность сети на 80 MW до примерно 660 MW к концу декабря в преддверии летнего пика потребления между 600 и 6)
+  foreign words left: Nicolay, Tamarin
+  leftovers fixed by GigaChat-3-Pro; still left: Nicolay, Tamarin
+Posted (Wazaa): Central Electricity Board увеличивает мощность сети на 80 МВт перед летним пиком
+  dup check: new (Компания Anzana Electric Group строит вторую компанию по распределению электроэнергии в Бурунди из Маврикия; представитель компании Брайан Келли заяви)
+  proofread: «Nous sommes l’exemple d’une entreprise qui investit à travers Maurice sur le continent», a lancé Brian Kelly, représentant d’Anzana Electric Group, présent à Maurice depuis environ neuf ans. → «Мы являемся примером компании, которая инвестирует через Маврикий на континенте», — заявил Брайан Келли, 
+  foreign words left: Anzana
+  leftovers fixed by GigaChat-3-Pro; still left: Anzana
+Posted (L'Express): «Энергия для следующей промышленной революции в Африке»: с Маврикия «Анзана» строит вторую энергокомпанию в Бурунди
+  proofread: Gervais Gua → Жерве Гуа
+Posted (L'Express): «Африка как инвестор: переосмысление партнёрства США и Африки»: привлечение американского опыта
+LLM usage this run: 14 requests, 22703 tokens
