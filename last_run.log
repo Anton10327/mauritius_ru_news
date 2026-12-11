@@ -33,3 +33,19 @@ Posted (Wazaa): Маврикийские детективы расследуют
   not about Mauritius: Israël : Gadi Eisenkot succède à Benyamin Netanyahou au poste de Premier ministre
 Skipped foreign news (Defimedia): Israël : Gadi Eisenkot succède à Benyamin Netanyahou au poste de Premier ministre
 LLM usage this run: 10 requests, 15226 tokens
+### check 3/5 at 14:31
+  dup check: new (Маврикий занял 8-е место в мире по индексу готовности молодёжи к ИИ (Ayre Index 2026) с результатом 64.4 из 100; это первая позиция среди стран Содруж)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Ayre
+  leftovers fixed by GigaChat-3-Pro; still left: Ayre
+Posted (Wazaa): Маврикий: 8-е место в мире в индексе готовности молодёжи к ИИ 2026
+  dup check: new (85% опрошенных компаний на Маврикии используют ИИ или тестируют его; только 36% применяют одобренные компанией инструменты.)
+  foreign words left: Business
+  leftovers fixed by GigaChat-3-Pro; still left: Business
+Posted (Defimedia): AI Business Barometer: 85% опрошенных компаний на Маврикии используют ИИ или тестируют его
+  dup check: new (В статье цитируется Sameer Nunnoo, который говорит о риске отключения электричества для местных предприятий и необходимости доступных альтернативных р)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Электроэнергия: Маврикий на грани перегрева, граждане бьют тревогу!
+  dup check: new (Циклон Bertrand усилился до стадии тропического интенсивного циклона и находится в 1865 км к северо-востоку от Rodrigues; также указано его положение )
+Posted (Defimedia): Метеосводка: интенсивный тропический циклон Bertrand в 1865 км от Rodrigues
+LLM usage this run: 14 requests, 21926 tokens
