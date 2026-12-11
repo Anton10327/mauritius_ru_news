@@ -18,3 +18,18 @@ Posted (L'Express): «Энергия для следующей промышле�
   proofread: Gervais Gua → Жерве Гуа
 Posted (L'Express): «Африка как инвестор: переосмысление партнёрства США и Африки»: привлечение американского опыта
 LLM usage this run: 14 requests, 22703 tokens
+### check 2/5 at 14:27
+  dup: nothing new ()
+Skipped duplicate (L'Express): «The AI Frontier» : L’Afrique appelée à produire ses propres technologies == Маврикий и Мозамбик договорились о создании комитета экспертов высокого уровня, пока премь
+  dup check: new (Встреча премьер-министра Маврикия Navin Ramgoolam с двумя руководителями Всемирного банка (Ethiopis Tafara и Ndiamé Diop) для обсуждения поддержки мав)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Премьер-министр Ramgoolam встретился с двумя руководителями Всемирного банка по вопросу роста инвестиций в Африке
+  dup check: new (В статье сообщается о начале расследования полицией Порт-Луи по факту предполагаемой подделки документа MRA с подписью бывшего директора Sudhamo Lal и)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: email, protected
+  leftovers fixed by GigaChat-3-Pro; still left: email, protected
+Posted (Wazaa): Маврикийские детективы расследуют поддельный документ MRA с подписью бывшего директора
+  dup check: new (Gadi Eisenkot был избран новым премьер-министром Израиля после голосования в Кнессете (58 голосов за, 50 против), что положило конец четырём годам пра)
+  not about Mauritius: Israël : Gadi Eisenkot succède à Benyamin Netanyahou au poste de Premier ministre
+Skipped foreign news (Defimedia): Israël : Gadi Eisenkot succède à Benyamin Netanyahou au poste de Premier ministre
+LLM usage this run: 10 requests, 15226 tokens
