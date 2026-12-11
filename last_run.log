@@ -49,3 +49,13 @@ Posted (Defimedia): Электроэнергия: Маврикий на гран
   dup check: new (Циклон Bertrand усилился до стадии тропического интенсивного циклона и находится в 1865 км к северо-востоку от Rodrigues; также указано его положение )
 Posted (Defimedia): Метеосводка: интенсивный тропический циклон Bertrand в 1865 км от Rodrigues
 LLM usage this run: 14 requests, 21926 tokens
+### check 4/5 at 14:35
+  dup check: new (В статье приведены новые данные о количестве мест на авиарейсах в 2024 и 2025 годах: общее количество мест — 2 564 400 (рост на 2% к 2024), но это всё)
+Posted (Defimedia): С 2 564 400 креслами в этом году: Маврикий наконец возвращается к допандемийному уровню
+  dup: nothing new ()
+Skipped duplicate (Defimedia): PSAC 2026 : L’heure des résultats pour 16 000 candidats ce vendredi == Регистрация в католические колледжи 11 декабря: в день объявления результатов PSAC
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Enseignement secondaire privé : Eshan Juman appelle à renoncer à la radiation de l’enseign == Отзыв статуса учителя у Arvind Bhojun: профсоюзы мобилизуются и готовится апелляция
+  not about Mauritius: [Blog] GAZA, JUSTICE AND THE COURAGE TO UPHOLD INTERNATIONAL LAW
+Skipped foreign news (Defimedia): [Blog] GAZA, JUSTICE AND THE COURAGE TO UPHOLD INTERNATIONAL LAW
+LLM usage this run: 6 requests, 10711 tokens
