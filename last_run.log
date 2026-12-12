@@ -13,3 +13,17 @@ Posted (Defimedia): Торговля между Африкой и Азией: г
   not news (portrait/lifestyle): Salon des Bonnes Affaires : tout pour la maison, la mode et les fêtes
 Skipped foreign news (Defimedia): Salon des Bonnes Affaires : tout pour la maison, la mode et les fêtes
 LLM usage this run: 9 requests, 17183 tokens
+### check 2/5 at 23:00
+  not news (portrait/lifestyle): [Supplément Spécial] Idées cadeaux : petits prix, grandes attentions
+Skipped foreign news (Defimedia): [Supplément Spécial] Idées cadeaux : petits prix, grandes attentions
+  dup: nothing new (Kee Chong Li Kwong Wing присоединился к FMP и возглавил комиссию по финансам и экономике; также утверждены две новые комиссии: юридическая и комиссия )
+Skipped duplicate (Defimedia): Kee Chong Li Kwong Wing rejoint le FMP et prend la tête de sa commission Finance et Économ == Министр анонсировал шесть новых «лежачих полицейских» на дорогах в Quatre-Bornes в ближайш
+  proofread: Patrick Assирваден → Patrick Assirvaden; "Le Centenaire de Omnicane" → "Столетие Omnicane"; Central Electricity Board → Центральное управление электроэнергетики
+  foreign words left: ×
+  leftovers fixed by GigaChat-3-Pro; still left: ×
+Posted (Defimedia): Зелёная энергия и диверсификация: Omnicane в приоритете для солнечного проекта на 40 мегаватт
+  proofread: IT Unit → IT-подразделение
+  foreign words left: IT-подразделением
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): Дело Dreamer: капитан Suriya Samanboot хранит молчание о содержимом своего телефона
+LLM usage this run: 8 requests, 10471 tokens
