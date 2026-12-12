@@ -1,62 +1,15 @@
-### check 1/5 at 07:37
-New source Defimedia: skipped backlog, posting newest only
+### check 1/5 at 22:56
+New source Le Mauricien: skipped backlog, posting newest only
 New source Inside News: skipped backlog, posting newest only
-  dup: nothing new ()
-Skipped duplicate (L'Express): «Women Mean Business» : De véritables partenaires économiques aux «dossiers bien ficelés» == Экономика и дипломатия — 18-й саммит US-Africa Business Summit завершился обязательствами 
-GigaChat balance: GigaChat-Ultra 43,399,776, GigaChat-Pro 34,591,315, GigaChat-Max 23,909,544, GigaChat 249,589,075; 312 days to go
-  dup check: new (Absa расширяет сеть международных платежей до 155 маршрутов благодаря партнерству с TerraPay; ранее было только 18 маршрутов. Планируемое развертывани)
-  not about Mauritius: Absa étend son réseau de paiement mondial à 155 itinéraires grâce à un nouveau partenariat avec Terr
-Skipped foreign news (Wazaa): Absa étend son réseau de paiement mondial à 155 itinéraires grâce à un nouveau partenariat avec Terr
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): ÉCONOMIE | Banque Mondiale — Maurice, plateforme d’investissement pour l’Afrique == Премьер-министр Ramgoolam встретился с двумя руководителями Всемирного банка по вопросу ро
-  dup check: new (В новой статье сообщается о двух новых событиях: 1) Два школьника были госпитализированы после употребления вещества «Pète ton crâne» (новое происшест)
-  not news (portrait/lifestyle): La caricature du Mauricien du 11 décembre 2026
-Skipped foreign news (Le Mauricien): La caricature du Mauricien du 11 décembre 2026
-LLM usage this run: 6 requests, 10006 tokens
-### check 2/5 at 07:41
-  proofread: Коте-д’Ор → Коте-д’Ор; Île-aux-Bénitiers → остров Бенитье
-Posted (Le Mauricien): В Côte-d'Or, вчера — Rajesh Bhagwan призывает население сохранять чистоту страны
-  proofread: Agalega → Агалеа; Réduit → Реди
-Posted (Le Mauricien): PSAC: 77,42% успеха у девочек против 71,06% у мальчиков
-  dup: nothing new (La Banque de Maurice a injecté l’équivalent de 235 millions de dollars sur un an pour soutenir la demande de devises.)
-Skipped duplicate (Wazaa): Revenus du tourisme en hausse et 235 millions de dollars injectés par la Banque de Maurice == Доходы от туризма на Маврикии выросли на 16,4 %, достигнув 94,52 млрд рупий за первые деся
-  proofread: Avinash Ramtohul → Авинаш Рамтоул
-  foreign words left: Cell, Centre
-  leftovers fixed by GigaChat-3-Pro; still left: Cell, Centre
-Posted (Le Mauricien): Природные катастрофы — Маврикий и Индия договорились о системе раннего оповещения на мобильные телефоны
-LLM usage this run: 8 requests, 13805 tokens
-### check 3/5 at 07:45
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Taux national de réussite PSAC chute à 74,22 %, Rodrigues en tête des résultats régionaux == PSAC: 77,42% успеха у девочек против 71,06% у мальчиков
-  dup check: new (Маврикий завоевал три золотые медали и получил три квалификации на Африканские игры 2027 года по кикбоксингу; названы имена спортсменов (Jean-Naël Rav)
+  not about Mauritius: [Blog] Judge Navi Pillay: Congratulations AKKA!
+Skipped foreign news (Defimedia): [Blog] Judge Navi Pillay: Congratulations AKKA!
+  dup check: new (Сообщается о пропаже 77-летней француженки Marie Ducournau на Маврикии — новое событие с новыми участниками и деталями, не связанное с ранее опубликов)
+  proofread: Marie Ducournau → Мари Дюкурро; Aurélien Thomson → Орелиен Томсон; Amélie → Амели
+Posted (Defimedia): Pointe-aux-Canonniers: 77-летняя француженка пропала в день прибытия на Маврикий
+  dup check: new (SBM Holdings Ltd объявила о разработке стратегического плана 2027–2031 (Group Strategy Reset and Transformation) с акцентом на технологии и ИИ после у)
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: light, contact, kick
-  leftovers fixed by GigaChat-3-Pro; still left: light, contact, kick
-Posted (Le Mauricien): КИКБОКСИНГ – Кубок Африки – Каир улыбнулся маврикийцам: три титула и три путёвки на Африканские игры
-  dup: nothing new ()
-Skipped duplicate (L'Express): «From Commitment to Commerce» : 4,4 milliards de dollars d’accords, et maintenant ? == ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): FOOTBALL – Women’s Super League (4e-5e journées) – GRSE garde le cap, HPC U20 frappe fort == Суд в Curepipe: Tevin Sithanen вновь требует снять предварительное обвинение
-LLM usage this run: 7 requests, 8131 tokens
-### check 4/5 at 07:49
-  dup: nothing new ()
-Skipped duplicate (L'Express): Insolvabilité : Reza Uteem consulte la Banque mondiale sur la protection des travailleurs == Суд в Curepipe: Tevin Sithanen вновь требует снять предварительное обвинение
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Life, Legacy
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): «Мы хотим быть катализатором народной дипломатии»: интервью с Iqbal Belath, президентом Mau-Pak Association
-  dup: nothing new ()
-Skipped duplicate (L'Express): «U.S.-Africa Business Summit» : Pourquoi le monde des affaires avait-il rendez-vous à Maur == Экономика и дипломатия — 18-й саммит US-Africa Business Summit завершился обязательствами 
-  dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce samedi 12 décembre 2026 == Отзыв статуса учителя у Arvind Bhojun: профсоюзы мобилизуются и готовится апелляция
-LLM usage this run: 6 requests, 4629 tokens
-### check 5/5 at 07:53
-  proofread: «Head of Finance» d’ER Property Ltd → «финансовый директор» ER Property Ltd; «Structurée sous la forme d’un „Sustainability-Linked Bond“» → «оформленный как облигация, привязанная к целям устойчивого развития (Sustainability-Linked Bond)»; «l’émetteur porte sur l’affectation de» → «эмитент берёт на 
-Posted (L'Express): Интервью… Hubert Perdrau: «Конкуренция между инвесторами может способствовать более конкурентоспособным условиям финансирования»
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Цифровые госуслуги: приложение KOREK! будет доступно без интернет-тарифа и кредита с 15 декабря
-  not news (portrait/lifestyle): Fêtes de fin d’année l Noël : la solidarité au pied du sapin
-Skipped foreign news (L'Express): Fêtes de fin d’année l Noël : la solidarité au pied du sapin
-  dup: nothing new ()
-Skipped duplicate (L'Express): Conseil des ministres : Bilan du sommet US-Afrique, amiante et permis numérique == ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
-LLM usage this run: 6 requests, 9401 tokens
+Posted (Defimedia): Торговля между Африкой и Азией: группа SBM ускоряет региональный рост и готовит дорожную карту на 2027–2031 годы
+  dup check: new (Информация о проведении Salon des Bonnes Affaires: даты (10–13 декабря), место проведения (Trianon Convention Centre), часы работы, стоимость входа и )
+  not news (portrait/lifestyle): Salon des Bonnes Affaires : tout pour la maison, la mode et les fêtes
+Skipped foreign news (Defimedia): Salon des Bonnes Affaires : tout pour la maison, la mode et les fêtes
+LLM usage this run: 9 requests, 17183 tokens
