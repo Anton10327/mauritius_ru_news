@@ -50,3 +50,13 @@ Skipped duplicate (L'Express): «U.S.-Africa Business Summit» : Pourquoi le mon
   dup: nothing new ()
 Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce samedi 12 décembre 2026 == Отзыв статуса учителя у Arvind Bhojun: профсоюзы мобилизуются и готовится апелляция
 LLM usage this run: 6 requests, 4629 tokens
+### check 5/5 at 07:53
+  proofread: «Head of Finance» d’ER Property Ltd → «финансовый директор» ER Property Ltd; «Structurée sous la forme d’un „Sustainability-Linked Bond“» → «оформленный как облигация, привязанная к целям устойчивого развития (Sustainability-Linked Bond)»; «l’émetteur porte sur l’affectation de» → «эмитент берёт на 
+Posted (L'Express): Интервью… Hubert Perdrau: «Конкуренция между инвесторами может способствовать более конкурентоспособным условиям финансирования»
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Цифровые госуслуги: приложение KOREK! будет доступно без интернет-тарифа и кредита с 15 декабря
+  not news (portrait/lifestyle): Fêtes de fin d’année l Noël : la solidarité au pied du sapin
+Skipped foreign news (L'Express): Fêtes de fin d’année l Noël : la solidarité au pied du sapin
+  dup: nothing new ()
+Skipped duplicate (L'Express): Conseil des ministres : Bilan du sommet US-Afrique, amiante et permis numérique == ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
+LLM usage this run: 6 requests, 9401 tokens
