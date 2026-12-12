@@ -13,3 +13,15 @@ Skipped duplicate (Le Mauricien): ÉCONOMIE | Banque Mondiale — Maurice, plate
   not news (portrait/lifestyle): La caricature du Mauricien du 11 décembre 2026
 Skipped foreign news (Le Mauricien): La caricature du Mauricien du 11 décembre 2026
 LLM usage this run: 6 requests, 10006 tokens
+### check 2/5 at 07:41
+  proofread: Коте-д’Ор → Коте-д’Ор; Île-aux-Bénitiers → остров Бенитье
+Posted (Le Mauricien): В Côte-d'Or, вчера — Rajesh Bhagwan призывает население сохранять чистоту страны
+  proofread: Agalega → Агалеа; Réduit → Реди
+Posted (Le Mauricien): PSAC: 77,42% успеха у девочек против 71,06% у мальчиков
+  dup: nothing new (La Banque de Maurice a injecté l’équivalent de 235 millions de dollars sur un an pour soutenir la demande de devises.)
+Skipped duplicate (Wazaa): Revenus du tourisme en hausse et 235 millions de dollars injectés par la Banque de Maurice == Доходы от туризма на Маврикии выросли на 16,4 %, достигнув 94,52 млрд рупий за первые деся
+  proofread: Avinash Ramtohul → Авинаш Рамтоул
+  foreign words left: Cell, Centre
+  leftovers fixed by GigaChat-3-Pro; still left: Cell, Centre
+Posted (Le Mauricien): Природные катастрофы — Маврикий и Индия договорились о системе раннего оповещения на мобильные телефоны
+LLM usage this run: 8 requests, 13805 tokens
