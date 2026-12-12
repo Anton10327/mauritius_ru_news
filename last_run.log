@@ -38,3 +38,15 @@ Skipped duplicate (L'Express): «From Commitment to Commerce» : 4,4 milliards d
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): FOOTBALL – Women’s Super League (4e-5e journées) – GRSE garde le cap, HPC U20 frappe fort == Суд в Curepipe: Tevin Sithanen вновь требует снять предварительное обвинение
 LLM usage this run: 7 requests, 8131 tokens
+### check 4/5 at 07:49
+  dup: nothing new ()
+Skipped duplicate (L'Express): Insolvabilité : Reza Uteem consulte la Banque mondiale sur la protection des travailleurs == Суд в Curepipe: Tevin Sithanen вновь требует снять предварительное обвинение
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Life, Legacy
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (L'Express): «Мы хотим быть катализатором народной дипломатии»: интервью с Iqbal Belath, президентом Mau-Pak Association
+  dup: nothing new ()
+Skipped duplicate (L'Express): «U.S.-Africa Business Summit» : Pourquoi le monde des affaires avait-il rendez-vous à Maur == Экономика и дипломатия — 18-й саммит US-Africa Business Summit завершился обязательствами 
+  dup: nothing new ()
+Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce samedi 12 décembre 2026 == Отзыв статуса учителя у Arvind Bhojun: профсоюзы мобилизуются и готовится апелляция
+LLM usage this run: 6 requests, 4629 tokens
