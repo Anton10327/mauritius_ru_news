@@ -1,72 +1,15 @@
-### check 1/5 at 14:23
-New source Le Mauricien: skipped backlog, posting newest only
+### check 1/5 at 07:37
+New source Defimedia: skipped backlog, posting newest only
 New source Inside News: skipped backlog, posting newest only
-  dup check: new (В статье впервые сообщается о падении на 3,4% как курса рупии Маврикия, так и фондового индекса страны за период с января по ноябрь 2026 года; это нов)
-  proofread: падение валюты и акций → падение валюты и акций
-  foreign words left: Maroc, Tanzanie
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Wazaa): Маврикий: падение валюты и акций на 3,4% с января по ноябрь 2026 года на фоне расхождения африканских рынков
-  dup check: new (Central Electricity Board (CEB) увеличит мощность сети на 80 MW до примерно 660 MW к концу декабря в преддверии летнего пика потребления между 600 и 6)
-  foreign words left: Nicolay, Tamarin
-  leftovers fixed by GigaChat-3-Pro; still left: Nicolay, Tamarin
-Posted (Wazaa): Central Electricity Board увеличивает мощность сети на 80 МВт перед летним пиком
-  dup check: new (Компания Anzana Electric Group строит вторую компанию по распределению электроэнергии в Бурунди из Маврикия; представитель компании Брайан Келли заяви)
-  proofread: «Nous sommes l’exemple d’une entreprise qui investit à travers Maurice sur le continent», a lancé Brian Kelly, représentant d’Anzana Electric Group, présent à Maurice depuis environ neuf ans. → «Мы являемся примером компании, которая инвестирует через Маврикий на континенте», — заявил Брайан Келли, 
-  foreign words left: Anzana
-  leftovers fixed by GigaChat-3-Pro; still left: Anzana
-Posted (L'Express): «Энергия для следующей промышленной революции в Африке»: с Маврикия «Анзана» строит вторую энергокомпанию в Бурунди
-  proofread: Gervais Gua → Жерве Гуа
-Posted (L'Express): «Африка как инвестор: переосмысление партнёрства США и Африки»: привлечение американского опыта
-LLM usage this run: 14 requests, 22703 tokens
-### check 2/5 at 14:27
   dup: nothing new ()
-Skipped duplicate (L'Express): «The AI Frontier» : L’Afrique appelée à produire ses propres technologies == Маврикий и Мозамбик договорились о создании комитета экспертов высокого уровня, пока премь
-  dup check: new (Встреча премьер-министра Маврикия Navin Ramgoolam с двумя руководителями Всемирного банка (Ethiopis Tafara и Ndiamé Diop) для обсуждения поддержки мав)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Премьер-министр Ramgoolam встретился с двумя руководителями Всемирного банка по вопросу роста инвестиций в Африке
-  dup check: new (В статье сообщается о начале расследования полицией Порт-Луи по факту предполагаемой подделки документа MRA с подписью бывшего директора Sudhamo Lal и)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: email, protected
-  leftovers fixed by GigaChat-3-Pro; still left: email, protected
-Posted (Wazaa): Маврикийские детективы расследуют поддельный документ MRA с подписью бывшего директора
-  dup check: new (Gadi Eisenkot был избран новым премьер-министром Израиля после голосования в Кнессете (58 голосов за, 50 против), что положило конец четырём годам пра)
-  not about Mauritius: Israël : Gadi Eisenkot succède à Benyamin Netanyahou au poste de Premier ministre
-Skipped foreign news (Defimedia): Israël : Gadi Eisenkot succède à Benyamin Netanyahou au poste de Premier ministre
-LLM usage this run: 10 requests, 15226 tokens
-### check 3/5 at 14:31
-  dup check: new (Маврикий занял 8-е место в мире по индексу готовности молодёжи к ИИ (Ayre Index 2026) с результатом 64.4 из 100; это первая позиция среди стран Содруж)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Ayre
-  leftovers fixed by GigaChat-3-Pro; still left: Ayre
-Posted (Wazaa): Маврикий: 8-е место в мире в индексе готовности молодёжи к ИИ 2026
-  dup check: new (85% опрошенных компаний на Маврикии используют ИИ или тестируют его; только 36% применяют одобренные компанией инструменты.)
-  foreign words left: Business
-  leftovers fixed by GigaChat-3-Pro; still left: Business
-Posted (Defimedia): AI Business Barometer: 85% опрошенных компаний на Маврикии используют ИИ или тестируют его
-  dup check: new (В статье цитируется Sameer Nunnoo, который говорит о риске отключения электричества для местных предприятий и необходимости доступных альтернативных р)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Электроэнергия: Маврикий на грани перегрева, граждане бьют тревогу!
-  dup check: new (Циклон Bertrand усилился до стадии тропического интенсивного циклона и находится в 1865 км к северо-востоку от Rodrigues; также указано его положение )
-Posted (Defimedia): Метеосводка: интенсивный тропический циклон Bertrand в 1865 км от Rodrigues
-LLM usage this run: 14 requests, 21926 tokens
-### check 4/5 at 14:35
-  dup check: new (В статье приведены новые данные о количестве мест на авиарейсах в 2024 и 2025 годах: общее количество мест — 2 564 400 (рост на 2% к 2024), но это всё)
-Posted (Defimedia): С 2 564 400 креслами в этом году: Маврикий наконец возвращается к допандемийному уровню
+Skipped duplicate (L'Express): «Women Mean Business» : De véritables partenaires économiques aux «dossiers bien ficelés» == Экономика и дипломатия — 18-й саммит US-Africa Business Summit завершился обязательствами 
+GigaChat balance: GigaChat-Ultra 43,399,776, GigaChat-Pro 34,591,315, GigaChat-Max 23,909,544, GigaChat 249,589,075; 312 days to go
+  dup check: new (Absa расширяет сеть международных платежей до 155 маршрутов благодаря партнерству с TerraPay; ранее было только 18 маршрутов. Планируемое развертывани)
+  not about Mauritius: Absa étend son réseau de paiement mondial à 155 itinéraires grâce à un nouveau partenariat avec Terr
+Skipped foreign news (Wazaa): Absa étend son réseau de paiement mondial à 155 itinéraires grâce à un nouveau partenariat avec Terr
   dup: nothing new ()
-Skipped duplicate (Defimedia): PSAC 2026 : L’heure des résultats pour 16 000 candidats ce vendredi == Регистрация в католические колледжи 11 декабря: в день объявления результатов PSAC
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Enseignement secondaire privé : Eshan Juman appelle à renoncer à la radiation de l’enseign == Отзыв статуса учителя у Arvind Bhojun: профсоюзы мобилизуются и готовится апелляция
-  not about Mauritius: [Blog] GAZA, JUSTICE AND THE COURAGE TO UPHOLD INTERNATIONAL LAW
-Skipped foreign news (Defimedia): [Blog] GAZA, JUSTICE AND THE COURAGE TO UPHOLD INTERNATIONAL LAW
-LLM usage this run: 6 requests, 10711 tokens
-### check 5/5 at 14:39
-  dup check: new (Три человека погибли и одна тяжело ранена в результате столкновения двух мотоциклов в Poudre-d’Or 10 декабря; подробности аварии, действия полиции и м)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Три человека погибли, один тяжело ранен в результате столкновения мотоциклов в Poudre-d'Or
-  dup: nothing new (Точные цифры: в 2026 году экзамен сдавали 13 693 ученика, успешно — 10 163 (74,22%). В 2025 году успешность была 76,90%. Снижение на 2,68%.)
-Skipped duplicate (Defimedia): PSAC 2026 : le taux de réussite recule à 74,22 %, contre 76,90 % en 2025 == Регистрация в католические колледжи 11 декабря: в день объявления результатов PSAC
-  dup: nothing new (Kobita Jugnauth была повторно допрошена 11 декабря в рамках расследования дела о чемоданах с Rs 114 млн. Это повторный допрос по тому же делу; новых с)
-Skipped duplicate (Defimedia): Affaire des Rs 114 millions : Kobita Jugnauth de nouveau entendue par la FCC == Маврикий и Мозамбик договорились о создании комитета экспертов высокого уровня, пока премь
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Национальное собрание: Национальный онкологический центр в центре срочного вопроса оппозиции
-LLM usage this run: 7 requests, 10576 tokens
+Skipped duplicate (Le Mauricien): ÉCONOMIE | Banque Mondiale — Maurice, plateforme d’investissement pour l’Afrique == Премьер-министр Ramgoolam встретился с двумя руководителями Всемирного банка по вопросу ро
+  dup check: new (В новой статье сообщается о двух новых событиях: 1) Два школьника были госпитализированы после употребления вещества «Pète ton crâne» (новое происшест)
+  not news (portrait/lifestyle): La caricature du Mauricien du 11 décembre 2026
+Skipped foreign news (Le Mauricien): La caricature du Mauricien du 11 décembre 2026
+LLM usage this run: 6 requests, 10006 tokens
