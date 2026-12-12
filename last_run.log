@@ -25,3 +25,16 @@ Skipped duplicate (Wazaa): Revenus du tourisme en hausse et 235 millions de doll
   leftovers fixed by GigaChat-3-Pro; still left: Cell, Centre
 Posted (Le Mauricien): Природные катастрофы — Маврикий и Индия договорились о системе раннего оповещения на мобильные телефоны
 LLM usage this run: 8 requests, 13805 tokens
+### check 3/5 at 07:45
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Taux national de réussite PSAC chute à 74,22 %, Rodrigues en tête des résultats régionaux == PSAC: 77,42% успеха у девочек против 71,06% у мальчиков
+  dup check: new (Маврикий завоевал три золотые медали и получил три квалификации на Африканские игры 2027 года по кикбоксингу; названы имена спортсменов (Jean-Naël Rav)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: light, contact, kick
+  leftovers fixed by GigaChat-3-Pro; still left: light, contact, kick
+Posted (Le Mauricien): КИКБОКСИНГ – Кубок Африки – Каир улыбнулся маврикийцам: три титула и три путёвки на Африканские игры
+  dup: nothing new ()
+Skipped duplicate (L'Express): «From Commitment to Commerce» : 4,4 milliards de dollars d’accords, et maintenant ? == ДефиКсплик | Саммит США–Африка: что означают объявленные 5,9 млрд долларов?
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): FOOTBALL – Women’s Super League (4e-5e journées) – GRSE garde le cap, HPC U20 frappe fort == Суд в Curepipe: Tevin Sithanen вновь требует снять предварительное обвинение
+LLM usage this run: 7 requests, 8131 tokens
