@@ -21,3 +21,13 @@ Posted (L'Express): Patrice Marie: «Настоящая работа начин�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Saint-Hubert : cris de colère après la mort de Chiranjeevi Ramadu == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
 LLM usage this run: 6 requests, 6820 tokens
+### check 3/5 at 12:02
+  not news (portrait/lifestyle): Vinod Mogun : de pêcheur à multimillionnaire
+Skipped foreign news (Defimedia): Vinod Mogun : de pêcheur à multimillionnaire
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Mort de Chiranjeevi Ramadu à Saint-Hubert : son père réclame justice, Vishal Shibchurn arr == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadu : Vishal Shibchurn et un second suspect arrêtés == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : « MO PREZANT MO EXKIZ A ARVIND BHOJUN » == Совместная пресс-конференция Gungapersad—Bhojun: министр образования приносит извинения пр
+LLM usage this run: 4 requests, 4633 tokens
