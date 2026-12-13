@@ -1,66 +1,11 @@
-### check 1/5 at 22:56
-New source Le Mauricien: skipped backlog, posting newest only
+### check 1/5 at 11:54
 New source Inside News: skipped backlog, posting newest only
-  not about Mauritius: [Blog] Judge Navi Pillay: Congratulations AKKA!
-Skipped foreign news (Defimedia): [Blog] Judge Navi Pillay: Congratulations AKKA!
-  dup check: new (Сообщается о пропаже 77-летней француженки Marie Ducournau на Маврикии — новое событие с новыми участниками и деталями, не связанное с ранее опубликов)
-  proofread: Marie Ducournau → Мари Дюкурро; Aurélien Thomson → Орелиен Томсон; Amélie → Амели
-Posted (Defimedia): Pointe-aux-Canonniers: 77-летняя француженка пропала в день прибытия на Маврикий
-  dup check: new (SBM Holdings Ltd объявила о разработке стратегического плана 2027–2031 (Group Strategy Reset and Transformation) с акцентом на технологии и ИИ после у)
+GigaChat balance: GigaChat-Ultra 43,333,532, GigaChat-Pro 34,551,777, GigaChat-Max 23,909,544, GigaChat 249,589,075; 311 days to go
+Posted (Defimedia): Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Торговля между Африкой и Азией: группа SBM ускоряет региональный рост и готовит дорожную карту на 2027–2031 годы
-  dup check: new (Информация о проведении Salon des Bonnes Affaires: даты (10–13 декабря), место проведения (Trianon Convention Centre), часы работы, стоимость входа и )
-  not news (portrait/lifestyle): Salon des Bonnes Affaires : tout pour la maison, la mode et les fêtes
-Skipped foreign news (Defimedia): Salon des Bonnes Affaires : tout pour la maison, la mode et les fêtes
-LLM usage this run: 9 requests, 17183 tokens
-### check 2/5 at 23:00
-  not news (portrait/lifestyle): [Supplément Spécial] Idées cadeaux : petits prix, grandes attentions
-Skipped foreign news (Defimedia): [Supplément Spécial] Idées cadeaux : petits prix, grandes attentions
-  dup: nothing new (Kee Chong Li Kwong Wing присоединился к FMP и возглавил комиссию по финансам и экономике; также утверждены две новые комиссии: юридическая и комиссия )
-Skipped duplicate (Defimedia): Kee Chong Li Kwong Wing rejoint le FMP et prend la tête de sa commission Finance et Économ == Министр анонсировал шесть новых «лежачих полицейских» на дорогах в Quatre-Bornes в ближайш
-  proofread: Patrick Assирваден → Patrick Assirvaden; "Le Centenaire de Omnicane" → "Столетие Omnicane"; Central Electricity Board → Центральное управление электроэнергетики
-  foreign words left: ×
-  leftovers fixed by GigaChat-3-Pro; still left: ×
-Posted (Defimedia): Зелёная энергия и диверсификация: Omnicane в приоритете для солнечного проекта на 40 мегаватт
-  proofread: IT Unit → IT-подразделение
-  foreign words left: IT-подразделением
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Дело Dreamer: капитан Suriya Samanboot хранит молчание о содержимом своего телефона
-LLM usage this run: 8 requests, 10471 tokens
-### check 3/5 at 23:04
+Posted (Defimedia): PSAC: ученицы Gianna Seeburruth и Nawshabah, несмотря на слепоту и трудности, добились успеха
   dup: nothing new ()
-Skipped duplicate (Defimedia): Coteau-Raffin : adieu déchirant à une fille débrouillarde et pleine de vie == Министр анонсировал шесть новых «лежачих полицейских» на дорогах в Quatre-Bornes в ближайш
-  dup check: new (Найдена смарт-часы американского делегата на саммите US-Africa Business Summit; ранее о потере часов не сообщалось.)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: US-Africa
-  leftovers fixed by GigaChat-3-Pro; still left: US-Africa
-Posted (Defimedia): Pointe-aux-Canonniers: полиция нашла смарт-часы американского делегата
-  proofread: 
-Posted (Defimedia): 148 смертей на дорогах Маврикия на 11 декабря — SI Boodhun: «Никогда не позволяйте алкоголю или наркотикам садиться за руль вместо вас»
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Совместная пресс-конференция Gungapersad—Bhojun: министр образования приносит извинения профсоюзному деятелю
-LLM usage this run: 9 requests, 12868 tokens
-### check 4/5 at 23:08
-  dup check: new (Смерть Этель Катерман в возрасте 117 лет и 111 дней; её преемницей стала Наоми Уайтхед (116 лет), первая американка на этом посту за десять лет.)
-  not about Mauritius: Ethel Caterham, doyenne de l’humanité, est décédée à 117 ans
-Skipped foreign news (Defimedia): Ethel Caterham, doyenne de l’humanité, est décédée à 117 ans
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Aadil Ameer Meea : «Nous avons remis Maurice sur la carte mondiale des affaires» == Министр анонсировал шесть новых «лежачих полицейских» на дорогах в Quatre-Bornes в ближайш
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Dossier Arvind Bhojun : Bérenger condamne les propos de Mahend Gungapersad lors de la PNQ == Совместная пресс-конференция Gungapersad—Bhojun: министр образования приносит извинения пр
-  dup: nothing new ()
-Skipped duplicate (Defimedia): PSAC 2026 : 3,530 écoliers sur 13,693 échouent == PSAC: 77,42% успеха у девочек против 71,06% у мальчиков
-LLM usage this run: 5 requests, 3466 tokens
-### check 5/5 at 23:12
-  proofread: Trianon → Trianon Convention Centre
-  foreign words left: Trianon
-  leftovers fixed by GigaChat-3-Pro; still left: Trianon
-Posted (Defimedia): [В фотографиях] Выставка «Выгодные покупки»: пользуйтесь акциями до воскресенья в Trianon
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Поступление в 7-й класс в пятницу: ажиотаж вокруг католических колледжей
-  dup check: new (В статье сообщается о присоединении экономиста и бывшего парламентария Kee Chong Li Kwong Wing к партии FMP и его назначении председателем комиссии по)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Бывший президент SBM присоединился к FMP, пока партия запускает три политические комиссии
-  not news (portrait/lifestyle): PSAC 2026 : entre fierté, déception et nouveaux départs
-Skipped foreign news (Defimedia): PSAC 2026 : entre fierté, déception et nouveaux départs
-LLM usage this run: 9 requests, 14583 tokens
+Skipped duplicate (Defimedia): Rodrigues : le cyclone tropical intense Bertrand à 1 160 km de l’île == Метеосводка: интенсивный тропический циклон Bertrand в 1865 км от Rodrigues
+  not news (portrait/lifestyle): Nilesh Bijjorun fait pousser des plantes qui dévorent des insectes!
+Skipped foreign news (Defimedia): Nilesh Bijjorun fait pousser des plantes qui dévorent des insectes!
+LLM usage this run: 6 requests, 12327 tokens
