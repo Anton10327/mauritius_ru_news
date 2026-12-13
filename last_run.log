@@ -1,55 +1,14 @@
-### check 1/5 at 11:54
+### check 1/5 at 03:32
 New source Inside News: skipped backlog, posting newest only
-GigaChat balance: GigaChat-Ultra 43,333,532, GigaChat-Pro 34,551,777, GigaChat-Max 23,909,544, GigaChat 249,589,075; 311 days to go
-Posted (Defimedia): Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
+  dup: nothing new (Арест 14 нелегальных иностранцев в Порт-Луи: национальность задержанных и их дальнейшая судьба (5 депортированы сразу, 9 помещены под стражу до высылк)
+Skipped duplicate (Le Mauricien): PORT-LOUIS – Arrestation de 14 étrangers en situation illégale == В Côte-d'Or, вчера — Rajesh Bhagwan призывает население сохранять чистоту страны
+GigaChat balance: GigaChat-Ultra 43,304,812, GigaChat-Pro 34,533,499, GigaChat-Max 23,909,544, GigaChat 249,589,075; 310 days to go
+  not news (portrait/lifestyle): ÉDUCATION | Médium d’enseignement— Langue maternelle et droits humains : la NHRC invite à la réflexi
+Skipped foreign news (Le Mauricien): ÉDUCATION | Médium d’enseignement— Langue maternelle et droits humains : la NHRC invite à la réflexi
+  not about Mauritius: Festive Spending : What Will December Really Cost You?
+Skipped foreign news (Defimedia): Festive Spending : What Will December Really Cost You?
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): PSAC: ученицы Gianna Seeburruth и Nawshabah, несмотря на слепоту и трудности, добились успеха
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Rodrigues : le cyclone tropical intense Bertrand à 1 160 km de l’île == Метеосводка: интенсивный тропический циклон Bertrand в 1865 км от Rodrigues
-  not news (portrait/lifestyle): Nilesh Bijjorun fait pousser des plantes qui dévorent des insectes!
-Skipped foreign news (Defimedia): Nilesh Bijjorun fait pousser des plantes qui dévorent des insectes!
-LLM usage this run: 6 requests, 12327 tokens
-### check 2/5 at 11:58
-  dup: nothing new (Заявление дяди о предполагаемом похищении в марте и вопросы о том, как погибший оказался на месте происшествия и во что был одет)
-Skipped duplicate (Defimedia): Mort de Chiranjeevi Ramadu : son oncle évoque un enlèvement présumé en mars == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
-  dup: nothing new (Имена погибших и пострадавшей: Cédric Grand-Port (23 года), Tojoniaina Manankasina Ranaivoson (29 лет) и Sahodraniana Fleur Ravololonirina (39 лет); M)
-Skipped duplicate (Defimedia): À Poudre-d’Or jeudi soir : trois vies fauchées dans une violente collision entre deux moto == Три человека погибли, один тяжело ранен в результате столкновения мотоциклов в Poudre-d'Or
-  proofread: Патриси Мари → Патрис Мари
-  foreign words left: Africa
-  leftovers fixed by GigaChat-3-Pro; still left: Africa
-Posted (L'Express): Patrice Marie: «Настоящая работа начинается сейчас»
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Saint-Hubert : cris de colère après la mort de Chiranjeevi Ramadu == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
-LLM usage this run: 6 requests, 6820 tokens
-### check 3/5 at 12:02
-  not news (portrait/lifestyle): Vinod Mogun : de pêcheur à multimillionnaire
-Skipped foreign news (Defimedia): Vinod Mogun : de pêcheur à multimillionnaire
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Mort de Chiranjeevi Ramadu à Saint-Hubert : son père réclame justice, Vishal Shibchurn arr == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadu : Vishal Shibchurn et un second suspect arrêtés == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « MO PREZANT MO EXKIZ A ARVIND BHOJUN » == Совместная пресс-конференция Gungapersad—Bhojun: министр образования приносит извинения пр
-LLM usage this run: 4 requests, 4633 tokens
-### check 4/5 at 12:06
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Une Française de 77 ans disparaît sur une plage de l’Île Maurice quelques heures après son == Pointe-aux-Canonniers: 77-летняя француженка пропала в день прибытия на Маврикий
-  proofread: Котó-Раффин → Котó-Раффин
-Posted (Wazaa): 12-летняя девочка утонула в Coteau Raffin, пытаясь помочь младшей сестре
-  dup check: new (В статье впервые приводятся сравнительные данные по росту туристического потока Маврикия и его конкурентов в 2025 году (3,9% против 15,1%, 13,1%, 10% )
-Posted (Defimedia): Туристическая конкурентоспособность: где находится Маврикий по сравнению с соперниками в Индийском океане?
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Cyclone Bertrand : les prévisions de trajectoire indiquent un passage à l’est de Rodrigues == Метеосводка: интенсивный тропический циклон Bertrand в 1865 км от Rodrigues
-LLM usage this run: 7 requests, 10814 tokens
-### check 5/5 at 12:10
-  not about Mauritius: Une fuite de données expose les informations personnelles de 500 000 passagers de Ryanair
-Skipped foreign news (Defimedia): Une fuite de données expose les informations personnelles de 500 000 passagers de Ryanair
-  not about Mauritius: À Paris, des manifestants défilent en soutien aux Palestiniens
-Skipped foreign news (Defimedia): À Paris, des manifestants défilent en soutien aux Palestiniens
-  dup check: new (Упоминание о присоединении Маврикия к Кейптаунской конвенции и мнение Marc Hein (Juristconsult) о том, что это открывает новые перспективы для привлеч)
-  foreign words left: Juristconsult
-  leftovers fixed by GigaChat-3-Pro; still left: Juristconsult
-Posted (Le Mauricien): Конвенция Кейптауна | Marc Hein (Juristconsult): «Возможность привлечь лизинг самолётов на Маврикий»
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Погода на Маврикии — во второй половине дня ожидаются ливни, выходы в открытое море не рекомендуются
-LLM usage this run: 8 requests, 13880 tokens
+  foreign words left: Maurice
+  leftovers fixed by GigaChat-3-Pro; still left: Maurice
+Posted (Le Mauricien): Искусство как акт солидарности в Flic-en-Flac — «За пределами берега, слова, голоса за Палестину»
+LLM usage this run: 6 requests, 11359 tokens
