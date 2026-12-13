@@ -41,3 +41,15 @@ Posted (Defimedia): Туристическая конкурентоспособ�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Cyclone Bertrand : les prévisions de trajectoire indiquent un passage à l’est de Rodrigues == Метеосводка: интенсивный тропический циклон Bertrand в 1865 км от Rodrigues
 LLM usage this run: 7 requests, 10814 tokens
+### check 5/5 at 12:10
+  not about Mauritius: Une fuite de données expose les informations personnelles de 500 000 passagers de Ryanair
+Skipped foreign news (Defimedia): Une fuite de données expose les informations personnelles de 500 000 passagers de Ryanair
+  not about Mauritius: À Paris, des manifestants défilent en soutien aux Palestiniens
+Skipped foreign news (Defimedia): À Paris, des manifestants défilent en soutien aux Palestiniens
+  dup check: new (Упоминание о присоединении Маврикия к Кейптаунской конвенции и мнение Marc Hein (Juristconsult) о том, что это открывает новые перспективы для привлеч)
+  foreign words left: Juristconsult
+  leftovers fixed by GigaChat-3-Pro; still left: Juristconsult
+Posted (Le Mauricien): Конвенция Кейптауна | Marc Hein (Juristconsult): «Возможность привлечь лизинг самолётов на Маврикий»
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Погода на Маврикии — во второй половине дня ожидаются ливни, выходы в открытое море не рекомендуются
+LLM usage this run: 8 requests, 13880 tokens
