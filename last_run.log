@@ -9,3 +9,15 @@ Skipped duplicate (Defimedia): Rodrigues : le cyclone tropical intense Bertrand 
   not news (portrait/lifestyle): Nilesh Bijjorun fait pousser des plantes qui dévorent des insectes!
 Skipped foreign news (Defimedia): Nilesh Bijjorun fait pousser des plantes qui dévorent des insectes!
 LLM usage this run: 6 requests, 12327 tokens
+### check 2/5 at 11:58
+  dup: nothing new (Заявление дяди о предполагаемом похищении в марте и вопросы о том, как погибший оказался на месте происшествия и во что был одет)
+Skipped duplicate (Defimedia): Mort de Chiranjeevi Ramadu : son oncle évoque un enlèvement présumé en mars == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
+  dup: nothing new (Имена погибших и пострадавшей: Cédric Grand-Port (23 года), Tojoniaina Manankasina Ranaivoson (29 лет) и Sahodraniana Fleur Ravololonirina (39 лет); M)
+Skipped duplicate (Defimedia): À Poudre-d’Or jeudi soir : trois vies fauchées dans une violente collision entre deux moto == Три человека погибли, один тяжело ранен в результате столкновения мотоциклов в Poudre-d'Or
+  proofread: Патриси Мари → Патрис Мари
+  foreign words left: Africa
+  leftovers fixed by GigaChat-3-Pro; still left: Africa
+Posted (L'Express): Patrice Marie: «Настоящая работа начинается сейчас»
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Saint-Hubert : cris de colère après la mort de Chiranjeevi Ramadu == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
+LLM usage this run: 6 requests, 6820 tokens
