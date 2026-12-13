@@ -36,3 +36,15 @@ Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadu : Vishal
   not about Mauritius: Gaz à effet de serre : des niveaux records dans l’atmosphère
 Skipped foreign news (Defimedia): Gaz à effet de serre : des niveaux records dans l’atmosphère
 LLM usage this run: 6 requests, 9161 tokens
+### check 4/5 at 03:44
+  dup check: new (В статье говорится о завершении реставрации Театра Порт-Луи после 8 лет работ и предполагаемой дате сдачи проекта в текущем месяце. Это новое событие,)
+  proofread: мэром Christelle Pondard обещано → мэром Christelle Pondard обещала; вновь отложенное в 2018-м → вновь отложенное в 2018 году
+Posted (Le Mauricien): Театр Port-Louis — огни снова зажигаются, и красный тоже
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Jyoti Jeetun, министр финансовых услуг: «Наркотрафик — главная проблема финансовой преступности»
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadu : Raouf Khodabaccus traite Vishal Shibchurn de «d == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
+  dup check: new (Четвёртая жертва аварии в Poudre-d’Or — Marie Chriselda Florise Nizelin, 20 лет, скончалась от полученных травм. Это новое событие: ранее сообщалось о)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Авария в Poudre-d’Or: четвёртая жертва скончалась от полученных травм
+LLM usage this run: 9 requests, 14140 tokens
