@@ -48,3 +48,15 @@ Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadu : Raouf 
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Авария в Poudre-d’Or: четвёртая жертва скончалась от полученных травм
 LLM usage this run: 9 requests, 14140 tokens
+### check 5/5 at 03:48
+  dup check: new (США намерены возобновить переговоры с Великобританией по соглашению о Чагосе (включая остров Диего-Гарсия) только в 2027 году; госсекретарь Марко Руби)
+Posted (Defimedia): Diego Garcia: Вашингтон откладывает обсуждения с Лондоном до 2027 года
+  dup check: new (Объявлена дата и тема 9-й серии Talk Series du groupe Attitude — «L’océan et nous. Et si on apportait notre grain de sel?», которая пройдёт 17 декабря)
+  not news (portrait/lifestyle): ENVIRONNEMENT – 9e ÉDITION DES TALK SERIES DU GROUPE ATTITUDE — L’océan et nous : mieux connaître po
+Skipped foreign news (Le Mauricien): ENVIRONNEMENT – 9e ÉDITION DES TALK SERIES DU GROUPE ATTITUDE — L’océan et nous : mieux connaître po
+  dup check: new (Встреча Aliko Dangote с министром Jyoti Jeetun 12 декабря для обсуждения партнёрства в финансовых услугах и бункеровке; обсуждение позиционирования Ма)
+Posted (Defimedia): Самый богатый человек Африки на Маврикии: пути партнерства в финансовых услугах и бункеровке
+  dup check: new (В статье обсуждается ситуация с энергетической безопасностью Маврикия: текущая мощность генерации (620 MW) и прогнозируемый пиковый спрос летом 600–61)
+  not news (portrait/lifestyle): Mayure Daby : «La sécurité énergétique et hydrique se prépare des années à l’avance»
+Skipped foreign news (Defimedia): Mayure Daby : «La sécurité énergétique et hydrique se prépare des années à l’avance»
+LLM usage this run: 10 requests, 15173 tokens
