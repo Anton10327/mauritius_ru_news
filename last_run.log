@@ -12,3 +12,16 @@ Skipped foreign news (Defimedia): Festive Spending : What Will December Really C
   leftovers fixed by GigaChat-3-Pro; still left: Maurice
 Posted (Le Mauricien): Искусство как акт солидарности в Flic-en-Flac — «За пределами берега, слова, голоса за Палестину»
 LLM usage this run: 6 requests, 11359 tokens
+### check 2/5 at 03:36
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Salon des Bonnes Affaires : déco, mode et saveurs sur plus de 100 stands == [В фотографиях] Выставка «Выгодные покупки»: пользуйтесь акциями до воскресенья в Trianon
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): REDM: 33 девелопера недвижимости объединились, чтобы голос сектора был услышан
+  dup check: new (Статья сообщает о количестве праздничных дней в 2027 году на Маврикии (16 дней), их распределении по будням и сравнивает это число с другими странами.)
+  not news (portrait/lifestyle): Jours fériés en 2027 : où se situe Maurice par rapport aux autres pays ?
+Skipped foreign news (Defimedia): Jours fériés en 2027 : où se situe Maurice par rapport aux autres pays ?
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Leaks
+  leftovers fixed by GigaChat-3-Pro; still left: Leaks
+Posted (Le Mauricien): Roshan Jhummun, рядовой депутат: «У NCA есть основания для существования»
+LLM usage this run: 8 requests, 13813 tokens
