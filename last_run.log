@@ -29,3 +29,12 @@ Skipped foreign news (Defimedia): Hippisme – Cumbre Vieja s’adjuge la Coupe 
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Rodrigues: предупреждение о сильном волнении с понедельника
 LLM usage this run: 10 requests, 16035 tokens
+### check 3/5 at 15:06
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Cyclone Bertrand : un passage prévu à environ 400 km à l’est de Rodrigues mardi matin == Rodrigues: предупреждение о сильном волнении с понедельника
+  not news (portrait/lifestyle): Wendy Motee : maman à 17 ans, cinq enfants à 34 ans
+Skipped foreign news (Defimedia): Wendy Motee : maman à 17 ans, cinq enfants à 34 ans
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Elle sauve sa petite sœur de la noyade : l’ultime geste héroïque de Fiona, 12 ans == 12-летняя девочка утонула в Coteau Raffin, пытаясь помочь младшей сестре
+Posted (Defimedia): Ипподром: конюшня Paul Foo Kune доминирует в сезоне 2026
+LLM usage this run: 5 requests, 7211 tokens
