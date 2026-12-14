@@ -1,62 +1,16 @@
-### check 1/5 at 03:32
-New source Inside News: skipped backlog, posting newest only
-  dup: nothing new (Арест 14 нелегальных иностранцев в Порт-Луи: национальность задержанных и их дальнейшая судьба (5 депортированы сразу, 9 помещены под стражу до высылк)
-Skipped duplicate (Le Mauricien): PORT-LOUIS – Arrestation de 14 étrangers en situation illégale == В Côte-d'Or, вчера — Rajesh Bhagwan призывает население сохранять чистоту страны
-GigaChat balance: GigaChat-Ultra 43,304,812, GigaChat-Pro 34,533,499, GigaChat-Max 23,909,544, GigaChat 249,589,075; 310 days to go
-  not news (portrait/lifestyle): ÉDUCATION | Médium d’enseignement— Langue maternelle et droits humains : la NHRC invite à la réflexi
-Skipped foreign news (Le Mauricien): ÉDUCATION | Médium d’enseignement— Langue maternelle et droits humains : la NHRC invite à la réflexi
-  not about Mauritius: Festive Spending : What Will December Really Cost You?
-Skipped foreign news (Defimedia): Festive Spending : What Will December Really Cost You?
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Maurice
-  leftovers fixed by GigaChat-3-Pro; still left: Maurice
-Posted (Le Mauricien): Искусство как акт солидарности в Flic-en-Flac — «За пределами берега, слова, голоса за Палестину»
-LLM usage this run: 6 requests, 11359 tokens
-### check 2/5 at 03:36
+### check 1/5 at 14:58
+New source Le Mauricien: skipped backlog, posting newest only
   dup: nothing new ()
-Skipped duplicate (Defimedia): Salon des Bonnes Affaires : déco, mode et saveurs sur plus de 100 stands == [В фотографиях] Выставка «Выгодные покупки»: пользуйтесь акциями до воскресенья в Trianon
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): REDM: 33 девелопера недвижимости объединились, чтобы голос сектора был услышан
-  dup check: new (Статья сообщает о количестве праздничных дней в 2027 году на Маврикии (16 дней), их распределении по будням и сравнивает это число с другими странами.)
-  not news (portrait/lifestyle): Jours fériés en 2027 : où se situe Maurice par rapport aux autres pays ?
-Skipped foreign news (Defimedia): Jours fériés en 2027 : où se situe Maurice par rapport aux autres pays ?
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Leaks
-  leftovers fixed by GigaChat-3-Pro; still left: Leaks
-Posted (Le Mauricien): Roshan Jhummun, рядовой депутат: «У NCA есть основания для существования»
-LLM usage this run: 8 requests, 13813 tokens
-### check 3/5 at 03:40
-  not news (portrait/lifestyle): Shavin Neermul: The Story of Bol So and Minn Bouille
-Skipped foreign news (Defimedia): Shavin Neermul: The Story of Bol So and Minn Bouille
-  dup check: new (Коллектив из 28 вкладчиков Silver Bank обратился к премьер-министру с требованием компенсации и мирного урегулирования по своим депозитам, указывая на)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Письмо премьер-министру — Silver Bank: вкладчики требуют компенсации от Банка Маврикия
+Skipped duplicate (Defimedia): Agression mortelle de Divesh Ramadu : Vishal Shibchurn au centre de l’enquête == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
+Proofreading GigaChat-3-Pro failed: Unterminated string starting at: line 1 column 952 (char 951)
+  proofread by qwen/qwen3.8-27b
+  proofread: Арвинд Бходжун → Arvind Bhojun; президент Union of Private Secondary Education Employees (UPSEE) → президент Union of Private Secondary Education Employees (UPSEE); совет директоров Private Secondary Education Authority (PSEA) → совет директоров Private Secondary Education Authority (PSEA); Prem Sew
+  foreign words left: Authority
+  leftovers fixed by GigaChat-3-Pro; still left: Authority
+Posted (Defimedia): PSEA: Arvind Bhojun настаивает на отставке совета директоров
   dup: nothing new ()
-Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadu : Vishal Shibchurn devant la Weekend Court ce dim == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
-  not about Mauritius: Gaz à effet de serre : des niveaux records dans l’atmosphère
-Skipped foreign news (Defimedia): Gaz à effet de serre : des niveaux records dans l’atmosphère
-LLM usage this run: 6 requests, 9161 tokens
-### check 4/5 at 03:44
-  dup check: new (В статье говорится о завершении реставрации Театра Порт-Луи после 8 лет работ и предполагаемой дате сдачи проекта в текущем месяце. Это новое событие,)
-  proofread: мэром Christelle Pondard обещано → мэром Christelle Pondard обещала; вновь отложенное в 2018-м → вновь отложенное в 2018 году
-Posted (Le Mauricien): Театр Port-Louis — огни снова зажигаются, и красный тоже
+Skipped duplicate (Defimedia): [En images] Salon des Bonnes Affaires : dernier jour pour profiter des promotions à Triano == [В фотографиях] Выставка «Выгодные покупки»: пользуйтесь акциями до воскресенья в Trianon
+  dup check: new (ExxonMobil согласилась поставлять Маврикию сжиженный природный газ (СПГ) с 2031 года из своих будущих операций в Мозамбике; об этом заявила Даниэль Пе)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Jyoti Jeetun, министр финансовых услуг: «Наркотрафик — главная проблема финансовой преступности»
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadu : Raouf Khodabaccus traite Vishal Shibchurn de «d == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
-  dup check: new (Четвёртая жертва аварии в Poudre-d’Or — Marie Chriselda Florise Nizelin, 20 лет, скончалась от полученных травм. Это новое событие: ранее сообщалось о)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Авария в Poudre-d’Or: четвёртая жертва скончалась от полученных травм
-LLM usage this run: 9 requests, 14140 tokens
-### check 5/5 at 03:48
-  dup check: new (США намерены возобновить переговоры с Великобританией по соглашению о Чагосе (включая остров Диего-Гарсия) только в 2027 году; госсекретарь Марко Руби)
-Posted (Defimedia): Diego Garcia: Вашингтон откладывает обсуждения с Лондоном до 2027 года
-  dup check: new (Объявлена дата и тема 9-й серии Talk Series du groupe Attitude — «L’océan et nous. Et si on apportait notre grain de sel?», которая пройдёт 17 декабря)
-  not news (portrait/lifestyle): ENVIRONNEMENT – 9e ÉDITION DES TALK SERIES DU GROUPE ATTITUDE — L’océan et nous : mieux connaître po
-Skipped foreign news (Le Mauricien): ENVIRONNEMENT – 9e ÉDITION DES TALK SERIES DU GROUPE ATTITUDE — L’océan et nous : mieux connaître po
-  dup check: new (Встреча Aliko Dangote с министром Jyoti Jeetun 12 декабря для обсуждения партнёрства в финансовых услугах и бункеровке; обсуждение позиционирования Ма)
-Posted (Defimedia): Самый богатый человек Африки на Маврикии: пути партнерства в финансовых услугах и бункеровке
-  dup check: new (В статье обсуждается ситуация с энергетической безопасностью Маврикия: текущая мощность генерации (620 MW) и прогнозируемый пиковый спрос летом 600–61)
-  not news (portrait/lifestyle): Mayure Daby : «La sécurité énergétique et hydrique se prépare des années à l’avance»
-Skipped foreign news (Defimedia): Mayure Daby : «La sécurité énergétique et hydrique se prépare des années à l’avance»
-LLM usage this run: 10 requests, 15173 tokens
+Posted (Defimedia): Сжиженный природный газ: ExxonMobil может начать поставки на Маврикий с 2031 года
+LLM usage this run: 9 requests, 12054 tokens
