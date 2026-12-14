@@ -38,3 +38,14 @@ Skipped foreign news (Defimedia): Wendy Motee : maman à 17 ans, cinq enfants à
 Skipped duplicate (Defimedia): Elle sauve sa petite sœur de la noyade : l’ultime geste héroïque de Fiona, 12 ans == 12-летняя девочка утонула в Coteau Raffin, пытаясь помочь младшей сестре
 Posted (Defimedia): Ипподром: конюшня Paul Foo Kune доминирует в сезоне 2026
 LLM usage this run: 5 requests, 7211 tokens
+### check 4/5 at 15:10
+  dup check: new (Une étudiante kényane de 23 ans est décédée dans un accident à Flic-en-Flac le dimanche 13 décembre; trois autres personnes ont été blessées et transp)
+  proofread: edit rejected (changed numbers, names or length)
+Failed to post https://defimedia.info/accident-flic-en-flac-une-etudiante-kenyane-de-23-ans-perd-la-vie: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+  not news (portrait/lifestyle): Son plafond menace de s’écrouler - Semintage Moideen : «Mo pe dormi avek lafreyer»
+Skipped foreign news (Defimedia): Son plafond menace de s’écrouler - Semintage Moideen : «Mo pe dormi avek lafreyer»
+  dup: nothing new ()
+Skipped duplicate (L'Express): Dinesh Burrenchobay : «Notre objectif est de faire de Maurice une destination premium» == Pointe-aux-Canonniers: 77-летняя француженка пропала в день прибытия на Маврикий
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadu : l’autopsie conclut à un choc dû à de multiples  == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
+LLM usage this run: 6 requests, 8905 tokens
