@@ -13,3 +13,13 @@ Posted (Wazaa): Банк Маврикия подвергает кредитор�
   same headline as #11: Gaz Naturel Liquéfié : ExxonMobil pourrait approvisionner Maurice à partir de 20
 Skipped duplicate (Wazaa): ExxonMobil va approvisionner l’Île Maurice en gaz naturel liquéfié dès 2031 == Сжиженный природный газ: ExxonMobil может начать поставки на Маврикий с 2031 года
 LLM usage this run: 6 requests, 10241 tokens
+### check 2/5 at 12:33
+  proofread: «без требования диплома» → «без требования диплома», но корректнее: «без необходимости иметь диплом» или «для всех независимо от наличия диплома» — однако исходный вариант допустим как стилистический выбор; «прибавку в 3 000 рупий» → «прибавку в 3 000 рупий» — верно; «ставку снова повысят» → «ставку
+Posted (Wazaa): Программа по трудоустройству молодежи: 3 ключевые реформы для борьбы с безработицей
+  dup check: new (Le PMO a ordonné une nouvelle campagne de semis de nuages pour lutter contre la sécheresse à Maurice; les autorités ne souhaitent plus attendre passiv)
+Posted (Wazaa): Канцелярия премьер-министра Маврикия распорядилась о новой кампании по засеву облаков для прекращения многомесячной засухи
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Île Maurice entre dans la dernière ligne droite avant l’évaluation de la lutte contre le b == Jyoti Jeetun, министр финансовых услуг: «Наркотрафик — главная проблема финансовой преступ
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): ДТП: 150 погибших на дорогах… а год ещё не закончился
+LLM usage this run: 8 requests, 15176 tokens
