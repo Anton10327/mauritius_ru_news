@@ -43,3 +43,15 @@ Posted (L'Express): Пропажа Marie Ducournau: поиски смещают�
   proofread: edit rejected (changed numbers, names or length)
 Posted (L'Express): Argy: молодой мотоциклист погиб в столкновении
 LLM usage this run: 8 requests, 13298 tokens
+### check 5/5 at 12:45
+  proofread: «Our Paradise lies in Our God» → Наш рай — в нашем Боге
+Posted (L'Express): [Видео] «Jalsa Salana 2026»: день, прошедший под знаком уважения и смирения
+  not news (portrait/lifestyle): Portrait l Ismael Duprat : Policier dans la peau, «Batman» dans le cœur
+Skipped foreign news (L'Express): Portrait l Ismael Duprat : Policier dans la peau, «Batman» dans le cœur
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: l’express
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (L'Express): Главные заголовки «Экспресс» за вторник, 15 декабря 2026 года
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): La Flora: изъято каннабиса на 11,5 млн рупий, обнаружено 102 куста
+LLM usage this run: 8 requests, 16108 tokens
