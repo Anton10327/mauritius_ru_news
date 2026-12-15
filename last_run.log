@@ -23,3 +23,12 @@ Skipped duplicate (Wazaa): Île Maurice entre dans la dernière ligne droite ava
   proofread: edit rejected (changed numbers, names or length)
 Posted (L'Express): ДТП: 150 погибших на дорогах… а год ещё не закончился
 LLM usage this run: 8 requests, 15176 tokens
+### check 3/5 at 12:37
+Posted (L'Express): Grade 7: второй этап перевода запланирован на 16 и 17 декабря
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): На фоне напряжённости: Rakesh Bhuckory отстранён от работы в канцелярии премьер-министра
+  dup: nothing new ()
+Skipped duplicate (L'Express): Cyclone Bertrand : Aucun avertissement en vigueur à Rodrigues == Rodrigues: предупреждение о сильном волнении с понедельника
+  dup: nothing new ()
+Skipped duplicate (L'Express): Éducation : L’UPSEE réclame un grand ménage à la PSEA == PSEA: Arvind Bhojun настаивает на отставке совета директоров
+LLM usage this run: 6 requests, 10822 tokens
