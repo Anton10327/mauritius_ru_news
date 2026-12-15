@@ -32,3 +32,14 @@ Skipped duplicate (L'Express): Cyclone Bertrand : Aucun avertissement en vigueur
   dup: nothing new ()
 Skipped duplicate (L'Express): Éducation : L’UPSEE réclame un grand ménage à la PSEA == PSEA: Arvind Bhojun настаивает на отставке совета директоров
 LLM usage this run: 6 requests, 10822 tokens
+### check 4/5 at 12:41
+  dup: nothing new ()
+Skipped duplicate (L'Express): Trafic de drogue à l’aéroport : Les passeurs changent de méthodes, la douane s’adapte == Искусство как акт солидарности в Flic-en-Flac — «За пределами берега, слова, голоса за Пал
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Смерть Chiranjeevi Ramadoo: следствие рассматривает версию перемещения тела
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Пропажа Marie Ducournau: поиски смещаются в сторону моря, сообщил Richard Duval
+  dup check: new (Молодой мотоциклист Ryan Pothiah (19 лет) погиб в аварии ночью 14-15 декабря в Argy, Flacq; пассажир — подросток 15 лет. ДТП произошло на дороге Royal)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Argy: молодой мотоциклист погиб в столкновении
+LLM usage this run: 8 requests, 13298 tokens
