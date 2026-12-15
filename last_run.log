@@ -1,62 +1,15 @@
-### check 1/5 at 14:58
+### check 1/5 at 12:29
+New source Defimedia: skipped backlog, posting newest only
 New source Le Mauricien: skipped backlog, posting newest only
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Agression mortelle de Divesh Ramadu : Vishal Shibchurn au centre de l’enquête == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
-Proofreading GigaChat-3-Pro failed: Unterminated string starting at: line 1 column 952 (char 951)
-  proofread by qwen/qwen3.8-27b
-  proofread: Арвинд Бходжун → Arvind Bhojun; президент Union of Private Secondary Education Employees (UPSEE) → президент Union of Private Secondary Education Employees (UPSEE); совет директоров Private Secondary Education Authority (PSEA) → совет директоров Private Secondary Education Authority (PSEA); Prem Sew
-  foreign words left: Authority
-  leftovers fixed by GigaChat-3-Pro; still left: Authority
-Posted (Defimedia): PSEA: Arvind Bhojun настаивает на отставке совета директоров
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [En images] Salon des Bonnes Affaires : dernier jour pour profiter des promotions à Triano == [В фотографиях] Выставка «Выгодные покупки»: пользуйтесь акциями до воскресенья в Trianon
-  dup check: new (ExxonMobil согласилась поставлять Маврикию сжиженный природный газ (СПГ) с 2031 года из своих будущих операций в Мозамбике; об этом заявила Даниэль Пе)
+New source Inside News: skipped backlog, posting newest only
+  not news (portrait/lifestyle): Stéphane Poupinel de Valencé : «Aucun projet concret n’a été conclu à ce stade»
+Skipped foreign news (L'Express): Stéphane Poupinel de Valencé : «Aucun projet concret n’a été conclu à ce stade»
+GigaChat balance: GigaChat-Ultra 43,225,970, GigaChat-Pro 34,492,275, GigaChat-Max 23,909,544, GigaChat 249,589,075; 309 days to go
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Сжиженный природный газ: ExxonMobil может начать поставки на Маврикий с 2031 года
-LLM usage this run: 9 requests, 12054 tokens
-### check 2/5 at 15:02
-  dup check: new ()
-  not news (portrait/lifestyle): Un droit, Une réalité
-Skipped foreign news (Defimedia): Un droit, Une réalité
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: HR-менеджера, Employees
-  leftovers fixed by GigaChat-3-Pro; still left: HR-менеджера, Employees
-Posted (Defimedia): Anju Bhojun: «За этим испытанием стоит целая семья»
-  dup check: new (Победа Cumbre Vieja в Aqua Springs Duke of York Cup и завоевание титула «Cheval de l’année» второй год подряд; лошадь остаётся непобеждённой в 11 стар)
-  not about Mauritius: Hippisme – Cumbre Vieja s’adjuge la Coupe d’Or
-Skipped foreign news (Defimedia): Hippisme – Cumbre Vieja s’adjuge la Coupe d’Or
-  dup check: new (Выдано официальное предупреждение о сильных волнах для Родригеса с понедельника 14 декабря по среду 16 декабря 2026 года; циклон Bertrand находится в )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Rodrigues: предупреждение о сильном волнении с понедельника
-LLM usage this run: 10 requests, 16035 tokens
-### check 3/5 at 15:06
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Cyclone Bertrand : un passage prévu à environ 400 km à l’est de Rodrigues mardi matin == Rodrigues: предупреждение о сильном волнении с понедельника
-  not news (portrait/lifestyle): Wendy Motee : maman à 17 ans, cinq enfants à 34 ans
-Skipped foreign news (Defimedia): Wendy Motee : maman à 17 ans, cinq enfants à 34 ans
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Elle sauve sa petite sœur de la noyade : l’ultime geste héroïque de Fiona, 12 ans == 12-летняя девочка утонула в Coteau Raffin, пытаясь помочь младшей сестре
-Posted (Defimedia): Ипподром: конюшня Paul Foo Kune доминирует в сезоне 2026
-LLM usage this run: 5 requests, 7211 tokens
-### check 4/5 at 15:10
-  dup check: new (Une étudiante kényane de 23 ans est décédée dans un accident à Flic-en-Flac le dimanche 13 décembre; trois autres personnes ont été blessées et transp)
-  proofread: edit rejected (changed numbers, names or length)
-Failed to post https://defimedia.info/accident-flic-en-flac-une-etudiante-kenyane-de-23-ans-perd-la-vie: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-  not news (portrait/lifestyle): Son plafond menace de s’écrouler - Semintage Moideen : «Mo pe dormi avek lafreyer»
-Skipped foreign news (Defimedia): Son plafond menace de s’écrouler - Semintage Moideen : «Mo pe dormi avek lafreyer»
-  dup: nothing new ()
-Skipped duplicate (L'Express): Dinesh Burrenchobay : «Notre objectif est de faire de Maurice une destination premium» == Pointe-aux-Canonniers: 77-летняя француженка пропала в день прибытия на Маврикий
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadu : l’autopsie conclut à un choc dû à de multiples  == Расследование смерти Chiranjeevi Ramadu: Vishal Shibchurn допрошен полицией
-LLM usage this run: 6 requests, 8905 tokens
-### check 5/5 at 15:14
-  dup check: new (Une étudiante kényane de 23 ans est décédée dans un accident à Flic-en-Flac le dimanche 13 décembre; trois autres personnes ont été blessées et transp)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): ДТП во Flic-en-Flac: 23-летняя студентка из Кении погибла
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): [Блог] Проливая слёзы по полицейским
-  not news (portrait/lifestyle): Jean Jacques Sakir : le policier qui a quitté l’uniforme pour le séga
-Skipped foreign news (Defimedia): Jean Jacques Sakir : le policier qui a quitté l’uniforme pour le séga
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Blog] Ce que le « miracle » de la M2 révèle sur nos embouteillages == Pointe-aux-Canonniers: 77-летняя француженка пропала в день прибытия на Маврикий
-LLM usage this run: 7 requests, 11242 tokens
+Posted (Wazaa): Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Hubert
+  foreign words left: Bank
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Wazaa): Банк Маврикия подвергает кредиторов проверке на прочность на фоне трёх кризисов при долге домохозяйств в 308,1 млрд рупий
+  same headline as #11: Gaz Naturel Liquéfié : ExxonMobil pourrait approvisionner Maurice à partir de 20
+Skipped duplicate (Wazaa): ExxonMobil va approvisionner l’Île Maurice en gaz naturel liquéfié dès 2031 == Сжиженный природный газ: ExxonMobil может начать поставки на Маврикий с 2031 года
+LLM usage this run: 6 requests, 10241 tokens
