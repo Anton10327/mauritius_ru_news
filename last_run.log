@@ -1,65 +1,17 @@
-### check 1/5 at 19:08
-New source Defimedia: skipped backlog, posting newest only
-New source Le Mauricien: skipped backlog, posting newest only
-New source Inside News: skipped backlog, posting newest only
-New source Wazaa: skipped backlog, posting newest only
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Возвращение к саммиту «U.S.-Africa Business Summit»: COMESA предложил маврикийским экспортёрам прибыльный рынок
-  dup check: new (В статье представлены новые финансовые показатели Банка Маврикия за 2025-26 год: доходы Rs 47,2 млрд и прибыль Rs 5 млрд на фоне укрепления. Это новая)
-Posted (L'Express): Отчёт Банка Маврикия: доходы 47,2 млрд рупий и прибыль 5 млрд на фоне укрепления
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Новым генеральным директором Организации по сахару назначен Jocelyn Kwok с января 2027 года
-  dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-Failed to post https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-LLM usage this run: 10 requests, 18243 tokens
-### check 2/5 at 19:12
-  dup check: new ()
-  proofread: Ashok Subron → Ашок Суброн; State Age Pension → Государственная пенсия по возрасту (SAP); Carer’s Allowance → пособие для лиц, осуществляющих уход
+### check 1/5 at 02:37
+  dup: nothing new ()
+Skipped duplicate (Defimedia): « Au Cœur de l’Info » : - Drogue, violence, précarité : quel rôle pour les ONG ? == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
+GigaChat balance: GigaChat-Ultra 43,102,636, GigaChat-Pro 34,418,700, GigaChat-Max 23,909,544, GigaChat 249,589,075; 307 days to go
+  dup check: new (Министр Ashok Subron официально подтвердил 15 декабря, что не будет применяться сокращение до 25% пенсии для супружеских пар — это новое заявление и к)
+  proofread: «в январе 2027 года» → «на 31 декабря 2027 года»
   foreign words left: Pension
   leftovers fixed by GigaChat-3-Pro; still left: Pension
-Failed to post https://lexpress.mu/s/ashok-subron-ma-loyaute-va-au-peuple-565883: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-  dup check: new ()
+Posted (Inside News): Пенсия по старости: снижения на 25% не будет, но какие гарантии для маврикийских пенсионеров?
+  not news (portrait/lifestyle): Métier : Saddat Barkatoolla, cordonnier par passion depuis 30 ans
+Skipped foreign news (L'Express): Métier : Saddat Barkatoolla, cordonnier par passion depuis 30 ans
+  dup check: new (Заявление директора FCC о необходимости положить конец анонимности доноров политических партий и требование законодательного регулирования; обсуждение)
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Programme
-  leftovers fixed by GigaChat-3-Pro; still left: Programme
-Posted (L'Express): Билль министерств Osman Mahomed: запущены реформы, но предстоит ещё пройти путь
-  proofread: 
-Failed to post https://lexpress.mu/s/renaissance-de-ludo-dieu-ma-sauve-565892: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-  dup: nothing new ()
-Skipped duplicate (L'Express): Financement d’acquisition : MCB apporte 160 millions de dollars au pot du rachat de Capric == MCB мобилизует 7,5 млрд рупий для финансирования поглощения Capricorn Energy компанией Gen
-LLM usage this run: 11 requests, 14188 tokens
-### check 3/5 at 19:16
-  dup check: new (Отстранение посла Инраджеита Бабуа с должности из-за обвинений в чрезмерных тратах и незаконном ввозе мебели; подтверждение от министра иностранных де)
-Failed to post https://lexpress.mu/s/indrajeet-babooa-nest-plus-ambassadeur-en-ethiopie-565891: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-  dup: nothing new ()
-Skipped duplicate (L'Express): Deuxième journée de réflexion de la FCC l  Kevin Ramkaloan : «Aucune contribution politiqu == Политическое финансирование: FCC предупреждает о взносах в обмен на услуги государства
-  dup check: new ()
-  proofread: «Carer’s Allowance» → «Carer's Allowance»
-  foreign words left: Pension, Online
-  leftovers fixed by GigaChat-3-Pro; still left: Pension, Online
-Posted (L'Express): Вопросы к Ashok Subron: «Моя лояльность принадлежит народу»
-  proofread: «Renaissance» → "Возрождение"
-Posted (L'Express): «Нуво Лар Нуво Ламисик» | Возрождение Ludo: «Бог меня спас»
-LLM usage this run: 10 requests, 10645 tokens
-### check 4/5 at 19:20
-  not news (portrait/lifestyle): Série – Essais de Maurice Lam (5/5) : Better run, and fewer where justified
-Skipped foreign news (L'Express): Série – Essais de Maurice Lam (5/5) : Better run, and fewer where justified
-  dup check: new (Рост денежной базы на 32,8% в ноябре до Rs 278,5 млрд (против Rs 209,8 млрд в октябре), причины — увеличение обязательств Банка Маврикия перед другими)
-Posted (L'Express): Денежная база: рост на 32,8% в ноябре
-Posted (L'Express): Местные сообщества | Деревенские: должно появиться около десятка новых населённых пунктов
-  dup check: new (Отстранение посла Индражита Бабуа с должности и причины: отчёт аудитора о чрезмерных покупках в Дубае и незадекларированной мебели в Эфиопии.)
-Posted (L'Express): Дипломатия: Indrajeet Babooa больше не является послом в Эфиопии
-LLM usage this run: 9 requests, 16768 tokens
-### check 5/5 at 19:24
-  dup check: new ()
-  not news (portrait/lifestyle): SARM 80's Alumni Group : Des bancs de la JSS Poudrière aux retrouvailles
-Skipped foreign news (L'Express): SARM 80's Alumni Group : Des bancs de la JSS Poudrière aux retrouvailles
-  dup: nothing new ()
-Skipped duplicate (L'Express): «Dekriptaz Turf» | Cumbre Vieja: le Graal == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
-  not news (portrait/lifestyle): 41ème anniversaire de la disparition de SSR | Navin Ramgoolam : «Il faut savoir lutter dans la vie»
-Skipped foreign news (L'Express): 41ème anniversaire de la disparition de SSR | Navin Ramgoolam : «Il faut savoir lutter dans la vie»
-  dup check: new (В статье приведены новые данные о сумме изъятых наркотиков (Rs 1,1 milliard) за 2026 год и отмечается рост синтетических наркотиков. Эти цифры не упом)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Сейзы в аэропорту: наркотики на сумму 1,1 млрд рупий перехвачены в 2026 году
-LLM usage this run: 7 requests, 12636 tokens
+  foreign words left: Blood
+  leftovers fixed by GigaChat-3-Pro; still left: Blood
+Posted (Defimedia): [Вечерний выпуск]: «FCC хочет покончить с секретностью»
+LLM usage this run: 10 requests, 14854 tokens
