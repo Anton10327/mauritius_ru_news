@@ -1,57 +1,16 @@
-### check 1/5 at 12:29
-New source Defimedia: skipped backlog, posting newest only
-New source Le Mauricien: skipped backlog, posting newest only
+### check 1/5 at 07:54
 New source Inside News: skipped backlog, posting newest only
-  not news (portrait/lifestyle): Stéphane Poupinel de Valencé : «Aucun projet concret n’a été conclu à ce stade»
-Skipped foreign news (L'Express): Stéphane Poupinel de Valencé : «Aucun projet concret n’a été conclu à ce stade»
-GigaChat balance: GigaChat-Ultra 43,225,970, GigaChat-Pro 34,492,275, GigaChat-Max 23,909,544, GigaChat 249,589,075; 309 days to go
+  dup check: new (Маврикий готовит новую юридическую процедуру против Великобритании по вопросу суверенитета над архипелагом Чагос через арбитраж в рамках Конвенции ООН)
+GigaChat balance: GigaChat-Pro 34,469,454, GigaChat-Max 23,909,544, GigaChat 249,589,075, GigaChat-Ultra 43,184,846; 308 days to go
   proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Hubert
-  foreign words left: Bank
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Wazaa): Банк Маврикия подвергает кредиторов проверке на прочность на фоне трёх кризисов при долге домохозяйств в 308,1 млрд рупий
-  same headline as #11: Gaz Naturel Liquéfié : ExxonMobil pourrait approvisionner Maurice à partir de 20
-Skipped duplicate (Wazaa): ExxonMobil va approvisionner l’Île Maurice en gaz naturel liquéfié dès 2031 == Сжиженный природный газ: ExxonMobil может начать поставки на Маврикий с 2031 года
-LLM usage this run: 6 requests, 10241 tokens
-### check 2/5 at 12:33
-  proofread: «без требования диплома» → «без требования диплома», но корректнее: «без необходимости иметь диплом» или «для всех независимо от наличия диплома» — однако исходный вариант допустим как стилистический выбор; «прибавку в 3 000 рупий» → «прибавку в 3 000 рупий» — верно; «ставку снова повысят» → «ставку
-Posted (Wazaa): Программа по трудоустройству молодежи: 3 ключевые реформы для борьбы с безработицей
-  dup check: new (Le PMO a ordonné une nouvelle campagne de semis de nuages pour lutter contre la sécheresse à Maurice; les autorités ne souhaitent plus attendre passiv)
-Posted (Wazaa): Канцелярия премьер-министра Маврикия распорядилась о новой кампании по засеву облаков для прекращения многомесячной засухи
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice entre dans la dernière ligne droite avant l’évaluation de la lutte contre le b == Jyoti Jeetun, министр финансовых услуг: «Наркотрафик — главная проблема финансовой преступ
+Posted (Defimedia): Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
+  not about Mauritius: Tourisme – Les Seychelles sacrées destination la plus romantique au monde en 2026
+Skipped foreign news (Le Mauricien): Tourisme – Les Seychelles sacrées destination la plus romantique au monde en 2026
   proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): ДТП: 150 погибших на дорогах… а год ещё не закончился
-LLM usage this run: 8 requests, 15176 tokens
-### check 3/5 at 12:37
-Posted (L'Express): Grade 7: второй этап перевода запланирован на 16 и 17 декабря
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): На фоне напряжённости: Rakesh Bhuckory отстранён от работы в канцелярии премьер-министра
-  dup: nothing new ()
-Skipped duplicate (L'Express): Cyclone Bertrand : Aucun avertissement en vigueur à Rodrigues == Rodrigues: предупреждение о сильном волнении с понедельника
-  dup: nothing new ()
-Skipped duplicate (L'Express): Éducation : L’UPSEE réclame un grand ménage à la PSEA == PSEA: Arvind Bhojun настаивает на отставке совета директоров
-LLM usage this run: 6 requests, 10822 tokens
-### check 4/5 at 12:41
-  dup: nothing new ()
-Skipped duplicate (L'Express): Trafic de drogue à l’aéroport : Les passeurs changent de méthodes, la douane s’adapte == Искусство как акт солидарности в Flic-en-Flac — «За пределами берега, слова, голоса за Пал
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Смерть Chiranjeevi Ramadoo: следствие рассматривает версию перемещения тела
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Пропажа Marie Ducournau: поиски смещаются в сторону моря, сообщил Richard Duval
-  dup check: new (Молодой мотоциклист Ryan Pothiah (19 лет) погиб в аварии ночью 14-15 декабря в Argy, Flacq; пассажир — подросток 15 лет. ДТП произошло на дороге Royal)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Argy: молодой мотоциклист погиб в столкновении
-LLM usage this run: 8 requests, 13298 tokens
-### check 5/5 at 12:45
-  proofread: «Our Paradise lies in Our God» → Наш рай — в нашем Боге
-Posted (L'Express): [Видео] «Jalsa Salana 2026»: день, прошедший под знаком уважения и смирения
-  not news (portrait/lifestyle): Portrait l Ismael Duprat : Policier dans la peau, «Batman» dans le cœur
-Skipped foreign news (L'Express): Portrait l Ismael Duprat : Policier dans la peau, «Batman» dans le cœur
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: l’express
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Главные заголовки «Экспресс» за вторник, 15 декабря 2026 года
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): La Flora: изъято каннабиса на 11,5 млн рупий, обнаружено 102 куста
-LLM usage this run: 8 requests, 16108 tokens
+Posted (Defimedia): Crève-Cœur: исчезло дизельное топливо на 850 000 рупий, предназначенное для Agalega, задержан подозреваемый
+  dup check: new (MCB мобилизовала 7,5 млрд рупий для финансирования приобретения Capricorn Energy компанией Genel Energy; сумма и структура сделки (заём на часть цены )
+  proofread: Thierry Hébraud → Тьерри Эбро
+  foreign words left: Mauritius
+  leftovers fixed by GigaChat-3-Pro; still left: Mauritius
+Posted (Wazaa): MCB мобилизует 7,5 млрд рупий для финансирования поглощения Capricorn Energy компанией Genel Energy
+LLM usage this run: 10 requests, 16577 tokens
