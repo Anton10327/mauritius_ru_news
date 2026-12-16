@@ -48,3 +48,13 @@ Skipped duplicate (L'Express): Éclairage : Après Pailles, l’épreuve de la p
   dup check: new (Инцидент с угрозой и нападением на бывшую сожительницу в Port-Louis, ранение двух полицейских при задержании 32-летнего мужчины; цитата угрозы и детал)
 Posted (Defimedia): Port-Louis: двое полицейских ранены при задержании мужчины, угрожавшего бывшей подруге
 LLM usage this run: 6 requests, 8056 tokens
+### check 5/5 at 02:53
+  not news (portrait/lifestyle): Trois ans pour convaincre… ou partir ?
+Skipped foreign news (L'Express): Trois ans pour convaincre… ou partir ?
+  dup: nothing new ()
+Skipped duplicate (L'Express): Notre cadre légal est-il prêt pour l’après-sommet ? == Возвращение к саммиту «U.S.-Africa Business Summit»: COMESA предложил маврикийским экспорт
+  not about Mauritius: Legislation : Should we ban children from social media?
+Skipped foreign news (L'Express): Legislation : Should we ban children from social media?
+  dup check: new (Объявлено о доставке более 2700 социальных домов и цели достичь 5400 к февралю 2027 года; названы промежуточные цифры (3470 к концу декабря) и статист)
+Posted (Wazaa): Более 2700 социальных жилищ сдано, цель — 5400 к февралю 2027 года
+LLM usage this run: 6 requests, 10614 tokens
