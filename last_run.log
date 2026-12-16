@@ -15,3 +15,15 @@ Skipped foreign news (L'Express): Métier : Saddat Barkatoolla, cordonnier par p
   leftovers fixed by GigaChat-3-Pro; still left: Blood
 Posted (Defimedia): [Вечерний выпуск]: «FCC хочет покончить с секретностью»
 LLM usage this run: 10 requests, 14854 tokens
+### check 2/5 at 02:41
+  dup: nothing new ()
+Skipped duplicate (L'Express): «National Crime Agency Bill» | Reza uteem : Pouvoirs renforcés pour lutter contre le crime == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Forte mobilisation policière dans le Nord : importante saisie de cannabis dans une villa ; == Торговля наркотиками — Chemin-Grenier: подразделение ADSU задержало полицейского, подозрев
+  dup check: new (Обнаружено 82,5 кг каннабиса в квартире Le Coral и проводится полицейская операция; подозревается связь с сетью yacht Dreamer. Также активно разыскива)
+  proofread: Grand-Gaube, в комплексе Coral Apartments → Grand-Gaube, в комплексе Coral Apartments; обнаружено 82,5 кг каннабиса стоимостью около 247 млн рупий → обнаружено 82,5 кг каннабиса стоимостью около 247 млн рупий; Полиция задействовала SMF, SSU, GIPM и ADSU → Полиция задействовала SMF, SSU, GIPM и ADSU;
+Posted (L'Express): Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
+  dup check: new (Третий арест: Mayur Shibchurn, сын Vishal Shibchurn, задержан; MCIT возобновляет расследование.)
+  proofread: Цент-Голетт → Цент-Голетт (название не склоняется); Валле-д’Остелог → Валле-д’Остерлог
+Posted (Inside News): Смерть Chiranjeevi Ramadu: третий арест, расследование возобновляет Major Crime Investigation Team
+LLM usage this run: 8 requests, 11544 tokens
