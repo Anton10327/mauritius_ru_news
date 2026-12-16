@@ -29,3 +29,15 @@ Posted (Defimedia): Нападение гепарда в Casela Nature Parks: п
   leftovers fixed by GigaChat-3-Pro; still left: Tribunal, des, relations, industrielles
 Posted (Le Mauricien): Казино Маврикия — угроза приватизации: профсоюзные переговорщики усиливают давление
 LLM usage this run: 11 requests, 16274 tokens
+### check 3/5 at 08:02
+  not about Mauritius: Chine – Au moins 62 morts après un séisme, les secours mobilisés dans le froid
+Skipped foreign news (Le Mauricien): Chine – Au moins 62 morts après un séisme, les secours mobilisés dans le froid
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Au Cœur de l’Info - Boni de fin d’année : comment est-il calculé et qui doit le payer ? == PSEA: Arvind Bhojun настаивает на отставке совета директоров
+  dup check: new (Муниципалитет Vacoas-Phoenix был приговорён выплатить 4 792 665 рупий компенсации двум братьям и сёстрам за незаконное превращение частной дороги в об)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Муниципалитет Vacoas-Phoenix обязан выплатить более 4,79 млн рупий в качестве компенсации брату и сестре
+Proofreading GigaChat-3-Pro failed: Expecting ',' delimiter: line 1 column 958 (char 957)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Первая кандидатура в центре внимания Transparency Mauritius
+LLM usage this run: 8 requests, 9692 tokens
