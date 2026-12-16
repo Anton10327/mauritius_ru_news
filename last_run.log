@@ -52,3 +52,17 @@ Skipped foreign news (Defimedia): Hôtellerie : 12 099 chambres sur 14 228 class
   not about Mauritius: Post-US-Africa Business Summit 2026 : Everest Wealth en discussions sur des projets estimés à Rs 4,7
 Skipped foreign news (Defimedia): Post-US-Africa Business Summit 2026 : Everest Wealth en discussions sur des projets estimés à Rs 4,7
 LLM usage this run: 7 requests, 9926 tokens
+### check 5/5 at 08:10
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Meurtre présumé de Divesh Ramadoo : le récit de Vishal Shibchurn au cœur de l’enquête == Смерть Chiranjeevi Ramadoo: следствие рассматривает версию перемещения тела
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Pann ler pou pran sime ale-la! == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
+  dup check: new (Мэрия Порт-Луи официально разрешила только один ночной рынок (Night Market) на Champ de Mars с 18 декабря по 3 января и запретила все остальные ярмарк)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Farquhar, Corderie, Nord
+  leftovers fixed by GigaChat-3-Pro; still left: Farquhar, Corderie, Nord
+Posted (Defimedia): Мэрия Port-Louis предупреждает: во время праздничного периода Night Market разрешён только на Champ de Mars
+  dup check: new (В новой статье сообщается о задержании двух мужчин и изъятии 3748 таблеток психотропных препаратов и Rs 38175 наличными в ходе операции ADSU в Rose-Be)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Трафик психотропных препаратов: ADsu прослеживает цепочку поставок, под прицелом — аптеки
+LLM usage this run: 9 requests, 9728 tokens
