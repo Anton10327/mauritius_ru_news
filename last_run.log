@@ -41,3 +41,14 @@ Proofreading GigaChat-3-Pro failed: Expecting ',' delimiter: line 1 column 958 (
   proofread by qwen/qwen3.8-27b
 Posted (Defimedia): Первая кандидатура в центре внимания Transparency Mauritius
 LLM usage this run: 8 requests, 9692 tokens
+### check 4/5 at 08:06
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института строится с момента его рождения»
+  proofread: констебль → полицейский (в оригинале constable); ASP Sooknah → инспектора Sooknah
+Posted (Le Mauricien): Торговля наркотиками — Chemin-Grenier: подразделение ADSU задержало полицейского, подозреваемого в продаже каннабиса
+  not news (portrait/lifestyle): Hôtellerie : 12 099 chambres sur 14 228 classées 4 et 5 étoiles
+Skipped foreign news (Defimedia): Hôtellerie : 12 099 chambres sur 14 228 classées 4 et 5 étoiles
+  dup check: new (Компания Everest Wealth обсуждает инвестиционные проекты на сумму около 100 млн долларов (примерно Rs 4,7 млрд) в Южной Африке после U.S.-Africa Busin)
+  not about Mauritius: Post-US-Africa Business Summit 2026 : Everest Wealth en discussions sur des projets estimés à Rs 4,7
+Skipped foreign news (Defimedia): Post-US-Africa Business Summit 2026 : Everest Wealth en discussions sur des projets estimés à Rs 4,7
+LLM usage this run: 7 requests, 9926 tokens
