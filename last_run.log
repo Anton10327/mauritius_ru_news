@@ -38,3 +38,13 @@ Skipped duplicate (L'Express): Détresse sociale : Les oubliés ont aussi des r�
   proofread: Морсельман Рафре → Морсельман Рафре; камерой наблюдения → камерой видеонаблюдения
 Posted (Defimedia): Pailles: мужчина якобы обнажил интимные части перед камерой наблюдения соседки
 LLM usage this run: 6 requests, 6109 tokens
+### check 4/5 at 02:49
+  not news (portrait/lifestyle): Visages du changement
+Skipped foreign news (L'Express): Visages du changement
+  dup: nothing new ()
+Skipped duplicate (L'Express): «National Crime Agency Bill» | Khushal Lobine : Abolition des charges provisoires réclamée == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
+  dup: nothing new ()
+Skipped duplicate (L'Express): Éclairage : Après Pailles, l’épreuve de la preuve == Возвращение к саммиту «U.S.-Africa Business Summit»: COMESA предложил маврикийским экспорт
+  dup check: new (Инцидент с угрозой и нападением на бывшую сожительницу в Port-Louis, ранение двух полицейских при задержании 32-летнего мужчины; цитата угрозы и детал)
+Posted (Defimedia): Port-Louis: двое полицейских ранены при задержании мужчины, угрожавшего бывшей подруге
+LLM usage this run: 6 requests, 8056 tokens
