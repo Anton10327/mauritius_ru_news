@@ -29,3 +29,16 @@ Failed to post https://lexpress.mu/s/renaissance-de-ludo-dieu-ma-sauve-565892: (
   dup: nothing new ()
 Skipped duplicate (L'Express): Financement d’acquisition : MCB apporte 160 millions de dollars au pot du rachat de Capric == MCB мобилизует 7,5 млрд рупий для финансирования поглощения Capricorn Energy компанией Gen
 LLM usage this run: 11 requests, 14188 tokens
+### check 3/5 at 19:16
+  dup check: new (Отстранение посла Инраджеита Бабуа с должности из-за обвинений в чрезмерных тратах и незаконном ввозе мебели; подтверждение от министра иностранных де)
+Failed to post https://lexpress.mu/s/indrajeet-babooa-nest-plus-ambassadeur-en-ethiopie-565891: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+  dup: nothing new ()
+Skipped duplicate (L'Express): Deuxième journée de réflexion de la FCC l  Kevin Ramkaloan : «Aucune contribution politiqu == Политическое финансирование: FCC предупреждает о взносах в обмен на услуги государства
+  dup check: new ()
+  proofread: «Carer’s Allowance» → «Carer's Allowance»
+  foreign words left: Pension, Online
+  leftovers fixed by GigaChat-3-Pro; still left: Pension, Online
+Posted (L'Express): Вопросы к Ashok Subron: «Моя лояльность принадлежит народу»
+  proofread: «Renaissance» → "Возрождение"
+Posted (L'Express): «Нуво Лар Нуво Ламисик» | Возрождение Ludo: «Бог меня спас»
+LLM usage this run: 10 requests, 10645 tokens
