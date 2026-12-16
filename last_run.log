@@ -42,3 +42,12 @@ Posted (L'Express): Вопросы к Ashok Subron: «Моя лояльност�
   proofread: «Renaissance» → "Возрождение"
 Posted (L'Express): «Нуво Лар Нуво Ламисик» | Возрождение Ludo: «Бог меня спас»
 LLM usage this run: 10 requests, 10645 tokens
+### check 4/5 at 19:20
+  not news (portrait/lifestyle): Série – Essais de Maurice Lam (5/5) : Better run, and fewer where justified
+Skipped foreign news (L'Express): Série – Essais de Maurice Lam (5/5) : Better run, and fewer where justified
+  dup check: new (Рост денежной базы на 32,8% в ноябре до Rs 278,5 млрд (против Rs 209,8 млрд в октябре), причины — увеличение обязательств Банка Маврикия перед другими)
+Posted (L'Express): Денежная база: рост на 32,8% в ноябре
+Posted (L'Express): Местные сообщества | Деревенские: должно появиться около десятка новых населённых пунктов
+  dup check: new (Отстранение посла Индражита Бабуа с должности и причины: отчёт аудитора о чрезмерных покупках в Дубае и незадекларированной мебели в Эфиопии.)
+Posted (L'Express): Дипломатия: Indrajeet Babooa больше не является послом в Эфиопии
+LLM usage this run: 9 requests, 16768 tokens
