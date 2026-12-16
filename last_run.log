@@ -13,3 +13,19 @@ Posted (Wazaa): Новым генеральным директором Орга�
   proofread: edit rejected (changed numbers, names or length)
 Failed to post https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 LLM usage this run: 10 requests, 18243 tokens
+### check 2/5 at 19:12
+  dup check: new ()
+  proofread: Ashok Subron → Ашок Суброн; State Age Pension → Государственная пенсия по возрасту (SAP); Carer’s Allowance → пособие для лиц, осуществляющих уход
+  foreign words left: Pension
+  leftovers fixed by GigaChat-3-Pro; still left: Pension
+Failed to post https://lexpress.mu/s/ashok-subron-ma-loyaute-va-au-peuple-565883: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+  dup check: new ()
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Programme
+  leftovers fixed by GigaChat-3-Pro; still left: Programme
+Posted (L'Express): Билль министерств Osman Mahomed: запущены реформы, но предстоит ещё пройти путь
+  proofread: 
+Failed to post https://lexpress.mu/s/renaissance-de-ludo-dieu-ma-sauve-565892: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+  dup: nothing new ()
+Skipped duplicate (L'Express): Financement d’acquisition : MCB apporte 160 millions de dollars au pot du rachat de Capric == MCB мобилизует 7,5 млрд рупий для финансирования поглощения Capricorn Energy компанией Gen
+LLM usage this run: 11 requests, 14188 tokens
