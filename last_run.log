@@ -27,3 +27,14 @@ Posted (L'Express): Дело Dreamer: 82,5 кг каннабиса, найден
   proofread: Цент-Голетт → Цент-Голетт (название не склоняется); Валле-д’Остелог → Валле-д’Остерлог
 Posted (Inside News): Смерть Chiranjeevi Ramadu: третий арест, расследование возобновляет Major Crime Investigation Team
 LLM usage this run: 8 requests, 11544 tokens
+### check 3/5 at 02:45
+  dup: nothing new ()
+Skipped duplicate (L'Express): «National Crime Agency Bill» | Roshan Jhummun : «Certains s’opposent pour le plaisir de s’ == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
+  dup: nothing new ()
+Skipped duplicate (L'Express): «National Crime Agency Bill» | Paul Bérenger : Plaidoirie pour un «National Police Service == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
+  dup: nothing new ()
+Skipped duplicate (L'Express): Détresse sociale : Les oubliés ont aussi des rêves == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
+  dup check: new (В статье описан новый случай предполагаемого сексуального домогательства: 38-летняя женщина обвиняет соседа в эксгибиционизме перед камерой видеонаблю)
+  proofread: Морсельман Рафре → Морсельман Рафре; камерой наблюдения → камерой видеонаблюдения
+Posted (Defimedia): Pailles: мужчина якобы обнажил интимные части перед камерой наблюдения соседки
+LLM usage this run: 6 requests, 6109 tokens
