@@ -1,68 +1,15 @@
-### check 1/5 at 07:54
+### check 1/5 at 19:08
+New source Defimedia: skipped backlog, posting newest only
+New source Le Mauricien: skipped backlog, posting newest only
 New source Inside News: skipped backlog, posting newest only
-  dup check: new (Маврикий готовит новую юридическую процедуру против Великобритании по вопросу суверенитета над архипелагом Чагос через арбитраж в рамках Конвенции ООН)
-GigaChat balance: GigaChat-Pro 34,469,454, GigaChat-Max 23,909,544, GigaChat 249,589,075, GigaChat-Ultra 43,184,846; 308 days to go
+New source Wazaa: skipped backlog, posting newest only
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
-  not about Mauritius: Tourisme – Les Seychelles sacrées destination la plus romantique au monde en 2026
-Skipped foreign news (Le Mauricien): Tourisme – Les Seychelles sacrées destination la plus romantique au monde en 2026
+Posted (L'Express): Возвращение к саммиту «U.S.-Africa Business Summit»: COMESA предложил маврикийским экспортёрам прибыльный рынок
+  dup check: new (В статье представлены новые финансовые показатели Банка Маврикия за 2025-26 год: доходы Rs 47,2 млрд и прибыль Rs 5 млрд на фоне укрепления. Это новая)
+Posted (L'Express): Отчёт Банка Маврикия: доходы 47,2 млрд рупий и прибыль 5 млрд на фоне укрепления
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Crève-Cœur: исчезло дизельное топливо на 850 000 рупий, предназначенное для Agalega, задержан подозреваемый
-  dup check: new (MCB мобилизовала 7,5 млрд рупий для финансирования приобретения Capricorn Energy компанией Genel Energy; сумма и структура сделки (заём на часть цены )
-  proofread: Thierry Hébraud → Тьерри Эбро
-  foreign words left: Mauritius
-  leftovers fixed by GigaChat-3-Pro; still left: Mauritius
-Posted (Wazaa): MCB мобилизует 7,5 млрд рупий для финансирования поглощения Capricorn Energy компанией Genel Energy
-LLM usage this run: 10 requests, 16577 tokens
-### check 2/5 at 07:58
+Posted (Wazaa): Новым генеральным директором Организации по сахару назначен Jocelyn Kwok с января 2027 года
+  dup check: new ()
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Политическое финансирование: FCC предупреждает о взносах в обмен на услуги государства
-  dup check: new (Обвинение подростка в сексуальном насилии со стороны работодателя, арест подозреваемого и его появление перед судом с предварительным обвинением; отка)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Предполагаемое сексуальное насилие: 15-летняя девушка обвиняет своего работодателя
-  proofread: «Big Cat Encounters» → «Близкое знакомство с большими кошками»
-  foreign words left: Big, Unit
-  leftovers fixed by GigaChat-3-Pro; still left: IT-подразделения
-Posted (Defimedia): Нападение гепарда в Casela Nature Parks: полиция установила личность туристки из Индии
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Tribunal, des, relations, industrielles
-  leftovers fixed by GigaChat-3-Pro; still left: Tribunal, des, relations, industrielles
-Posted (Le Mauricien): Казино Маврикия — угроза приватизации: профсоюзные переговорщики усиливают давление
-LLM usage this run: 11 requests, 16274 tokens
-### check 3/5 at 08:02
-  not about Mauritius: Chine – Au moins 62 morts après un séisme, les secours mobilisés dans le froid
-Skipped foreign news (Le Mauricien): Chine – Au moins 62 morts après un séisme, les secours mobilisés dans le froid
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Au Cœur de l’Info - Boni de fin d’année : comment est-il calculé et qui doit le payer ? == PSEA: Arvind Bhojun настаивает на отставке совета директоров
-  dup check: new (Муниципалитет Vacoas-Phoenix был приговорён выплатить 4 792 665 рупий компенсации двум братьям и сёстрам за незаконное превращение частной дороги в об)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Муниципалитет Vacoas-Phoenix обязан выплатить более 4,79 млн рупий в качестве компенсации брату и сестре
-Proofreading GigaChat-3-Pro failed: Expecting ',' delimiter: line 1 column 958 (char 957)
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Первая кандидатура в центре внимания Transparency Mauritius
-LLM usage this run: 8 requests, 9692 tokens
-### check 4/5 at 08:06
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института строится с момента его рождения»
-  proofread: констебль → полицейский (в оригинале constable); ASP Sooknah → инспектора Sooknah
-Posted (Le Mauricien): Торговля наркотиками — Chemin-Grenier: подразделение ADSU задержало полицейского, подозреваемого в продаже каннабиса
-  not news (portrait/lifestyle): Hôtellerie : 12 099 chambres sur 14 228 classées 4 et 5 étoiles
-Skipped foreign news (Defimedia): Hôtellerie : 12 099 chambres sur 14 228 classées 4 et 5 étoiles
-  dup check: new (Компания Everest Wealth обсуждает инвестиционные проекты на сумму около 100 млн долларов (примерно Rs 4,7 млрд) в Южной Африке после U.S.-Africa Busin)
-  not about Mauritius: Post-US-Africa Business Summit 2026 : Everest Wealth en discussions sur des projets estimés à Rs 4,7
-Skipped foreign news (Defimedia): Post-US-Africa Business Summit 2026 : Everest Wealth en discussions sur des projets estimés à Rs 4,7
-LLM usage this run: 7 requests, 9926 tokens
-### check 5/5 at 08:10
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Meurtre présumé de Divesh Ramadoo : le récit de Vishal Shibchurn au cœur de l’enquête == Смерть Chiranjeevi Ramadoo: следствие рассматривает версию перемещения тела
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Pann ler pou pran sime ale-la! == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
-  dup check: new (Мэрия Порт-Луи официально разрешила только один ночной рынок (Night Market) на Champ de Mars с 18 декабря по 3 января и запретила все остальные ярмарк)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Farquhar, Corderie, Nord
-  leftovers fixed by GigaChat-3-Pro; still left: Farquhar, Corderie, Nord
-Posted (Defimedia): Мэрия Port-Louis предупреждает: во время праздничного периода Night Market разрешён только на Champ de Mars
-  dup check: new (В новой статье сообщается о задержании двух мужчин и изъятии 3748 таблеток психотропных препаратов и Rs 38175 наличными в ходе операции ADSU в Rose-Be)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Трафик психотропных препаратов: ADsu прослеживает цепочку поставок, под прицелом — аптеки
-LLM usage this run: 9 requests, 9728 tokens
+Failed to post https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+LLM usage this run: 10 requests, 18243 tokens
