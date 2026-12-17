@@ -45,3 +45,13 @@ Posted (L'Express): Кикбоксинг: наставник Judex Jeannot уш�
   dup: nothing new ()
 Skipped duplicate (L'Express): White christmas : À Tribeca Mall, la magie de Noël se vit en grand == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
 LLM usage this run: 7 requests, 11158 tokens
+### check 5/5 at 03:51
+  not news (portrait/lifestyle): Manière de voir | Réformes de la Constitution : Fixer des statuts définitifs à nos problèmes sociéta
+Skipped foreign news (L'Express): Manière de voir | Réformes de la Constitution : Fixer des statuts définitifs à nos problèmes sociéta
+  dup: nothing new ()
+Skipped duplicate (L'Express): [Reportage] Résidence Caroline : Un boulevard pour le trafic de drogue == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
+  dup check: new (Арест Jeshua Nathanael Grandport после нападения на трёх полицейских в Grand-Baie 15 декабря — это новое событие с новыми участниками и деталями инцид)
+Posted (L'Express): Grand-Baie: Jeshua Nathanael Grandport арестован после нападения на троих полицейских
+  dup: nothing new (Смерть 70-летнего французского туриста Мишеля Шведерале в результате утопления на Маврикии 15 декабря; подробности о месте происшествия (лагун у отеля)
+Skipped duplicate (L'Express): Drame au Morne : Un touriste Français de 70 ans meurt noyé == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
+LLM usage this run: 6 requests, 9893 tokens
