@@ -12,3 +12,17 @@ Skipped foreign news (Defimedia): Évolution des ventes - Immobilier de luxe : �
   proofread: Расходы на нефтепродукты за десять месяцев достигли 100,2 млрд рупий — на 41,12 млрд больше, чем годом ранее. → Расходы на нефтепродукты за десять месяцев достигли 100,2 млрд рупий — на 41,12 млрд больше, чем в предыдущем году.
 Posted (Defimedia): Импорт: Маврикий потратил 151,57 млрд рупий на продукты питания и нефть
 LLM usage this run: 9 requests, 14082 tokens
+### check 2/5 at 00:05
+  dup check: new (Арест 24-летнего мужчины в Saint-Pierre по подозрению в семи кражах и его признание во время допроса.)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Moka, Marcos
+  leftovers fixed by GigaChat-3-Pro; still left: Moka, Marcos
+Posted (Defimedia): Saint-Pierre: подозреваемый признался в семи кражах после полицейской операции
+  not news (portrait/lifestyle): Le terrain est-il à celui qui l’occupe ?
+Skipped foreign news (Defimedia): Le terrain est-il à celui qui l’occupe ?
+  dup check: new (Rakesh Bhuckory a démissionné de son poste de chef de cabinet du Premier ministre après que son contrat n’a pas été renouvelé; le Premier ministre lui)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Rakesh Bhuckory уходит с поста главы аппарата премьер-министра на фоне реорганизации канцелярии премьер-министра
+  not about Mauritius: Casques bleus népalais tués en Syrie : le Népal réclame une enquête indépendante sur l’attaque israé
+Skipped foreign news (Defimedia): Casques bleus népalais tués en Syrie : le Népal réclame une enquête indépendante sur l’attaque israé
+LLM usage this run: 9 requests, 15047 tokens
