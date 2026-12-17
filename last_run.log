@@ -22,3 +22,13 @@ Skipped duplicate (L'Express): Rodrigues : L’Assemblée régionale dissoute ==
   dup: nothing new ()
 Skipped duplicate (Wazaa): Île Maurice dépense 151,57 milliards de roupies mauriciennes pour l’alimentation et le car == Импорт: Маврикий потратил 151,57 млрд рупий на продукты питания и нефть
 LLM usage this run: 5 requests, 6317 tokens
+### check 3/5 at 03:43
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Баскетбол — бывший игрок НБА Jerome Williams провёл мастер-класс в зале Phoenix: баскетбол на службе мира
+  dup: nothing new ()
+Skipped duplicate (L'Express): Financement politique : Reza Uteem nuance l’image des politiciens == Политическое финансирование: FCC предупреждает о взносах в обмен на услуги государства
+  dup: nothing new (MBA призывает к бдительности в связи с киберугрозами во время праздников; перечислены виды кибератак (фишинг, кража личности, вредоносное ПО и др.).)
+Skipped duplicate (L'Express): Fêtes de fin d'année : La Mauritius Bankers Association appelle à la vigilance face aux cy == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
+  dup check: new (CERT-MU a émis une alerte de sécurité de niveau élevé le 15 décembre contre la recrudescence des arnaques en ligne pendant les fêtes (faux sites march)
+Posted (L'Express): Киберпреступность в праздничный период: CERT-MU предупреждает о всплеске мошенничества
+LLM usage this run: 7 requests, 10130 tokens
