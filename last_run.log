@@ -12,3 +12,13 @@ Skipped foreign news (Le Mauricien): Canada – Un nouvel antibiotique découver
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (L'Express): Artemis Curepipe Hospital: выручка выросла на 72% через три с половиной года после открытия
 LLM usage this run: 8 requests, 10732 tokens
+### check 2/5 at 03:39
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Специальный выпуск бюллетеня генпрокуратуры: 57 212 уголовных дел ожидают рассмотрения
+  dup: nothing new ()
+Skipped duplicate (L'Express): Après deux années marquées par la maladie : Ludo (Mr Love) annonce sa «renaissance» par un == «Нуво Лар Нуво Ламисик» | Возрождение Ludo: «Бог меня спас»
+  dup: nothing new ()
+Skipped duplicate (L'Express): Rodrigues : L’Assemblée régionale dissoute == Rodrigues: региональные выборы назначены на 7 февраля 2027 года
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Île Maurice dépense 151,57 milliards de roupies mauriciennes pour l’alimentation et le car == Импорт: Маврикий потратил 151,57 млрд рупий на продукты питания и нефть
+LLM usage this run: 5 requests, 6317 tokens
