@@ -32,3 +32,16 @@ Skipped duplicate (L'Express): Fêtes de fin d'année : La Mauritius Bankers Ass
   dup check: new (CERT-MU a émis une alerte de sécurité de niveau élevé le 15 décembre contre la recrudescence des arnaques en ligne pendant les fêtes (faux sites march)
 Posted (L'Express): Киберпреступность в праздничный период: CERT-MU предупреждает о всплеске мошенничества
 LLM usage this run: 7 requests, 10130 tokens
+### check 4/5 at 03:47
+  not about Mauritius: [Manière de voir] Le mal du siècle ? l Quand le stress survient : suivi d’une dépression
+Skipped foreign news (L'Express): [Manière de voir] Le mal du siècle ? l Quand le stress survient : suivi d’une dépression
+  dup: nothing new ()
+Skipped duplicate (L'Express): Beach soccer - FIFA Indian Ocean U14 Girls Island Festival : Nos représentantes décrochent == Пляжный футбол — фестиваль FIFA Indian Ocean U14 Girls Island Festival (Махе): Мадагаскар 
+  dup check: new (Judex Jeannot, национальный тренер по кикбоксингу на Маврикии, скончался в возрасте 67 лет после обморока в спортзале; это новое событие, не упоминавш)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: African
+  leftovers fixed by GigaChat-3-Pro; still left: African
+Posted (L'Express): Кикбоксинг: наставник Judex Jeannot ушёл из жизни
+  dup: nothing new ()
+Skipped duplicate (L'Express): White christmas : À Tribeca Mall, la magie de Noël se vit en grand == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
+LLM usage this run: 7 requests, 11158 tokens
