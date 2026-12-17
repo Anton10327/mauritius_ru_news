@@ -41,3 +41,16 @@ Skipped foreign news (Inside News): Maurice–Paris à Noël : pourquoi une vali
   dup: nothing new (Указано точное количество завершённых объектов (2950), число семей, получивших ключи (662), процент тех, кто испытывает трудности с получением кредита)
 Skipped duplicate (Le Mauricien): Logement social : 65 % des demandeurs éligibles peinent à obtenir un prêt == Более 2700 социальных жилищ сдано, цель — 5400 к февралю 2027 года
 LLM usage this run: 7 requests, 10588 tokens
+### check 4/5 at 13:09
+  dup check: new ()
+Posted (Defimedia): NCE: более 14 200 кандидатов узнают своё школьное будущее в этот четверг
+  proofread: встречились → встретились
+Posted (Le Mauricien): ТЕННИС – Чемпионат Маврикия UBP 2026 – несколько поколений встретились в Petit-Camp
+  dup check: new (В статье перечислены 110 вакансий на Маврикии: 100 в частном секторе (включая ER Group, Ecoasis, Caudan Security и др.), 7 в государственном/публичном)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Rodrigues, Officer
+  leftovers fixed by GigaChat-3-Pro; still left: Rodrigues, Officer
+Posted (Inside News): Работа на Маврикии: ER Group, Ecoasis, Caudan Security и госсектор нанимают сотрудников
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): SÉCURITÉ SOCIALE | Rapport de la commission des experts — Subron : « Le GM a déjà rejeté l == Пенсия по старости: снижения на 25% не будет, но какие гарантии для маврикийских пенсионер
+LLM usage this run: 10 requests, 16891 tokens
