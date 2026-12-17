@@ -11,3 +11,13 @@ Posted (Defimedia): Безопасность на дорогах: Dharam Gokhool
   dup: nothing new ()
 Skipped duplicate (Defimedia): NCE 2026 : Un taux de réussite de 70,2 % == NCE: более 14 200 кандидатов узнают своё школьное будущее в этот четверг
 LLM usage this run: 6 requests, 6317 tokens
+### check 2/5 at 19:47
+  not about Mauritius: Syrie : Ankara dénonce une attaque israélienne contre un poste de l'ONU au « mépris du droit interna
+Skipped foreign news (Defimedia): Syrie : Ankara dénonce une attaque israélienne contre un poste de l'ONU au « mépris du droit interna
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Chiranjeevi Ramadoo, 32 ans, battu à mort - Sa mère : «Zot inn bat li kouma enn lisien, ko == Смерть Chiranjeevi Ramadu: третий арест, расследование возобновляет Major Crime Investigat
+  dup: nothing new ()
+Skipped duplicate (Defimedia): NCE 2026 : 1 973 élèves admis dans les académies == NCE: более 14 200 кандидатов узнают своё школьное будущее в этот четверг
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Беспорядки в ночь с 12 на 13 октября 2026 года — разграбление в Beau-Bassin: трое мужчин приговорены к тюремному заключению
+LLM usage this run: 5 requests, 8706 tokens
