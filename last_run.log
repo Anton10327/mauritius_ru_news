@@ -1,67 +1,13 @@
-### check 1/5 at 12:57
+### check 1/5 at 19:43
+New source Le Mauricien: skipped backlog, posting newest only
+New source Inside News: skipped backlog, posting newest only
   dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : des averses localisées attendues ce jeudi, jusqu’à 33 °C sur les côtes == Погода на Маврикии: до 33°C в этот четверг, осторожность в море
-  not about Mauritius: Gaza : des jumeaux siamois meurent faute d’avoir pu être évacués pour être opérés
-Skipped foreign news (Defimedia): Gaza : des jumeaux siamois meurent faute d’avoir pu être évacués pour être opérés
-  dup check: new (В статье говорится о планах французского правительства запретить доступ к социальным сетям для лиц младше 15 лет с 1 апреля и о том, что законопроект )
-  not about Mauritius: France : vers une interdiction des réseaux sociaux aux moins de 15 ans dès le 1er avril
-Skipped foreign news (Defimedia): France : vers une interdiction des réseaux sociaux aux moins de 15 ans dès le 1er avril
-  not about Mauritius: France : Grenoble met fin à son jumelage avec Rehovot en invoquant le silence de la ville israélienn
-Skipped foreign news (Defimedia): France : Grenoble met fin à son jumelage avec Rehovot en invoquant le silence de la ville israélienn
-LLM usage this run: 5 requests, 10634 tokens
-### check 2/5 at 13:01
-  not about Mauritius: Inde : le bilan de l’explosion dans une mine de charbon s’alourdit à 18 morts
-Skipped foreign news (Defimedia): Inde : le bilan de l’explosion dans une mine de charbon s’alourdit à 18 morts
-  dup check: new (В статье говорится о снижении на 25% новых случаев ВИЧ среди маврикийцев за первое полугодие 2026 года и запуске пилотного проекта по профилактике и и)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: PrEP
-  leftovers fixed by GigaChat-3-Pro; still left: PrEP
-Posted (Le Mauricien): ВИЧ: снижение на 25% новых случаев, наиболее затронуты люди 25–34 лет
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): L'Aventure du Sucre | Museomix: наследие в эпоху цифровых инноваций
-  dup check: new (Предложена финансовая помощь в размере Rs 500 000 на дом для реабилитации старых домов EDC с асбестом и временная субсидия Rs 30 000 на временное жиль)
-  proofread: Shakeel Mohamed → Shakeel Mohamed (без изменений); Solid Waste Management Division → Solid Waste Management Division (без изменений); National Housing Development Company → National Housing Development Company (без изменений)
-  foreign words left: and
-  leftovers fixed by GigaChat-3-Pro; still left: and
-Posted (Le Mauricien): Дома EDC и асбест: владельцам предложено по 500 000 рупий на реконструкцию жилья
-LLM usage this run: 11 requests, 17748 tokens
-### check 3/5 at 13:05
-  dup check: new (Новый барометр Youth Employment Programme: увеличен максимальный размер ежемесячной выплаты до Rs 19 000, расширены условия доступа для молодых людей )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Inside News): YEP: до 19 000 рупий в месяц и компенсация проезда с января
-  dup check: new (Подозревается участие 10-летнего ребёнка в краже Rs 133 000 из дома мужчины; ребёнок признался CID, что действовал с другим ребёнком (6 лет) по указан)
-LLM error 500: {"status":500,"message":"","error_details":{"http_status":500,"user_message":"Internal Server Error"}}
-
-Google Translate failed: TooManyRequests
-Google Translate failed: TooManyRequests
-  proofread: подозревается в участии → подозревается в причастности; из шкафа в доме 38-летнего мужчины → из шкафа в доме 38-летнего мужчины; в Конгомахе → в Конгоме; уголовном розыске Тру-о-Биш → в уголовном розыске Тру-о-Биш; по предполагаемому указанию жителя → по предполагаемому указанию жителя квартала
-Posted (Defimedia): Congomah: 10-летний ребенок подозревается в участии в краже 133 000 рупий
-  not news (portrait/lifestyle): Maurice–Paris à Noël : pourquoi une valise de 22 kg peut coûter 325 € de plus
-Skipped foreign news (Inside News): Maurice–Paris à Noël : pourquoi une valise de 22 kg peut coûter 325 € de plus
-  dup: nothing new (Указано точное количество завершённых объектов (2950), число семей, получивших ключи (662), процент тех, кто испытывает трудности с получением кредита)
-Skipped duplicate (Le Mauricien): Logement social : 65 % des demandeurs éligibles peinent à obtenir un prêt == Более 2700 социальных жилищ сдано, цель — 5400 к февралю 2027 года
-LLM usage this run: 7 requests, 10588 tokens
-### check 4/5 at 13:09
-  dup check: new ()
-Posted (Defimedia): NCE: более 14 200 кандидатов узнают своё школьное будущее в этот четверг
-  proofread: встречились → встретились
-Posted (Le Mauricien): ТЕННИС – Чемпионат Маврикия UBP 2026 – несколько поколений встретились в Petit-Camp
-  dup check: new (В статье перечислены 110 вакансий на Маврикии: 100 в частном секторе (включая ER Group, Ecoasis, Caudan Security и др.), 7 в государственном/публичном)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Rodrigues, Officer
-  leftovers fixed by GigaChat-3-Pro; still left: Rodrigues, Officer
-Posted (Inside News): Работа на Маврикии: ER Group, Ecoasis, Caudan Security и госсектор нанимают сотрудников
+Skipped duplicate (Wazaa): Plafond d’indemnisation de 50 000 roupies dans le privé: avertissements sur des troubles s == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): SÉCURITÉ SOCIALE | Rapport de la commission des experts — Subron : « Le GM a déjà rejeté l == Пенсия по старости: снижения на 25% не будет, но какие гарантии для маврикийских пенсионер
-LLM usage this run: 10 requests, 16891 tokens
-### check 5/5 at 13:13
-  dup check: new (Предложение частного сектора ограничить компенсацию заработной платы порогом в 50 000 рупий и критика этого предложения со стороны профсоюзного деятел)
-Posted (Defimedia): Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
-  foreign words left: Indian, Girls, Festival, ×
-  leftovers fixed by GigaChat-3-Pro; still left: Indian, Girls, Festival, ×
-Posted (Le Mauricien): Пляжный футбол — фестиваль FIFA Indian Ocean U14 Girls Island Festival (Махе): Мадагаскар — победитель, Маврикий — второй
-  not news (portrait/lifestyle): Congés annuels à Maurice : que deviennent les jours non pris ?
-Skipped foreign news (Inside News): Congés annuels à Maurice : que deviennent les jours non pris ?
+Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadoo : un sabre de samouraï au cœur des investigation == Смерть Chiranjeevi Ramadu: третий арест, расследование возобновляет Major Crime Investigat
+  dup check: new (В статье говорится о призыве президента Dharam Gokhool к ответственности на дорогах в связи с праздниками и упоминается статистика смертности (130 пог)
+  proofread: Дхарам Гокхул → Дхарам Гокхул
+Posted (Defimedia): Безопасность на дорогах: Dharam Gokhool призывает к ответственности в преддверии праздников
   dup: nothing new ()
-Skipped duplicate (Defimedia): Soupçons de connexion avec l’affaire Dreamer: Près de 165 kilos de cannabis saisis à Grand == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
-LLM usage this run: 8 requests, 11948 tokens
+Skipped duplicate (Defimedia): NCE 2026 : Un taux de réussite de 70,2 % == NCE: более 14 200 кандидатов узнают своё школьное будущее в этот четверг
+LLM usage this run: 6 requests, 6317 tokens
