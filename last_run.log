@@ -37,3 +37,14 @@ Skipped duplicate (Defimedia): NCE 2026 : malgré des révisions perturbées par
   dup: nothing new ()
 Skipped duplicate (Wazaa): Saisie d’un chargement de cannabis d’une valeur de 272,25 millions de roupies mauriciennes == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
 LLM usage this run: 5 requests, 7285 tokens
+### check 4/5 at 00:13
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Autobus électriques : 60 véhicules pourraient bénéficier d’un financement == Билль министерств Osman Mahomed: запущены реформы, но предстоит ещё пройти путь
+  dup check: new (Арестован новый подозреваемый — мужчина 22 лет, который признался в получении Rs 1000 от ребёнка и был опознан им при процедуре идентификации; он пред)
+  proofread: «после задержания» → «после допроса»; Criminal Investigation Division → Отдел уголовных расследований CID
+Posted (Defimedia): Кража в Congomah: 22-летнего мужчину арестовали после допроса 10-летнего ребёнка
+  dup: nothing new (Статья посвящена празднованию Дня мировой арабской языковой культуры 17 декабря в Port-Louis, организованному Arabic Speaking Union при поддержке мини)
+Skipped duplicate (Defimedia): Journée mondiale de la langue arabe : la diversité culturelle et le dialogue à l’honneur == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
+  not news (portrait/lifestyle): Familles monoparentales : «Mes enfants attendent le Père Noël alors que je me demande comment rempli
+Skipped foreign news (L'Express): Familles monoparentales : «Mes enfants attendent le Père Noël alors que je me demande comment rempli
+LLM usage this run: 6 requests, 8669 tokens
