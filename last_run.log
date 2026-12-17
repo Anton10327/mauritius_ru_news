@@ -42,3 +42,15 @@ Skipped duplicate (Defimedia): Au Cœur de l’Info - Compensation 2027 : jusqu�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Saisie de 181,5 kilos de cannabis à Grand-Gaube : la valeur marchande estimée à Rs 272,2 m == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
 LLM usage this run: 3 requests, 5169 tokens
+### check 5/5 at 19:59
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Rakesh Bhuckory : «Je pars sur une note très positive» == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
+  dup check: new (В новой статье сообщается о приговоре двум племянникам Гаэля С. Луи (7 и 15 лет) за убийство без намерения убить; ранее в опубликованных статьях не бы)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Gaël St Louis, маврикиец, убитый во Франции: двое племянников осуждены, вдова подаёт апелляцию
+  dup check: new (Приостановка перекачки воды из-за появления зеленоватого оттенка и водорослей в Tamarind Falls; решение провести анализы качества воды.)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Premier ministre mauricien appelle à mettre fin aux barrières communautaires lors du 20e F == Премьер-министр Navin Ramgoolam открыл 20-й «Festival Internasional Kreol»: «Страна, не зн
+LLM usage this run: 8 requests, 11868 tokens
