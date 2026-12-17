@@ -1,56 +1,11 @@
-### check 1/5 at 06:49
-  not news (portrait/lifestyle): Point of view | Free care, forced to pay: The case for micro health insurance
-Skipped foreign news (L'Express): Point of view | Free care, forced to pay: The case for micro health insurance
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): «Выход из сырьевой ловушки»: безальтернативный путь Африки к устойчивому процветанию
+### check 1/5 at 12:57
   dup: nothing new ()
-Skipped duplicate (L'Express): Diaspora : Noël loin de Maurice, mais le cœur sur l’île == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
-  dup: nothing new ()
-Skipped duplicate (Inside News): Rs 1,1 milliard de drogue interceptés à Plaisance : ce que révèlent les saisies de 2026 == Сейзы в аэропорту: наркотики на сумму 1,1 млрд рупий перехвачены в 2026 году
-LLM usage this run: 5 requests, 8992 tokens
-### check 2/5 at 06:53
-  proofread: edit rejected (changed numbers, names or length)
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (L'Express): Общественное здоровье | Рак: тревожная статистика, система должна отреагировать
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Волейбол — Кубок MVBF (финалы): Quatre-Bornes VBC доминирует в мужских и женских турнирах!
-  proofread: «Cheval de l’année» → «Лошадью года»; «Triple Crown» → «Тройная корона»
-  foreign words left: Paul
-  leftovers fixed by GigaChat-3-Pro; still left: Paul
-Posted (L'Express): Ипподром: конюшня Foo Kune проводит выдающийся сезон
-  dup check: new (В статье сообщается о том, что Национальное собрание Франции отклонило две вотумы недоверия против правительства после применения статьи 49.3 Конститу)
-  not about Mauritius: Budget 2027 : le gouvernement français échappe à deux nouvelles censures
-Skipped foreign news (Inside News): Budget 2027 : le gouvernement français échappe à deux nouvelles censures
-LLM usage this run: 9 requests, 17539 tokens
-### check 3/5 at 06:57
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Падел – институциональная структура: решение министерства в центре разногласий
-  not about Mauritius: Plumes engagées : The Haunted Piano
-Skipped foreign news (L'Express): Plumes engagées : The Haunted Piano
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Minister, Kiltir, kreol, amenn, linite, Kreol, Morisien
-  leftovers fixed by GigaChat-3-Pro; still left: Minister, Kiltir, kreol, amenn, linite, Kreol, Morisien
-Posted (L'Express): Премьер-министр Navin Ramgoolam открыл 20-й «Festival Internasional Kreol»: «Страна, не знающая своей истории, — корабль без управления»
-  dup: nothing new (Более 57 000 уголовных дел остаются нерассмотренными в судах Маврикия; рост числа новых дел на 5,1% и снижение закрытых дел на 5,3%; призыв DPP к сроч)
-Skipped duplicate (Wazaa): Plus de 57 000 affaires pénales en suspens devant les tribunaux mauriciens : réformes urge == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
-LLM usage this run: 7 requests, 12656 tokens
-### check 4/5 at 07:01
-  not news (portrait/lifestyle): Portrait | Monique Dinan : Une femme de convictions, de mémoire et d’engagement
-Skipped foreign news (L'Express): Portrait | Monique Dinan : Une femme de convictions, de mémoire et d’engagement
-  not news (portrait/lifestyle): Solidarité : Des cadeaux qui ont du cœur sous le sapin
-Skipped foreign news (L'Express): Solidarité : Des cadeaux qui ont du cœur sous le sapin
-  dup check: new (Подписан торговый договор между Индией и ЕС 16 декабря в Брюсселе; соглашение предусматривает снижение или отмену пошлин на большинство товаров, включ)
-Posted (Inside News): Индия и ЕС подписали торговое соглашение: каковы риски для маврикийского текстиля?
-  dup check: new (Прогноз погоды на 17 декабря: температура до 33°C, местами дожди и облачность; предупреждение о морской опасности.)
-Posted (Inside News): Погода на Маврикии: до 33°C в этот четверг, осторожность в море
-LLM usage this run: 8 requests, 16206 tokens
-### check 5/5 at 07:05
-  dup: nothing new ()
-Skipped duplicate (L'Express): From India, with love l  Mantram, the tailor of Khan Market: A Trade that refuses to disap == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
-  not about Mauritius: [Manière de voir] Information ou intoxication l Elon Musk: «AI far more dangerous than nuclear weapo
-Skipped foreign news (L'Express): [Manière de voir] Information ou intoxication l Elon Musk: «AI far more dangerous than nuclear weapo
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice rappelle son envoyé en Éthiopie après l’audit 2025 sur des irrégularités finan == Дипломатия: Indrajeet Babooa больше не является послом в Эфиопии
-  dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce jeudi 17 décembre 2026 == Главные заголовки «Экспресс» за вторник, 15 декабря 2026 года
-LLM usage this run: 4 requests, 7008 tokens
+Skipped duplicate (Defimedia): Météo : des averses localisées attendues ce jeudi, jusqu’à 33 °C sur les côtes == Погода на Маврикии: до 33°C в этот четверг, осторожность в море
+  not about Mauritius: Gaza : des jumeaux siamois meurent faute d’avoir pu être évacués pour être opérés
+Skipped foreign news (Defimedia): Gaza : des jumeaux siamois meurent faute d’avoir pu être évacués pour être opérés
+  dup check: new (В статье говорится о планах французского правительства запретить доступ к социальным сетям для лиц младше 15 лет с 1 апреля и о том, что законопроект )
+  not about Mauritius: France : vers une interdiction des réseaux sociaux aux moins de 15 ans dès le 1er avril
+Skipped foreign news (Defimedia): France : vers une interdiction des réseaux sociaux aux moins de 15 ans dès le 1er avril
+  not about Mauritius: France : Grenoble met fin à son jumelage avec Rehovot en invoquant le silence de la ville israélienn
+Skipped foreign news (Defimedia): France : Grenoble met fin à son jumelage avec Rehovot en invoquant le silence de la ville israélienn
+LLM usage this run: 5 requests, 10634 tokens
