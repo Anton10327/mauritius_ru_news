@@ -25,3 +25,19 @@ Posted (Le Mauricien): L'Aventure du Sucre | Museomix: наследие в эп�
   leftovers fixed by GigaChat-3-Pro; still left: and
 Posted (Le Mauricien): Дома EDC и асбест: владельцам предложено по 500 000 рупий на реконструкцию жилья
 LLM usage this run: 11 requests, 17748 tokens
+### check 3/5 at 13:05
+  dup check: new (Новый барометр Youth Employment Programme: увеличен максимальный размер ежемесячной выплаты до Rs 19 000, расширены условия доступа для молодых людей )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Inside News): YEP: до 19 000 рупий в месяц и компенсация проезда с января
+  dup check: new (Подозревается участие 10-летнего ребёнка в краже Rs 133 000 из дома мужчины; ребёнок признался CID, что действовал с другим ребёнком (6 лет) по указан)
+LLM error 500: {"status":500,"message":"","error_details":{"http_status":500,"user_message":"Internal Server Error"}}
+
+Google Translate failed: TooManyRequests
+Google Translate failed: TooManyRequests
+  proofread: подозревается в участии → подозревается в причастности; из шкафа в доме 38-летнего мужчины → из шкафа в доме 38-летнего мужчины; в Конгомахе → в Конгоме; уголовном розыске Тру-о-Биш → в уголовном розыске Тру-о-Биш; по предполагаемому указанию жителя → по предполагаемому указанию жителя квартала
+Posted (Defimedia): Congomah: 10-летний ребенок подозревается в участии в краже 133 000 рупий
+  not news (portrait/lifestyle): Maurice–Paris à Noël : pourquoi une valise de 22 kg peut coûter 325 € de plus
+Skipped foreign news (Inside News): Maurice–Paris à Noël : pourquoi une valise de 22 kg peut coûter 325 € de plus
+  dup: nothing new (Указано точное количество завершённых объектов (2950), число семей, получивших ключи (662), процент тех, кто испытывает трудности с получением кредита)
+Skipped duplicate (Le Mauricien): Logement social : 65 % des demandeurs éligibles peinent à obtenir un prêt == Более 2700 социальных жилищ сдано, цель — 5400 к февралю 2027 года
+LLM usage this run: 7 requests, 10588 tokens
