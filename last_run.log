@@ -1,62 +1,14 @@
-### check 1/5 at 00:01
-  dup check: new (Соглашение между ЕС и Маврикием о рыболовстве: квота на вылов тунца снижена на 27% до 4000 тонн в год; временное применение с 21 декабря.)
-GigaChat balance: GigaChat-Pro 34,332,168, GigaChat-Max 23,909,544, GigaChat 249,589,075, GigaChat-Ultra 42,966,640; 306 days to go
-  proofread: Квота для европейских тунцеловов → Квота для европейских тунцелов
-Posted (Defimedia): Тунцовый промысел: ЕС и Маврикий подписали новое соглашение с сокращением квот на 27%
+### check 1/5 at 03:35
   dup: nothing new ()
-Skipped duplicate (Defimedia): Pétroliers ciblés au Moyen-Orient : les cours du pétrole repartent à la hausse == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
-  dup check: new (В статье впервые сообщается о €500 миллионах сделок на рынке элитной недвижимости Маврикия за 2020–2025 годы и общем количестве продаж (158), а также )
-  not news (portrait/lifestyle): Évolution des ventes - Immobilier de luxe : € 500 millions de transactions en cinq ans à Maurice
-Skipped foreign news (Defimedia): Évolution des ventes - Immobilier de luxe : € 500 millions de transactions en cinq ans à Maurice
-  dup check: new (Суммарные расходы на импорт продовольствия и нефтепродуктов за 10 месяцев 2026 года: Rs 51,37 млрд (продовольствие) и Rs 100,2 млрд (нефтепродукты), с)
-  proofread: Расходы на нефтепродукты за десять месяцев достигли 100,2 млрд рупий — на 41,12 млрд больше, чем годом ранее. → Расходы на нефтепродукты за десять месяцев достигли 100,2 млрд рупий — на 41,12 млрд больше, чем в предыдущем году.
-Posted (Defimedia): Импорт: Маврикий потратил 151,57 млрд рупий на продукты питания и нефть
-LLM usage this run: 9 requests, 14082 tokens
-### check 2/5 at 00:05
-  dup check: new (Арест 24-летнего мужчины в Saint-Pierre по подозрению в семи кражах и его признание во время допроса.)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Moka, Marcos
-  leftovers fixed by GigaChat-3-Pro; still left: Moka, Marcos
-Posted (Defimedia): Saint-Pierre: подозреваемый признался в семи кражах после полицейской операции
-  not news (portrait/lifestyle): Le terrain est-il à celui qui l’occupe ?
-Skipped foreign news (Defimedia): Le terrain est-il à celui qui l’occupe ?
-  dup check: new (Rakesh Bhuckory a démissionné de son poste de chef de cabinet du Premier ministre après que son contrat n’a pas été renouvelé; le Premier ministre lui)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Rakesh Bhuckory уходит с поста главы аппарата премьер-министра на фоне реорганизации канцелярии премьер-министра
-  not about Mauritius: Casques bleus népalais tués en Syrie : le Népal réclame une enquête indépendante sur l’attaque israé
-Skipped foreign news (Defimedia): Casques bleus népalais tués en Syrie : le Népal réclame une enquête indépendante sur l’attaque israé
-LLM usage this run: 9 requests, 15047 tokens
-### check 3/5 at 00:09
-  dup check: new (Даты региональных выборов на Родригесе назначены на 7 февраля 2027 года; опубликована официальная процедура и календарь избирательной кампании после р)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Rodrigues: региональные выборы назначены на 7 февраля 2027 года
+Skipped duplicate (L'Express): Bilan du ministère du logement : Des milliers d’habitations annoncées == Более 2700 социальных жилищ сдано, цель — 5400 к февралю 2027 года
   dup: nothing new ()
-Skipped duplicate (Defimedia): Élections rodriguaises : « Une dissolution attendue et un rendez-vous important », selon B == Rodrigues: региональные выборы назначены на 7 февраля 2027 года
-  same subject as #51: nce 2026
-Skipped duplicate (Defimedia): NCE 2026 : malgré des révisions perturbées par les émeutes, Dylan décroche une place au RC == NCE 2026: шаги, которые должны предпринять родители
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Saisie d’un chargement de cannabis d’une valeur de 272,25 millions de roupies mauriciennes == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
-LLM usage this run: 5 requests, 7285 tokens
-### check 4/5 at 00:13
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Autobus électriques : 60 véhicules pourraient bénéficier d’un financement == Билль министерств Osman Mahomed: запущены реформы, но предстоит ещё пройти путь
-  dup check: new (Арестован новый подозреваемый — мужчина 22 лет, который признался в получении Rs 1000 от ребёнка и был опознан им при процедуре идентификации; он пред)
-  proofread: «после задержания» → «после допроса»; Criminal Investigation Division → Отдел уголовных расследований CID
-Posted (Defimedia): Кража в Congomah: 22-летнего мужчину арестовали после допроса 10-летнего ребёнка
-  dup: nothing new (Статья посвящена празднованию Дня мировой арабской языковой культуры 17 декабря в Port-Louis, организованному Arabic Speaking Union при поддержке мини)
-Skipped duplicate (Defimedia): Journée mondiale de la langue arabe : la diversité culturelle et le dialogue à l’honneur == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
-  not news (portrait/lifestyle): Familles monoparentales : «Mes enfants attendent le Père Noël alors que je me demande comment rempli
-Skipped foreign news (L'Express): Familles monoparentales : «Mes enfants attendent le Père Noël alors que je me demande comment rempli
-LLM usage this run: 6 requests, 8669 tokens
-### check 5/5 at 00:17
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Pravasi Bharatiya Divas 2027: маврикийская делегация готовится к поездке в Калькутту
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): TRIPARTITES — Après le 2e round du mercredi 16 décembre : Le quantum de la compensation à  == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
-  dup check: new (В новой статье впервые упоминается исчезновение Marie Ducournau (77 лет) на Маврикии 28 ноября и требование её сына о большем информировании от власте)
-  proofread: Au sommaire de ce Jeudi 17 Decembre 2026 : → В выпуске за четверг, 17 декабря 2026 года:; elle n'a plus donné signe de vie depuis le 28 novembre. → она не выходила на связь с 28 ноября.; Son fils réclame davantage de communication des autorités. → Сын требует большего информирования со стороны власт
-  foreign words left: Assemblée, régionale
+Skipped duplicate (L'Express): Deux ans de mandat : La MIEDA au cœur d’une nouvelle ambition industrielle == Билль министерств Osman Mahomed: запущены реформы, но предстоит ещё пройти путь
+  dup check: new (Обнаружение нового антибиотика saskemycin в канадском поле пшеницы и его потенциальное применение против туберкулёза.)
+  not about Mauritius: Canada – Un nouvel antibiotique découvert dans un champ pourrait ouvrir une nouvelle voie contre la 
+Skipped foreign news (Le Mauricien): Canada – Un nouvel antibiotique découvert dans un champ pourrait ouvrir une nouvelle voie contre la 
+  dup check: new (Статья сообщает о росте выручки Artemis Curepipe Hospital на 72% за три с половиной года после открытия и планах достичь валовой выручки в 1,3 млрд ру)
+  proofread: 
+  foreign words left: Joint, Commission, International
   leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): [Вечерний выпуск]: «Крик сердца её сына»
-Posted (L'Express): [Сын] Rodrigues: Francisco François приветствует роспуск Региональной ассамблеи
-LLM usage this run: 9 requests, 13142 tokens
+Posted (L'Express): Artemis Curepipe Hospital: выручка выросла на 72% через три с половиной года после открытия
+LLM usage this run: 8 requests, 10732 tokens
