@@ -9,3 +9,19 @@ Skipped foreign news (Defimedia): France : vers une interdiction des réseaux so
   not about Mauritius: France : Grenoble met fin à son jumelage avec Rehovot en invoquant le silence de la ville israélienn
 Skipped foreign news (Defimedia): France : Grenoble met fin à son jumelage avec Rehovot en invoquant le silence de la ville israélienn
 LLM usage this run: 5 requests, 10634 tokens
+### check 2/5 at 13:01
+  not about Mauritius: Inde : le bilan de l’explosion dans une mine de charbon s’alourdit à 18 morts
+Skipped foreign news (Defimedia): Inde : le bilan de l’explosion dans une mine de charbon s’alourdit à 18 morts
+  dup check: new (В статье говорится о снижении на 25% новых случаев ВИЧ среди маврикийцев за первое полугодие 2026 года и запуске пилотного проекта по профилактике и и)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: PrEP
+  leftovers fixed by GigaChat-3-Pro; still left: PrEP
+Posted (Le Mauricien): ВИЧ: снижение на 25% новых случаев, наиболее затронуты люди 25–34 лет
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): L'Aventure du Sucre | Museomix: наследие в эпоху цифровых инноваций
+  dup check: new (Предложена финансовая помощь в размере Rs 500 000 на дом для реабилитации старых домов EDC с асбестом и временная субсидия Rs 30 000 на временное жиль)
+  proofread: Shakeel Mohamed → Shakeel Mohamed (без изменений); Solid Waste Management Division → Solid Waste Management Division (без изменений); National Housing Development Company → National Housing Development Company (без изменений)
+  foreign words left: and
+  leftovers fixed by GigaChat-3-Pro; still left: and
+Posted (Le Mauricien): Дома EDC и асбест: владельцам предложено по 500 000 рупий на реконструкцию жилья
+LLM usage this run: 11 requests, 17748 tokens
