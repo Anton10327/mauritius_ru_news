@@ -34,3 +34,13 @@ Posted (L'Express): Премьер-министр Navin Ramgoolam открыл 2
   dup: nothing new (Более 57 000 уголовных дел остаются нерассмотренными в судах Маврикия; рост числа новых дел на 5,1% и снижение закрытых дел на 5,3%; призыв DPP к сроч)
 Skipped duplicate (Wazaa): Plus de 57 000 affaires pénales en suspens devant les tribunaux mauriciens : réformes urge == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
 LLM usage this run: 7 requests, 12656 tokens
+### check 4/5 at 07:01
+  not news (portrait/lifestyle): Portrait | Monique Dinan : Une femme de convictions, de mémoire et d’engagement
+Skipped foreign news (L'Express): Portrait | Monique Dinan : Une femme de convictions, de mémoire et d’engagement
+  not news (portrait/lifestyle): Solidarité : Des cadeaux qui ont du cœur sous le sapin
+Skipped foreign news (L'Express): Solidarité : Des cadeaux qui ont du cœur sous le sapin
+  dup check: new (Подписан торговый договор между Индией и ЕС 16 декабря в Брюсселе; соглашение предусматривает снижение или отмену пошлин на большинство товаров, включ)
+Posted (Inside News): Индия и ЕС подписали торговое соглашение: каковы риски для маврикийского текстиля?
+  dup check: new (Прогноз погоды на 17 декабря: температура до 33°C, местами дожди и облачность; предупреждение о морской опасности.)
+Posted (Inside News): Погода на Маврикии: до 33°C в этот четверг, осторожность в море
+LLM usage this run: 8 requests, 16206 tokens
