@@ -8,3 +8,17 @@ Skipped duplicate (L'Express): Diaspora : Noël loin de Maurice, mais le cœur s
   dup: nothing new ()
 Skipped duplicate (Inside News): Rs 1,1 milliard de drogue interceptés à Plaisance : ce que révèlent les saisies de 2026 == Сейзы в аэропорту: наркотики на сумму 1,1 млрд рупий перехвачены в 2026 году
 LLM usage this run: 5 requests, 8992 tokens
+### check 2/5 at 06:53
+  proofread: edit rejected (changed numbers, names or length)
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (L'Express): Общественное здоровье | Рак: тревожная статистика, система должна отреагировать
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Волейбол — Кубок MVBF (финалы): Quatre-Bornes VBC доминирует в мужских и женских турнирах!
+  proofread: «Cheval de l’année» → «Лошадью года»; «Triple Crown» → «Тройная корона»
+  foreign words left: Paul
+  leftovers fixed by GigaChat-3-Pro; still left: Paul
+Posted (L'Express): Ипподром: конюшня Foo Kune проводит выдающийся сезон
+  dup check: new (В статье сообщается о том, что Национальное собрание Франции отклонило две вотумы недоверия против правительства после применения статьи 49.3 Конститу)
+  not about Mauritius: Budget 2027 : le gouvernement français échappe à deux nouvelles censures
+Skipped foreign news (Inside News): Budget 2027 : le gouvernement français échappe à deux nouvelles censures
+LLM usage this run: 9 requests, 17539 tokens
