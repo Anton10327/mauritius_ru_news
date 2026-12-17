@@ -22,3 +22,15 @@ Posted (L'Express): Ипподром: конюшня Foo Kune проводит �
   not about Mauritius: Budget 2027 : le gouvernement français échappe à deux nouvelles censures
 Skipped foreign news (Inside News): Budget 2027 : le gouvernement français échappe à deux nouvelles censures
 LLM usage this run: 9 requests, 17539 tokens
+### check 3/5 at 06:57
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Падел – институциональная структура: решение министерства в центре разногласий
+  not about Mauritius: Plumes engagées : The Haunted Piano
+Skipped foreign news (L'Express): Plumes engagées : The Haunted Piano
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Minister, Kiltir, kreol, amenn, linite, Kreol, Morisien
+  leftovers fixed by GigaChat-3-Pro; still left: Minister, Kiltir, kreol, amenn, linite, Kreol, Morisien
+Posted (L'Express): Премьер-министр Navin Ramgoolam открыл 20-й «Festival Internasional Kreol»: «Страна, не знающая своей истории, — корабль без управления»
+  dup: nothing new (Более 57 000 уголовных дел остаются нерассмотренными в судах Маврикия; рост числа новых дел на 5,1% и снижение закрытых дел на 5,3%; призыв DPP к сроч)
+Skipped duplicate (Wazaa): Plus de 57 000 affaires pénales en suspens devant les tribunaux mauriciens : réformes urge == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
+LLM usage this run: 7 requests, 12656 tokens
