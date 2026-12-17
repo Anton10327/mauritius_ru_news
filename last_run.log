@@ -48,3 +48,15 @@ Skipped duplicate (Defimedia): Journée mondiale de la langue arabe : la diversi
   not news (portrait/lifestyle): Familles monoparentales : «Mes enfants attendent le Père Noël alors que je me demande comment rempli
 Skipped foreign news (L'Express): Familles monoparentales : «Mes enfants attendent le Père Noël alors que je me demande comment rempli
 LLM usage this run: 6 requests, 8669 tokens
+### check 5/5 at 00:17
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Pravasi Bharatiya Divas 2027: маврикийская делегация готовится к поездке в Калькутту
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): TRIPARTITES — Après le 2e round du mercredi 16 décembre : Le quantum de la compensation à  == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
+  dup check: new (В новой статье впервые упоминается исчезновение Marie Ducournau (77 лет) на Маврикии 28 ноября и требование её сына о большем информировании от власте)
+  proofread: Au sommaire de ce Jeudi 17 Decembre 2026 : → В выпуске за четверг, 17 декабря 2026 года:; elle n'a plus donné signe de vie depuis le 28 novembre. → она не выходила на связь с 28 ноября.; Son fils réclame davantage de communication des autorités. → Сын требует большего информирования со стороны власт
+  foreign words left: Assemblée, régionale
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): [Вечерний выпуск]: «Крик сердца её сына»
+Posted (L'Express): [Сын] Rodrigues: Francisco François приветствует роспуск Региональной ассамблеи
+LLM usage this run: 9 requests, 13142 tokens
