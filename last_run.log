@@ -1,60 +1,10 @@
-### check 1/5 at 02:37
-  dup: nothing new ()
-Skipped duplicate (Defimedia): « Au Cœur de l’Info » : - Drogue, violence, précarité : quel rôle pour les ONG ? == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
-GigaChat balance: GigaChat-Ultra 43,102,636, GigaChat-Pro 34,418,700, GigaChat-Max 23,909,544, GigaChat 249,589,075; 307 days to go
-  dup check: new (Министр Ashok Subron официально подтвердил 15 декабря, что не будет применяться сокращение до 25% пенсии для супружеских пар — это новое заявление и к)
-  proofread: «в январе 2027 года» → «на 31 декабря 2027 года»
-  foreign words left: Pension
-  leftovers fixed by GigaChat-3-Pro; still left: Pension
-Posted (Inside News): Пенсия по старости: снижения на 25% не будет, но какие гарантии для маврикийских пенсионеров?
-  not news (portrait/lifestyle): Métier : Saddat Barkatoolla, cordonnier par passion depuis 30 ans
-Skipped foreign news (L'Express): Métier : Saddat Barkatoolla, cordonnier par passion depuis 30 ans
-  dup check: new (Заявление директора FCC о необходимости положить конец анонимности доноров политических партий и требование законодательного регулирования; обсуждение)
+### check 1/5 at 06:49
+  not news (portrait/lifestyle): Point of view | Free care, forced to pay: The case for micro health insurance
+Skipped foreign news (L'Express): Point of view | Free care, forced to pay: The case for micro health insurance
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Blood
-  leftovers fixed by GigaChat-3-Pro; still left: Blood
-Posted (Defimedia): [Вечерний выпуск]: «FCC хочет покончить с секретностью»
-LLM usage this run: 10 requests, 14854 tokens
-### check 2/5 at 02:41
+Posted (L'Express): «Выход из сырьевой ловушки»: безальтернативный путь Африки к устойчивому процветанию
   dup: nothing new ()
-Skipped duplicate (L'Express): «National Crime Agency Bill» | Reza uteem : Pouvoirs renforcés pour lutter contre le crime == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
+Skipped duplicate (L'Express): Diaspora : Noël loin de Maurice, mais le cœur sur l’île == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
   dup: nothing new ()
-Skipped duplicate (Defimedia): Forte mobilisation policière dans le Nord : importante saisie de cannabis dans une villa ; == Торговля наркотиками — Chemin-Grenier: подразделение ADSU задержало полицейского, подозрев
-  dup check: new (Обнаружено 82,5 кг каннабиса в квартире Le Coral и проводится полицейская операция; подозревается связь с сетью yacht Dreamer. Также активно разыскива)
-  proofread: Grand-Gaube, в комплексе Coral Apartments → Grand-Gaube, в комплексе Coral Apartments; обнаружено 82,5 кг каннабиса стоимостью около 247 млн рупий → обнаружено 82,5 кг каннабиса стоимостью около 247 млн рупий; Полиция задействовала SMF, SSU, GIPM и ADSU → Полиция задействовала SMF, SSU, GIPM и ADSU;
-Posted (L'Express): Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
-  dup check: new (Третий арест: Mayur Shibchurn, сын Vishal Shibchurn, задержан; MCIT возобновляет расследование.)
-  proofread: Цент-Голетт → Цент-Голетт (название не склоняется); Валле-д’Остелог → Валле-д’Остерлог
-Posted (Inside News): Смерть Chiranjeevi Ramadu: третий арест, расследование возобновляет Major Crime Investigation Team
-LLM usage this run: 8 requests, 11544 tokens
-### check 3/5 at 02:45
-  dup: nothing new ()
-Skipped duplicate (L'Express): «National Crime Agency Bill» | Roshan Jhummun : «Certains s’opposent pour le plaisir de s’ == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
-  dup: nothing new ()
-Skipped duplicate (L'Express): «National Crime Agency Bill» | Paul Bérenger : Plaidoirie pour un «National Police Service == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
-  dup: nothing new ()
-Skipped duplicate (L'Express): Détresse sociale : Les oubliés ont aussi des rêves == Двое мужчин обвинены в предварительном убийстве после смертельного нападения в Saint-Huber
-  dup check: new (В статье описан новый случай предполагаемого сексуального домогательства: 38-летняя женщина обвиняет соседа в эксгибиционизме перед камерой видеонаблю)
-  proofread: Морсельман Рафре → Морсельман Рафре; камерой наблюдения → камерой видеонаблюдения
-Posted (Defimedia): Pailles: мужчина якобы обнажил интимные части перед камерой наблюдения соседки
-LLM usage this run: 6 requests, 6109 tokens
-### check 4/5 at 02:49
-  not news (portrait/lifestyle): Visages du changement
-Skipped foreign news (L'Express): Visages du changement
-  dup: nothing new ()
-Skipped duplicate (L'Express): «National Crime Agency Bill» | Khushal Lobine : Abolition des charges provisoires réclamée == Национальное агентство по борьбе с преступностью — Parvèz Dookhy: «Независимость института
-  dup: nothing new ()
-Skipped duplicate (L'Express): Éclairage : Après Pailles, l’épreuve de la preuve == Возвращение к саммиту «U.S.-Africa Business Summit»: COMESA предложил маврикийским экспорт
-  dup check: new (Инцидент с угрозой и нападением на бывшую сожительницу в Port-Louis, ранение двух полицейских при задержании 32-летнего мужчины; цитата угрозы и детал)
-Posted (Defimedia): Port-Louis: двое полицейских ранены при задержании мужчины, угрожавшего бывшей подруге
-LLM usage this run: 6 requests, 8056 tokens
-### check 5/5 at 02:53
-  not news (portrait/lifestyle): Trois ans pour convaincre… ou partir ?
-Skipped foreign news (L'Express): Trois ans pour convaincre… ou partir ?
-  dup: nothing new ()
-Skipped duplicate (L'Express): Notre cadre légal est-il prêt pour l’après-sommet ? == Возвращение к саммиту «U.S.-Africa Business Summit»: COMESA предложил маврикийским экспорт
-  not about Mauritius: Legislation : Should we ban children from social media?
-Skipped foreign news (L'Express): Legislation : Should we ban children from social media?
-  dup check: new (Объявлено о доставке более 2700 социальных домов и цели достичь 5400 к февралю 2027 года; названы промежуточные цифры (3470 к концу декабря) и статист)
-Posted (Wazaa): Более 2700 социальных жилищ сдано, цель — 5400 к февралю 2027 года
-LLM usage this run: 6 requests, 10614 tokens
+Skipped duplicate (Inside News): Rs 1,1 milliard de drogue interceptés à Plaisance : ce que révèlent les saisies de 2026 == Сейзы в аэропорту: наркотики на сумму 1,1 млрд рупий перехвачены в 2026 году
+LLM usage this run: 5 requests, 8992 tokens
