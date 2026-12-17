@@ -1,56 +1,14 @@
-### check 1/5 at 19:43
-New source Le Mauricien: skipped backlog, posting newest only
-New source Inside News: skipped backlog, posting newest only
+### check 1/5 at 00:01
+  dup check: new (Соглашение между ЕС и Маврикием о рыболовстве: квота на вылов тунца снижена на 27% до 4000 тонн в год; временное применение с 21 декабря.)
+GigaChat balance: GigaChat-Pro 34,332,168, GigaChat-Max 23,909,544, GigaChat 249,589,075, GigaChat-Ultra 42,966,640; 306 days to go
+  proofread: Квота для европейских тунцеловов → Квота для европейских тунцелов
+Posted (Defimedia): Тунцовый промысел: ЕС и Маврикий подписали новое соглашение с сокращением квот на 27%
   dup: nothing new ()
-Skipped duplicate (Wazaa): Plafond d’indemnisation de 50 000 roupies dans le privé: avertissements sur des troubles s == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Agression mortelle de Chiranjeevi Ramadoo : un sabre de samouraï au cœur des investigation == Смерть Chiranjeevi Ramadu: третий арест, расследование возобновляет Major Crime Investigat
-  dup check: new (В статье говорится о призыве президента Dharam Gokhool к ответственности на дорогах в связи с праздниками и упоминается статистика смертности (130 пог)
-  proofread: Дхарам Гокхул → Дхарам Гокхул
-Posted (Defimedia): Безопасность на дорогах: Dharam Gokhool призывает к ответственности в преддверии праздников
-  dup: nothing new ()
-Skipped duplicate (Defimedia): NCE 2026 : Un taux de réussite de 70,2 % == NCE: более 14 200 кандидатов узнают своё школьное будущее в этот четверг
-LLM usage this run: 6 requests, 6317 tokens
-### check 2/5 at 19:47
-  not about Mauritius: Syrie : Ankara dénonce une attaque israélienne contre un poste de l'ONU au « mépris du droit interna
-Skipped foreign news (Defimedia): Syrie : Ankara dénonce une attaque israélienne contre un poste de l'ONU au « mépris du droit interna
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Chiranjeevi Ramadoo, 32 ans, battu à mort - Sa mère : «Zot inn bat li kouma enn lisien, ko == Смерть Chiranjeevi Ramadu: третий арест, расследование возобновляет Major Crime Investigat
-  dup: nothing new ()
-Skipped duplicate (Defimedia): NCE 2026 : 1 973 élèves admis dans les académies == NCE: более 14 200 кандидатов узнают своё школьное будущее в этот четверг
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Беспорядки в ночь с 12 на 13 октября 2026 года — разграбление в Beau-Bassin: трое мужчин приговорены к тюремному заключению
-LLM usage this run: 5 requests, 8706 tokens
-### check 3/5 at 19:51
-  dup check: new (Указаны конкретные даты и процедуры для родителей после объявления результатов NCE 2026: регистрация в Grade 10 — понедельник, 21 декабря; заявление о)
-Posted (Defimedia): NCE 2026: шаги, которые должны предпринять родители
-  dup check: new (Заявление президента National Social Inclusion Foundation о том, что дети больше не мечтают; результаты двухнедельного опроса около 500 детей в разных)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Президент National Social Inclusion Foundation: «Дети больше не мечтают»
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Pradeep Dursun, COO de Business Mauritius :«La compensation salariale ne doit pas pénalise == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
-  not about Mauritius: Affaire Epstein: Trump met son veto à la publication de nouveaux dossiers
-Skipped foreign news (Defimedia): Affaire Epstein: Trump met son veto à la publication de nouveaux dossiers
-LLM usage this run: 8 requests, 12392 tokens
-### check 4/5 at 19:55
-  same subject as #51: nce 2026
-Skipped duplicate (Defimedia): NCE 2026: l’Art and Design décroche le meilleur taux de réussite == NCE 2026: шаги, которые должны предпринять родители
-  not news (portrait/lifestyle): Jam In Show : une soirée musicale pour clore l’année
-Skipped foreign news (Defimedia): Jam In Show : une soirée musicale pour clore l’année
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Au Cœur de l’Info - Compensation 2027 : jusqu’où aller sans fragiliser l’économie ? == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Saisie de 181,5 kilos de cannabis à Grand-Gaube : la valeur marchande estimée à Rs 272,2 m == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
-LLM usage this run: 3 requests, 5169 tokens
-### check 5/5 at 19:59
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Rakesh Bhuckory : «Je pars sur une note très positive» == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
-  dup check: new (В новой статье сообщается о приговоре двум племянникам Гаэля С. Луи (7 и 15 лет) за убийство без намерения убить; ранее в опубликованных статьях не бы)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Gaël St Louis, маврикиец, убитый во Франции: двое племянников осуждены, вдова подаёт апелляцию
-  dup check: new (Приостановка перекачки воды из-за появления зеленоватого оттенка и водорослей в Tamarind Falls; решение провести анализы качества воды.)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Premier ministre mauricien appelle à mettre fin aux barrières communautaires lors du 20e F == Премьер-министр Navin Ramgoolam открыл 20-й «Festival Internasional Kreol»: «Страна, не зн
-LLM usage this run: 8 requests, 11868 tokens
+Skipped duplicate (Defimedia): Pétroliers ciblés au Moyen-Orient : les cours du pétrole repartent à la hausse == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
+  dup check: new (В статье впервые сообщается о €500 миллионах сделок на рынке элитной недвижимости Маврикия за 2020–2025 годы и общем количестве продаж (158), а также )
+  not news (portrait/lifestyle): Évolution des ventes - Immobilier de luxe : € 500 millions de transactions en cinq ans à Maurice
+Skipped foreign news (Defimedia): Évolution des ventes - Immobilier de luxe : € 500 millions de transactions en cinq ans à Maurice
+  dup check: new (Суммарные расходы на импорт продовольствия и нефтепродуктов за 10 месяцев 2026 года: Rs 51,37 млрд (продовольствие) и Rs 100,2 млрд (нефтепродукты), с)
+  proofread: Расходы на нефтепродукты за десять месяцев достигли 100,2 млрд рупий — на 41,12 млрд больше, чем годом ранее. → Расходы на нефтепродукты за десять месяцев достигли 100,2 млрд рупий — на 41,12 млрд больше, чем в предыдущем году.
+Posted (Defimedia): Импорт: Маврикий потратил 151,57 млрд рупий на продукты питания и нефть
+LLM usage this run: 9 requests, 14082 tokens
