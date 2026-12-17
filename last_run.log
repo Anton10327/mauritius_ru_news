@@ -32,3 +32,13 @@ Skipped duplicate (Defimedia): Pradeep Dursun, COO de Business Mauritius :«La c
   not about Mauritius: Affaire Epstein: Trump met son veto à la publication de nouveaux dossiers
 Skipped foreign news (Defimedia): Affaire Epstein: Trump met son veto à la publication de nouveaux dossiers
 LLM usage this run: 8 requests, 12392 tokens
+### check 4/5 at 19:55
+  same subject as #51: nce 2026
+Skipped duplicate (Defimedia): NCE 2026: l’Art and Design décroche le meilleur taux de réussite == NCE 2026: шаги, которые должны предпринять родители
+  not news (portrait/lifestyle): Jam In Show : une soirée musicale pour clore l’année
+Skipped foreign news (Defimedia): Jam In Show : une soirée musicale pour clore l’année
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Au Cœur de l’Info - Compensation 2027 : jusqu’où aller sans fragiliser l’économie ? == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Saisie de 181,5 kilos de cannabis à Grand-Gaube : la valeur marchande estimée à Rs 272,2 m == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
+LLM usage this run: 3 requests, 5169 tokens
