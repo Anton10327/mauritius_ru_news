@@ -54,3 +54,14 @@ Posted (Inside News): Работа на Маврикии: ER Group, Ecoasis, Cau
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): SÉCURITÉ SOCIALE | Rapport de la commission des experts — Subron : « Le GM a déjà rejeté l == Пенсия по старости: снижения на 25% не будет, но какие гарантии для маврикийских пенсионер
 LLM usage this run: 10 requests, 16891 tokens
+### check 5/5 at 13:13
+  dup check: new (Предложение частного сектора ограничить компенсацию заработной платы порогом в 50 000 рупий и критика этого предложения со стороны профсоюзного деятел)
+Posted (Defimedia): Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
+  foreign words left: Indian, Girls, Festival, ×
+  leftovers fixed by GigaChat-3-Pro; still left: Indian, Girls, Festival, ×
+Posted (Le Mauricien): Пляжный футбол — фестиваль FIFA Indian Ocean U14 Girls Island Festival (Махе): Мадагаскар — победитель, Маврикий — второй
+  not news (portrait/lifestyle): Congés annuels à Maurice : que deviennent les jours non pris ?
+Skipped foreign news (Inside News): Congés annuels à Maurice : que deviennent les jours non pris ?
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Soupçons de connexion avec l’affaire Dreamer: Près de 165 kilos de cannabis saisis à Grand == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
+LLM usage this run: 8 requests, 11948 tokens
