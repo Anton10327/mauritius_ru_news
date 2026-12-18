@@ -37,3 +37,20 @@ Posted (Le Mauricien): Финансы за девять месяцев: приб
   dup: nothing new ()
 Skipped duplicate (Defimedia): Saisie de 181,5 kilos de cannabis : Steven Cangy reste en détention == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
 LLM usage this run: 7 requests, 7838 tokens
+### check 4/5 at 00:16
+  dup check: new ()
+Bad LLM answer from GigaChat-3-Ultra: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Генеративные языковые модели не обладают собственным мнением — их ответы являются обобщением информации, находящейся в открытом доступе. Чтобы избежать ошибок и неправильного толкования, разговоры на чувствительные темы могут быть ограничены.","role":"assistant"},"
+  written by GigaChat-2-Max
+  proofread: Ганешану Дармен Ирлену → Ганешану Дармену Ирлену
+Posted (Defimedia): Rama Valayden просит короля Саудовской Аравии помиловать жителя Маврикия
+  dup check: new (Реликвия святого Франциска Ассизского прибудет в диоцез Порт-Луи с 23 декабря 2026 по 10 января 2027 года; это первое упоминание о событии такого рода)
+  proofread: 
+Posted (Le Mauricien): Религия – Реликвия святого Франциска Ассизского прибывает в епархию Port-Louis
+  dup check: new (Расходы по проекту e-Health достигли Rs 563 млн; проект задерживается почти на 18 месяцев и теперь должен завершиться к 15 марта 2027 года (ранее — до)
+  proofread: Anil Bachoo → Анил Бахчу
+  foreign words left: e-Health
+  leftovers fixed by GigaChat-3-Pro; still left: e-Health
+Posted (Le Mauricien): PNQ — проект e-Health: потрачено 563 млн рупий, четыре продления, а система всё ещё ожидает валидации
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Compensation salariale 2027 : le montant fixé à Rs 1000 pour tous les salariés == YEP: до 19 000 рупий в месяц и компенсация проезда с января
+LLM usage this run: 12 requests, 19635 tokens
