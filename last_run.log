@@ -41,3 +41,17 @@ Skipped duplicate (Defimedia): Compensation salariale 2027 : Business Mauritius 
   dup: nothing new ()
 Skipped duplicate (Inside News): Compensation salariale 2027 : Rs 1 000 sans plafond et Rs 735 de plus pour les pensionnés == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
 LLM usage this run: 4 requests, 5986 tokens
+### check 5/5 at 03:54
+  dup check: new (Партия Lalit предложила ввести дебаты на креольском морисийском и бходжпури в парламенте; это новое предложение, о котором ранее не сообщалось.)
+  proofread: было: ...введение в работу креольского маврикийского и бходжпури... стало: ...введение в работу креольского маврикийского и бходпури...
+Posted (Defimedia): Парламент: партия Lalit выступает за введение в работу креольского маврикийского и бходпури
+  proofread: Appel de la MBA à une vigilance accrue → призыв Ассоциации банкиров Маврикия к повышенной бдительности
+  foreign words left: PIN-коды
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): Кибербезопасность — банковские операции: Ассоциация банкиров Маврикия призывает к повышенной бдительности
+  not about Mauritius: 72 heures à Mumbai, du premier thali de Kala Ghoda aux lumières de Marine Drive
+Skipped foreign news (Inside News): 72 heures à Mumbai, du premier thali de Kala Ghoda aux lumières de Marine Drive
+  dup check: new (Объявлено о повышении пенсий на 4,7% для всех получателей с 1 января 2027 года; увеличение соответствует инфляции по данным Statistics Mauritius и буд)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Пенсии: повышение на 4,7% для всех получателей с января 2027 года
+LLM usage this run: 10 requests, 17390 tokens
