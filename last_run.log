@@ -39,3 +39,18 @@ Skipped foreign news (Inside News): Sorties du week-end : où profiter des derni
   not news (portrait/lifestyle): [Blog] NCA : le pari d’une réforme aux zones d’ombre
 Skipped foreign news (Defimedia): [Blog] NCA : le pari d’une réforme aux zones d’ombre
 LLM usage this run: 7 requests, 13586 tokens
+### check 4/5 at 13:05
+  dup check: new (Запланирован запуск Night Market в Champ-de-Mars с 18:00 пятницы до 3 января; ожидается участие около 500 торговцев и предоставление 1 500–2 000 парко)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Conseil, municipal, de
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): Ночной рынок: старт в эту пятницу вечером на Champ-de-Mars
+  dup check: new (Статья анонсирует музыкальное шоу Jam In Show на TéléPlus с участием различных артистов и фокусом на интервью с ними. Это новое событие, не связанное )
+  not news (portrait/lifestyle): Jam In Show, le rendez-vous musical de ce vendredi soir sur TéléPlus
+Skipped foreign news (Defimedia): Jam In Show, le rendez-vous musical de ce vendredi soir sur TéléPlus
+  dup check: new (Правительство Маврикия намерено расторгнуть контракт с Sotravic/Strata по полигону Mare-Chicose из-за серьёзных финансовых проблем компании и уже нача)
+  proofread: 
+Posted (Defimedia): Полигон Mare-Chicose: к расторжению контракта с Sotravic/Strata
+  dup: nothing new ()
+Skipped duplicate (L'Express): Saisie de 181,5 kilos de cannabis à Grand-Gaube : Du large aux planques == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
+LLM usage this run: 10 requests, 15651 tokens
