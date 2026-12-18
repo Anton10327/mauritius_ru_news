@@ -11,3 +11,13 @@ Skipped duplicate (Inside News): Météo à Maurice : des averses matinales avan
   dup: nothing new ()
 Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce vendredi 18 décembre 2026 == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
 LLM usage this run: 6 requests, 7679 tokens
+### check 2/5 at 06:46
+  not about Mauritius: Gaza : 206 sites de déplacés touchés par les inondations, les autorités réclament 100 000 logements 
+Skipped foreign news (Defimedia): Gaza : 206 sites de déplacés touchés par les inondations, les autorités réclament 100 000 logements 
+  dup: nothing new ()
+Skipped duplicate (Inside News): Alcool et médicaments pendant les fêtes : les mélanges qui peuvent être dangereux == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Météo : les sorties en haute mer et dans les lagons du sud déconseillées == Погода на Маврикии: до 33°C в этот четверг, осторожность в море
+  same headline as #54: Eau verdâtre à Tamarind Falls : la CWA suspend le pompage vers La Marie
+Skipped duplicate (Top FM): Tamarind Falls : la CWA suspend temporairement le pompage de l’eau vers La Marie en raison == Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
+LLM usage this run: 3 requests, 4656 tokens
