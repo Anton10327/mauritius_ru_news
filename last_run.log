@@ -33,3 +33,14 @@ Posted (Top FM): Электробусы: к 2028 году планируют п�
   leftovers fixed by GigaChat-3-Pro; still left: National, Council
 Posted (Top FM): Синяя экономика: Маврикий нацелен на 25% ВВП к 2035 году и инвестиции в 325 миллионов долларов
 LLM usage this run: 7 requests, 12335 tokens
+### check 4/5 at 06:54
+  dup: nothing new ()
+Skipped duplicate (Top FM): Émeutes d’octobre : trois hommes condamnés à des peines de prison pour pillage et recel == Беспорядки в ночь с 12 на 13 октября 2026 года — разграбление в Beau-Bassin: трое мужчин п
+  dup check: new (Верховный суд вынес четыре приговора по делам о наркотиках с общим объёмом изъятых веществ на 59 млн рупий; сроки от 17 до 24 лет, в одном деле — бывш)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Top FM): Наркотики: три приговора, четыре приговора к лишению свободы на сроки от 17 до 24 лет
+  dup: nothing new ()
+Skipped duplicate (Top FM): Financement politique : Dev Sunnassy réclame une consultation des citoyens == Политическое финансирование: FCC предупреждает о взносах в обмен на услуги государства
+  not about Mauritius: Travailleurs du sexe : l’ONG Passerelle dénonce la double violence et la stigmatisation
+Skipped foreign news (Top FM): Travailleurs du sexe : l’ONG Passerelle dénonce la double violence et la stigmatisation
+LLM usage this run: 6 requests, 8789 tokens
