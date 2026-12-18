@@ -12,3 +12,18 @@ Skipped duplicate (Inside News): Emploi à Maurice et à l’étranger : C-Care,
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (Defimedia): Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
 LLM usage this run: 6 requests, 9591 tokens
+### check 2/5 at 12:57
+  dup check: new (Chetan Baboolall задаст вопрос о расходах и ходе реализации первой фазы проекта eHealth на заседании Ассамблеи 18 декабря; он запросит общую сумму рас)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: eHealth
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): PNQ: лидер оппозиции Chetan Baboolall задаст вопросы Anil Bachoo о расходах и ходе проекта цифрового здравоохранения
+  dup check: new (Статья о законе Workers’ Rights Act и праве на отключение при удалённой работе; указаны конкретные временные рамки и компенсация за работу вне этих ра)
+  not news (portrait/lifestyle): Droit à la déconnexion à Maurice : que prévoit la loi en télétravail ?
+Skipped foreign news (Inside News): Droit à la déconnexion à Maurice : que prévoit la loi en télétravail ?
+  dup check: new (Jean Christopher Joson, 23 ans, s'est échappé du New Court House à Port-Louis lors d'un transfert de la prison de Beau-Bassin vers les cellules de la )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Промежуточный суд: заключённый сбежал
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Île Maurice : CERT-MU Émet une alerte contre les arnaques de la saison des fêtes == Киберпреступность в праздничный период: CERT-MU предупреждает о всплеске мошенничества
+LLM usage this run: 10 requests, 12701 tokens
