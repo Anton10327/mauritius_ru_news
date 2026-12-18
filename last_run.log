@@ -1,67 +1,11 @@
-### check 1/5 at 12:53
-New source Le Mauricien: skipped backlog, posting newest only
-  not news (portrait/lifestyle): De Maurice à Mumbai : les préparatifs qui peuvent vous éviter une nuit de galère
-Skipped foreign news (Inside News): De Maurice à Mumbai : les préparatifs qui peuvent vous éviter une nuit de galère
-  same subject as #38: nce 2026
-Skipped duplicate (Inside News): NCE 2026 : Rs 212 par matière pour une révision des copies, attention aux délais d’inscrip == NCE 2026: шаги, которые должны предпринять родители
+### check 1/5 at 19:38
+  not news (portrait/lifestyle): « Au Cœur de l’Info » : Retour sur les faits marquants de 2026
+Skipped foreign news (Defimedia): « Au Cœur de l’Info » : Retour sur les faits marquants de 2026
+  not news (portrait/lifestyle): [Blog] Child protection, digital evidence and the administration of justice in Mauritius : A Policy 
+Skipped foreign news (Defimedia): [Blog] Child protection, digital evidence and the administration of justice in Mauritius : A Policy 
   dup: nothing new ()
-Skipped duplicate (Inside News): Emploi à Maurice et à l’étranger : C-Care, Cim Finance, UBP, CIEL Textile, Emirates et MSC == Работа на Маврикии: ER Group, Ecoasis, Caudan Security и госсектор нанимают сотрудников
-  dup check: new (Бар совет (Bar Council) осудил атаки на адвокатов Вишала Шибчурна и потребовал удалить посты в соцсетях; заявление опубликовано 17 декабря 2026 года.)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Cab-Rank
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
-LLM usage this run: 6 requests, 9591 tokens
-### check 2/5 at 12:57
-  dup check: new (Chetan Baboolall задаст вопрос о расходах и ходе реализации первой фазы проекта eHealth на заседании Ассамблеи 18 декабря; он запросит общую сумму рас)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: eHealth
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): PNQ: лидер оппозиции Chetan Baboolall задаст вопросы Anil Bachoo о расходах и ходе проекта цифрового здравоохранения
-  dup check: new (Статья о законе Workers’ Rights Act и праве на отключение при удалённой работе; указаны конкретные временные рамки и компенсация за работу вне этих ра)
-  not news (portrait/lifestyle): Droit à la déconnexion à Maurice : que prévoit la loi en télétravail ?
-Skipped foreign news (Inside News): Droit à la déconnexion à Maurice : que prévoit la loi en télétravail ?
-  dup check: new (Jean Christopher Joson, 23 ans, s'est échappé du New Court House à Port-Louis lors d'un transfert de la prison de Beau-Bassin vers les cellules de la )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Промежуточный суд: заключённый сбежал
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice : CERT-MU Émet une alerte contre les arnaques de la saison des fêtes == Киберпреступность в праздничный период: CERT-MU предупреждает о всплеске мошенничества
-LLM usage this run: 10 requests, 12701 tokens
-### check 3/5 at 13:01
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Maya Sewnauth : «Les PME paient les mêmes charges, mais restent les grandes oubliées» == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
-  dup check: new (Le Conseil des ministres a approuvé le report des élections villageoises jusqu'en août 2027; plus de 500 000 Mauriciens sont privés de leur vote depui)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Блог: более 500 000 маврикийцев лишены права голоса из-за переноса выборов в деревнях
-  dup check: new (Статья анонсирует культурные и развлекательные мероприятия на выходные перед Рождеством в Маврикии: концерт L’Or, la Myrrhe et l’Encens в Phoenix 18 д)
-  not news (portrait/lifestyle): Sorties du week-end : où profiter des derniers jours avant Noël à Maurice ?
-Skipped foreign news (Inside News): Sorties du week-end : où profiter des derniers jours avant Noël à Maurice ?
-  not news (portrait/lifestyle): [Blog] NCA : le pari d’une réforme aux zones d’ombre
-Skipped foreign news (Defimedia): [Blog] NCA : le pari d’une réforme aux zones d’ombre
-LLM usage this run: 7 requests, 13586 tokens
-### check 4/5 at 13:05
-  dup check: new (Запланирован запуск Night Market в Champ-de-Mars с 18:00 пятницы до 3 января; ожидается участие около 500 торговцев и предоставление 1 500–2 000 парко)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Conseil, municipal, de
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Ночной рынок: старт в эту пятницу вечером на Champ-de-Mars
-  dup check: new (Статья анонсирует музыкальное шоу Jam In Show на TéléPlus с участием различных артистов и фокусом на интервью с ними. Это новое событие, не связанное )
-  not news (portrait/lifestyle): Jam In Show, le rendez-vous musical de ce vendredi soir sur TéléPlus
-Skipped foreign news (Defimedia): Jam In Show, le rendez-vous musical de ce vendredi soir sur TéléPlus
-  dup check: new (Правительство Маврикия намерено расторгнуть контракт с Sotravic/Strata по полигону Mare-Chicose из-за серьёзных финансовых проблем компании и уже нача)
-  proofread: 
-Posted (Defimedia): Полигон Mare-Chicose: к расторжению контракта с Sotravic/Strata
-  dup: nothing new ()
-Skipped duplicate (L'Express): Saisie de 181,5 kilos de cannabis à Grand-Gaube : Du large aux planques == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
-LLM usage this run: 10 requests, 15651 tokens
-### check 5/5 at 13:09
-  dup: nothing new ()
-Skipped duplicate (L'Express): PNQ : Le projet «e-Health» sur la sellette == PNQ: лидер оппозиции Chetan Baboolall задаст вопросы Anil Bachoo о расходах и ходе проекта
-  dup: nothing new ()
-Skipped duplicate (Inside News): Psychotropes à Maurice : les règles de délivrance des médicaments contrôlés, entre soins e == Возвращение к саммиту «U.S.-Africa Business Summit»: COMESA предложил маврикийским экспорт
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Rs 835 ou davantage - Compensation salariale 2027 : à quoi les salariés peuvent-ils s’atte == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
-  dup check: new (Jeremie Ramtohul и Yani Ramtohul были переведены в тюрьму Beau-Bassin после трёх судебных заседаний; полиция возражала против их освобождения под зало)
-  proofread: Яни и Жереми Рамтохул вчера перевели → Яни и Жереми Рамтохул вчера были переведены; Полиция возражала против их освобождения под залог, ссылаясь на риск давления на свидетелей и побега → Полиция возражала против их освобождения под залог, ссылаясь на риск давления на свидетелей и побега с территории
-Posted (L'Express): Дело «Dreamer»: Ramtohul переведены в тюрьму Beau-Bassin
-LLM usage this run: 6 requests, 8417 tokens
+Skipped duplicate (Defimedia): Youth Employment Programme : des allocations pouvant atteindre Rs 19 000 == YEP: до 19 000 рупий в месяц и компенсация проезда с января
+  dup check: new (Арестован предполагаемый 'storekeeper' партии каннабиса весом 181,5 кг стоимостью Rs 271,5 млн; он предстанет перед судом в пятницу с обвинением в нар)
+  proofread: «хранитель» → хранитель; "Drug Dealing: Possession of Cannabis for the Purpose of Distribution with an Averment of Trafficking" → "торговля наркотиками: хранение каннабиса для распространения с целью торговли"
+Posted (Defimedia): Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
+LLM usage this run: 6 requests, 12421 tokens
