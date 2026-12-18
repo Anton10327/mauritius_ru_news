@@ -53,3 +53,20 @@ Posted (Defimedia): Посещение героина и синтетическ�
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): ÉDUCATION — Examen de Grade 9 — NCE 2026 : taux de réussite de 70,2%, soit sensiblement le == NCE: более 14 200 кандидатов узнают своё школьное будущее в этот четверг
 LLM usage this run: 9 requests, 14637 tokens
+### check 5/5 at 19:54
+  dup check: new (Le nombre de commerçants annoncés est de 320, contre environ 500 dans le précédent article.)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Inside News): Ночной рынок Champ-de-Mars откроется в пятницу в 18 часов
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Решение генпрокурора не возбуждать дело против бывшей няни оставлено в силе
+  dup check: new (Rama Valayden proposes to honor the late Dev Virahsawmy and Benjamin Mootoo posthumously by adding their names to the city's Register of honorary citi)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+  proofread: Рам Валайден → Rama Valayden; Дев Вирасавми → Dev Virahsawmy; Бенджамин Муто → Benjamin Mootoo
+Posted (Defimedia): Адвокат Rama Valayden предложил посмертно наградить Dev Virahsawmy и Benjamin Mootoo
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): [Blog] Closing CILL: A Decision That Deserves Reflection
+Skipped foreign news (Defimedia): [Blog] Closing CILL: A Decision That Deserves Reflection
+LLM usage this run: 9 requests, 15345 tokens
