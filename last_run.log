@@ -9,3 +9,15 @@ Posted (Defimedia): Погода: на Маврикии с понедельни�
   dup: nothing new ()
 Skipped duplicate (Defimedia): PNQ | Projet e-Health : Rs 557 millions dépensées depuis 2022, le déploiement toujours en  == PNQ — проект e-Health: потрачено 563 млн рупий, четыре продления, а система всё ещё ожидае
 LLM usage this run: 6 requests, 8151 tokens
+### check 2/5 at 03:42
+  dup check: new (Впервые сообщается о крупнейшей в истории Маврикия морской конфискации наркотиков: 360 кг кристаллического метамфетамина стоимостью 5,4 млрд рупий, пр)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4 млрд рупий
+  dup check: new (Объявлено о выплате компенсации в размере 1000 рупий всем работникам государственного и частного секторов с января 2027 года; решение одобрено кабинет)
+Posted (Wazaa): Компенсационная выплата в размере 1 000 рупий для работников государственного и частного секторов
+  dup check: new (Премьер-министр Маврикия Navin Ramgoolam объявил о возобновлении переговоров с Великобританией в Лондоне в конце января или начале февраля для заверше)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Chagos: Navin Ramgoolam объявил о возобновлении обсуждений в Лондоне в конце января или начале февраля
+  dup: nothing new (Цитата и мнение Suttyhudeo Tengur о том, что компенсация не восстанавливает покупательную способность; сравнение с прошлогодней выплатой Rs 635 и расч)
+Skipped duplicate (Defimedia): Compensation salariale 2027 : un soulagement, mais pas un rétablissement du pouvoir d’acha == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
+LLM usage this run: 10 requests, 17305 tokens
