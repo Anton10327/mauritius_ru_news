@@ -9,3 +9,21 @@ Skipped duplicate (Defimedia): Youth Employment Programme : des allocations pouv
   proofread: «хранитель» → хранитель; "Drug Dealing: Possession of Cannabis for the Purpose of Distribution with an Averment of Trafficking" → "торговля наркотиками: хранение каннабиса для распространения с целью торговли"
 Posted (Defimedia): Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
 LLM usage this run: 6 requests, 12421 tokens
+### check 2/5 at 19:42
+  dup check: new (В статье говорится о том, что спустя семь месяцев после майского решения правительства по поводу статуса участка пляжа в Balaclava остаются вопросы от)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Inside News): Balaclava: участок побережья, лишённый статуса пляжа в 2008 году — каков будет доступ для публики?
+  dup check: new (Конкретный случай: водитель из Pont-Blanc пойман на месте при незаконном сбросе бытовых отходов в Poste-de-Flacq 17 декабря и оштрафован на Rs 50 000;)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Police, de, l'Environnement, Fixed
+  leftovers fixed by GigaChat-3-Pro; still left: Police, de, l'Environnement, Fixed
+Posted (Defimedia): Незаконный сброс отходов в Poste-de-Flacq: водителя, пойманного с поличным, оштрафовали на 50 000 рупий
+  dup check: new (Создание новой государственной структуры — Агентства промышленного развития и экспорта Маврикия (MIEDA) для поддержки промышленности и роста экспорта;)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Wazaa): Маврикий представляет промышленную реформу к 2027 году и новое агентство для роста экспорта
+  dup check: new (Туристка из Индии рассказала полиции подробности нападения гепарда в Casela Nature Parks 23 ноября; инцидент произошёл во время участия в активности «)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Cheetah
+  leftovers fixed by GigaChat-3-Pro; still left: Cheetah
+Posted (Defimedia): Нападение в Casela Nature Parks: туристка — «Гепард укусил меня за правую руку и напал на меня в районе талии»
+LLM usage this run: 14 requests, 22683 tokens
