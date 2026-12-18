@@ -1,71 +1,11 @@
-### check 1/5 at 00:04
-  dup check: new (U.S.-Africa Business Summit 2026: итоги и новые инвестиции США в Африку (14,5 млрд долларов, из них более 3 млрд — в критические минералы), объявленны)
-GigaChat balance: GigaChat-Max 23,892,516, GigaChat 249,589,075, GigaChat-Ultra 42,825,059, GigaChat-Pro 34,219,355; 305 days to go
-  not about Mauritius: U.S.-Africa Business Summit : des milliards de dollars mobilisés pour des projets stratégiques en Af
-Skipped foreign news (Defimedia): U.S.-Africa Business Summit : des milliards de dollars mobilisés pour des projets stratégiques en Af
-  dup check: new (В октябре 2026 года дефицит торгового баланса Маврикия составил Rs 32,6 млрд (рост на 49,4% к октябрю 2025), общий объём внешней торговли — Rs 56,5 мл)
+### check 1/5 at 03:38
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Saint François d’Assise :  une relique accueillie à Maurice du 23 décembre au 10 janvier == Религия – Реликвия святого Франциска Ассизского прибывает в епархию Port-Louis
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Élections régionales à Rodrigues : Johnson Roussety conteste le choix de la date du scruti == Rodrigues: региональные выборы назначены на 7 февраля 2027 года
+  dup check: new (Прогнозируется повышение температуры до 36°C с понедельника, что на 4°C выше сезонной нормы и больше ранее объявленных 33°C. Также ожидается смена нап)
   proofread: 
-Posted (Le Mauricien): Внешняя торговля: нефтяной счет взлетел в октябре до 21,8 млрд рупий
-  dup check: new (Обсуждение правительством возможности легализации параллельных импортов лекарств для снижения цен и усиления конкуренции на фармацевтическом рынке; пе)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Ébène
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Параллельный импорт: путь к более доступным лекарствам
+Posted (Defimedia): Погода: на Маврикии с понедельника ожидается до 36 °C
   dup: nothing new ()
-Skipped duplicate (Defimedia): Kick-boxing : un dernier hommage chargé d’émotion à Judex Jeannot == Кикбоксинг: наставник Judex Jeannot ушёл из жизни
-LLM usage this run: 10 requests, 16138 tokens
-### check 2/5 at 00:08
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): PNQ – e-Health : la numérisation des services de santé à l’agenda parlementaire == PNQ: лидер оппозиции Chetan Baboolall задаст вопросы Anil Bachoo о расходах и ходе проекта
-  dup check: new (В статье впервые сообщается о выплатах артистам от MASA в размере 200–600 рупий за роялти и реакции артистов на эти суммы как на оскорбительные; также)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Роялти MASA: маврикийские артисты сочли выплаты оскорбительными
-  not news (portrait/lifestyle): PERSPECTIVES ON AND SPIN-OFFS FROM THE GREAT EXPERIMENT (1834)  : Mapping the Indentured Diaspora  a
-Skipped foreign news (Le Mauricien): PERSPECTIVES ON AND SPIN-OFFS FROM THE GREAT EXPERIMENT (1834)  : Mapping the Indentured Diaspora  a
-  dup check: new (Смерть сержанта полиции в ДТП на мотоцикле с автомобилем во Флореале; обстоятельства неизвестны, назначена аутопсия.)
-Posted (Defimedia): Floréal: сержант полиции погиб в ДТП
-LLM usage this run: 8 requests, 12477 tokens
-### check 3/5 at 00:12
-  dup: nothing new ()
-Skipped duplicate (Inside News): Maurice : 60 autobus électriques et 15 stations de recharge, ce que le projet doit changer == Электробусы: к 2028 году планируют приобрести 60 новых транспортных средств
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): GRAND-GAUBE — Saisie de Rs 272 M de drogue : Des images de surveillance scrutées pour iden == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
-  dup check: new (В статье приведены новые финансовые показатели группы Terra за 9 месяцев: выручка — Rs 7,5 млрд (+14,1% к 2025), прибыль после налогов — Rs 673,5 млн )
-  foreign words left: and
-  leftovers fixed by GigaChat-3-Pro; still left: and
-Posted (Le Mauricien): Финансы за девять месяцев: прибыль группы Terra составила 673,5 млн рупий
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Saisie de 181,5 kilos de cannabis : Steven Cangy reste en détention == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
-LLM usage this run: 7 requests, 7838 tokens
-### check 4/5 at 00:16
-  dup check: new ()
-Bad LLM answer from GigaChat-3-Ultra: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Генеративные языковые модели не обладают собственным мнением — их ответы являются обобщением информации, находящейся в открытом доступе. Чтобы избежать ошибок и неправильного толкования, разговоры на чувствительные темы могут быть ограничены.","role":"assistant"},"
-  written by GigaChat-2-Max
-  proofread: Ганешану Дармен Ирлену → Ганешану Дармену Ирлену
-Posted (Defimedia): Rama Valayden просит короля Саудовской Аравии помиловать жителя Маврикия
-  dup check: new (Реликвия святого Франциска Ассизского прибудет в диоцез Порт-Луи с 23 декабря 2026 по 10 января 2027 года; это первое упоминание о событии такого рода)
-  proofread: 
-Posted (Le Mauricien): Религия – Реликвия святого Франциска Ассизского прибывает в епархию Port-Louis
-  dup check: new (Расходы по проекту e-Health достигли Rs 563 млн; проект задерживается почти на 18 месяцев и теперь должен завершиться к 15 марта 2027 года (ранее — до)
-  proofread: Anil Bachoo → Анил Бахчу
-  foreign words left: e-Health
-  leftovers fixed by GigaChat-3-Pro; still left: e-Health
-Posted (Le Mauricien): PNQ — проект e-Health: потрачено 563 млн рупий, четыре продления, а система всё ещё ожидает валидации
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale 2027 : le montant fixé à Rs 1000 pour tous les salariés == YEP: до 19 000 рупий в месяц и компенсация проезда с января
-LLM usage this run: 12 requests, 19635 tokens
-### check 5/5 at 00:20
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): COMPENSATION SALARIALE 2027 : Rs 1 000 à tous les salariés, sans plafond salarial == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale : Rs 1000 pour tous les salariés et Rs 735 pour les pensionnés == YEP: до 19 000 рупий в месяц и компенсация проезда с января
-  proofread: Pailles → Пайе; "approfondir nos échanges, nos relations, et aussi construire un pipeline pour pouvoir investir davantage" -> "углубить наши обмены, отношения и построить трубопровод для дальнейших инвестиций"
-  foreign words left: Africa
-  leftovers fixed by GigaChat-3-Pro; still left: Africa
-Posted (L'Express): Последствия саммита «U.S.-Africa Business Summit»: MiDA Advisors анонсирует сделки в ближайшие месяцы
-  proofread: Roche-Bois (Résidence-Anoska и квартал Shell) → Roche-Bois (кварталы Résidence-Anoska и Shell); Sean Andréy → Sean Andréy
-  foreign words left: Kolos
-  leftovers fixed by GigaChat-3-Pro; still left: Kolos
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Le Mauricien): БИЗНЕС — Акции солидарности: Kolos усиливает поддержку местных сообществ
-LLM usage this run: 8 requests, 12432 tokens
+Skipped duplicate (Defimedia): PNQ | Projet e-Health : Rs 557 millions dépensées depuis 2022, le déploiement toujours en  == PNQ — проект e-Health: потрачено 563 млн рупий, четыре продления, а система всё ещё ожидае
+LLM usage this run: 6 requests, 8151 tokens
