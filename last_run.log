@@ -25,3 +25,15 @@ Skipped foreign news (Le Mauricien): PERSPECTIVES ON AND SPIN-OFFS FROM THE GREA
   dup check: new (Смерть сержанта полиции в ДТП на мотоцикле с автомобилем во Флореале; обстоятельства неизвестны, назначена аутопсия.)
 Posted (Defimedia): Floréal: сержант полиции погиб в ДТП
 LLM usage this run: 8 requests, 12477 tokens
+### check 3/5 at 00:12
+  dup: nothing new ()
+Skipped duplicate (Inside News): Maurice : 60 autobus électriques et 15 stations de recharge, ce que le projet doit changer == Электробусы: к 2028 году планируют приобрести 60 новых транспортных средств
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): GRAND-GAUBE — Saisie de Rs 272 M de drogue : Des images de surveillance scrutées pour iden == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
+  dup check: new (В статье приведены новые финансовые показатели группы Terra за 9 месяцев: выручка — Rs 7,5 млрд (+14,1% к 2025), прибыль после налогов — Rs 673,5 млн )
+  foreign words left: and
+  leftovers fixed by GigaChat-3-Pro; still left: and
+Posted (Le Mauricien): Финансы за девять месяцев: прибыль группы Terra составила 673,5 млн рупий
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Saisie de 181,5 kilos de cannabis : Steven Cangy reste en détention == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
+LLM usage this run: 7 requests, 7838 tokens
