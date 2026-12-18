@@ -44,3 +44,16 @@ Skipped duplicate (Top FM): Financement politique : Dev Sunnassy réclame une co
   not about Mauritius: Travailleurs du sexe : l’ONG Passerelle dénonce la double violence et la stigmatisation
 Skipped foreign news (Top FM): Travailleurs du sexe : l’ONG Passerelle dénonce la double violence et la stigmatisation
 LLM usage this run: 6 requests, 8789 tokens
+### check 5/5 at 06:58
+  dup: nothing new ()
+Skipped duplicate (Top FM): Affaire Dreamer : 181,5 kilos de cannabis, une cargaison estimée à Rs 272 millions découve == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
+  dup: nothing new ()
+Skipped duplicate (Top FM): Amiante : une solution trouvée pour les familles concernées. Des prêts de la Mauritius Hou == Более 2700 социальных жилищ сдано, цель — 5400 к февралю 2027 года
+  dup check: new (В статье сообщается о количестве вопросов оппозиции (352) и числе нерешённых досье (23), а также упоминаются конкретные сферы интересов. В опубликован)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Programme
+  leftovers fixed by GigaChat-3-Pro; still left: Programme
+Posted (Top FM): Парламентская работа в этом году: 352 вопроса от оппозиции, 23 досье всё ещё без ответа
+  dup: nothing new ()
+Skipped duplicate (Top FM): Compensation salariale 2027 : le gouvernement tranchera vendredi == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
+LLM usage this run: 7 requests, 8083 tokens
