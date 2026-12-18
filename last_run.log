@@ -38,3 +38,18 @@ Skipped foreign news (Inside News): Tests PCR à l’école aux Bermudes : le Co
   not news (portrait/lifestyle): Au Cœur de l’Info : retour sur les faits marquants de 2026
 Skipped foreign news (Defimedia): Au Cœur de l’Info : retour sur les faits marquants de 2026
 LLM usage this run: 4 requests, 7626 tokens
+### check 4/5 at 19:50
+  dup check: new ()
+  written by GigaChat-2-Max
+  not about Mauritius: États-Unis – Un bébé de quatre mois tué par un raton laveur dans une garderie
+Skipped foreign news (Le Mauricien): États-Unis – Un bébé de quatre mois tué par un raton laveur dans une garderie
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Un touriste poursuit en justice après 19 jours à la clinique suite à une attaque violente  == Нападение в Casela Nature Parks: туристка — «Гепард укусил меня за правую руку и напал на 
+  dup check: new ()
+Bad LLM answer from GigaChat-2-Max: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
+Bad LLM answer from GigaChat-3-Pro: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
+  written by qwen/qwen3.8-27b
+Posted (Defimedia): Посещение героина и синтетических каннабиноидов: певец Sky To Be приговорен к 18 месяцам тюрьмы
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): ÉDUCATION — Examen de Grade 9 — NCE 2026 : taux de réussite de 70,2%, soit sensiblement le == NCE: более 14 200 кандидатов узнают своё школьное будущее в этот четверг
+LLM usage this run: 9 requests, 14637 tokens
