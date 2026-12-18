@@ -1,59 +1,14 @@
-### check 1/5 at 06:42
-  dup check: new (Вандализм в историческом кладбище Port-Louis: повреждены несколько крестов XVIII–XIX веков. Инцидент произошёл 3 декабря, обнаружен охранником кладбищ)
+### check 1/5 at 12:53
+New source Le Mauricien: skipped backlog, posting newest only
+  not news (portrait/lifestyle): De Maurice à Mumbai : les préparatifs qui peuvent vous éviter une nuit de galère
+Skipped foreign news (Inside News): De Maurice à Mumbai : les préparatifs qui peuvent vous éviter une nuit de galère
+  same subject as #38: nce 2026
+Skipped duplicate (Inside News): NCE 2026 : Rs 212 par matière pour une révision des copies, attention aux délais d’inscrip == NCE 2026: шаги, которые должны предпринять родители
+  dup: nothing new ()
+Skipped duplicate (Inside News): Emploi à Maurice et à l’étranger : C-Care, Cim Finance, UBP, CIEL Textile, Emirates et MSC == Работа на Маврикии: ER Group, Ecoasis, Caudan Security и госсектор нанимают сотрудников
+  dup check: new (Бар совет (Bar Council) осудил атаки на адвокатов Вишала Шибчурна и потребовал удалить посты в соцсетях; заявление опубликовано 17 декабря 2026 года.)
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: l’Ouest
+  foreign words left: Cab-Rank
   leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Наследие | Кладбище Запад: исторические кресты повреждены вандалами
-  same headline as #54: Eau verdâtre à Tamarind Falls : la CWA suspend le pompage vers La Marie
-Skipped duplicate (Wazaa): CWA suspend le pompage de Tamarind Falls vers La Marie après une alerte aux algues == Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
-  dup: nothing new ()
-Skipped duplicate (Inside News): Météo à Maurice : des averses matinales avant les éclaircies, jusqu’à 33 °C sur le littora == Погода на Маврикии: до 33°C в этот четверг, осторожность в море
-  dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce vendredi 18 décembre 2026 == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
-LLM usage this run: 6 requests, 7679 tokens
-### check 2/5 at 06:46
-  not about Mauritius: Gaza : 206 sites de déplacés touchés par les inondations, les autorités réclament 100 000 logements 
-Skipped foreign news (Defimedia): Gaza : 206 sites de déplacés touchés par les inondations, les autorités réclament 100 000 logements 
-  dup: nothing new ()
-Skipped duplicate (Inside News): Alcool et médicaments pendant les fêtes : les mélanges qui peuvent être dangereux == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : les sorties en haute mer et dans les lagons du sud déconseillées == Погода на Маврикии: до 33°C в этот четверг, осторожность в море
-  same headline as #54: Eau verdâtre à Tamarind Falls : la CWA suspend le pompage vers La Marie
-Skipped duplicate (Top FM): Tamarind Falls : la CWA suspend temporairement le pompage de l’eau vers La Marie en raison == Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
-LLM usage this run: 3 requests, 4656 tokens
-### check 3/5 at 06:50
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Расширенные обязанности для Shakeel Mohamed: семь межминистерских комитетов и несколько курируемых стратегических досье
-  same subject as #51: nce 2026
-Skipped duplicate (Top FM): NCE 2026 : taux de réussite global de 70,2 %, le français et le kreol morisien devancent l == NCE 2026: шаги, которые должны предпринять родители
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Электробусы: к 2028 году планируют приобрести 60 новых транспортных средств
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: National, Council
-  leftovers fixed by GigaChat-3-Pro; still left: National, Council
-Posted (Top FM): Синяя экономика: Маврикий нацелен на 25% ВВП к 2035 году и инвестиции в 325 миллионов долларов
-LLM usage this run: 7 requests, 12335 tokens
-### check 4/5 at 06:54
-  dup: nothing new ()
-Skipped duplicate (Top FM): Émeutes d’octobre : trois hommes condamnés à des peines de prison pour pillage et recel == Беспорядки в ночь с 12 на 13 октября 2026 года — разграбление в Beau-Bassin: трое мужчин п
-  dup check: new (Верховный суд вынес четыре приговора по делам о наркотиках с общим объёмом изъятых веществ на 59 млн рупий; сроки от 17 до 24 лет, в одном деле — бывш)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Наркотики: три приговора, четыре приговора к лишению свободы на сроки от 17 до 24 лет
-  dup: nothing new ()
-Skipped duplicate (Top FM): Financement politique : Dev Sunnassy réclame une consultation des citoyens == Политическое финансирование: FCC предупреждает о взносах в обмен на услуги государства
-  not about Mauritius: Travailleurs du sexe : l’ONG Passerelle dénonce la double violence et la stigmatisation
-Skipped foreign news (Top FM): Travailleurs du sexe : l’ONG Passerelle dénonce la double violence et la stigmatisation
-LLM usage this run: 6 requests, 8789 tokens
-### check 5/5 at 06:58
-  dup: nothing new ()
-Skipped duplicate (Top FM): Affaire Dreamer : 181,5 kilos de cannabis, une cargaison estimée à Rs 272 millions découve == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
-  dup: nothing new ()
-Skipped duplicate (Top FM): Amiante : une solution trouvée pour les familles concernées. Des prêts de la Mauritius Hou == Более 2700 социальных жилищ сдано, цель — 5400 к февралю 2027 года
-  dup check: new (В статье сообщается о количестве вопросов оппозиции (352) и числе нерешённых досье (23), а также упоминаются конкретные сферы интересов. В опубликован)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Programme
-  leftovers fixed by GigaChat-3-Pro; still left: Programme
-Posted (Top FM): Парламентская работа в этом году: 352 вопроса от оппозиции, 23 досье всё ещё без ответа
-  dup: nothing new ()
-Skipped duplicate (Top FM): Compensation salariale 2027 : le gouvernement tranchera vendredi == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
-LLM usage this run: 7 requests, 8083 tokens
+Posted (Defimedia): Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
+LLM usage this run: 6 requests, 9591 tokens
