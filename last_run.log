@@ -54,3 +54,18 @@ Posted (Le Mauricien): PNQ — проект e-Health: потрачено 563 м�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Compensation salariale 2027 : le montant fixé à Rs 1000 pour tous les salariés == YEP: до 19 000 рупий в месяц и компенсация проезда с января
 LLM usage this run: 12 requests, 19635 tokens
+### check 5/5 at 00:20
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): COMPENSATION SALARIALE 2027 : Rs 1 000 à tous les salariés, sans plafond salarial == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Compensation salariale : Rs 1000 pour tous les salariés et Rs 735 pour les pensionnés == YEP: до 19 000 рупий в месяц и компенсация проезда с января
+  proofread: Pailles → Пайе; "approfondir nos échanges, nos relations, et aussi construire un pipeline pour pouvoir investir davantage" -> "углубить наши обмены, отношения и построить трубопровод для дальнейших инвестиций"
+  foreign words left: Africa
+  leftovers fixed by GigaChat-3-Pro; still left: Africa
+Posted (L'Express): Последствия саммита «U.S.-Africa Business Summit»: MiDA Advisors анонсирует сделки в ближайшие месяцы
+  proofread: Roche-Bois (Résidence-Anoska и квартал Shell) → Roche-Bois (кварталы Résidence-Anoska и Shell); Sean Andréy → Sean Andréy
+  foreign words left: Kolos
+  leftovers fixed by GigaChat-3-Pro; still left: Kolos
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Le Mauricien): БИЗНЕС — Акции солидарности: Kolos усиливает поддержку местных сообществ
+LLM usage this run: 8 requests, 12432 tokens
