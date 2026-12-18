@@ -54,3 +54,14 @@ Posted (Defimedia): Полигон Mare-Chicose: к расторжению ко�
   dup: nothing new ()
 Skipped duplicate (L'Express): Saisie de 181,5 kilos de cannabis à Grand-Gaube : Du large aux planques == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
 LLM usage this run: 10 requests, 15651 tokens
+### check 5/5 at 13:09
+  dup: nothing new ()
+Skipped duplicate (L'Express): PNQ : Le projet «e-Health» sur la sellette == PNQ: лидер оппозиции Chetan Baboolall задаст вопросы Anil Bachoo о расходах и ходе проекта
+  dup: nothing new ()
+Skipped duplicate (Inside News): Psychotropes à Maurice : les règles de délivrance des médicaments contrôlés, entre soins e == Возвращение к саммиту «U.S.-Africa Business Summit»: COMESA предложил маврикийским экспорт
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Rs 835 ou davantage - Compensation salariale 2027 : à quoi les salariés peuvent-ils s’atte == Компенсация зарплат: предложение установить потолок в 50 000 рупий воспринято плохо
+  dup check: new (Jeremie Ramtohul и Yani Ramtohul были переведены в тюрьму Beau-Bassin после трёх судебных заседаний; полиция возражала против их освобождения под зало)
+  proofread: Яни и Жереми Рамтохул вчера перевели → Яни и Жереми Рамтохул вчера были переведены; Полиция возражала против их освобождения под залог, ссылаясь на риск давления на свидетелей и побега → Полиция возражала против их освобождения под залог, ссылаясь на риск давления на свидетелей и побега с территории
+Posted (L'Express): Дело «Dreamer»: Ramtohul переведены в тюрьму Beau-Bassin
+LLM usage this run: 6 requests, 8417 tokens
