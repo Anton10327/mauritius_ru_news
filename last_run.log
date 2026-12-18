@@ -14,3 +14,14 @@ Posted (Le Mauricien): Параллельный импорт: путь к бол
   dup: nothing new ()
 Skipped duplicate (Defimedia): Kick-boxing : un dernier hommage chargé d’émotion à Judex Jeannot == Кикбоксинг: наставник Judex Jeannot ушёл из жизни
 LLM usage this run: 10 requests, 16138 tokens
+### check 2/5 at 00:08
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): PNQ – e-Health : la numérisation des services de santé à l’agenda parlementaire == PNQ: лидер оппозиции Chetan Baboolall задаст вопросы Anil Bachoo о расходах и ходе проекта
+  dup check: new (В статье впервые сообщается о выплатах артистам от MASA в размере 200–600 рупий за роялти и реакции артистов на эти суммы как на оскорбительные; также)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Роялти MASA: маврикийские артисты сочли выплаты оскорбительными
+  not news (portrait/lifestyle): PERSPECTIVES ON AND SPIN-OFFS FROM THE GREAT EXPERIMENT (1834)  : Mapping the Indentured Diaspora  a
+Skipped foreign news (Le Mauricien): PERSPECTIVES ON AND SPIN-OFFS FROM THE GREAT EXPERIMENT (1834)  : Mapping the Indentured Diaspora  a
+  dup check: new (Смерть сержанта полиции в ДТП на мотоцикле с автомобилем во Флореале; обстоятельства неизвестны, назначена аутопсия.)
+Posted (Defimedia): Floréal: сержант полиции погиб в ДТП
+LLM usage this run: 8 requests, 12477 tokens
