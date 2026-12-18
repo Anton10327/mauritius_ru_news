@@ -1,57 +1,13 @@
-### check 1/5 at 03:35
-  dup: nothing new ()
-Skipped duplicate (L'Express): Bilan du ministère du logement : Des milliers d’habitations annoncées == Более 2700 социальных жилищ сдано, цель — 5400 к февралю 2027 года
-  dup: nothing new ()
-Skipped duplicate (L'Express): Deux ans de mandat : La MIEDA au cœur d’une nouvelle ambition industrielle == Билль министерств Osman Mahomed: запущены реформы, но предстоит ещё пройти путь
-  dup check: new (Обнаружение нового антибиотика saskemycin в канадском поле пшеницы и его потенциальное применение против туберкулёза.)
-  not about Mauritius: Canada – Un nouvel antibiotique découvert dans un champ pourrait ouvrir une nouvelle voie contre la 
-Skipped foreign news (Le Mauricien): Canada – Un nouvel antibiotique découvert dans un champ pourrait ouvrir une nouvelle voie contre la 
-  dup check: new (Статья сообщает о росте выручки Artemis Curepipe Hospital на 72% за три с половиной года после открытия и планах достичь валовой выручки в 1,3 млрд ру)
-  proofread: 
-  foreign words left: Joint, Commission, International
+### check 1/5 at 06:42
+  dup check: new (Вандализм в историческом кладбище Port-Louis: повреждены несколько крестов XVIII–XIX веков. Инцидент произошёл 3 декабря, обнаружен охранником кладбищ)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: l’Ouest
   leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Artemis Curepipe Hospital: выручка выросла на 72% через три с половиной года после открытия
-LLM usage this run: 8 requests, 10732 tokens
-### check 2/5 at 03:39
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Специальный выпуск бюллетеня генпрокуратуры: 57 212 уголовных дел ожидают рассмотрения
+Posted (L'Express): Наследие | Кладбище Запад: исторические кресты повреждены вандалами
+  same headline as #54: Eau verdâtre à Tamarind Falls : la CWA suspend le pompage vers La Marie
+Skipped duplicate (Wazaa): CWA suspend le pompage de Tamarind Falls vers La Marie après une alerte aux algues == Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
   dup: nothing new ()
-Skipped duplicate (L'Express): Après deux années marquées par la maladie : Ludo (Mr Love) annonce sa «renaissance» par un == «Нуво Лар Нуво Ламисик» | Возрождение Ludo: «Бог меня спас»
+Skipped duplicate (Inside News): Météo à Maurice : des averses matinales avant les éclaircies, jusqu’à 33 °C sur le littora == Погода на Маврикии: до 33°C в этот четверг, осторожность в море
   dup: nothing new ()
-Skipped duplicate (L'Express): Rodrigues : L’Assemblée régionale dissoute == Rodrigues: региональные выборы назначены на 7 февраля 2027 года
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice dépense 151,57 milliards de roupies mauriciennes pour l’alimentation et le car == Импорт: Маврикий потратил 151,57 млрд рупий на продукты питания и нефть
-LLM usage this run: 5 requests, 6317 tokens
-### check 3/5 at 03:43
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Баскетбол — бывший игрок НБА Jerome Williams провёл мастер-класс в зале Phoenix: баскетбол на службе мира
-  dup: nothing new ()
-Skipped duplicate (L'Express): Financement politique : Reza Uteem nuance l’image des politiciens == Политическое финансирование: FCC предупреждает о взносах в обмен на услуги государства
-  dup: nothing new (MBA призывает к бдительности в связи с киберугрозами во время праздников; перечислены виды кибератак (фишинг, кража личности, вредоносное ПО и др.).)
-Skipped duplicate (L'Express): Fêtes de fin d'année : La Mauritius Bankers Association appelle à la vigilance face aux cy == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
-  dup check: new (CERT-MU a émis une alerte de sécurité de niveau élevé le 15 décembre contre la recrudescence des arnaques en ligne pendant les fêtes (faux sites march)
-Posted (L'Express): Киберпреступность в праздничный период: CERT-MU предупреждает о всплеске мошенничества
-LLM usage this run: 7 requests, 10130 tokens
-### check 4/5 at 03:47
-  not about Mauritius: [Manière de voir] Le mal du siècle ? l Quand le stress survient : suivi d’une dépression
-Skipped foreign news (L'Express): [Manière de voir] Le mal du siècle ? l Quand le stress survient : suivi d’une dépression
-  dup: nothing new ()
-Skipped duplicate (L'Express): Beach soccer - FIFA Indian Ocean U14 Girls Island Festival : Nos représentantes décrochent == Пляжный футбол — фестиваль FIFA Indian Ocean U14 Girls Island Festival (Махе): Мадагаскар 
-  dup check: new (Judex Jeannot, национальный тренер по кикбоксингу на Маврикии, скончался в возрасте 67 лет после обморока в спортзале; это новое событие, не упоминавш)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: African
-  leftovers fixed by GigaChat-3-Pro; still left: African
-Posted (L'Express): Кикбоксинг: наставник Judex Jeannot ушёл из жизни
-  dup: nothing new ()
-Skipped duplicate (L'Express): White christmas : À Tribeca Mall, la magie de Noël se vit en grand == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
-LLM usage this run: 7 requests, 11158 tokens
-### check 5/5 at 03:51
-  not news (portrait/lifestyle): Manière de voir | Réformes de la Constitution : Fixer des statuts définitifs à nos problèmes sociéta
-Skipped foreign news (L'Express): Manière de voir | Réformes de la Constitution : Fixer des statuts définitifs à nos problèmes sociéta
-  dup: nothing new ()
-Skipped duplicate (L'Express): [Reportage] Résidence Caroline : Un boulevard pour le trafic de drogue == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
-  dup check: new (Арест Jeshua Nathanael Grandport после нападения на трёх полицейских в Grand-Baie 15 декабря — это новое событие с новыми участниками и деталями инцид)
-Posted (L'Express): Grand-Baie: Jeshua Nathanael Grandport арестован после нападения на троих полицейских
-  dup: nothing new (Смерть 70-летнего французского туриста Мишеля Шведерале в результате утопления на Маврикии 15 декабря; подробности о месте происшествия (лагун у отеля)
-Skipped duplicate (L'Express): Drame au Morne : Un touriste Français de 70 ans meurt noyé == Суверенитет Chagos: Маврикий готовит новое юридическое наступление против Лондона
-LLM usage this run: 6 requests, 9893 tokens
+Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce vendredi 18 décembre 2026 == Дело Dreamer: 82,5 кг каннабиса, найденные в квартире в Le Coral, — из груза яхты?
+LLM usage this run: 6 requests, 7679 tokens
