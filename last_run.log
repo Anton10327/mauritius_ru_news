@@ -21,3 +21,15 @@ Skipped duplicate (Defimedia): Météo : les sorties en haute mer et dans les la
   same headline as #54: Eau verdâtre à Tamarind Falls : la CWA suspend le pompage vers La Marie
 Skipped duplicate (Top FM): Tamarind Falls : la CWA suspend temporairement le pompage de l’eau vers La Marie en raison == Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
 LLM usage this run: 3 requests, 4656 tokens
+### check 3/5 at 06:50
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Top FM): Расширенные обязанности для Shakeel Mohamed: семь межминистерских комитетов и несколько курируемых стратегических досье
+  same subject as #51: nce 2026
+Skipped duplicate (Top FM): NCE 2026 : taux de réussite global de 70,2 %, le français et le kreol morisien devancent l == NCE 2026: шаги, которые должны предпринять родители
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Top FM): Электробусы: к 2028 году планируют приобрести 60 новых транспортных средств
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: National, Council
+  leftovers fixed by GigaChat-3-Pro; still left: National, Council
+Posted (Top FM): Синяя экономика: Маврикий нацелен на 25% ВВП к 2035 году и инвестиции в 325 миллионов долларов
+LLM usage this run: 7 requests, 12335 tokens
