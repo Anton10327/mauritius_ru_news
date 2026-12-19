@@ -36,3 +36,13 @@ Posted (L'Express): Убийство в Л’Эскалье: подозрева�
   not about Mauritius: Luigi Mangione condamné à 35 ans et 5 mois de prison, le procès pour meurtre reste possible
 Skipped foreign news (Inside News): Luigi Mangione condamné à 35 ans et 5 mois de prison, le procès pour meurtre reste possible
 LLM usage this run: 8 requests, 11220 tokens
+### check 4/5 at 02:07
+  dup check: new (Neel Nanda a quitté Google DeepMind et appelle à ralentir la course à l’IA; il travaille désormais avec METR pour évaluer les capacités et risques des)
+Posted (Inside News): Neel Nanda покинул Google DeepMind и призвал замедлить гонку в сфере ИИ
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Top FM): Вода: CWA призывает ограничить расточительство
+  dup: nothing new ()
+Skipped duplicate (Top FM): Achats de fin d’année : les bons réflexes à adopter pour éviter les pratiques commerciales == Artemis Curepipe Hospital: выручка выросла на 72% через три с половиной года после открыти
+  dup: nothing new ()
+Skipped duplicate (Top FM): Compensation salariale : les PME réclament un soutien financier de l'État == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
+LLM usage this run: 7 requests, 11505 tokens
