@@ -42,3 +42,15 @@ Posted (Defimedia): Предполагаемые издевательства н
   leftovers fixed by qwen/qwen3.8-27b; still left: for
 Posted (Defimedia): Рекордная конфискация в море: Dorine Fong Weng-Poorun, Secretary for Home Affairs, хвалит Индию за быструю реакцию на запрос о помощи
 LLM usage this run: 12 requests, 18974 tokens
+### check 4/5 at 18:56
+  same headline as #77: Abus présumés sur une fillette de 6 ans : François Veckranges arrêté après deux 
+Skipped duplicate (L'Express): Abus sexuels présumés sur une mineure : Jean François Veckranges arrêté après deux mois de == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
+  dup check: new (Le taux de réussite du NCE 2026 a légèrement reculé à 70,2 % (contre 70,43 % en 2025) et 13 307 candidats étaient inscrits ; les mathématiques affiche)
+  proofread by qwen/qwen3.8-27b
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): NCE 2026: небольшое снижение после роста в 2025 году — уровень по математике вызывает опасения
+  proofread by qwen/qwen3.8-27b
+Posted (L'Express): FED Awards: отмечены 186 историй настойчивости
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Soondress Sawmynaden : «Les élèves ne maîtrisent plus les bases en mathématiques» == NCE 2026: небольшое снижение после роста в 2025 году — уровень по математике вызывает опас
+LLM usage this run: 6 requests, 11090 tokens
