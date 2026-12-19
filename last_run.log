@@ -62,3 +62,19 @@ Skipped duplicate (Le Mauricien): DÉMOCRATIE RÉGIONALE — Jour J -50 : Rodri
   proofread: Порт-Луи → Port-Louis
 Posted (Defimedia): Победитель лотереи Loto выиграл 9,4 миллиона рупий
 LLM usage this run: 8 requests, 7930 tokens
+### check 5/5 at 23:10
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Victoria Urban Terminal :  Quand les enfants confient leurs rêves au père Noël
+Skipped foreign news (L'Express): Victoria Urban Terminal :  Quand les enfants confient leurs rêves au père Noël
+  dup check: new (Le projet prévoit la création de dix nouveaux villages, information absente des publications précédentes.)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (L'Express): Выборы в деревнях отложены на четыре месяца ради создания десяти новых деревень
+  written by GigaChat-2-Max
+  not about Mauritius: Mon beau sapin : Naturel, artificiel, la saison pour choisir ?
+Skipped foreign news (L'Express): Mon beau sapin : Naturel, artificiel, la saison pour choisir ?
+  dup check: new (capacity of prosumer installations increased by 33 %)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Wazaa): Маврикий освобождает производителей-потребителей возобновляемой энергии мощностью до 2000 кВт от лицензирования
+LLM usage this run: 8 requests, 11631 tokens
