@@ -1,57 +1,13 @@
-### check 1/5 at 03:38
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Saint François d’Assise :  une relique accueillie à Maurice du 23 décembre au 10 janvier == Религия – Реликвия святого Франциска Ассизского прибывает в епархию Port-Louis
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Élections régionales à Rodrigues : Johnson Roussety conteste le choix de la date du scruti == Rodrigues: региональные выборы назначены на 7 февраля 2027 года
-  dup check: new (Прогнозируется повышение температуры до 36°C с понедельника, что на 4°C выше сезонной нормы и больше ранее объявленных 33°C. Также ожидается смена нап)
-  proofread: 
-Posted (Defimedia): Погода: на Маврикии с понедельника ожидается до 36 °C
-  dup: nothing new ()
-Skipped duplicate (Defimedia): PNQ | Projet e-Health : Rs 557 millions dépensées depuis 2022, le déploiement toujours en  == PNQ — проект e-Health: потрачено 563 млн рупий, четыре продления, а система всё ещё ожидае
-LLM usage this run: 6 requests, 8151 tokens
-### check 2/5 at 03:42
-  dup check: new (Впервые сообщается о крупнейшей в истории Маврикия морской конфискации наркотиков: 360 кг кристаллического метамфетамина стоимостью 5,4 млрд рупий, пр)
+### check 1/5 at 06:40
+  dup check: new (В статье говорится о решении правительства в Парламенте по компенсации без лимита и упоминается срыв контракта на 3,6 млрд в Mare-Chicose. Эти факты н)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4 млрд рупий
-  dup check: new (Объявлено о выплате компенсации в размере 1000 рупий всем работникам государственного и частного секторов с января 2027 года; решение одобрено кабинет)
-Posted (Wazaa): Компенсационная выплата в размере 1 000 рупий для работников государственного и частного секторов
-  dup check: new (Премьер-министр Маврикия Navin Ramgoolam объявил о возобновлении переговоров с Великобританией в Лондоне в конце января или начале февраля для заверше)
+  foreign words left: Programme
+  leftovers fixed by GigaChat-3-Pro; still left: Programme
+Posted (Defimedia): Вечерний выпуск: «Как бонус вернулся с долгами» — главные темы выпуска
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Beau-Bassin/Rose-Hill : Valayden réclame le titre de citoyen d’honneur pour Dev Virahsawmy == Адвокат Rama Valayden предложил посмертно наградить Dev Virahsawmy и Benjamin Mootoo
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Chagos: Navin Ramgoolam объявил о возобновлении обсуждений в Лондоне в конце января или начале февраля
-  dup: nothing new (Цитата и мнение Suttyhudeo Tengur о том, что компенсация не восстанавливает покупательную способность; сравнение с прошлогодней выплатой Rs 635 и расч)
-Skipped duplicate (Defimedia): Compensation salariale 2027 : un soulagement, mais pas un rétablissement du pouvoir d’acha == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
-LLM usage this run: 10 requests, 17305 tokens
-### check 3/5 at 03:46
+Posted (Defimedia): Отмена лицензии учителя Arvind Bhojun: учреждён комитет по установлению фактов
   dup: nothing new ()
-Skipped duplicate (Defimedia): La plus importante saisie de drogue en mer par les autorités mauriciennes : 360 kg estimés == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  dup: nothing new (Указаны новые детали: общий годовой бюджет меры (Rs 9,5 млрд), разбивка по секторам (Rs 1,8 млрд — госсектор, Rs 4,6 млрд — частный), число получателе)
-Skipped duplicate (Defimedia): Compensation salariale et revalorisation des pensions : un coût annuel de Rs 9,5 milliards == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
-  dup check: new (Ajmal Khaidoo s’évade des locaux de la CID à Mahébourg après avoir été arrêté et conduit pour interrogatoire; c’est un nouveau suspect évadé, pas ment)
-Posted (Defimedia): Mahébourg: Ajmal Khaidoo сбежал из помещений отдела уголовных расследований
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale de Rs 1000 : elle pèsera lourd sur les entreprises, estime la MCCI == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
-LLM usage this run: 6 requests, 9062 tokens
-### check 4/5 at 03:50
-  not about Mauritius: 18 décembre 1990 : l’ONU adopte la convention sur les travailleurs migrants
-Skipped foreign news (Inside News): 18 décembre 1990 : l’ONU adopte la convention sur les travailleurs migrants
-  dup: nothing new ()
-Skipped duplicate (Inside News): Cadeaux de Noël : les vérifications à faire avant de payer et les recours en cas de problè == «Выход из сырьевой ловушки»: безальтернативный путь Африки к устойчивому процветанию
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Compensation salariale 2027 : Business Mauritius regrette le rejet de ses deux proposition == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
-  dup: nothing new ()
-Skipped duplicate (Inside News): Compensation salariale 2027 : Rs 1 000 sans plafond et Rs 735 de plus pour les pensionnés == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
-LLM usage this run: 4 requests, 5986 tokens
-### check 5/5 at 03:54
-  dup check: new (Партия Lalit предложила ввести дебаты на креольском морисийском и бходжпури в парламенте; это новое предложение, о котором ранее не сообщалось.)
-  proofread: было: ...введение в работу креольского маврикийского и бходжпури... стало: ...введение в работу креольского маврикийского и бходпури...
-Posted (Defimedia): Парламент: партия Lalit выступает за введение в работу креольского маврикийского и бходпури
-  proofread: Appel de la MBA à une vigilance accrue → призыв Ассоциации банкиров Маврикия к повышенной бдительности
-  foreign words left: PIN-коды
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Кибербезопасность — банковские операции: Ассоциация банкиров Маврикия призывает к повышенной бдительности
-  not about Mauritius: 72 heures à Mumbai, du premier thali de Kala Ghoda aux lumières de Marine Drive
-Skipped foreign news (Inside News): 72 heures à Mumbai, du premier thali de Kala Ghoda aux lumières de Marine Drive
-  dup check: new (Объявлено о повышении пенсий на 4,7% для всех получателей с 1 января 2027 года; увеличение соответствует инфляции по данным Statistics Mauritius и буд)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Пенсии: повышение на 4,7% для всех получателей с января 2027 года
-LLM usage this run: 10 requests, 17390 tokens
+Skipped duplicate (Defimedia): Eau : le taux de remplissage global des réservoirs s’établit à 42,3 % == Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
+LLM usage this run: 8 requests, 11330 tokens
