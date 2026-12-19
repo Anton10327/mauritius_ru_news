@@ -1,72 +1,14 @@
-### check 1/5 at 18:44
-New source Le Mauricien: skipped backlog, posting newest only
+### check 1/5 at 22:54
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Inside News): Судебный спор вокруг AFRINIC ставит под угрозу управление интернет-адресами в Afrinic
+  written by GigaChat-2-Max
+  not about Mauritius: 19 décembre 1972 : le retour d’Apollo 17 clôt une époque historique de l’exploration lunaire
+Skipped foreign news (Inside News): 19 décembre 1972 : le retour d’Apollo 17 clôt une époque historique de l’exploration lunaire
   dup: nothing new ()
-Skipped duplicate (Defimedia): La plus grosse saisie de drogue jamais réalisée en mer par les autorités mauriciennes : le == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  not news (portrait/lifestyle): [Blog] Beyond Development Statistics: What the Afrobarometer Survey Tells Us About the Real Concerns
-Skipped foreign news (Defimedia): [Blog] Beyond Development Statistics: What the Afrobarometer Survey Tells Us About the Real Concerns
-  dup check: new (Vikram Marday, accused of insulting a metro inspector, pleaded guilty on 11 December and received a new court date of 12 February 2027.)
-  proofread by qwen/qwen3.8-27b
-  proofread: Викрам Мардей → Vikram Marday
-Posted (Defimedia): Vikram Marday обвиняет полицию в незаконном задержании
-  same headline as #55: Saisie historique en mer – 360 kg de Crystal Meth d’une valeur de Rs 5,4 milliar
-Skipped duplicate (Defimedia): 360 kg de Crystal Meth : les images de la saisie en mer == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-LLM usage this run: 5 requests, 9501 tokens
-### check 2/5 at 18:48
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Rodrigues : coup d’envoi d’une campagne sous haute tension == [Сын] Rodrigues: Francisco François приветствует роспуск Региональной ассамблеи
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [En images] Saisie record de drogue en mer : cinq Iraniens et quatre Pakistanais interpell == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  dup check: new (Paul Bérenger, leader of the Fron Militan Progresis, publicly contests the disparity between the Rs1 000 compensation for workers and the Rs735 amount)
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Компенсация зарплат — 1000 рупий работникам, 735 рупий пенсионерам: Paul Bérenger оспаривает разрыв
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Les autorités mauriciennes remorquent un dhow transportant 360 kg de méthamphétamine crist == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-LLM usage this run: 6 requests, 10326 tokens
-### check 3/5 at 18:52
-  dup check: new (Le DPP Me Rashid Ahmine propose un amendement à la loi pour accélérer les procès de traite des êtres humains et critique les retards judiciaires lors )
-  proofread by qwen/qwen3.8-27b
-  proofread: Рашид Ахмин → Rashid Ahmine; Эбене → Ébène; МОМ → Международная организация по миграции; Alia Hirji → Alia Hirji
-Posted (Defimedia): Торговля людьми: генпрокурор Rashid Ahmine требует ускорить судебные процессы
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Saisie de 181,5 kilos de cannabis à Grand-Gaube : le présumé «store-keeper» avait loué l’a == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
-  dup check: new (Arrest of François Veckranges on 19 December after a two‑month manhunt for alleged sexual abuse of his 6‑year‑old niece; location of arrest in Vallée‑)
-  proofread by qwen/qwen3.8-27b
-  proofread: Франсуа Векранжа → François Veckranges; Vallée-Pitot → Vallée-Pitot; DCIU Metro North → DCIU Metro North; DCIU Metro South → DCIU Metro South
-  foreign words left: South
-  leftovers fixed by qwen/qwen3.8-27b; still left: none
-Posted (Defimedia): Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после двух месяцев в бегах
-  dup check: new (Quote from Secretary for Home Affairs Dorine Fong Weng-Poorun praising India's rapid response to the assistance request.)
-  proofread by qwen/qwen3.8-27b
-  proofread: Дорин Фон Вэнг-Пурун → Dorine Fong Weng-Poorun; министр внутренних дел → Secretary for Home Affairs; порт Порт-Луи → Port-Louis
-  foreign words left: for
-  leftovers fixed by qwen/qwen3.8-27b; still left: for
-Posted (Defimedia): Рекордная конфискация в море: Dorine Fong Weng-Poorun, Secretary for Home Affairs, хвалит Индию за быструю реакцию на запрос о помощи
-LLM usage this run: 12 requests, 18974 tokens
-### check 4/5 at 18:56
-  same headline as #77: Abus présumés sur une fillette de 6 ans : François Veckranges arrêté après deux 
-Skipped duplicate (L'Express): Abus sexuels présumés sur une mineure : Jean François Veckranges arrêté après deux mois de == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
-  dup check: new (Le taux de réussite du NCE 2026 a légèrement reculé à 70,2 % (contre 70,43 % en 2025) et 13 307 candidats étaient inscrits ; les mathématiques affiche)
-  proofread by qwen/qwen3.8-27b
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): NCE 2026: небольшое снижение после роста в 2025 году — уровень по математике вызывает опасения
-  proofread by qwen/qwen3.8-27b
-Posted (L'Express): FED Awards: отмечены 186 историй настойчивости
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Soondress Sawmynaden : «Les élèves ne maîtrisent plus les bases en mathématiques» == NCE 2026: небольшое снижение после роста в 2025 году — уровень по математике вызывает опас
-LLM usage this run: 6 requests, 11090 tokens
-### check 5/5 at 19:00
-  dup check: new (Bérenger raises the Chagos issue and questions the renewal of the electoral commissioner’s contract, topics not covered in previous posts.)
-  proofread by qwen/qwen3.8-27b
-  proofread: Чагос → Chagos; Беренже → Paul Bérenger; Арвинда Бходжуна → Arvind Bhojun; Чагосам → Chagos; Чагос → Chagos
-Posted (L'Express): Chagos, компенсация зарплат, дело Arvind Bhojun, контракт избиркома: Paul Bérenger атакует правительство по четырём направлениям
-  dup: nothing new ()
-Skipped duplicate (L'Express): Saisie record de Rs 5,4 milliards de drogue en mer : les dessous d’une opération d’envergu == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  dup check: new (CEO Thierry Hébraud of MCB comments that Mauritius' economy is solid but budget discipline will be decisive for 2027, noting year‑end liquidity dynami)
-  not news (portrait/lifestyle): Thierry Hébraud, CEO de la MCB : «Maurice est solide, mais la discipline budgétaire sera déterminant
-Skipped foreign news (Defimedia): Thierry Hébraud, CEO de la MCB : «Maurice est solide, mais la discipline budgétaire sera déterminant
-  dup check: new (Commentary by GSSTU president Yugeshwur Kisto on disparities in subjects, not present in earlier reports)
-  proofread by qwen/qwen3.8-27b
-  foreign words left: School, Union
-  leftovers fixed by qwen/qwen3.8-27b; still left: School, Union
-Posted (L'Express): «National Certificate of Education»: математика и науки — ахиллесова пята образовательной системы
-LLM usage this run: 10 requests, 18722 tokens
+Skipped duplicate (Defimedia): Divesh Ramadoo, 32 ans, battu à mort - sa mère : «Mon fils vivait dans la peur, je le voya == Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
+  dup check: new ()
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Les maximales côtières atteignent 34 °C alors que des averses localisées planent sur l’Île Maurice
+Skipped foreign news (Wazaa): Les maximales côtières atteignent 34 °C alors que des averses localisées planent sur l’Île Maurice
+LLM usage this run: 6 requests, 12305 tokens
