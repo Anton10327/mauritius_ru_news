@@ -54,3 +54,19 @@ Posted (L'Express): FED Awards: отмечены 186 историй настой
   dup: nothing new ()
 Skipped duplicate (Defimedia): Soondress Sawmynaden : «Les élèves ne maîtrisent plus les bases en mathématiques» == NCE 2026: небольшое снижение после роста в 2025 году — уровень по математике вызывает опас
 LLM usage this run: 6 requests, 11090 tokens
+### check 5/5 at 19:00
+  dup check: new (Bérenger raises the Chagos issue and questions the renewal of the electoral commissioner’s contract, topics not covered in previous posts.)
+  proofread by qwen/qwen3.8-27b
+  proofread: Чагос → Chagos; Беренже → Paul Bérenger; Арвинда Бходжуна → Arvind Bhojun; Чагосам → Chagos; Чагос → Chagos
+Posted (L'Express): Chagos, компенсация зарплат, дело Arvind Bhojun, контракт избиркома: Paul Bérenger атакует правительство по четырём направлениям
+  dup: nothing new ()
+Skipped duplicate (L'Express): Saisie record de Rs 5,4 milliards de drogue en mer : les dessous d’une opération d’envergu == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
+  dup check: new (CEO Thierry Hébraud of MCB comments that Mauritius' economy is solid but budget discipline will be decisive for 2027, noting year‑end liquidity dynami)
+  not news (portrait/lifestyle): Thierry Hébraud, CEO de la MCB : «Maurice est solide, mais la discipline budgétaire sera déterminant
+Skipped foreign news (Defimedia): Thierry Hébraud, CEO de la MCB : «Maurice est solide, mais la discipline budgétaire sera déterminant
+  dup check: new (Commentary by GSSTU president Yugeshwur Kisto on disparities in subjects, not present in earlier reports)
+  proofread by qwen/qwen3.8-27b
+  foreign words left: School, Union
+  leftovers fixed by qwen/qwen3.8-27b; still left: School, Union
+Posted (L'Express): «National Certificate of Education»: математика и науки — ахиллесова пята образовательной системы
+LLM usage this run: 10 requests, 18722 tokens
