@@ -23,3 +23,16 @@ Posted (Defimedia): Маврикий: международное расслед�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Coup d’envoi du Night Market au Champ de Mars == Ночной рынок: старт в эту пятницу вечером на Champ-de-Mars
 LLM usage this run: 8 requests, 10524 tokens
+### check 3/5 at 06:48
+  dup check: new (Принят 22-й пакет санкций ЕС против России до конца декабря 2029 года; добавлено 163 новых фигуранта (82 человека и 81 организация), включая банки, эн)
+  not about Mauritius: Sanctions contre la Russie : l’Europe prolonge la pression jusqu’en 2029, l’océan Indien également c
+Skipped foreign news (Inside News): Sanctions contre la Russie : l’Europe prolonge la pression jusqu’en 2029, l’océan Indien également c
+  dup check: new (Арест пяти полицейских в Полокване по подозрению во взяточничестве на незаконном дорожном блокпосту; изъято более 8000 рэндов наличными.)
+  not about Mauritius: Afrique du Sud : arrestation de cinq policiers soupçonnés d’avoir perçu des pots-de-vin à un barrage
+Skipped foreign news (Defimedia): Afrique du Sud : arrestation de cinq policiers soupçonnés d’avoir perçu des pots-de-vin à un barrage
+  dup check: new (12-летняя Leela Delpeche из Великобритании опубликовала свой первый роман The Unusual Tree для юных читателей; это новое событие, не связанное с ранее)
+  not news (portrait/lifestyle): Littérature jeunesse : À 12 ans, Leela Delpeche publie son premier roman
+Skipped foreign news (L'Express): Littérature jeunesse : À 12 ans, Leela Delpeche publie son premier roman
+  same headline as #65: Floréal : un sergent de police perd la vie dans un accident de la route
+Skipped duplicate (L'Express): Floréal : Un sergent de police perd la vie dans un accident de la route == Floréal: сержант полиции погиб в ДТП
+LLM usage this run: 6 requests, 12081 tokens
