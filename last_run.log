@@ -11,3 +11,15 @@ Posted (Defimedia): Отмена лицензии учителя Arvind Bhojun: 
   dup: nothing new ()
 Skipped duplicate (Defimedia): Eau : le taux de remplissage global des réservoirs s’établit à 42,3 % == Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
 LLM usage this run: 8 requests, 11330 tokens
+### check 2/5 at 06:44
+  dup check: new (Утверждены поправки к схеме School Materials Scheme: помощь на покупку школьных принадлежностей получат 12 822 ребёнка из семей-бенефициаров National )
+  proofread: National Empowerment Foundation → Национальный фонд расширения возможностей
+  foreign words left: School
+  leftovers fixed by GigaChat-3-Pro; still left: School
+Posted (Defimedia): Школьные принадлежности: около 12 822 детей получат право на помощь в 2027 году
+  dup: nothing new (Количество заявок на State Age Pension за январь 2027 года — 9 883; указано, что выплаты будут производиться банковским переводом 31 декабря 2026 года)
+Skipped duplicate (Defimedia): State Age Pension : 9 883 demandes reçues pour janvier 2027 == Пенсии: повышение на 4,7% для всех получателей с января 2027 года
+Posted (Defimedia): Маврикий: международное расследование выявило серьезные пробелы в управлении и финансовые нарушения в Mauritius Badminton Association
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Coup d’envoi du Night Market au Champ de Mars == Ночной рынок: старт в эту пятницу вечером на Champ-de-Mars
+LLM usage this run: 8 requests, 10524 tokens
