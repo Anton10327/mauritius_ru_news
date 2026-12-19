@@ -12,3 +12,20 @@ Skipped duplicate (Defimedia): Divesh Ramadoo, 32 ans, battu à mort - sa mère 
   not news (portrait/lifestyle): Les maximales côtières atteignent 34 °C alors que des averses localisées planent sur l’Île Maurice
 Skipped foreign news (Wazaa): Les maximales côtières atteignent 34 °C alors que des averses localisées planent sur l’Île Maurice
 LLM usage this run: 6 requests, 12305 tokens
+### check 2/5 at 22:58
+  dup check: new (Détection de traces suspectes de sang dans le véhicule de Vishal Shibchurn et prélèvements effectués par la police scientifique, information qui n’éta)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+  proofread: Mayur → Mayur Shibchurn
+Posted (Defimedia): Убийство Divesh Ramadoo: следы крови обнаружены в автомобиле Vishal Shibchurn
+  dup check: new ()
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): À 70 ans, elle ose aimer à nouveau : «La vie m’a surprise», confie Reshmi
+Skipped foreign news (Defimedia): À 70 ans, elle ose aimer à nouveau : «La vie m’a surprise», confie Reshmi
+  dup check: new (Article reports new charitable activities during the holiday season in Mauritius, describing gift distributions and festive meals for vulnerable peopl)
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Donner plutôt que recevoir : la solidarité au cœur des fêtes
+Skipped foreign news (L'Express): Donner plutôt que recevoir : la solidarité au cœur des fêtes
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): LUTTE CONTRE LA DROGUE — Dreamer Saga : L’ADSU remonte la piste du réseau après l’arrestat == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
+LLM usage this run: 8 requests, 9737 tokens
