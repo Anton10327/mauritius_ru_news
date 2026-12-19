@@ -29,3 +29,20 @@ Skipped foreign news (L'Express): Donner plutôt que recevoir : la solidarité a
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): LUTTE CONTRE LA DROGUE — Dreamer Saga : L’ADSU remonte la piste du réseau après l’arrestat == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
 LLM usage this run: 8 requests, 9737 tokens
+### check 3/5 at 23:02
+  dup check: new (Bilan du budget 2025‑2026 du ministère de la Santé : allocation de Rs 18,5 milliards, ouvertures d'unités, progrès de l'e‑Health, mais pénurie de pers)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+  proofread: Анель Бачо → Anil Bachoo; Флаке → Flacq; доктора Жетоо → доктора Dr A. G. Jeetoo; Жетоо → Dr A. G. Jeetoo
+Posted (L'Express): Anil Bachoo: спустя 18,5 миллиардов рупий открыты новые отделения, но персонала по-прежнему не хватает
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : « LA CHASSE AUX COMPLICES S’OUVRE » == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
+  dup check: new ()
+  written by GigaChat-2-Max
+  not about Mauritius: Les fêtes de fin d’année des expatriés mauriciens : Noël ailleurs, Maurice toujours dans le cœur
+Skipped foreign news (Defimedia): Les fêtes de fin d’année des expatriés mauriciens : Noël ailleurs, Maurice toujours dans le cœur
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+  proofread: министр жилья → министр жилья и земель; Шакиль Мохамед → Shakeel Mohamed
+Posted (L'Express): Параллельный импорт лекарств изучают для снижения цен
+LLM usage this run: 8 requests, 10289 tokens
