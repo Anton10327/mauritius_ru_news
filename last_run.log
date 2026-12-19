@@ -39,3 +39,14 @@ Skipped duplicate (Inside News): Rodrigues : élections le 7 février 2027, insc
   dup: nothing new ()
 Skipped duplicate (Defimedia): Cour d’assises - Drogue : 21 ans de prison pour un ancien employé du port == Наркотики: три приговора, четыре приговора к лишению свободы на сроки от 17 до 24 лет
 LLM usage this run: 4 requests, 6169 tokens
+### check 4/5 at 12:53
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup: nothing new ()
+Skipped duplicate (Inside News): Saisie historique en mer : Rs 5,4 milliards de drogue interceptés grâce à une opération Ma == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
+  dup: nothing new (Статья обсуждает возможную реформу рабочей недели на Маврикии до 40 часов и указывает, что это пока только предмет исследования, а не принятое решение)
+Skipped duplicate (Inside News): Semaine de 40 heures à Maurice : salaires, heures supplémentaires et ce qui pourrait chang == ВИЧ: снижение на 25% новых случаев, наиболее затронуты люди 25–34 лет
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Supplément Spécial] Idées Cadeaux : offrir autrement, faire plaisir toujours == ВИЧ: снижение на 25% новых случаев, наиболее затронуты люди 25–34 лет
+  dup: nothing new ()
+Skipped duplicate (L'Express): Compensation salariale : Business Mauritius dénonce une formule «incomplète» == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
+LLM usage this run: 4 requests, 4413 tokens
