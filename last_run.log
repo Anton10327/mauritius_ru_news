@@ -1,80 +1,13 @@
-### check 1/5 at 22:54
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (Inside News): Судебный спор вокруг AFRINIC ставит под угрозу управление интернет-адресами в Afrinic
-  written by GigaChat-2-Max
-  not about Mauritius: 19 décembre 1972 : le retour d’Apollo 17 clôt une époque historique de l’exploration lunaire
-Skipped foreign news (Inside News): 19 décembre 1972 : le retour d’Apollo 17 clôt une époque historique de l’exploration lunaire
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Divesh Ramadoo, 32 ans, battu à mort - sa mère : «Mon fils vivait dans la peur, je le voya == Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
+### check 1/5 at 01:55
   dup check: new ()
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Les maximales côtières atteignent 34 °C alors que des averses localisées planent sur l’Île Maurice
-Skipped foreign news (Wazaa): Les maximales côtières atteignent 34 °C alors que des averses localisées planent sur l’Île Maurice
-LLM usage this run: 6 requests, 12305 tokens
-### check 2/5 at 22:58
-  dup check: new (Détection de traces suspectes de sang dans le véhicule de Vishal Shibchurn et prélèvements effectués par la police scientifique, information qui n’éta)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-  proofread: Mayur → Mayur Shibchurn
-Posted (Defimedia): Убийство Divesh Ramadoo: следы крови обнаружены в автомобиле Vishal Shibchurn
-  dup check: new ()
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): À 70 ans, elle ose aimer à nouveau : «La vie m’a surprise», confie Reshmi
-Skipped foreign news (Defimedia): À 70 ans, elle ose aimer à nouveau : «La vie m’a surprise», confie Reshmi
-  dup check: new (Article reports new charitable activities during the holiday season in Mauritius, describing gift distributions and festive meals for vulnerable peopl)
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Donner plutôt que recevoir : la solidarité au cœur des fêtes
-Skipped foreign news (L'Express): Donner plutôt que recevoir : la solidarité au cœur des fêtes
+GigaChat balance: GigaChat-Max 23,868,234, GigaChat 249,589,075, GigaChat-Ultra 42,681,576, GigaChat-Pro 34,106,924; 304 days to go
+  not news (portrait/lifestyle): Analysis | Pension reform: fairness for all, sustainability for generations
+Skipped foreign news (L'Express): Analysis | Pension reform: fairness for all, sustainability for generations
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): LUTTE CONTRE LA DROGUE — Dreamer Saga : L’ADSU remonte la piste du réseau après l’arrestat == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
-LLM usage this run: 8 requests, 9737 tokens
-### check 3/5 at 23:02
-  dup check: new (Bilan du budget 2025‑2026 du ministère de la Santé : allocation de Rs 18,5 milliards, ouvertures d'unités, progrès de l'e‑Health, mais pénurie de pers)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-  proofread: Анель Бачо → Anil Bachoo; Флаке → Flacq; доктора Жетоо → доктора Dr A. G. Jeetoo; Жетоо → Dr A. G. Jeetoo
-Posted (L'Express): Anil Bachoo: спустя 18,5 миллиардов рупий открыты новые отделения, но персонала по-прежнему не хватает
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « LA CHASSE AUX COMPLICES S’OUVRE » == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
-  dup check: new ()
-  written by GigaChat-2-Max
-  not about Mauritius: Les fêtes de fin d’année des expatriés mauriciens : Noël ailleurs, Maurice toujours dans le cœur
-Skipped foreign news (Defimedia): Les fêtes de fin d’année des expatriés mauriciens : Noël ailleurs, Maurice toujours dans le cœur
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-  proofread: министр жилья → министр жилья и земель; Шакиль Мохамед → Shakeel Mohamed
-Posted (L'Express): Параллельный импорт лекарств изучают для снижения цен
-LLM usage this run: 8 requests, 10289 tokens
-### check 4/5 at 23:06
-  dup check: new (Celebration of the 50th anniversary of the Association of Human Resource Professionals of Mauritius (MAHRP) on 18 December, including a special editio)
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): MAHRP : 50 ans au cœur de l’évolution des ressources humaines
-Skipped foreign news (L'Express): MAHRP : 50 ans au cœur de l’évolution des ressources humaines
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (L'Express): Международные университеты помогут развитию высшего образования на Маврикии
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): DÉMOCRATIE RÉGIONALE — Jour J -50 : Rodrigues entame l’année 2027 sur un air de campagne é == Rodrigues: региональные выборы назначены на 7 февраля 2027 года
-  dup check: new (Un joueur a remporté Rs 9,4 millions au Loto le 19 décembre, ticket vendu par Ken Shop de Port‑Louis, avec les prochains jackpots estimés à Rs 8 milli)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-  proofread: Порт-Луи → Port-Louis
-Posted (Defimedia): Победитель лотереи Loto выиграл 9,4 миллиона рупий
-LLM usage this run: 8 requests, 7930 tokens
-### check 5/5 at 23:10
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Victoria Urban Terminal :  Quand les enfants confient leurs rêves au père Noël
-Skipped foreign news (L'Express): Victoria Urban Terminal :  Quand les enfants confient leurs rêves au père Noël
-  dup check: new (Le projet prévoit la création de dix nouveaux villages, information absente des publications précédentes.)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (L'Express): Выборы в деревнях отложены на четыре месяца ради создания десяти новых деревень
-  written by GigaChat-2-Max
-  not about Mauritius: Mon beau sapin : Naturel, artificiel, la saison pour choisir ?
-Skipped foreign news (L'Express): Mon beau sapin : Naturel, artificiel, la saison pour choisir ?
-  dup check: new (capacity of prosumer installations increased by 33 %)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (Wazaa): Маврикий освобождает производителей-потребителей возобновляемой энергии мощностью до 2000 кВт от лицензирования
-LLM usage this run: 8 requests, 11631 tokens
+Skipped duplicate (L'Express): Compensation salariale | Rs 1 000 «across the board» : Satisfaction mitigée des syndicats == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
+  not about Mauritius: Déco | Sapin : Les tendances de 2026
+Skipped foreign news (L'Express): Déco | Sapin : Les tendances de 2026
+  dup check: new (В статье впервые упоминается о первой традиционной встрече MMM после ухода Пола Беренгера и двух других депутатов (Joanna Bérenger и Chetan Baboolall))
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Приём МММ: руководители заявляют о своих амбициях на 2027 год
+LLM usage this run: 7 requests, 13833 tokens
