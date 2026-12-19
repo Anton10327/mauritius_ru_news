@@ -1,64 +1,19 @@
-### check 1/5 at 06:40
-  dup check: new (В статье говорится о решении правительства в Парламенте по компенсации без лимита и упоминается срыв контракта на 3,6 млрд в Mare-Chicose. Эти факты н)
+### check 1/5 at 12:41
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='ngw.devices.sberbank.ru', port=9443): Read timed out. (read timeout=30)
+  dup check: new (Alert that European airports and airlines warn Mauritian travelers of long Schengen border queues during the holidays, with four aviation organisation)
+  not about Mauritius: Noël en Europe : pourquoi les voyageurs mauriciens doivent prévoir plus de temps à la frontière
+Skipped foreign news (Inside News): Noël en Europe : pourquoi les voyageurs mauriciens doivent prévoir plus de temps à la frontière
+  dup check: new (Конкретная сумма компенсации (Rs 4 792 665), дата и суть судебного решения по делу о частной дороге в Vacoas-Phœnix, а также распределение выплат (по )
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Programme
-  leftovers fixed by GigaChat-3-Pro; still left: Programme
-Posted (Defimedia): Вечерний выпуск: «Как бонус вернулся с долгами» — главные темы выпуска
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Beau-Bassin/Rose-Hill : Valayden réclame le titre de citoyen d’honneur pour Dev Virahsawmy == Адвокат Rama Valayden предложил посмертно наградить Dev Virahsawmy и Benjamin Mootoo
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Отмена лицензии учителя Arvind Bhojun: учреждён комитет по установлению фактов
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Eau : le taux de remplissage global des réservoirs s’établit à 42,3 % == Зеленоватая вода на Tamarind Falls: CWA приостановила перекачку в La Marie
-LLM usage this run: 8 requests, 11330 tokens
-### check 2/5 at 06:44
-  dup check: new (Утверждены поправки к схеме School Materials Scheme: помощь на покупку школьных принадлежностей получат 12 822 ребёнка из семей-бенефициаров National )
-  proofread: National Empowerment Foundation → Национальный фонд расширения возможностей
-  foreign words left: School
-  leftovers fixed by GigaChat-3-Pro; still left: School
-Posted (Defimedia): Школьные принадлежности: около 12 822 детей получат право на помощь в 2027 году
-  dup: nothing new (Количество заявок на State Age Pension за январь 2027 года — 9 883; указано, что выплаты будут производиться банковским переводом 31 декабря 2026 года)
-Skipped duplicate (Defimedia): State Age Pension : 9 883 demandes reçues pour janvier 2027 == Пенсии: повышение на 4,7% для всех получателей с января 2027 года
-Posted (Defimedia): Маврикий: международное расследование выявило серьезные пробелы в управлении и финансовые нарушения в Mauritius Badminton Association
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Coup d’envoi du Night Market au Champ de Mars == Ночной рынок: старт в эту пятницу вечером на Champ-de-Mars
-LLM usage this run: 8 requests, 10524 tokens
-### check 3/5 at 06:48
-  dup check: new (Принят 22-й пакет санкций ЕС против России до конца декабря 2029 года; добавлено 163 новых фигуранта (82 человека и 81 организация), включая банки, эн)
-  not about Mauritius: Sanctions contre la Russie : l’Europe prolonge la pression jusqu’en 2029, l’océan Indien également c
-Skipped foreign news (Inside News): Sanctions contre la Russie : l’Europe prolonge la pression jusqu’en 2029, l’océan Indien également c
-  dup check: new (Арест пяти полицейских в Полокване по подозрению во взяточничестве на незаконном дорожном блокпосту; изъято более 8000 рэндов наличными.)
-  not about Mauritius: Afrique du Sud : arrestation de cinq policiers soupçonnés d’avoir perçu des pots-de-vin à un barrage
-Skipped foreign news (Defimedia): Afrique du Sud : arrestation de cinq policiers soupçonnés d’avoir perçu des pots-de-vin à un barrage
-  dup check: new (12-летняя Leela Delpeche из Великобритании опубликовала свой первый роман The Unusual Tree для юных читателей; это новое событие, не связанное с ранее)
-  not news (portrait/lifestyle): Littérature jeunesse : À 12 ans, Leela Delpeche publie son premier roman
-Skipped foreign news (L'Express): Littérature jeunesse : À 12 ans, Leela Delpeche publie son premier roman
-  same headline as #65: Floréal : un sergent de police perd la vie dans un accident de la route
-Skipped duplicate (L'Express): Floréal : Un sergent de police perd la vie dans un accident de la route == Floréal: сержант полиции погиб в ДТП
-LLM usage this run: 6 requests, 12081 tokens
-### check 4/5 at 06:52
-  dup: nothing new ()
-Skipped duplicate (L'Express): Conseil des ministres : Compensation salariale, affaire Bhojun et NCE au menu == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
-  dup check: new (Дата выборов в местные органы власти (22 августа 2027) и изменение срока выдачи writs с 60 до 240 дней; ранее публиковались только даты региональных в)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Amendment, Bill, writs
-  leftovers fixed by GigaChat-3-Pro; still left: Amendment, Bill, writs
-Posted (L'Express): Национальное собрание: сельские выборы назначены на 22 августа 2027 года
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Chauffeur sanctionné d’une amende de Rs 50 000 après un déversement illégal de déchets dan == Незаконный сброс отходов в Poste-de-Flacq: водителя, пойманного с поличным, оштрафовали на
-  dup check: new (Увеличены взносы компаний и работников в фонд благополучия работников производственного сектора: взнос компании — до 80 рупий на работника, взнос рабо)
-Posted (Defimedia): Производственный сектор: взносы в Фонд социального обеспечения работников повышены
-LLM usage this run: 9 requests, 13200 tokens
-### check 5/5 at 06:56
-  proofread: спикер Ширин Омирюдди-Циффра → спикер Ширин Омирюдди-Циффра
-Posted (L'Express): Парламентская атмосфера: последнее заседание, всё та же ссора
-  not news (portrait/lifestyle): Services essentiels  : Derrière les festivités, des sacrifices silencieux
-Skipped foreign news (L'Express): Services essentiels  : Derrière les festivités, des sacrifices silencieux
-  dup check: new (В статье говорится о новом решении властей: упрощение процедур лицензирования для производителей электроэнергии из возобновляемых источников с мощност)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Electricity, Act
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Возобновляемая энергетика: установки мощностью до 2000 кВт смогут быть освобождены от лицензии
-  not news (portrait/lifestyle): Entrepreneuriat féminin l Rebeka Jeanneton-Marthe : bâtir malgré les épreuves
-Skipped foreign news (L'Express): Entrepreneuriat féminin l Rebeka Jeanneton-Marthe : bâtir malgré les épreuves
-LLM usage this run: 8 requests, 15422 tokens
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Inside News): Частная дорога открыта для публики: муниципалитет Vacoas-Phœnix обязан выплатить 4,79 млн рупий после 14 лет спора
+  dup check: new (Andy Burnham annonce vouloir remplacer la Chambre des lords par un Sénat élu et prévoit de présenter un texte à cet effet lors des prochaines législat)
+  not about Mauritius: Royaume-Uni : Andy Burnham veut remplacer la Chambre des lords par un Sénat élu
+Skipped foreign news (Inside News): Royaume-Uni : Andy Burnham veut remplacer la Chambre des lords par un Sénat élu
+  dup check: new (Статья сообщает о новом уведомлении о забастовке в аэропортах Парижа (Roissy-Charles-de-Gaulle и Orly) с 17 по 20 декабря, что не связано с ранее опуб)
+  proofread: Обязательные написания (латиницей — точно так; зарубежные места — по-русски, склоняя): Paris → Париж; SPAF → SPAF
+  foreign words left: Force, Aéroports, Charles-de-Gaulle, Air, Mauritius
+  leftovers fixed by GigaChat-3-Pro; still left: Force, Aéroports, Charles-de-Gaulle, Air, Mauritius
+Posted (Inside News): Забастовка в аэропортах Руасси и Orly: что проверить перед рейсом между Маврикием и Парижем?
+LLM usage this run: 11 requests, 18954 tokens
