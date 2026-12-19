@@ -50,3 +50,17 @@ Skipped duplicate (Defimedia): [Supplément Spécial] Idées Cadeaux : offrir au
   dup: nothing new ()
 Skipped duplicate (L'Express): Compensation salariale : Business Mauritius dénonce une formule «incomplète» == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
 LLM usage this run: 4 requests, 4413 tokens
+### check 5/5 at 12:57
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup: nothing new ()
+Skipped duplicate (L'Express): Compensation salariale | Salariés, pensionnés, ménages vulnérables : Qui touche quoi == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
+  dup check: new (Air Mauritius launched a tender to sell its first A350-900 (serial 833), part of a fleet plan being reversed; two other A350-900s expected in 2028 are)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Блог: Air Mauritius — аргументы в пользу единого флота: одна компания, две стратегии флота
+  dup check: new (Maurice and the UK have agreed on a two‑month roadmap to unblock the retrocession of the Chagos archipelago, announced by Prime Minister Navin Ramgool)
+  proofread by qwen/qwen3.8-27b
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Ретроцессия Chagos: Маврикий и Великобритания дают себе два месяца на разблокировку соглашения
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Rs 1,000 additionnelles sur les salaires : les petites et moyennes entreprises alertent su == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
+LLM usage this run: 8 requests, 15224 tokens
