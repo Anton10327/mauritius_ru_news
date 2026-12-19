@@ -28,3 +28,14 @@ Skipped duplicate (Defimedia): Météo : jusqu’à 34 °C sur les côtes, des a
   same headline as #76: Assemblée nationale : Les élections villageoises fixées au 22 août 2027
 Skipped duplicate (Defimedia): Élections villageoises : rendez-vous le 22 août 2027 == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
 LLM usage this run: 3 requests, 5157 tokens
+### check 3/5 at 12:49
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Assemblée nationale : Les parlementaires en congé jusqu’au 16 mars == Парламентская атмосфера: последнее заседание, всё та же ссора
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Local Government Bill : Le ministre Woochit annonce dix nouveaux villages == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
+  dup: nothing new ()
+Skipped duplicate (Inside News): Rodrigues : élections le 7 février 2027, inscriptions et calendrier officiel à connaître == Rodrigues: региональные выборы назначены на 7 февраля 2027 года
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Cour d’assises - Drogue : 21 ans de prison pour un ancien employé du port == Наркотики: три приговора, четыре приговора к лишению свободы на сроки от 17 до 24 лет
+LLM usage this run: 4 requests, 6169 tokens
