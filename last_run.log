@@ -22,3 +22,23 @@ Posted (Defimedia): Компенсация зарплат — 1000 рупий р
   dup: nothing new ()
 Skipped duplicate (Wazaa): Les autorités mauriciennes remorquent un dhow transportant 360 kg de méthamphétamine crist == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
 LLM usage this run: 6 requests, 10326 tokens
+### check 3/5 at 18:52
+  dup check: new (Le DPP Me Rashid Ahmine propose un amendement à la loi pour accélérer les procès de traite des êtres humains et critique les retards judiciaires lors )
+  proofread by qwen/qwen3.8-27b
+  proofread: Рашид Ахмин → Rashid Ahmine; Эбене → Ébène; МОМ → Международная организация по миграции; Alia Hirji → Alia Hirji
+Posted (Defimedia): Торговля людьми: генпрокурор Rashid Ahmine требует ускорить судебные процессы
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Saisie de 181,5 kilos de cannabis à Grand-Gaube : le présumé «store-keeper» avait loué l’a == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
+  dup check: new (Arrest of François Veckranges on 19 December after a two‑month manhunt for alleged sexual abuse of his 6‑year‑old niece; location of arrest in Vallée‑)
+  proofread by qwen/qwen3.8-27b
+  proofread: Франсуа Векранжа → François Veckranges; Vallée-Pitot → Vallée-Pitot; DCIU Metro North → DCIU Metro North; DCIU Metro South → DCIU Metro South
+  foreign words left: South
+  leftovers fixed by qwen/qwen3.8-27b; still left: none
+Posted (Defimedia): Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после двух месяцев в бегах
+  dup check: new (Quote from Secretary for Home Affairs Dorine Fong Weng-Poorun praising India's rapid response to the assistance request.)
+  proofread by qwen/qwen3.8-27b
+  proofread: Дорин Фон Вэнг-Пурун → Dorine Fong Weng-Poorun; министр внутренних дел → Secretary for Home Affairs; порт Порт-Луи → Port-Louis
+  foreign words left: for
+  leftovers fixed by qwen/qwen3.8-27b; still left: for
+Posted (Defimedia): Рекордная конфискация в море: Dorine Fong Weng-Poorun, Secretary for Home Affairs, хвалит Индию за быструю реакцию на запрос о помощи
+LLM usage this run: 12 requests, 18974 tokens
