@@ -11,3 +11,14 @@ Posted (Defimedia): Vikram Marday обвиняет полицию в незак�
   same headline as #55: Saisie historique en mer – 360 kg de Crystal Meth d’une valeur de Rs 5,4 milliar
 Skipped duplicate (Defimedia): 360 kg de Crystal Meth : les images de la saisie en mer == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
 LLM usage this run: 5 requests, 9501 tokens
+### check 2/5 at 18:48
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Rodrigues : coup d’envoi d’une campagne sous haute tension == [Сын] Rodrigues: Francisco François приветствует роспуск Региональной ассамблеи
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [En images] Saisie record de drogue en mer : cinq Iraniens et quatre Pakistanais interpell == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
+  dup check: new (Paul Bérenger, leader of the Fron Militan Progresis, publicly contests the disparity between the Rs1 000 compensation for workers and the Rs735 amount)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Компенсация зарплат — 1000 рупий работникам, 735 рупий пенсионерам: Paul Bérenger оспаривает разрыв
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Les autorités mauriciennes remorquent un dhow transportant 360 kg de méthamphétamine crist == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
+LLM usage this run: 6 requests, 10326 tokens
