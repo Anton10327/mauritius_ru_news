@@ -17,3 +17,14 @@ Skipped foreign news (Inside News): Royaume-Uni : Andy Burnham veut remplacer la
   leftovers fixed by GigaChat-3-Pro; still left: Force, Aéroports, Charles-de-Gaulle, Air, Mauritius
 Posted (Inside News): Забастовка в аэропортах Руасси и Orly: что проверить перед рейсом между Маврикием и Парижем?
 LLM usage this run: 11 requests, 18954 tokens
+### check 2/5 at 12:45
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup: nothing new ()
+Skipped duplicate (Inside News): Météo à Maurice : jusqu’à 34 °C ce samedi, des averses attendues dans l’Ouest l’après-midi == Погода: на Маврикии с понедельника ожидается до 36 °C
+  not news (portrait/lifestyle): Baignades en famille : les précautions qui peuvent sauver un enfant de la noyade
+Skipped foreign news (Inside News): Baignades en famille : les précautions qui peuvent sauver un enfant de la noyade
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Météo : jusqu’à 34 °C sur les côtes, des averses localisées attendues cet après-midi == Погода: на Маврикии с понедельника ожидается до 36 °C
+  same headline as #76: Assemblée nationale : Les élections villageoises fixées au 22 août 2027
+Skipped duplicate (Defimedia): Élections villageoises : rendez-vous le 22 août 2027 == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
+LLM usage this run: 3 requests, 5157 tokens
