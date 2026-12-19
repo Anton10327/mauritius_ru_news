@@ -36,3 +36,16 @@ Skipped foreign news (L'Express): Littérature jeunesse : À 12 ans, Leela Delpe
   same headline as #65: Floréal : un sergent de police perd la vie dans un accident de la route
 Skipped duplicate (L'Express): Floréal : Un sergent de police perd la vie dans un accident de la route == Floréal: сержант полиции погиб в ДТП
 LLM usage this run: 6 requests, 12081 tokens
+### check 4/5 at 06:52
+  dup: nothing new ()
+Skipped duplicate (L'Express): Conseil des ministres : Compensation salariale, affaire Bhojun et NCE au menu == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
+  dup check: new (Дата выборов в местные органы власти (22 августа 2027) и изменение срока выдачи writs с 60 до 240 дней; ранее публиковались только даты региональных в)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Amendment, Bill, writs
+  leftovers fixed by GigaChat-3-Pro; still left: Amendment, Bill, writs
+Posted (L'Express): Национальное собрание: сельские выборы назначены на 22 августа 2027 года
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Chauffeur sanctionné d’une amende de Rs 50 000 après un déversement illégal de déchets dan == Незаконный сброс отходов в Poste-de-Flacq: водителя, пойманного с поличным, оштрафовали на
+  dup check: new (Увеличены взносы компаний и работников в фонд благополучия работников производственного сектора: взнос компании — до 80 рупий на работника, взнос рабо)
+Posted (Defimedia): Производственный сектор: взносы в Фонд социального обеспечения работников повышены
+LLM usage this run: 9 requests, 13200 tokens
