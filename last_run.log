@@ -45,3 +45,15 @@ Posted (Le Mauricien): Технологии — спутниковый широ�
   dup: nothing new ()
 Skipped duplicate (Defimedia): [Info Soirée] : « YER KAN LINN ALE LI PA FINN RETOURNE » == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
 LLM usage this run: 7 requests, 11413 tokens
+### check 5/5 at 00:26
+  proofread: 
+Posted (L'Express): Итоги скакового сезона 2026: достижения на дорожке и потрясения за кулисами
+  foreign words left: nt, Alpine
+  leftovers fixed by GigaChat-3-Pro; still left: nt, Alpine
+Posted (L'Express): Три решения отменены апелляционным комитетом: серьёзный удар по комиссарам скачек
+  dup: nothing new ()
+Skipped duplicate (Inside News): Compensation 2027 : que restera-t-il aux ménages après les dépenses ? == Пенсии: повышение на 4,7% для всех получателей с января 2027 года
+  dup check: new ()
+  not news (portrait/lifestyle): Cité des Dieux- Riambel : Dans l’enfer des addictions
+Skipped foreign news (L'Express): Cité des Dieux- Riambel : Dans l’enfer des addictions
+LLM usage this run: 8 requests, 12566 tokens
