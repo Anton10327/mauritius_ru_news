@@ -11,3 +11,14 @@ Posted (Inside News): Ипподром: санкции отменены по а�
   leftovers fixed by GigaChat-3-Pro; still left: Dream, Make
 Posted (Defimedia): «Мечтай по-крупному — осуществи это»: 193 центра, чтобы изучать науку иначе
 LLM usage this run: 8 requests, 13078 tokens
+### check 2/5 at 20:17
+  not news (portrait/lifestyle): Jin Fei : À l’approche des fêtes, les Mauriciens partent à la découverte du China Mall
+Skipped foreign news (Le Mauricien): Jin Fei : À l’approche des fêtes, les Mauriciens partent à la découverte du China Mall
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Chetan Baboolall, leader de l’opposition : « The Government is afraid of the verdict of th == [Парламент] «Local Government (Amendment) Bill»: Ashok Subron: «Ни один сельский совет не 
+  dup check: new (Découverte le 16 décembre d'une cache de cannabis d'une valeur estimée à Rs 271,5 millions dans l'appartement n° 13 du complexe résidentiel Coral Apar)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Обнаружение наркотиков на 271,5 млн рупий: тайник с каннабисом в жилом комплексе
+  not about Mauritius: Garder la tête froide au bureau malgré la chaleur
+Skipped foreign news (Le Mauricien): Garder la tête froide au bureau malgré la chaleur
+LLM usage this run: 6 requests, 12985 tokens
