@@ -9,3 +9,14 @@ Skipped duplicate (Defimedia): «Un été en pleine forme» : le nouveau magazin
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Fawzi Allymun, Junior Minister des Collectivités locales : « Les élections villageoises se == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
 LLM usage this run: 6 requests, 8133 tokens
+### check 2/5 at 15:14
+  not news (portrait/lifestyle): Stéphan Buckland, Athlete From Cité Mangalkan : the Journey of a National Hero
+Skipped foreign news (Defimedia): Stéphan Buckland, Athlete From Cité Mangalkan : the Journey of a National Hero
+  dup check: new ()
+  not news (portrait/lifestyle): Concert – Le 27 décembre au Trianon Convention Centre : Hariharan, la voix indienne aux mille nuance
+Skipped foreign news (Le Mauricien): Concert – Le 27 décembre au Trianon Convention Centre : Hariharan, la voix indienne aux mille nuance
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): 40-часовая рабочая неделя: министерство труда Маврикия приглашает иностранных экспертов подать заявки
+  dup: nothing new ()
+Skipped duplicate (L'Express): Ganeshan Irlen condamné en Arabie saoudite : Rama Valayden sollicite la clémence du roi po == Rama Valayden просит короля Саудовской Аравии помиловать жителя Маврикия
+LLM usage this run: 6 requests, 10947 tokens
