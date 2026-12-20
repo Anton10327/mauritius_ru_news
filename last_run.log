@@ -35,3 +35,19 @@ Skipped duplicate (Le Mauricien): Ranjiv Woochit, ministre des Adminstrations r�
   proofread by qwen/qwen3.8-27b
 Posted (Defimedia): Разведение макак: компания Hammerhead International Ltd обращается напрямую в Судебный комитет Тайного совета
 LLM usage this run: 10 requests, 18443 tokens
+### check 4/5 at 20:25
+  dup check: new ()
+  written by GigaChat-2-Max
+  not about Mauritius: Dans la hotte du Père Noël : Place aux souhaits et autres vœux des jeunes
+Skipped foreign news (Le Mauricien): Dans la hotte du Père Noël : Place aux souhaits et autres vœux des jeunes
+  dup check: new (Acquittement de Andrew Hayes après 19 ans de prison pour un meurtre qu'il n'a pas commis; annulation de sa condamnation et abandon de toutes les pours)
+  written by GigaChat-2-Max
+  not about Mauritius: Un faux aveu, 19 ans derrière les barreaux, et un juge qui demande pardon au nom de l’humanité
+Skipped foreign news (Inside News): Un faux aveu, 19 ans derrière les barreaux, et un juge qui demande pardon au nom de l’humanité
+  dup: nothing new ()
+Skipped duplicate (Inside News): Pailles : quatre enfants auraient été évacués après un incendie, un bébé de six mois aurai == Pailles: четверо детей и молодая женщина эвакуированы после предполагаемого поджога
+  dup check: new ()
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Diabète de type 1 : une vie à réinventer dès l’enfance
+Skipped foreign news (Defimedia): Diabète de type 1 : une vie à réinventer dès l’enfance
+LLM usage this run: 7 requests, 12853 tokens
