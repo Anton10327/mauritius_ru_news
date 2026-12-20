@@ -35,3 +35,12 @@ Skipped duplicate (Inside News): Aéroport SSR : 2,36 kg de haschich présumé d
   proofread: отзыв письма → об отзыве письма
 Posted (Defimedia): PSEA: Arvind Kumar Bhojun получил письменное подтверждение отзыва письма
 LLM usage this run: 6 requests, 9874 tokens
+### check 4/5 at 09:50
+Posted (Le Mauricien): Joanna Bérenger, главный «кнут» оппозиции: «Сельские советы — важнейшее звено местной демократии»
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Notre île Maurice : qui paie le prix de nos ambitions inachevées ? == Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Saisie record de drogue en mer : Roshi Bhadain salue le soutien de Narendra Modi à Maurice == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
+  not news (portrait/lifestyle): Météo Maurice – Des averses attendues à l’est, au sud et sur les hauteurs
+Skipped foreign news (Le Mauricien): Météo Maurice – Des averses attendues à l’est, au sud et sur les hauteurs
+LLM usage this run: 5 requests, 9555 tokens
