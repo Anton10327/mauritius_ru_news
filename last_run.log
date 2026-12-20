@@ -1,59 +1,11 @@
-### check 1/5 at 00:10
-  dup check: new (В статье говорится о выпуске 33-го тома серии публикаций на трёх языках (английский, французский и креольский маврикийский), который посвящён креольск)
-GigaChat balance: GigaChat-Ultra 42,540,137, GigaChat-Pro 33,993,904, GigaChat-Max 23,858,442, GigaChat 249,589,075; 303 days to go
-  not news (portrait/lifestyle): Littérature — “Sirpriz – Unexpectations – Coups de théâtre” — Uteem : « La Collection Maurice consac
-Skipped foreign news (Le Mauricien): Littérature — “Sirpriz – Unexpectations – Coups de théâtre” — Uteem : « La Collection Maurice consac
+### check 1/5 at 03:34
   dup: nothing new ()
-Skipped duplicate (Defimedia): Fortes chaleurs : le ministère de la Santé appelle à la vigilance face aux 36 °C attendus == Погода: на Маврикии с понедельника ожидается до 36 °C
+Skipped duplicate (L'Express): De bonnes et de mauvaises nouvelles : (Quelles sont les bonnes ?) == Ретроцессия Chagos: Маврикий и Великобритания дают себе два месяца на разблокировку соглаш
   dup: nothing new ()
-Skipped duplicate (Defimedia): [Blog] Manchester United v Arsenal: An Absolute Win == Rama Valayden просит короля Саудовской Аравии помиловать жителя Маврикия
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Пуэнт-о-Пим — тело 58-летнего рыбака найдено у скал: вскрытие выявило множественные травмы
-LLM usage this run: 6 requests, 10131 tokens
-### check 2/5 at 00:14
-  proofread: дочь → дочь
-Posted (Defimedia): Ryan Pothiah, 19 лет, погиб в тяжелом столкновении: дочь только родилась и уже осталась без отца
-  dup check: new (Оценка нехватки 2000 медсестер в государственных больницах Маврикия и причины дефицита (выход на пенсию, уход в частный сектор или эмиграция), а также)
-  proofread: Рам Новзадик → Ram Nowzadick
-Posted (Inside News): Государственные больницы: не хватает около 2000 медсестёр, утверждает профсоюз
-  not news (portrait/lifestyle): [Blog] National Crime Agency: Fighting Crime Without Compromising Democracy
-Skipped foreign news (Defimedia): [Blog] National Crime Agency: Fighting Crime Without Compromising Democracy
-  dup check: new (Статья рассказывает о Бхай Самаде — слепом, вдовце и ампутанте обеих ног. Он потерял зрение из-за глаукомы после инцидента дома, затем лишился обеих н)
-  not news (portrait/lifestyle): Aveugle, veuf et amputé des deux jambes - Bhai Samad : «Boukou pa pou kapav tini mo fardo»
-Skipped foreign news (Defimedia): Aveugle, veuf et amputé des deux jambes - Bhai Samad : «Boukou pa pou kapav tini mo fardo»
-LLM usage this run: 8 requests, 16472 tokens
-### check 3/5 at 00:18
+Skipped duplicate (L'Express): [Parlement] «Local Government (Amendment) Bill» l Fawzi Allymun : «Une quarantaine de prop == [Парламент] «Local Government (Amendment) Bill»: Ashok Subron: «Ни один сельский совет не 
   dup: nothing new ()
-Skipped duplicate (L'Express): Sunil Dowarkasing : «La transition demeure largement cosmétique» == PNQ — проект e-Health: потрачено 563 млн рупий, четыре продления, а система всё ещё ожидае
-  dup check: new (Выставка реликвии Святого Франциска Ассизского в диоцезе Порт-Луи с 23 декабря по 10 января в рамках юбилейного года (800-летие смерти святого).)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Assise
-  leftovers fixed by GigaChat-3-Pro; still left: Assise
-Posted (Le Mauricien): РЕЛИГИЯ — Епархия Port-Louis: мощи святого François Assise выставят с 23 декабря по 10 января
-  dup: nothing new ()
-Skipped duplicate (Inside News): Saisie de 360 kg de drogue en mer : Rs 5,4 milliards à Maurice contre plus de Rs 2,68 mill == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  dup check: new (В статье рассказывается о выжившей после взрыва Джениссе Катаперман-Сите и её семье: она получила тяжёлые ожоги в результате домашнего инцидента 26 ок)
-Posted (Defimedia): С выжившей после взрыва Jenissa Cattaperman-Cité: «Бог дал мне второй шанс»
-LLM usage this run: 9 requests, 12302 tokens
-### check 4/5 at 00:22
-Posted (L'Express): Остров Îlot Mangénie: мангровые леса под угрозой из-за скопления отходов
-  dup: nothing new ()
-Skipped duplicate (L'Express): Interview l Arnaud Godère : «Notre ambition ne doit pas se limiter à présenter Maurice com == БИЗНЕС — Акции солидарности: Kolos усиливает поддержку местных сообществ
-  dup check: new (ICTA рассматривает заявки на лицензии для предоставления высокоскоростного спутникового интернета через NGSO; это может улучшить связь в море и на ост)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Технологии — спутниковый широкополосный интернет: ICTA изучает заявки на лицензии
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « YER KAN LINN ALE LI PA FINN RETOURNE » == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
-LLM usage this run: 7 requests, 11413 tokens
-### check 5/5 at 00:26
-  proofread: 
-Posted (L'Express): Итоги скакового сезона 2026: достижения на дорожке и потрясения за кулисами
-  foreign words left: nt, Alpine
-  leftovers fixed by GigaChat-3-Pro; still left: nt, Alpine
-Posted (L'Express): Три решения отменены апелляционным комитетом: серьёзный удар по комиссарам скачек
-  dup: nothing new ()
-Skipped duplicate (Inside News): Compensation 2027 : que restera-t-il aux ménages après les dépenses ? == Пенсии: повышение на 4,7% для всех получателей с января 2027 года
+Skipped duplicate (L'Express): [Parlement] «Local Government (Amendment) Bill» l  Deven Nagalingum :«Nous ne fuyons pas l == Министр по делам молодежи и спорта Deven Nagalingum: «Мы отказываемся опережать реформу»
   dup check: new ()
-  not news (portrait/lifestyle): Cité des Dieux- Riambel : Dans l’enfer des addictions
-Skipped foreign news (L'Express): Cité des Dieux- Riambel : Dans l’enfer des addictions
-LLM usage this run: 8 requests, 12566 tokens
+  not news (portrait/lifestyle): Portrait : Nanda Pavaday, marchand bazar, publiciste et auteur
+Skipped foreign news (L'Express): Portrait : Nanda Pavaday, marchand bazar, publiciste et auteur
+LLM usage this run: 5 requests, 7286 tokens
