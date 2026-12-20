@@ -24,3 +24,14 @@ Posted (Le Mauricien): Индийский океан — Культурные и
   dup: nothing new ()
 Skipped duplicate (Inside News): Chagos : deux mois pour avancer avec Londres, Rs 10 milliards de recettes en attente == Ретроцессия Chagos: Маврикий и Великобритания дают себе два месяца на разблокировку соглаш
 LLM usage this run: 10 requests, 16331 tokens
+### check 3/5 at 09:46
+  not about Mauritius: Israël : des centaines de manifestants de droite contre le gouvernement Eisenkot
+Skipped foreign news (Defimedia): Israël : des centaines de manifestants de droite contre le gouvernement Eisenkot
+  dup: nothing new (Caritas Ile Maurice запустила онлайн-сбор средств для поддержки школьного образования, грамотности взрослых, социальной помощи и жилья; доноры могут в)
+Skipped duplicate (Le Mauricien): SOLIDARITÉ — Financement : Caritas appelle les Mauriciens à donner toute l’année == Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
+  dup: nothing new ()
+Skipped duplicate (Inside News): Aéroport SSR : 2,36 kg de haschich présumé découverts dans 29 sachets == Аэропорт SSR: задержана гражданка Канады с 2,36 кг гашиша, стоимость партии оценивается в 
+  dup check: new (Получение Arvind Bhojun письменного подтверждения о снятии письма от 30 ноября об аннулировании его регистрации в качестве учителя; решение принято на)
+  proofread: отзыв письма → об отзыве письма
+Posted (Defimedia): PSEA: Arvind Kumar Bhojun получил письменное подтверждение отзыва письма
+LLM usage this run: 6 requests, 9874 tokens
