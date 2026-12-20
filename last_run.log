@@ -33,3 +33,15 @@ Skipped duplicate (Top FM): Narcotrafic : saisie historique de Rs 5,4 Mds de Cry
   dup: nothing new ()
 Skipped duplicate (Top FM): Collectivités locales : Dix nouveaux conseils de village et davantage de pouvoirs aux élus == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
 LLM usage this run: 4 requests, 4675 tokens
+### check 4/5 at 04:45
+  dup check: new (Министр торговли и защиты потребителей Майкл Сик Юэн заявил, что снижение цен на топливо не рассматривается до погашения дефицита, согласно действующи)
+  proofread: Mikhail → Mikhail (в оригинале имя указано как Mikhail)
+Posted (Top FM): Цены на топливо: снижения не будет до погашения дефицита, заявил Mikhail Sik Yuen
+  dup check: new (В аэропорту SSR задержана гражданка Канады с 2,36 кг гашиша стоимостью 17,7 млн рупий; имя и возраст задержанной (Martesha Lee Boutilier, 37 лет), вре)
+Posted (Top FM): Аэропорт SSR: задержана гражданка Канады с 2,36 кг гашиша, стоимость партии оценивается в 17,7 млн рупий
+  dup check: new ()
+  proofread: Sécurité routière : la police renforce les contrôles et annonce une présence accrue sur les дороги → Безопасность на дорогах: полиция усиливает проверки и объявляет об увеличении присутствия на дорогах
+Posted (Top FM): Безопасность на дорогах: полиция усиливает проверки и объявляет об увеличении присутствия на дорогах
+  dup: nothing new ()
+Skipped duplicate (Top FM): Reprise parlementaire ce vendredi : les élections villageoises au cœur des débats…Le gouve == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
+LLM usage this run: 10 requests, 15541 tokens
