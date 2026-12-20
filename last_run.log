@@ -1,68 +1,12 @@
-### check 1/5 at 20:13
+### check 1/5 at 00:10
+  dup check: new (В статье говорится о выпуске 33-го тома серии публикаций на трёх языках (английский, французский и креольский маврикийский), который посвящён креольск)
+GigaChat balance: GigaChat-Ultra 42,540,137, GigaChat-Pro 33,993,904, GigaChat-Max 23,858,442, GigaChat 249,589,075; 303 days to go
+  not news (portrait/lifestyle): Littérature — “Sirpriz – Unexpectations – Coups de théâtre” — Uteem : « La Collection Maurice consac
+Skipped foreign news (Le Mauricien): Littérature — “Sirpriz – Unexpectations – Coups de théâtre” — Uteem : « La Collection Maurice consac
   dup: nothing new ()
-Skipped duplicate (Inside News): Saisie de 360 kg en mer : après 36 heures de surveillance, le boutre a rejoint Port-Louis == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
+Skipped duplicate (Defimedia): Fortes chaleurs : le ministère de la Santé appelle à la vigilance face aux 36 °C attendus == Погода: на Маврикии с понедельника ожидается до 36 °C
   dup: nothing new ()
-Skipped duplicate (Inside News): Pensions : Paul Bérenger réclame les mêmes Rs 1 000 que les salariés == Компенсация зарплат — 1000 рупий работникам, 735 рупий пенсионерам: Paul Bérenger оспарива
+Skipped duplicate (Defimedia): [Blog] Manchester United v Arsenal: An Absolute Win == Rama Valayden просит короля Саудовской Аравии помиловать жителя Маврикия
   proofread: edit rejected (changed numbers, names or length)
-Posted (Inside News): Ипподром: санкции отменены по апелляции, HRID под вопросом перед дедлайном 21 декабря
-  dup check: new (Статья анонсирует создание 193 центров STEM Racing Mauritius для обучения наукам через автоспорт и связанные дисциплины (инженерия, дизайн, робототехн)
-  proofread: « Dream Big – Make It Happen »: 193 centres pour apprendre les sciences autrement → «Мечтай по-крупному — осуществи это»: 193 центра, чтобы изучать науку иначе
-  foreign words left: Dream, Make
-  leftovers fixed by GigaChat-3-Pro; still left: Dream, Make
-Posted (Defimedia): «Мечтай по-крупному — осуществи это»: 193 центра, чтобы изучать науку иначе
-LLM usage this run: 8 requests, 13078 tokens
-### check 2/5 at 20:17
-  not news (portrait/lifestyle): Jin Fei : À l’approche des fêtes, les Mauriciens partent à la découverte du China Mall
-Skipped foreign news (Le Mauricien): Jin Fei : À l’approche des fêtes, les Mauriciens partent à la découverte du China Mall
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Chetan Baboolall, leader de l’opposition : « The Government is afraid of the verdict of th == [Парламент] «Local Government (Amendment) Bill»: Ashok Subron: «Ни один сельский совет не 
-  dup check: new (Découverte le 16 décembre d'une cache de cannabis d'une valeur estimée à Rs 271,5 millions dans l'appartement n° 13 du complexe résidentiel Coral Apar)
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Обнаружение наркотиков на 271,5 млн рупий: тайник с каннабисом в жилом комплексе
-  not about Mauritius: Garder la tête froide au bureau malgré la chaleur
-Skipped foreign news (Le Mauricien): Garder la tête froide au bureau malgré la chaleur
-LLM usage this run: 6 requests, 12985 tokens
-### check 3/5 at 20:21
-  dup check: new ()
-  proofread by qwen/qwen3.8-27b
-Posted (Inside News): Запахи в Baie-du-Tombeau: WeCycle рассматривает три месяца мониторинга воздуха
-  dup check: new (Names of the nine suspects (2 Iranians and 7 Pakistanis) and their provisional indictment on 20 December 2026.)
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Рекордная конфискация в море: девять иностранцев временно обвинены в заговоре с целью ввоза наркотиков на Маврикий
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Ranjiv Woochit, ministre des Adminstrations régionales : « Nous ne reportons pas les élect == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
-  dup check: new (Hammerhead International Ltd appeals to the Judicial Committee of the Privy Council over a dispute about its macaque breeding operation started withou)
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Разведение макак: компания Hammerhead International Ltd обращается напрямую в Судебный комитет Тайного совета
-LLM usage this run: 10 requests, 18443 tokens
-### check 4/5 at 20:25
-  dup check: new ()
-  written by GigaChat-2-Max
-  not about Mauritius: Dans la hotte du Père Noël : Place aux souhaits et autres vœux des jeunes
-Skipped foreign news (Le Mauricien): Dans la hotte du Père Noël : Place aux souhaits et autres vœux des jeunes
-  dup check: new (Acquittement de Andrew Hayes après 19 ans de prison pour un meurtre qu'il n'a pas commis; annulation de sa condamnation et abandon de toutes les pours)
-  written by GigaChat-2-Max
-  not about Mauritius: Un faux aveu, 19 ans derrière les barreaux, et un juge qui demande pardon au nom de l’humanité
-Skipped foreign news (Inside News): Un faux aveu, 19 ans derrière les barreaux, et un juge qui demande pardon au nom de l’humanité
-  dup: nothing new ()
-Skipped duplicate (Inside News): Pailles : quatre enfants auraient été évacués après un incendie, un bébé de six mois aurai == Pailles: четверо детей и молодая женщина эвакуированы после предполагаемого поджога
-  dup check: new ()
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Diabète de type 1 : une vie à réinventer dès l’enfance
-Skipped foreign news (Defimedia): Diabète de type 1 : une vie à réinventer dès l’enfance
-LLM usage this run: 7 requests, 12853 tokens
-### check 5/5 at 20:29
-  dup check: new ()
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Association of Human Resource Professionals of Mauritius : Un demi-siècle au service du capital huma
-Skipped foreign news (L'Express): Association of Human Resource Professionals of Mauritius : Un demi-siècle au service du capital huma
-  written by GigaChat-2-Max
-  not about Mauritius: Société : Pour la gen Z, les rencards coûteraient trop cher
-Skipped foreign news (Le Mauricien): Société : Pour la gen Z, les rencards coûteraient trop cher
-  dup check: new (Former Education Minister Leela Devi Dookun-Luchoomun comments on the drop in Primary School Achievement Certificate (PSAC) success rate from 77.42% i)
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Leela Devi Dookun-Luchoomun, ancienne ministre de l’Éducation : «L’éducation ne peut pas être gérée 
-Skipped foreign news (Defimedia): Leela Devi Dookun-Luchoomun, ancienne ministre de l’Éducation : «L’éducation ne peut pas être gérée 
-  dup: nothing new ()
-Skipped duplicate (L'Express): Bilan des ministères l Crises hydrique et énergétique : des investissements, mais des défi == Маврикий освобождает производителей-потребителей возобновляемой энергии мощностью до 2000 
-LLM usage this run: 6 requests, 7404 tokens
+Posted (Defimedia): Пуэнт-о-Пим — тело 58-летнего рыбака найдено у скал: вскрытие выявило множественные травмы
+LLM usage this run: 6 requests, 10131 tokens
