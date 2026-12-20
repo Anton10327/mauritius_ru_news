@@ -22,3 +22,16 @@ Skipped foreign news (Defimedia): [Blog] National Crime Agency: Fighting Crime W
   not news (portrait/lifestyle): Aveugle, veuf et amputé des deux jambes - Bhai Samad : «Boukou pa pou kapav tini mo fardo»
 Skipped foreign news (Defimedia): Aveugle, veuf et amputé des deux jambes - Bhai Samad : «Boukou pa pou kapav tini mo fardo»
 LLM usage this run: 8 requests, 16472 tokens
+### check 3/5 at 00:18
+  dup: nothing new ()
+Skipped duplicate (L'Express): Sunil Dowarkasing : «La transition demeure largement cosmétique» == PNQ — проект e-Health: потрачено 563 млн рупий, четыре продления, а система всё ещё ожидае
+  dup check: new (Выставка реликвии Святого Франциска Ассизского в диоцезе Порт-Луи с 23 декабря по 10 января в рамках юбилейного года (800-летие смерти святого).)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Assise
+  leftovers fixed by GigaChat-3-Pro; still left: Assise
+Posted (Le Mauricien): РЕЛИГИЯ — Епархия Port-Louis: мощи святого François Assise выставят с 23 декабря по 10 января
+  dup: nothing new ()
+Skipped duplicate (Inside News): Saisie de 360 kg de drogue en mer : Rs 5,4 milliards à Maurice contre plus de Rs 2,68 mill == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
+  dup check: new (В статье рассказывается о выжившей после взрыва Джениссе Катаперман-Сите и её семье: она получила тяжёлые ожоги в результате домашнего инцидента 26 ок)
+Posted (Defimedia): С выжившей после взрыва Jenissa Cattaperman-Cité: «Бог дал мне второй шанс»
+LLM usage this run: 9 requests, 12302 tokens
