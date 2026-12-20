@@ -35,3 +35,13 @@ Skipped duplicate (Inside News): Saisie de 360 kg de drogue en mer : Rs 5,4 mill
   dup check: new (В статье рассказывается о выжившей после взрыва Джениссе Катаперман-Сите и её семье: она получила тяжёлые ожоги в результате домашнего инцидента 26 ок)
 Posted (Defimedia): С выжившей после взрыва Jenissa Cattaperman-Cité: «Бог дал мне второй шанс»
 LLM usage this run: 9 requests, 12302 tokens
+### check 4/5 at 00:22
+Posted (L'Express): Остров Îlot Mangénie: мангровые леса под угрозой из-за скопления отходов
+  dup: nothing new ()
+Skipped duplicate (L'Express): Interview l Arnaud Godère : «Notre ambition ne doit pas se limiter à présenter Maurice com == БИЗНЕС — Акции солидарности: Kolos усиливает поддержку местных сообществ
+  dup check: new (ICTA рассматривает заявки на лицензии для предоставления высокоскоростного спутникового интернета через NGSO; это может улучшить связь в море и на ост)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Технологии — спутниковый широкополосный интернет: ICTA изучает заявки на лицензии
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : « YER KAN LINN ALE LI PA FINN RETOURNE » == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
+LLM usage this run: 7 requests, 11413 tokens
