@@ -34,3 +34,15 @@ Skipped duplicate (Defimedia): Abus sexuels présumés sur sa nièce de six ans 
   proofread: edit rejected (changed numbers, names or length)
 Posted (Le Mauricien): Министр по делам молодежи и спорта Deven Nagalingum: «Мы отказываемся опережать реформу»
 LLM usage this run: 9 requests, 13537 tokens
+### check 4/5 at 15:22
+  dup: nothing new ()
+Skipped duplicate (L'Express): Décès du sergent Murugan dans un accident de la route  : La police en deuil, son drapeau m == Floréal: сержант полиции погиб в ДТП
+  same headline as #43: Abus présumés sur une fillette de 6 ans : François Veckranges arrêté après deux 
+Skipped duplicate (L'Express): Vallée-Pitot : Jean François Veckranges arrêté après deux mois de cavale == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
+  dup check: new (IRP признал недействительной оговорку об исключении Министерства окружающей среды из тендера на услуги по защите побережья в St-Félix и La Prairie; эт)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Защита побережья в St-Félix и La Prairie: ИРП отменяет пункт об исключении Министерства окружающей среды
+  dup check: new (Bamyris Motors запускает два новых электрических коммерческих автомобиля Geely Farizon (фургон V7E и легкий грузовик F3E) с объемом загрузки почти 7 м)
+  proofread: дочерная компания → дочерняя компания; на Маврикий → на Маврикии
+Posted (Le Mauricien): Авто/мото — Фургоны: Bamyris Motors запускает два электрических коммерческих автомобиля Geely Farizon
+LLM usage this run: 7 requests, 12460 tokens
