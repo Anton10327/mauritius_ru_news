@@ -1,59 +1,13 @@
-### check 1/5 at 15:10
+### check 1/5 at 20:13
   dup: nothing new ()
-Skipped duplicate (Defimedia): Des fêtes en vert et en couleurs == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
-  foreign words left: vais, te, tuer
-  leftovers fixed by GigaChat-3-Pro; still left: vais, te, tuer
-Posted (Le Mauricien): Борьба с домашним насилием: от Реюньона до Маврикия, IBL продолжает диалог через кино
+Skipped duplicate (Inside News): Saisie de 360 kg en mer : après 36 heures de surveillance, le boutre a rejoint Port-Louis == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
   dup: nothing new ()
-Skipped duplicate (Defimedia): «Un été en pleine forme» : le nouveau magazine de Défi Santé bientôt disponible == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Fawzi Allymun, Junior Minister des Collectivités locales : « Les élections villageoises se == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
-LLM usage this run: 6 requests, 8133 tokens
-### check 2/5 at 15:14
-  not news (portrait/lifestyle): Stéphan Buckland, Athlete From Cité Mangalkan : the Journey of a National Hero
-Skipped foreign news (Defimedia): Stéphan Buckland, Athlete From Cité Mangalkan : the Journey of a National Hero
-  dup check: new ()
-  not news (portrait/lifestyle): Concert – Le 27 décembre au Trianon Convention Centre : Hariharan, la voix indienne aux mille nuance
-Skipped foreign news (Le Mauricien): Concert – Le 27 décembre au Trianon Convention Centre : Hariharan, la voix indienne aux mille nuance
+Skipped duplicate (Inside News): Pensions : Paul Bérenger réclame les mêmes Rs 1 000 que les salariés == Компенсация зарплат — 1000 рупий работникам, 735 рупий пенсионерам: Paul Bérenger оспарива
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): 40-часовая рабочая неделя: министерство труда Маврикия приглашает иностранных экспертов подать заявки
-  dup: nothing new ()
-Skipped duplicate (L'Express): Ganeshan Irlen condamné en Arabie saoudite : Rama Valayden sollicite la clémence du roi po == Rama Valayden просит короля Саудовской Аравии помиловать жителя Маврикия
-LLM usage this run: 6 requests, 10947 tokens
-### check 3/5 at 15:18
-  dup: nothing new ()
-Skipped duplicate (L'Express): Saisie record de rs 5,4 Mds de drogue en mer  : Les dessous d’une opération d’envergure == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  dup check: new (Запуск новой марки воды NAIA компанией Quality Beverages Limited (QBL) на Маврикии в формате 2-литровых бутылок по доступной цене.)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: of
-  leftovers fixed by GigaChat-3-Pro; still left: of
-Posted (Le Mauricien): Потребление: QBL запускает NAIA — воду из источника
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Abus sexuels présumés sur sa nièce de six ans : la mère de la fillette s’en prend à Jean F == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
-  dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Министр по делам молодежи и спорта Deven Nagalingum: «Мы отказываемся опережать реформу»
-LLM usage this run: 9 requests, 13537 tokens
-### check 4/5 at 15:22
-  dup: nothing new ()
-Skipped duplicate (L'Express): Décès du sergent Murugan dans un accident de la route  : La police en deuil, son drapeau m == Floréal: сержант полиции погиб в ДТП
-  same headline as #43: Abus présumés sur une fillette de 6 ans : François Veckranges arrêté après deux 
-Skipped duplicate (L'Express): Vallée-Pitot : Jean François Veckranges arrêté après deux mois de cavale == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
-  dup check: new (IRP признал недействительной оговорку об исключении Министерства окружающей среды из тендера на услуги по защите побережья в St-Félix и La Prairie; эт)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Защита побережья в St-Félix и La Prairie: ИРП отменяет пункт об исключении Министерства окружающей среды
-  dup check: new (Bamyris Motors запускает два новых электрических коммерческих автомобиля Geely Farizon (фургон V7E и легкий грузовик F3E) с объемом загрузки почти 7 м)
-  proofread: дочерная компания → дочерняя компания; на Маврикий → на Маврикии
-Posted (Le Mauricien): Авто/мото — Фургоны: Bamyris Motors запускает два электрических коммерческих автомобиля Geely Farizon
-LLM usage this run: 7 requests, 12460 tokens
-### check 5/5 at 15:26
-  dup: nothing new (Заявление правительства Мальдив о наличии исторических документов XVI века, подтверждающих их претензии на архипелаг Чагос, что может угрожать соглаше)
-Skipped duplicate (Defimedia): Chagos : un document royal vieux de 450 ans menace l’accord entre Londres et Maurice, selo == Ретроцессия Chagos: Маврикий и Великобритания дают себе два месяца на разблокировку соглаш
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): [Парламент] «Local Government (Amendment) Bill»: Ashok Subron: «Ни один сельский совет не будет упразднён»
-  dup: nothing new ()
-Skipped duplicate (L'Express): [Parlement] «Local Government (Amendment) Bill» :  Arvin Boolell met en garde contre les r == [Парламент] «Local Government (Amendment) Bill»: Ashok Subron: «Ни один сельский совет не 
-  dup check: new (Статья рассказывает о подводных археологических исследованиях у берегов Маврикия: обнаружены и исследуются обломки кораблей Banda и Provinces Unies из)
-  not news (portrait/lifestyle): ARCHÉOLOGIE SOUS-MARINE — Pieter Both : les vestiges d’une flotte naufragée au large de Maurice
-Skipped foreign news (Le Mauricien): ARCHÉOLOGIE SOUS-MARINE — Pieter Both : les vestiges d’une flotte naufragée au large de Maurice
-LLM usage this run: 6 requests, 10470 tokens
+Posted (Inside News): Ипподром: санкции отменены по апелляции, HRID под вопросом перед дедлайном 21 декабря
+  dup check: new (Статья анонсирует создание 193 центров STEM Racing Mauritius для обучения наукам через автоспорт и связанные дисциплины (инженерия, дизайн, робототехн)
+  proofread: « Dream Big – Make It Happen »: 193 centres pour apprendre les sciences autrement → «Мечтай по-крупному — осуществи это»: 193 центра, чтобы изучать науку иначе
+  foreign words left: Dream, Make
+  leftovers fixed by GigaChat-3-Pro; still left: Dream, Make
+Posted (Defimedia): «Мечтай по-крупному — осуществи это»: 193 центра, чтобы изучать науку иначе
+LLM usage this run: 8 requests, 13078 tokens
