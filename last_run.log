@@ -51,3 +51,18 @@ Skipped duplicate (Inside News): Pailles : quatre enfants auraient été évacu�
   not news (portrait/lifestyle): Diabète de type 1 : une vie à réinventer dès l’enfance
 Skipped foreign news (Defimedia): Diabète de type 1 : une vie à réinventer dès l’enfance
 LLM usage this run: 7 requests, 12853 tokens
+### check 5/5 at 20:29
+  dup check: new ()
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Association of Human Resource Professionals of Mauritius : Un demi-siècle au service du capital huma
+Skipped foreign news (L'Express): Association of Human Resource Professionals of Mauritius : Un demi-siècle au service du capital huma
+  written by GigaChat-2-Max
+  not about Mauritius: Société : Pour la gen Z, les rencards coûteraient trop cher
+Skipped foreign news (Le Mauricien): Société : Pour la gen Z, les rencards coûteraient trop cher
+  dup check: new (Former Education Minister Leela Devi Dookun-Luchoomun comments on the drop in Primary School Achievement Certificate (PSAC) success rate from 77.42% i)
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Leela Devi Dookun-Luchoomun, ancienne ministre de l’Éducation : «L’éducation ne peut pas être gérée 
+Skipped foreign news (Defimedia): Leela Devi Dookun-Luchoomun, ancienne ministre de l’Éducation : «L’éducation ne peut pas être gérée 
+  dup: nothing new ()
+Skipped duplicate (L'Express): Bilan des ministères l Crises hydrique et énergétique : des investissements, mais des défi == Маврикий освобождает производителей-потребителей возобновляемой энергии мощностью до 2000 
+LLM usage this run: 6 requests, 7404 tokens
