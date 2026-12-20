@@ -46,3 +46,14 @@ Posted (Defimedia): Защита побережья в St-Félix и La Prairie: 
   proofread: дочерная компания → дочерняя компания; на Маврикий → на Маврикии
 Posted (Le Mauricien): Авто/мото — Фургоны: Bamyris Motors запускает два электрических коммерческих автомобиля Geely Farizon
 LLM usage this run: 7 requests, 12460 tokens
+### check 5/5 at 15:26
+  dup: nothing new (Заявление правительства Мальдив о наличии исторических документов XVI века, подтверждающих их претензии на архипелаг Чагос, что может угрожать соглаше)
+Skipped duplicate (Defimedia): Chagos : un document royal vieux de 450 ans menace l’accord entre Londres et Maurice, selo == Ретроцессия Chagos: Маврикий и Великобритания дают себе два месяца на разблокировку соглаш
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): [Парламент] «Local Government (Amendment) Bill»: Ashok Subron: «Ни один сельский совет не будет упразднён»
+  dup: nothing new ()
+Skipped duplicate (L'Express): [Parlement] «Local Government (Amendment) Bill» :  Arvin Boolell met en garde contre les r == [Парламент] «Local Government (Amendment) Bill»: Ashok Subron: «Ни один сельский совет не 
+  dup check: new (Статья рассказывает о подводных археологических исследованиях у берегов Маврикия: обнаружены и исследуются обломки кораблей Banda и Provinces Unies из)
+  not news (portrait/lifestyle): ARCHÉOLOGIE SOUS-MARINE — Pieter Both : les vestiges d’une flotte naufragée au large de Maurice
+Skipped foreign news (Le Mauricien): ARCHÉOLOGIE SOUS-MARINE — Pieter Both : les vestiges d’une flotte naufragée au large de Maurice
+LLM usage this run: 6 requests, 10470 tokens
