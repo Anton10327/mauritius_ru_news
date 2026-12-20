@@ -22,3 +22,16 @@ Posted (Defimedia): Обнаружение наркотиков на 271,5 мл�
   not about Mauritius: Garder la tête froide au bureau malgré la chaleur
 Skipped foreign news (Le Mauricien): Garder la tête froide au bureau malgré la chaleur
 LLM usage this run: 6 requests, 12985 tokens
+### check 3/5 at 20:21
+  dup check: new ()
+  proofread by qwen/qwen3.8-27b
+Posted (Inside News): Запахи в Baie-du-Tombeau: WeCycle рассматривает три месяца мониторинга воздуха
+  dup check: new (Names of the nine suspects (2 Iranians and 7 Pakistanis) and their provisional indictment on 20 December 2026.)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Рекордная конфискация в море: девять иностранцев временно обвинены в заговоре с целью ввоза наркотиков на Маврикий
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Ranjiv Woochit, ministre des Adminstrations régionales : « Nous ne reportons pas les élect == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
+  dup check: new (Hammerhead International Ltd appeals to the Judicial Committee of the Privy Council over a dispute about its macaque breeding operation started withou)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Разведение макак: компания Hammerhead International Ltd обращается напрямую в Судебный комитет Тайного совета
+LLM usage this run: 10 requests, 18443 tokens
