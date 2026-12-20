@@ -1,58 +1,13 @@
-### check 1/5 at 01:55
-  dup check: new ()
-GigaChat balance: GigaChat-Max 23,868,234, GigaChat 249,589,075, GigaChat-Ultra 42,681,576, GigaChat-Pro 34,106,924; 304 days to go
-  not news (portrait/lifestyle): Analysis | Pension reform: fairness for all, sustainability for generations
-Skipped foreign news (L'Express): Analysis | Pension reform: fairness for all, sustainability for generations
+### check 1/5 at 04:33
   dup: nothing new ()
-Skipped duplicate (L'Express): Compensation salariale | Rs 1 000 «across the board» : Satisfaction mitigée des syndicats == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
-  not about Mauritius: Déco | Sapin : Les tendances de 2026
-Skipped foreign news (L'Express): Déco | Sapin : Les tendances de 2026
-  dup check: new (В статье впервые упоминается о первой традиционной встрече MMM после ухода Пола Беренгера и двух других депутатов (Joanna Bérenger и Chetan Baboolall))
+Skipped duplicate (Top FM): Fraudes en ligne : la Mauritius Bankers Association appelle à une vigilance accrue == Кибербезопасность — банковские операции: Ассоциация банкиров Маврикия призывает к повышенн
+  proofread: Адель Купидон → Adel Cupidon; Рэйчел Клопфенштайн → Rachel Klopfenstein; Брис Тайлли → Brice Tailly; Хлоя Александрин → Chloé Alexandrine; Сафия Коллар → Safia Collard; Робин Агат → Robin Agathe; Джованни Линдор → Giovanni Lindor; Quatre-Bornes Pavillon AC → Quatre-Bornes Pavillon AC
+  foreign words left: Lounge
+  leftovers fixed by GigaChat-3-Pro; still left: VIP-зале
+Posted (Top FM): MAA Awards 2026: Adel Cupidon и Rachel Klopfenstein — на вершине маврикийской лёгкой атлетики
+  dup: nothing new (Рост зарплат на 5,7% за год; образование и здравоохранение среди секторов с наибольшим ростом.)
+Skipped duplicate (Top FM): Salaires : hausse de 5,7 % en un an, l’éducation et la santé parmi les secteurs les plus c == Наследие | Кладбище Запад: исторические кресты повреждены вандалами
+  dup check: new (Статья сообщает о подготовке международного саммита на Маврикии по вопросам подводных кабелей и их стратегической важности для глобального обмена данн)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Приём МММ: руководители заявляют о своих амбициях на 2027 год
-LLM usage this run: 7 requests, 13833 tokens
-### check 2/5 at 01:59
-  dup check: new ()
-  not news (portrait/lifestyle): Fondateur de MauriCad l Avnish Sooreea : l’ingénierie comme terrain d’idées et de rencontres
-Skipped foreign news (L'Express): Fondateur de MauriCad l Avnish Sooreea : l’ingénierie comme terrain d’idées et de rencontres
-  not about Mauritius: Mo Kiltir : Le CD n’est pas mort
-Skipped foreign news (L'Express): Mo Kiltir : Le CD n’est pas mort
-  not about Mauritius: [Manière de voir] Les robots agents de l’IA se parlent : «Pull the plug» ?
-Skipped foreign news (L'Express): [Manière de voir] Les robots agents de l’IA se parlent : «Pull the plug» ?
-  not news (portrait/lifestyle): Pari quasiment réussi : L’orgue positif de Silvio Chiara achevé à 80 %
-Skipped foreign news (L'Express): Pari quasiment réussi : L’orgue positif de Silvio Chiara achevé à 80 %
-LLM usage this run: 5 requests, 12083 tokens
-### check 3/5 at 02:03
-  dup: nothing new ()
-Skipped duplicate (L'Express): Dépôt sauvage à Belle-Mare : Rs 50 000 d'amende == Незаконный сброс отходов в Poste-de-Flacq: водителя, пойманного с поличным, оштрафовали на
-  dup: nothing new ()
-Skipped duplicate (L'Express): Saisie de 181,5 kilos de cannabis à Grand-Gaube : L’appartement du Coral a été loué sous u == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
-  dup check: new (Арестован новый подозреваемый по делу о убийстве Kunal Bulloram — Ritesh Kumar Sing Bholah, который был ранен во время событий 23 ноября и задержан пр)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Л’Escalier
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Убийство в Л’Эскалье: подозреваемый, раненный во время событий, задержан при выходе из клиники
-  dup check: new ()
-  not about Mauritius: Luigi Mangione condamné à 35 ans et 5 mois de prison, le procès pour meurtre reste possible
-Skipped foreign news (Inside News): Luigi Mangione condamné à 35 ans et 5 mois de prison, le procès pour meurtre reste possible
-LLM usage this run: 8 requests, 11220 tokens
-### check 4/5 at 02:07
-  dup check: new (Neel Nanda a quitté Google DeepMind et appelle à ralentir la course à l’IA; il travaille désormais avec METR pour évaluer les capacités et risques des)
-Posted (Inside News): Neel Nanda покинул Google DeepMind и призвал замедлить гонку в сфере ИИ
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Вода: CWA призывает ограничить расточительство
-  dup: nothing new ()
-Skipped duplicate (Top FM): Achats de fin d’année : les bons réflexes à adopter pour éviter les pratiques commerciales == Artemis Curepipe Hospital: выручка выросла на 72% через три с половиной года после открыти
-  dup: nothing new ()
-Skipped duplicate (Top FM): Compensation salariale : les PME réclament un soutien financier de l'État == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
-LLM usage this run: 7 requests, 11505 tokens
-### check 5/5 at 02:11
-  dup check: new ()
-Posted (Top FM): Убийство Kunal Bulloram: Ritesh Bholah задержан при выходе из клиники
-  dup: nothing new ()
-Skipped duplicate (Top FM): Saisie historique de 360 kilos de Crystal Meth : une opération conjointe entre Maurice et  == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  dup: nothing new ()
-Skipped duplicate (Top FM): Abus sexuels présumés : == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
-  dup: nothing new ()
-Skipped duplicate (Top FM): Rs 1 000 de compensation salarialre : les syndicats reconnaissent les avancées, mais atten == Компенсационная выплата в размере 1 000 рупий для работников государственного и частного с
-LLM usage this run: 6 requests, 8778 tokens
+Posted (Top FM): Подводные кабели: от них зависит более 99% мирового обмена данными, Маврикий готовит международный саммит
+LLM usage this run: 8 requests, 12655 tokens
