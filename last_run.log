@@ -1,56 +1,11 @@
-### check 1/5 at 09:38
+### check 1/5 at 15:10
   dup: nothing new ()
-Skipped duplicate (Inside News): Météo à Maurice ce 20 décembre : jusqu’à 34 °C et des averses localisées == Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
+Skipped duplicate (Defimedia): Des fêtes en vert et en couleurs == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
+  foreign words left: vais, te, tuer
+  leftovers fixed by GigaChat-3-Pro; still left: vais, te, tuer
+Posted (Le Mauricien): Борьба с домашним насилием: от Реюньона до Маврикия, IBL продолжает диалог через кино
   dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce dimanche 20 décembre 2026 == Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
+Skipped duplicate (Defimedia): «Un été en pleine forme» : le nouveau magazine de Défi Santé bientôt disponible == Изъятие 181,5 кг каннабиса на 271,5 млн рупий: задержан предполагаемый «хранитель» груза
   dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : des averses attendues ce dimanche, jusqu’à 34 °C sur les côtes == Погода: на Маврикии с понедельника ожидается до 36 °C
-  dup: nothing new (Вес изъятого метамфетамина уточнён с 360 кг до 331,87 кг после официального взвешивания; причина расхождения — вода в упаковках при первом взвешивании)
-Skipped duplicate (Defimedia): Saisie record de drogue en mer : le poids revu à la baisse, de 360 kg à 331,87 kg == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-LLM usage this run: 4 requests, 5620 tokens
-### check 2/5 at 09:42
-  dup check: new (Пять человек (четверо детей и молодая женщина) были эвакуированы после предполагаемого поджога в доме на Filao Avenue, Pailles; один младенец получил )
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Jeetoo
-  leftovers fixed by GigaChat-3-Pro; still left: Jeetoo
-Posted (Defimedia): Pailles: четверо детей и молодая женщина эвакуированы после предполагаемого поджога
-  dup check: new (В статье описаны новые события: столкновения между протестующими и полицией в Нанси с применением слезоточивого газа, десятки арестов по всей стране, )
-  not about Mauritius: France : affrontements entre manifestants et policiers à Nancy sur fond de mobilisation contre la vi
-Skipped foreign news (Defimedia): France : affrontements entre manifestants et policiers à Nancy sur fond de mobilisation contre la vi
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Kiltir’ELLES, Kiltir’ELLS
-  leftovers fixed by GigaChat-3-Pro; still left: Kiltir’ELLES
-Posted (Le Mauricien): Индийский океан — Культурные и креативные индустрии — Kiltir’ELLES: чествование двенадцати женщин-лидеров
-  dup: nothing new ()
-Skipped duplicate (Inside News): Chagos : deux mois pour avancer avec Londres, Rs 10 milliards de recettes en attente == Ретроцессия Chagos: Маврикий и Великобритания дают себе два месяца на разблокировку соглаш
-LLM usage this run: 10 requests, 16331 tokens
-### check 3/5 at 09:46
-  not about Mauritius: Israël : des centaines de manifestants de droite contre le gouvernement Eisenkot
-Skipped foreign news (Defimedia): Israël : des centaines de manifestants de droite contre le gouvernement Eisenkot
-  dup: nothing new (Caritas Ile Maurice запустила онлайн-сбор средств для поддержки школьного образования, грамотности взрослых, социальной помощи и жилья; доноры могут в)
-Skipped duplicate (Le Mauricien): SOLIDARITÉ — Financement : Caritas appelle les Mauriciens à donner toute l’année == Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
-  dup: nothing new ()
-Skipped duplicate (Inside News): Aéroport SSR : 2,36 kg de haschich présumé découverts dans 29 sachets == Аэропорт SSR: задержана гражданка Канады с 2,36 кг гашиша, стоимость партии оценивается в 
-  dup check: new (Получение Arvind Bhojun письменного подтверждения о снятии письма от 30 ноября об аннулировании его регистрации в качестве учителя; решение принято на)
-  proofread: отзыв письма → об отзыве письма
-Posted (Defimedia): PSEA: Arvind Kumar Bhojun получил письменное подтверждение отзыва письма
-LLM usage this run: 6 requests, 9874 tokens
-### check 4/5 at 09:50
-Posted (Le Mauricien): Joanna Bérenger, главный «кнут» оппозиции: «Сельские советы — важнейшее звено местной демократии»
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Notre île Maurice : qui paie le prix de nos ambitions inachevées ? == Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Saisie record de drogue en mer : Roshi Bhadain salue le soutien de Narendra Modi à Maurice == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  not news (portrait/lifestyle): Météo Maurice – Des averses attendues à l’est, au sud et sur les hauteurs
-Skipped foreign news (Le Mauricien): Météo Maurice – Des averses attendues à l’est, au sud et sur les hauteurs
-LLM usage this run: 5 requests, 9555 tokens
-### check 5/5 at 09:54
-  not news (portrait/lifestyle): Nécrologie : Eddy Astruc aura laissé une empreinte indélébile sur le CEB
-Skipped foreign news (L'Express): Nécrologie : Eddy Astruc aura laissé une empreinte indélébile sur le CEB
-  not news (portrait/lifestyle): Culture — Heritage Conversation Series : Le Gymkhana Club sonde les liens entre musique, émotions et
-Skipped foreign news (Le Mauricien): Culture — Heritage Conversation Series : Le Gymkhana Club sonde les liens entre musique, émotions et
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: wrong type of the web page content"}), uploading it
-Posted (Le Mauricien): Véronique Leu-Govind: «Сохранить деревенскую демократию»
-  dup: nothing new ()
-Skipped duplicate (Top FM): Vols : la WASP Padma Bhugobaun appelle à la prudence au quotidien == Арест Vishal Shibchurn: Совет адвокатов осуждает нападки на защитников
-LLM usage this run: 5 requests, 11492 tokens
+Skipped duplicate (Le Mauricien): Fawzi Allymun, Junior Minister des Collectivités locales : « Les élections villageoises se == Национальное собрание: сельские выборы назначены на 22 августа 2027 года
+LLM usage this run: 6 requests, 8133 tokens
