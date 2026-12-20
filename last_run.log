@@ -10,3 +10,15 @@ Skipped duplicate (Defimedia): [Blog] Manchester United v Arsenal: An Absolute W
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Пуэнт-о-Пим — тело 58-летнего рыбака найдено у скал: вскрытие выявило множественные травмы
 LLM usage this run: 6 requests, 10131 tokens
+### check 2/5 at 00:14
+  proofread: дочь → дочь
+Posted (Defimedia): Ryan Pothiah, 19 лет, погиб в тяжелом столкновении: дочь только родилась и уже осталась без отца
+  dup check: new (Оценка нехватки 2000 медсестер в государственных больницах Маврикия и причины дефицита (выход на пенсию, уход в частный сектор или эмиграция), а также)
+  proofread: Рам Новзадик → Ram Nowzadick
+Posted (Inside News): Государственные больницы: не хватает около 2000 медсестёр, утверждает профсоюз
+  not news (portrait/lifestyle): [Blog] National Crime Agency: Fighting Crime Without Compromising Democracy
+Skipped foreign news (Defimedia): [Blog] National Crime Agency: Fighting Crime Without Compromising Democracy
+  dup check: new (Статья рассказывает о Бхай Самаде — слепом, вдовце и ампутанте обеих ног. Он потерял зрение из-за глаукомы после инцидента дома, затем лишился обеих н)
+  not news (portrait/lifestyle): Aveugle, veuf et amputé des deux jambes - Bhai Samad : «Boukou pa pou kapav tini mo fardo»
+Skipped foreign news (Defimedia): Aveugle, veuf et amputé des deux jambes - Bhai Samad : «Boukou pa pou kapav tini mo fardo»
+LLM usage this run: 8 requests, 16472 tokens
