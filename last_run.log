@@ -9,3 +9,13 @@ Skipped duplicate (L'Express): [Parlement] «Local Government (Amendment) Bill»
   not news (portrait/lifestyle): Portrait : Nanda Pavaday, marchand bazar, publiciste et auteur
 Skipped foreign news (L'Express): Portrait : Nanda Pavaday, marchand bazar, publiciste et auteur
 LLM usage this run: 5 requests, 7286 tokens
+### check 2/5 at 03:38
+Posted (Le Mauricien): Гора Montagne du Pouce — французский турист спасён с помощью вертолёта
+  dup check: new (Туристка из Индии подала жалобу против Casela после 19 дней госпитализации; её муж также был ранен при попытке спасти жену. Это новое событие с новыми)
+  proofread: подает → подаёт
+Posted (Top FM): После 19 дней госпитализации туристка подаёт жалобу на Casela, где ранее суд уже поднимал вопрос безопасности
+  dup check: new (Упоминается новая миссия по обмену опытом между полицией Реюньона и Маврикия в сфере безопасности дорожного движения; цитируется шеф эскадрона Alexand)
+Posted (Top FM): Сотрудничество Маврикия и Реюньона в области безопасности дорожного движения: «Нельзя поставить полицейского за каждой машиной», — отмечает командир эскадрона Alexandre Develay
+  dup: nothing new ()
+Skipped duplicate (Top FM): Chagos : Une nouvelle offensive diplomatique des Maldives à un moment charnière des négoci == Ретроцессия Chagos: Маврикий и Великобритания дают себе два месяца на разблокировку соглаш
+LLM usage this run: 9 requests, 15912 tokens
