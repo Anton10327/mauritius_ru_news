@@ -10,3 +10,13 @@ Skipped duplicate (Inside News): Bulle de l’IA aux États-Unis : pourquoi la d
   proofread: edit rejected (changed numbers, names or length)
 Posted (Inside News): В Индии Dharambeer Gokhool выступает за укрепление связей с Маврикием на фоне дискуссий по архипелагу Чагос
 LLM usage this run: 7 requests, 12514 tokens
+### check 2/5 at 06:42
+  dup: nothing new (Прогноз погоды на Маврикии: ожидается повышение температуры до 36°C с 24 по 26 декабря; минимальные ночные температуры составят 19–21°C.)
+Skipped duplicate (Le Mauricien): Jusqu’à 36°C cette semaine : la chaleur s’installe à Maurice == Школьные принадлежности: около 12 822 детей получат право на помощь в 2027 году
+  dup check: new (Прогнозируется волна жары на Маврикии с 21 декабря: температура может достигать до 36°C днём и 27°C ночью, что выше сезонной нормы на 4 градуса. Это н)
+Posted (Inside News): Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
+  dup: nothing new ()
+Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce lundi 21 décembre 2026 == Школьные принадлежности: около 12 822 детей получат право на помощь в 2027 году
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Météo : jusqu’à 35 °C attendus sur le littoral == Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
+LLM usage this run: 6 requests, 8522 tokens
