@@ -48,3 +48,13 @@ Skipped duplicate (Wazaa): 31 sur 34 : Des organismes parapublics ne respectent 
   dup check: new (Случай с изъятием более 10 000 запрещённых пластиковых изделий у оптовика в Camp-Fouquereaux после появления видео на TikTok; детали операции и список)
 Posted (Defimedia): Camp-Fouquereaux: видео в TikTok привело к изъятию более 10 000 запрещённых пластиковых изделий у оптовика
 LLM usage this run: 10 requests, 15355 tokens
+### check 5/5 at 13:57
+  not about Mauritius: [Blog] La cigarette : quand le cancer du poumon rencontre le réchauffement climatique !
+Skipped foreign news (Defimedia): [Blog] La cigarette : quand le cancer du poumon rencontre le réchauffement climatique !
+  dup: nothing new (В статье говорится о рассмотрении правительством вариантов будущего контракта с Sotravic/Strata по эксплуатации полигона Mare-Chicose и возможной его )
+Skipped duplicate (Le Mauricien): Mare-Chicose — Le gouvernement privilégie la continuité des opérations == Vikram Marday обвиняет полицию в незаконном задержании
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Réception de fin d’année du MMM samedi - Rajesh Bhagwan : «Nou pa lokater dan sa gouvernma == Приём МММ: руководители заявляют о своих амбициях на 2027 год
+  dup check: new (Строительство первого в мире парусника с солнечным крылатым вооружением Captain Arctic на Маврикии; судно длиной 70 метров будет отправлено в Арктику )
+Posted (Le Mauricien): Оснащённый первой в мире парусной системой на солнечных крыльях — яхта Captain Arctic, построенная на Маврикии
+LLM usage this run: 6 requests, 10989 tokens
