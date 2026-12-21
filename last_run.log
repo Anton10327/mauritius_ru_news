@@ -60,3 +60,21 @@ Skipped foreign news (L'Express): Ananda Devi : «Quand j’écris, j’ai besoi
   not news (portrait/lifestyle): Vidisha Khettur : «Notre ambition est de devenir une compagnie de référence»
 Skipped foreign news (L'Express): Vidisha Khettur : «Notre ambition est de devenir une compagnie de référence»
 LLM usage this run: 9 requests, 10185 tokens
+### check 5/5 at 23:47
+  dup check: new (Introduction of the Tea Replantation Scheme (TRS) with a subsidy of Rs 25,000 per arpent for tea farmers, applications opening on Monday 21 December, )
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (L'Express): На Маврикии запустят программу поддержки производителей чая
+  dup check: new (Adoption of the Domestic Abuse Act 2026 voted by Deputy Prime Minister Arianne Navarre-Marie, marking a new legislative decision on domestic abuse.)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (L'Express): Закон против домашнего насилия принят, другие реформы ждут своего часа
+  dup check: new (Annonce d'une aide financière élargie pour les personnes en situation de handicap (extension de l'Inclusive Living Allowance aux taux d'incapacité de )
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Расширенная финансовая помощь инвалидам
+  dup check: new ()
+  written by GigaChat-2-Max
+  not about Mauritius: Noël dans le monde : Une fête, mille traditions
+Skipped foreign news (L'Express): Noël dans le monde : Une fête, mille traditions
+LLM usage this run: 11 requests, 14496 tokens
