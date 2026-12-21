@@ -22,3 +22,15 @@ Skipped duplicate (Le Mauricien): NCE 2026 — Malgré la stabilité des résult
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (Defimedia): Made in Moris: 47 новых брендов присоединятся к сети в 2026 году
 LLM usage this run: 7 requests, 12075 tokens
+### check 3/5 at 13:49
+  dup check: new (Министр культуры Mahen Gondeea сообщил в письменном ответе Национальному собранию, что 31 из 34 подведомственных ему парапубличных организаций не пред)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Министерство искусств и культуры: 31 из 34 парапубличных организаций не представили финансовую отчётность
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Réservoirs — Le statu quo à Mare-aux-Vacoas… le K.O à Tamarind Falls == Vikram Marday обвиняет полицию в незаконном задержании
+  not news (portrait/lifestyle): Rose-Hill – Des trottoirs-pièges
+Skipped foreign news (Le Mauricien): Rose-Hill – Des trottoirs-pièges
+  dup check: new (Статья содержит новый список из 136 вакансий на Маврикии и за рубежом с указанием работодателей и секторов (частный — 128 профилей, государственный/па)
+  not news (portrait/lifestyle): Emploi du 21 décembre : 136 profils pour décrocher un emploi avant la nouvelle année
+Skipped foreign news (Inside News): Emploi du 21 décembre : 136 profils pour décrocher un emploi avant la nouvelle année
+LLM usage this run: 7 requests, 13697 tokens
