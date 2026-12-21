@@ -1,54 +1,12 @@
-### check 1/5 at 03:34
+### check 1/5 at 06:38
+  dup check: new (Принятие бюджета Франции на 2027 год после отклонения вотумов недоверия; целевые показатели дефицита и роста экономики; перечисление мер по пенсиям, ж)
+  not about Mauritius: France : budget 2027 adopté, les mesures à surveiller pour les ménages et la diaspora
+Skipped foreign news (Inside News): France : budget 2027 adopté, les mesures à surveiller pour les ménages et la diaspora
   dup: nothing new ()
-Skipped duplicate (L'Express): De bonnes et de mauvaises nouvelles : (Quelles sont les bonnes ?) == Ретроцессия Chagos: Маврикий и Великобритания дают себе два месяца на разблокировку соглаш
+Skipped duplicate (Inside News): Égaré sur la montagne du Pouce, un Français de 58 ans secouru par l’hélicoptère de la poli == Гора Montagne du Pouce — французский турист спасён с помощью вертолёта
   dup: nothing new ()
-Skipped duplicate (L'Express): [Parlement] «Local Government (Amendment) Bill» l Fawzi Allymun : «Une quarantaine de prop == [Парламент] «Local Government (Amendment) Bill»: Ashok Subron: «Ни один сельский совет не 
-  dup: nothing new ()
-Skipped duplicate (L'Express): [Parlement] «Local Government (Amendment) Bill» l  Deven Nagalingum :«Nous ne fuyons pas l == Министр по делам молодежи и спорта Deven Nagalingum: «Мы отказываемся опережать реформу»
-  dup check: new ()
-  not news (portrait/lifestyle): Portrait : Nanda Pavaday, marchand bazar, publiciste et auteur
-Skipped foreign news (L'Express): Portrait : Nanda Pavaday, marchand bazar, publiciste et auteur
-LLM usage this run: 5 requests, 7286 tokens
-### check 2/5 at 03:38
-Posted (Le Mauricien): Гора Montagne du Pouce — французский турист спасён с помощью вертолёта
-  dup check: new (Туристка из Индии подала жалобу против Casela после 19 дней госпитализации; её муж также был ранен при попытке спасти жену. Это новое событие с новыми)
-  proofread: подает → подаёт
-Posted (Top FM): После 19 дней госпитализации туристка подаёт жалобу на Casela, где ранее суд уже поднимал вопрос безопасности
-  dup check: new (Упоминается новая миссия по обмену опытом между полицией Реюньона и Маврикия в сфере безопасности дорожного движения; цитируется шеф эскадрона Alexand)
-Posted (Top FM): Сотрудничество Маврикия и Реюньона в области безопасности дорожного движения: «Нельзя поставить полицейского за каждой машиной», — отмечает командир эскадрона Alexandre Develay
-  dup: nothing new ()
-Skipped duplicate (Top FM): Chagos : Une nouvelle offensive diplomatique des Maldives à un moment charnière des négoci == Ретроцессия Chagos: Маврикий и Великобритания дают себе два месяца на разблокировку соглаш
-LLM usage this run: 9 requests, 15912 tokens
-### check 3/5 at 03:42
-  dup check: new (В статье впервые упоминается обсуждение возможного повышения минимального возраста для доступа к социальным сетям на Маврикии до 15 или 16 лет и приво)
-  proofread: Australie → Австралия
-Posted (Top FM): Доступ к соцсетям: на Маврикии рассматривают повышение минимального возраста до 15 или 16 лет
-  dup: nothing new ()
-Skipped duplicate (Top FM): Industrie : malgré une hausse annuelle de 2 %, les entreprises tournées vers l'exportation == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  dup: nothing new ()
-Skipped duplicate (Top FM): Drogues - prévention des addictions : aider les jeunes à dire NON et à demander de l’aide == Историческая операция в море — изъято 360 кг кристаллического метамфетамина стоимостью 5,4
-  dup check: new (В статье приведены новые данные по росту зарплат: +7% в госсекторе и +4,6% в частном за год (Wage Rate Index), а также уточнён рост индекса зарплаты н)
-Posted (Top FM): Зарплаты: рост на 7% в госсекторе против 4,6% в частном
-LLM usage this run: 8 requests, 11160 tokens
-### check 4/5 at 03:46
-  dup: nothing new ()
-Skipped duplicate (Top FM): Hard Talk : Girish Ramjuttun demande une révision des salaires dans l’hôtellerie == Mahébourg: Ajmal Khaidoo сбежал из помещений отдела уголовных расследований
-  dup check: new (В статье упоминается участие Georges Ah Yan в передаче Hard Talk 16 июля 2026 года и его заявление о связи между распространением наркотиков и ростом )
+Skipped duplicate (Inside News): Bulle de l’IA aux États-Unis : pourquoi la dette des géants de la tech inquiète la Fed == Вечерний выпуск: «Как бонус вернулся с долгами» — главные темы выпуска
+  dup check: new (В статье упоминается первое посещение президентом Маврикия Дхарамбиром Гокхуном Айодхьи и его призыв к углублению экономического и религиозного сотруд)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Mahébourg: жители обеспокоены ростом преступности и наркоторговли
-  dup: nothing new ()
-Skipped duplicate (Top FM): L'économie bleue au centre des débats : Mahébourg et Grand-Port comme futurs pôles stratég == Mahébourg: Ajmal Khaidoo сбежал из помещений отдела уголовных расследований
-  proofread: WMA → Wastewater Management Authority
-Posted (Top FM): La Brasserie: парковка за 9,4 млн рупий для снижения неудобств от транспорта WMA
-LLM usage this run: 7 requests, 10067 tokens
-### check 5/5 at 03:50
-  dup: nothing new (Встреча сотрудников World Knits и Kline Textiles с министром труда Reza Uteem; обсуждение прихода американского инвестора и сохранения стажа работнико)
-Skipped duplicate (Top FM): World Knits et Kline Textiles : Reza Uteem appelle les actionnaires à débloquer des fonds  == Парламент: партия Lalit выступает за введение в работу креольского маврикийского и бходпур
-  dup check: new (2026 год во Франции станет самым жарким с 1900 года: средняя температура превысила норму на 2°C; три волны жары между июнем и августом; 73 департамент)
-  not about Mauritius: Climat en France : 2026 s'annonce comme l'année la plus chaude depuis 1900
-Skipped foreign news (Top FM): Climat en France : 2026 s'annonce comme l'année la plus chaude depuis 1900
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Саммит US-Africa Business Summit: подготовка завершена за шесть дней до мероприятия
-  not about Mauritius: Ontario : de nouvelles règles encadrent les vélos électriques à partir de mai 2027
-Skipped foreign news (Top FM): Ontario : de nouvelles règles encadrent les vélos électriques à partir de mai 2027
-LLM usage this run: 6 requests, 11588 tokens
+Posted (Inside News): В Индии Dharambeer Gokhool выступает за укрепление связей с Маврикием на фоне дискуссий по архипелагу Чагос
+LLM usage this run: 7 requests, 12514 tokens
