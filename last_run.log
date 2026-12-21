@@ -1,39 +1,11 @@
-### check 1/5 at 06:38
-  dup check: new (Принятие бюджета Франции на 2027 год после отклонения вотумов недоверия; целевые показатели дефицита и роста экономики; перечисление мер по пенсиям, ж)
-  not about Mauritius: France : budget 2027 adopté, les mesures à surveiller pour les ménages et la diaspora
-Skipped foreign news (Inside News): France : budget 2027 adopté, les mesures à surveiller pour les ménages et la diaspora
-  dup: nothing new ()
-Skipped duplicate (Inside News): Égaré sur la montagne du Pouce, un Français de 58 ans secouru par l’hélicoptère de la poli == Гора Montagne du Pouce — французский турист спасён с помощью вертолёта
-  dup: nothing new ()
-Skipped duplicate (Inside News): Bulle de l’IA aux États-Unis : pourquoi la dette des géants de la tech inquiète la Fed == Вечерний выпуск: «Как бонус вернулся с долгами» — главные темы выпуска
-  dup check: new (В статье упоминается первое посещение президентом Маврикия Дхарамбиром Гокхуном Айодхьи и его призыв к углублению экономического и религиозного сотруд)
+### check 1/5 at 13:41
   proofread: edit rejected (changed numbers, names or length)
-Posted (Inside News): В Индии Dharambeer Gokhool выступает за укрепление связей с Маврикием на фоне дискуссий по архипелагу Чагос
-LLM usage this run: 7 requests, 12514 tokens
-### check 2/5 at 06:42
-  dup: nothing new (Прогноз погоды на Маврикии: ожидается повышение температуры до 36°C с 24 по 26 декабря; минимальные ночные температуры составят 19–21°C.)
-Skipped duplicate (Le Mauricien): Jusqu’à 36°C cette semaine : la chaleur s’installe à Maurice == Школьные принадлежности: около 12 822 детей получат право на помощь в 2027 году
-  dup check: new (Прогнозируется волна жары на Маврикии с 21 декабря: температура может достигать до 36°C днём и 27°C ночью, что выше сезонной нормы на 4 градуса. Это н)
-Posted (Inside News): Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
-  dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce lundi 21 décembre 2026 == Школьные принадлежности: около 12 822 детей получат право на помощь в 2027 году
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : jusqu’à 35 °C attendus sur le littoral == Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
-LLM usage this run: 6 requests, 8522 tokens
-### check 3/5 at 06:46
-  not about Mauritius: Chine : un cas de syndrome respiratoire du Moyen-Orient (MERS) signalé
-Skipped foreign news (Defimedia): Chine : un cas de syndrome respiratoire du Moyen-Orient (MERS) signalé
-  dup check: new (Пять смертей и 23 госпитализации после употребления заражённого мяса бегемота в Кении; общее число с симптомами — 156 человек, под угрозой заражения —)
-  not about Mauritius: Kenya : cinq morts et 23 personnes hospitalisées après avoir consommé de la viande d’hippopotame con
-Skipped foreign news (Defimedia): Kenya : cinq morts et 23 personnes hospitalisées après avoir consommé de la viande d’hippopotame con
-  dup check: new (Смерть младенца в Газе от холода; общее число погибших детей с начала зимы — четыре.)
-  not about Mauritius: Gaza : un nourrisson palestinien meurt de froid, portant à quatre le nombre d’enfants décédés depuis
-Skipped foreign news (Defimedia): Gaza : un nourrisson palestinien meurt de froid, portant à quatre le nombre d’enfants décédés depuis
-  dup check: new (Указана точная дата окончания контракта комиссара избирательной комиссии Irfan Rahman (16 января 2027) и день подачи кандидатур на региональных выбора)
-Posted (Inside News): Выборы на Rodrigues: контракт Irfan Rahman истекает в день подачи кандидатур
-LLM usage this run: 8 requests, 16403 tokens
-### check 4/5 at 06:50
-  dup check: new (Статья посвящена участию делегации Маврикия в COP31 и обсуждению финансирования адаптации к изменению климата. В опубликованных постах нет информации )
-Posted (Top FM): COP31: финансирование адаптации к изменению климата в центре обсуждений для Маврикия
-LLM usage this run: 3 requests, 4880 tokens
-### check 5/5 at 06:54
+Posted (Le Mauricien): Региональная демократия — после роспуска «Не давай времени»: Rodrigues на пороге политической перекройки!
+  dup check: new (В статье упоминается заявление премьер-министра Навина Рамгулама о том, что обе стороны (Великобритания и США) намерены как можно скорее разрешить воп)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Индийский океан — завершение процесса деколонизации: сделка по архипелагу Чагос. Два месяца, чтобы убедить и заключить соглашение
+  not news (portrait/lifestyle): Pris sur le vif — Réveillon
+Skipped foreign news (Le Mauricien): Pris sur le vif — Réveillon
+  dup: nothing new (Указаны точные проценты заполнения резервуаров (42,3%, Mare aux Vacoas — 30,7%, La Nicolière — 50,4%) и дата начала работы дополнительной помпы на Mar)
+Skipped duplicate (Inside News): Eau à Maurice : les réservoirs à 42,3 %, la CWA mobilise de nouvelles ressources avant Noë == Вода: CWA призывает ограничить расточительство
+LLM usage this run: 7 requests, 14630 tokens
