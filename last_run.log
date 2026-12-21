@@ -10,3 +10,18 @@ Posted (Defimedia): Сексуальное насилие над несовер�
 Posted (Defimedia): Рейтинг ВОЗ — плотность врачей: Маврикий увеличивает отрыв в Африке
 Posted (Wazaa): Kavi Lutchmiah возглавил Westin Turtle Bay после дебюта в 2002 году
 LLM usage this run: 8 requests, 15592 tokens
+### check 2/5 at 23:35
+  dup check: new (Les Maldives ont présenté une lettre royale de 1560 comme preuve de leurs liens historiques avec les îles Chagos, introduisant une nouvelle revendicat)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Через два дня после заявления Ramgoolam: королевское письмо 1560 года возрождает претензии Мальдив на архипелаг Chagos
+  dup check: new (estimated market value of the seized crystal meth is Rs 4.98 billion, and the initial announced weight was 360 kg before actual weighing at 331.87 kg)
+  proofread by qwen/qwen3.8-27b
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Рекордная конфискация 331,87 кг кристаллического метамфетамина: ADSU вышел на след сети, связанной с Ближним Востоком
+  dup check: new (Nestenn Île Maurice a remporté trois distinctions aux Mauritius Real Estate Awards 2026, dont «Agency of the Year – Transactions», «Agency of the Year)
+  not news (portrait/lifestyle): Valéry de Falbaire, directeur de l’agence immobilière Nestenn Île Maurice : «Les acheteurs recherche
+Skipped foreign news (Defimedia): Valéry de Falbaire, directeur de l’agence immobilière Nestenn Île Maurice : «Les acheteurs recherche
+  dup check: new (Retail Scan Services reports that Mauritian Christmas gift budgets are shrinking, with a shift from material gifts to cash, and a contraction in mid‑r)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Исследование Retail Scan Services: рождественские подарки — бюджеты урезаны
+LLM usage this run: 11 requests, 21798 tokens
