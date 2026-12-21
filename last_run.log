@@ -9,3 +9,16 @@ Skipped foreign news (Le Mauricien): Pris sur le vif — Réveillon
   dup: nothing new (Указаны точные проценты заполнения резервуаров (42,3%, Mare aux Vacoas — 30,7%, La Nicolière — 50,4%) и дата начала работы дополнительной помпы на Mar)
 Skipped duplicate (Inside News): Eau à Maurice : les réservoirs à 42,3 %, la CWA mobilise de nouvelles ressources avant Noë == Вода: CWA призывает ограничить расточительство
 LLM usage this run: 7 requests, 14630 tokens
+### check 2/5 at 13:45
+  dup check: new (В статье описывается новая мера по ограничению доступа в зал регистрации аэропорта для пассажиров с билетом и обсуждается проблема скопления людей с б)
+  not news (portrait/lifestyle): ÇA VA SE SAVOIR
+Skipped foreign news (Le Mauricien): ÇA VA SE SAVOIR
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Abus sexuels présumés sur une fillette : La CID recherche d’éventuels complices dans la fu == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): NCE 2026 — Malgré la stabilité des résultats d’une année à l’autre — Près de 3 900 élèves  == «National Certificate of Education»: математика и науки — ахиллесова пята образовательной 
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: En, route, vers
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): Made in Moris: 47 новых брендов присоединятся к сети в 2026 году
+LLM usage this run: 7 requests, 12075 tokens
