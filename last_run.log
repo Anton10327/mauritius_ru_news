@@ -42,3 +42,21 @@ Skipped duplicate (Wazaa): Île Maurice étend son avance dans les classements d
   proofread by qwen/qwen3.8-27b
 Posted (Defimedia): Ёлки на Рождество: Служба лесного хозяйства сохраняет цену на уровне 200 рупий
 LLM usage this run: 9 requests, 15399 tokens
+### check 4/5 at 23:43
+  dup check: new (Record temperature of 35 °C recorded on 21 December, highest since the start of 2026; confirmation that the heat will persist until the end of the wee)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): На Маврикии жара до 35°C держится всю неделю
+  dup check: new (Divorce à l'amiable entre l'épouse du policier et le policier impliqué dans l'affaire Lily Lisa Romain, avec la déclaration de l'épouse voulant faire )
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+  proofread: Лили Лизы Ромэн → Lily Lisa Romain; Лили Лизой Ромэн → Lily Lisa Romain
+Posted (Defimedia): Дело Lily Lisa Romain: жена полицейского соглашается на развод полюбовно
+  dup check: new (Interview with writer Ananda Devi about her novel "Chronique d’un royaume perdu" being selected for the Prix Goncourt 2024 and her comments on the wri)
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Ananda Devi : «Quand j’écris, j’ai besoin de sentir que c’est mon corps qui écrit. C’est pas juste u
+Skipped foreign news (L'Express): Ananda Devi : «Quand j’écris, j’ai besoin de sentir que c’est mon corps qui écrit. C’est pas juste u
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Vidisha Khettur : «Notre ambition est de devenir une compagnie de référence»
+Skipped foreign news (L'Express): Vidisha Khettur : «Notre ambition est de devenir une compagnie de référence»
+LLM usage this run: 9 requests, 10185 tokens
