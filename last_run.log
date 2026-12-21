@@ -20,3 +20,15 @@ Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de
   dup: nothing new ()
 Skipped duplicate (Defimedia): Météo : jusqu’à 35 °C attendus sur le littoral == Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
 LLM usage this run: 6 requests, 8522 tokens
+### check 3/5 at 06:46
+  not about Mauritius: Chine : un cas de syndrome respiratoire du Moyen-Orient (MERS) signalé
+Skipped foreign news (Defimedia): Chine : un cas de syndrome respiratoire du Moyen-Orient (MERS) signalé
+  dup check: new (Пять смертей и 23 госпитализации после употребления заражённого мяса бегемота в Кении; общее число с симптомами — 156 человек, под угрозой заражения —)
+  not about Mauritius: Kenya : cinq morts et 23 personnes hospitalisées après avoir consommé de la viande d’hippopotame con
+Skipped foreign news (Defimedia): Kenya : cinq morts et 23 personnes hospitalisées après avoir consommé de la viande d’hippopotame con
+  dup check: new (Смерть младенца в Газе от холода; общее число погибших детей с начала зимы — четыре.)
+  not about Mauritius: Gaza : un nourrisson palestinien meurt de froid, portant à quatre le nombre d’enfants décédés depuis
+Skipped foreign news (Defimedia): Gaza : un nourrisson palestinien meurt de froid, portant à quatre le nombre d’enfants décédés depuis
+  dup check: new (Указана точная дата окончания контракта комиссара избирательной комиссии Irfan Rahman (16 января 2027) и день подачи кандидатур на региональных выбора)
+Posted (Inside News): Выборы на Rodrigues: контракт Irfan Rahman истекает в день подачи кандидатур
+LLM usage this run: 8 requests, 16403 tokens
