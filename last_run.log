@@ -32,3 +32,7 @@ Skipped foreign news (Defimedia): Gaza : un nourrisson palestinien meurt de froi
   dup check: new (Указана точная дата окончания контракта комиссара избирательной комиссии Irfan Rahman (16 января 2027) и день подачи кандидатур на региональных выбора)
 Posted (Inside News): Выборы на Rodrigues: контракт Irfan Rahman истекает в день подачи кандидатур
 LLM usage this run: 8 requests, 16403 tokens
+### check 4/5 at 06:50
+  dup check: new (Статья посвящена участию делегации Маврикия в COP31 и обсуждению финансирования адаптации к изменению климата. В опубликованных постах нет информации )
+Posted (Top FM): COP31: финансирование адаптации к изменению климата в центре обсуждений для Маврикия
+LLM usage this run: 3 requests, 4880 tokens
