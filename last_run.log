@@ -25,3 +25,20 @@ Skipped foreign news (Defimedia): Valéry de Falbaire, directeur de l’agence i
   proofread by qwen/qwen3.8-27b
 Posted (Defimedia): Исследование Retail Scan Services: рождественские подарки — бюджеты урезаны
 LLM usage this run: 11 requests, 21798 tokens
+### check 3/5 at 23:39
+  dup check: new (Les acheteurs immobiliers à Maurice privilégient les projets à faible densité et proches de la nature; le directeur de Nestenn Maurice, Valéry de Falb)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+  proofread: Валери де Фальбара → Valéry de Falbaire
+  foreign words left: Nestenn, Mauritius
+  leftovers fixed by qwen/qwen3.8-27b; still left: Nestenn, Mauritius
+Posted (Wazaa): Покупатели недвижимости на Маврикии выбирают малоэтажные проекты ближе к природе
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Fortes chaleurs - Maurice étouffe : sous le soleil, une île à bout de souffle == Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Île Maurice étend son avance dans les classements de densité des médecins en Afrique == Рейтинг ВОЗ — плотность врачей: Маврикий увеличивает отрыв в Африке
+  dup check: new (Le Forestry Service maintient le prix des sapins de Noël à Rs 200 et indique que la production a chuté de 6 000 à 1 000‑1 200 sapins, reflétant le pas)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Ёлки на Рождество: Служба лесного хозяйства сохраняет цену на уровне 200 рупий
+LLM usage this run: 9 requests, 15399 tokens
