@@ -1,60 +1,12 @@
-### check 1/5 at 13:41
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Региональная демократия — после роспуска «Не давай времени»: Rodrigues на пороге политической перекройки!
-  dup check: new (В статье упоминается заявление премьер-министра Навина Рамгулама о том, что обе стороны (Великобритания и США) намерены как можно скорее разрешить воп)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Индийский океан — завершение процесса деколонизации: сделка по архипелагу Чагос. Два месяца, чтобы убедить и заключить соглашение
-  not news (portrait/lifestyle): Pris sur le vif — Réveillon
-Skipped foreign news (Le Mauricien): Pris sur le vif — Réveillon
-  dup: nothing new (Указаны точные проценты заполнения резервуаров (42,3%, Mare aux Vacoas — 30,7%, La Nicolière — 50,4%) и дата начала работы дополнительной помпы на Mar)
-Skipped duplicate (Inside News): Eau à Maurice : les réservoirs à 42,3 %, la CWA mobilise de nouvelles ressources avant Noë == Вода: CWA призывает ограничить расточительство
-LLM usage this run: 7 requests, 14630 tokens
-### check 2/5 at 13:45
-  dup check: new (В статье описывается новая мера по ограничению доступа в зал регистрации аэропорта для пассажиров с билетом и обсуждается проблема скопления людей с б)
-  not news (portrait/lifestyle): ÇA VA SE SAVOIR
-Skipped foreign news (Le Mauricien): ÇA VA SE SAVOIR
+### check 1/5 at 23:31
+New source Le Mauricien: skipped backlog, posting newest only
+New source Inside News: skipped backlog, posting newest only
   dup: nothing new ()
-Skipped duplicate (Defimedia): Abus sexuels présumés sur une fillette : La CID recherche d’éventuels complices dans la fu == Предполагаемые издевательства над 6-летней девочкой: François Veckranges арестован после д
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): NCE 2026 — Malgré la stabilité des résultats d’une année à l’autre — Près de 3 900 élèves  == «National Certificate of Education»: математика и науки — ахиллесова пята образовательной 
+Skipped duplicate (Defimedia): Abus sexuels présumés sur sa nièce de six ans : Jean François Veckranges reste en détentio == Приём МММ: руководители заявляют о своих амбициях на 2027 год
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: En, route, vers
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Made in Moris: 47 новых брендов присоединятся к сети в 2026 году
-LLM usage this run: 7 requests, 12075 tokens
-### check 3/5 at 13:49
-  dup check: new (Министр культуры Mahen Gondeea сообщил в письменном ответе Национальному собранию, что 31 из 34 подведомственных ему парапубличных организаций не пред)
+Posted (Defimedia): Сексуальное насилие над несовершеннолетней на Rodrigues: пастор Jacquelin Lisette осуждён на шесть лет тюрьмы
+  dup check: new (В статье приведены новые данные ВОЗ о плотности врачей на Маврикии (30,15 на 10 000 жителей в 2023 году) и сравнение с другими странами Африки — это н)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Министерство искусств и культуры: 31 из 34 парапубличных организаций не представили финансовую отчётность
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Réservoirs — Le statu quo à Mare-aux-Vacoas… le K.O à Tamarind Falls == Vikram Marday обвиняет полицию в незаконном задержании
-  not news (portrait/lifestyle): Rose-Hill – Des trottoirs-pièges
-Skipped foreign news (Le Mauricien): Rose-Hill – Des trottoirs-pièges
-  dup check: new (Статья содержит новый список из 136 вакансий на Маврикии и за рубежом с указанием работодателей и секторов (частный — 128 профилей, государственный/па)
-  not news (portrait/lifestyle): Emploi du 21 décembre : 136 profils pour décrocher un emploi avant la nouvelle année
-Skipped foreign news (Inside News): Emploi du 21 décembre : 136 profils pour décrocher un emploi avant la nouvelle année
-LLM usage this run: 7 requests, 13697 tokens
-### check 4/5 at 13:53
-  dup check: new (Статья впервые поднимает вопрос о несоблюдении авторских прав на фестивале Kreol 2026 и требованиях к получению лицензии через MASA. Это новое событие)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Rodrigues
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Фестиваль Kreol 2026 — когда государство не соблюдает авторское право
-  dup check: new ()
-  not news (portrait/lifestyle): Remplacer un collègue mieux payé à Maurice : quel salaire demander ?
-Skipped foreign news (Inside News): Remplacer un collègue mieux payé à Maurice : quel salaire demander ?
-  dup: nothing new ()
-Skipped duplicate (Wazaa): 31 sur 34 : Des organismes parapublics ne respectent pas les délais de dépôt alors que les == Министерство искусств и культуры: 31 из 34 парапубличных организаций не представили финанс
-  dup check: new (Случай с изъятием более 10 000 запрещённых пластиковых изделий у оптовика в Camp-Fouquereaux после появления видео на TikTok; детали операции и список)
-Posted (Defimedia): Camp-Fouquereaux: видео в TikTok привело к изъятию более 10 000 запрещённых пластиковых изделий у оптовика
-LLM usage this run: 10 requests, 15355 tokens
-### check 5/5 at 13:57
-  not about Mauritius: [Blog] La cigarette : quand le cancer du poumon rencontre le réchauffement climatique !
-Skipped foreign news (Defimedia): [Blog] La cigarette : quand le cancer du poumon rencontre le réchauffement climatique !
-  dup: nothing new (В статье говорится о рассмотрении правительством вариантов будущего контракта с Sotravic/Strata по эксплуатации полигона Mare-Chicose и возможной его )
-Skipped duplicate (Le Mauricien): Mare-Chicose — Le gouvernement privilégie la continuité des opérations == Vikram Marday обвиняет полицию в незаконном задержании
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Réception de fin d’année du MMM samedi - Rajesh Bhagwan : «Nou pa lokater dan sa gouvernma == Приём МММ: руководители заявляют о своих амбициях на 2027 год
-  dup check: new (Строительство первого в мире парусника с солнечным крылатым вооружением Captain Arctic на Маврикии; судно длиной 70 метров будет отправлено в Арктику )
-Posted (Le Mauricien): Оснащённый первой в мире парусной системой на солнечных крыльях — яхта Captain Arctic, построенная на Маврикии
-LLM usage this run: 6 requests, 10989 tokens
+Posted (Defimedia): Рейтинг ВОЗ — плотность врачей: Маврикий увеличивает отрыв в Африке
+Posted (Wazaa): Kavi Lutchmiah возглавил Westin Turtle Bay после дебюта в 2002 году
+LLM usage this run: 8 requests, 15592 tokens
