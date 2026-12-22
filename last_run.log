@@ -10,3 +10,14 @@ Posted (Le Mauricien): ПЕНСИЯ ПО СТАРОСТИ: зарегистри�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Pension d’invalidité : les critères médicaux d’évaluation revus == Реформа пенсий по инвалидности: новый подход к оценке на фоне работы Конституционной комис
 LLM usage this run: 6 requests, 8120 tokens
+### check 2/5 at 20:12
+  proofread: Dinesh Pandoo → Dinesh Pandoo; Nigel Augustine → Nigel Augustine; Ketty Lent → Ketty Lent; Eetu Matias Hautaniemi → Eetu Matias Hautaniemi; Доха (Катар) → Доха (Катар); Игры 2028 года в Лос-Анджелесе → Игры 2028 года в Лос-Анджелесе
+Posted (Le Mauricien): ТЯЖЁЛАЯ АТЛЕТИКА — Олимпийская квалификация Лос-Анджелес-2028 — Девять национальных рекордов маврикийцев в Дохе
+  dup: nothing new (Упоминание о том, что расходы домохозяйств на Маврикии в декабре могут вырасти до 50% по сравнению с обычными месячными тратами; цитата директора King)
+Skipped duplicate (Defimedia): Courses de fin d’année : les Mauriciens déboursent jusqu’à 50 % de plus == Ипподром: санкции отменены по апелляции, HRID под вопросом перед дедлайном 21 декабря
+  dup check: new (Отчёт сингапурских экспертов по потерям воды передан властям; предложены меры для снижения объёма Non-Revenue Water (NRW); начало реализации мер запла)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Потери воды: сингапурский доклад открывает путь к первым мерам
+  dup check: new (Министр образования Mahend Gungapersad объявил о планах ввести меры по реинтеграции учащихся с поведенческими проблемами в школы уже с января 2027 год)
+Posted (Defimedia): Возвращение в школу в 2027 году: рассматриваются меры по возвращению в классы с января учеников с проблемами поведения
+LLM usage this run: 9 requests, 15294 tokens
