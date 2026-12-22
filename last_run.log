@@ -15,3 +15,14 @@ Posted (Defimedia): Утечка воды в La Ferme: перебои затро
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (Le Mauricien): Потребление — барометр Piksou: акции в супермаркетах: возможна экономия, но базовые цены растут
 LLM usage this run: 11 requests, 16112 tokens
+### check 2/5 at 12:37
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): ПОЛИТИКА | Arianne Navarre-Marie: «MMM сохранил свою политическую идентичность»
+  dup: nothing new ()
+Skipped duplicate (Inside News): Jusqu’à 36 °C annoncés à Maurice : les signes d’alerte à ne pas ignorer == Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Le briani gratuit le plus cher du monde == Борьба с домашним насилием: от Реюньона до Маврикия, IBL продолжает диалог через кино
+  dup check: new (Статья рассказывает о ценах на вход в Jardin de Pamplemousses для местных и иностранных туристов, а также о влиянии гражданства на стоимость посещения)
+  not news (portrait/lifestyle): Jardin de Pamplemousses en famille, qui paie Rs 100 et qui paie Rs 1 200 ?
+Skipped foreign news (Inside News): Jardin de Pamplemousses en famille, qui paie Rs 100 et qui paie Rs 1 200 ?
+LLM usage this run: 6 requests, 11492 tokens
