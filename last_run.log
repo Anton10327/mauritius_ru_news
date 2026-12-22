@@ -23,3 +23,13 @@ Posted (L'Express): Cap-Malheureux: один погиб в ДТП, водите�
   dup: nothing new ()
 Skipped duplicate (L'Express): Pointe-aux-Biches : La mort d'un pêcheur intrigue les enquêteurs == Пуэнт-о-Пим — тело 58-летнего рыбака найдено у скал: вскрытие выявило множественные травмы
 LLM usage this run: 8 requests, 12694 tokens
+### check 3/5 at 05:59
+  not news (portrait/lifestyle): Para-athlétisme  : Brandy Perrine, un nouveau fauteuil pour viser plus haut
+Skipped foreign news (L'Express): Para-athlétisme  : Brandy Perrine, un nouveau fauteuil pour viser plus haut
+  not news (portrait/lifestyle): The Recycle Factory : Kannen et Nyallee donnent une seconde vie aux objets
+Skipped foreign news (L'Express): The Recycle Factory : Kannen et Nyallee donnent une seconde vie aux objets
+  not about Mauritius: Manchester United : un Noël en enfer
+Skipped foreign news (Le Mauricien): Manchester United : un Noël en enfer
+  dup check: new (La Cour suprême de Maurice a ordonné le gel d’avoirs d’Henriette Marie Jodhun le 11 décembre 2026, en application de la législation sur les sanctions )
+Posted (Inside News): Санкции ООН: Верховный суд Маврикия распорядился заморозить активы Henriette Marie Jodhun
+LLM usage this run: 6 requests, 13850 tokens
