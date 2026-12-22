@@ -1,55 +1,17 @@
-### check 1/5 at 05:51
-  dup check: new ()
-GigaChat balance: GigaChat-Ultra 42,397,199, GigaChat-Pro 33,882,431, GigaChat-Max 23,843,934, GigaChat 249,589,075; 302 days to go
+### check 1/5 at 12:33
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Météo : la forte chaleur persiste, jusqu’à 36 degrés Celsius sur le littoral ce mardi == Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
+  dup check: new (В Китае зарегистрированы три случая заражения коронавирусом MERS-CoV, один из которых оказался смертельным; все случаи зафиксированы в Урумчи (Синьцзя)
+  not about Mauritius: Chine – Trois cas de coronavirus MERS signalés, dont un mortel
+Skipped foreign news (Le Mauricien): Chine – Trois cas de coronavirus MERS signalés, dont un mortel
+  dup check: new (Сообщается о крупной утечке воды на трубопроводе в районе Ла-Ферм, затрагивающей пять регионов (Альбьон, Пуант-о-Салин, Гро-Кайу, Петит-Риер и Короман)
+  proofread: Ouest → Западный регион; могут быть перебои с водоснабжением в регионах Ouest → возможны перебои с водоснабжением в регионах Западного региона
+  foreign words left: Ouest
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): Утечка воды в La Ferme: перебои затронули пять регионов
+  dup check: new (Статья содержит анализ промо-акций в супермаркетах и указывает возможную экономию для домохозяйств (Rs 604–966 в месяц), а также отмечает рост базовых)
   proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
-  dup check: new (Встреча детей из Lakaz A с премьер-министром и его супругой 21 декабря; дети нарисовали иллюстрации для новогодней открытки премьера и получили подарк)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Премьер-министр Navin Ramgoolam и его супруга Veena Ramgoolam приняли маленьких артистов из Lakaz A
-  dup: nothing new ()
-Skipped duplicate (L'Express): Regards croisés de la diaspora | Dr Shameem Jaumdally : «Rentrer doit être un projet d’ave == Pailles: четверо детей и молодая женщина эвакуированы после предполагаемого поджога
-  dup: nothing new ()
-Skipped duplicate (L'Express): Solitude des seniors pendant les fêtes : «Un appel ne remplace pas une présence» == Pailles: четверо детей и молодая женщина эвакуированы после предполагаемого поджога
-LLM usage this run: 8 requests, 12350 tokens
-### check 2/5 at 05:55
-  dup: nothing new ()
-Skipped duplicate (L'Express): Hôtellerie : Kavi Lutchmiah à la direction générale du «Westin Turtle Bay» == Kavi Lutchmiah возглавил Westin Turtle Bay после дебюта в 2002 году
-  dup check: new (Победители MVBF Youth Tournament (U16) среди мальчиков и девочек: Port-Louis Fire Star и Azur SC соответственно. Дата финала — 12 декабря; счёт финаль)
-  proofread: FMVB → Маврикийская федерация волейбола
-Posted (L'Express): Волейбол — молодёжный турнир MVBF (U16): Port-Louis Fire Star и Azur SC блистают!
-  dup check: new (В статье сообщается о смертельном ДТП в Кап-Малёрё: погиб 47-летний Проспер Уильямс Жозеф, водитель автомобиля скрылся с места происшествия; ранее об )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Cap-Malheureux: один погиб в ДТП, водитель в розыске
-  dup: nothing new ()
-Skipped duplicate (L'Express): Pointe-aux-Biches : La mort d'un pêcheur intrigue les enquêteurs == Пуэнт-о-Пим — тело 58-летнего рыбака найдено у скал: вскрытие выявило множественные травмы
-LLM usage this run: 8 requests, 12694 tokens
-### check 3/5 at 05:59
-  not news (portrait/lifestyle): Para-athlétisme  : Brandy Perrine, un nouveau fauteuil pour viser plus haut
-Skipped foreign news (L'Express): Para-athlétisme  : Brandy Perrine, un nouveau fauteuil pour viser plus haut
-  not news (portrait/lifestyle): The Recycle Factory : Kannen et Nyallee donnent une seconde vie aux objets
-Skipped foreign news (L'Express): The Recycle Factory : Kannen et Nyallee donnent une seconde vie aux objets
-  not about Mauritius: Manchester United : un Noël en enfer
-Skipped foreign news (Le Mauricien): Manchester United : un Noël en enfer
-  dup check: new (La Cour suprême de Maurice a ordonné le gel d’avoirs d’Henriette Marie Jodhun le 11 décembre 2026, en application de la législation sur les sanctions )
-Posted (Inside News): Санкции ООН: Верховный суд Маврикия распорядился заморозить активы Henriette Marie Jodhun
-LLM usage this run: 6 requests, 13850 tokens
-### check 4/5 at 06:03
-  dup check: new ()
-  not about Mauritius: La Chine maintient ses taux de prêt : ce que les importateurs mauriciens doivent surveiller
-Skipped foreign news (Inside News): La Chine maintient ses taux de prêt : ce que les importateurs mauriciens doivent surveiller
-  not news (portrait/lifestyle): La météo de ce mardi 22 décembre
-Skipped foreign news (Le Mauricien): La météo de ce mardi 22 décembre
-  dup: nothing new ()
-Skipped duplicate (Inside News): Météo à Maurice : jusqu’à 36 °C ce mardi, avec des risques d’orages dans l’après-midi == На Маврикии жара до 35°C держится всю неделю
-  dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce mardi 22 décembre 2026 == Через два дня после заявления Ramgoolam: королевское письмо 1560 года возрождает претензии
-LLM usage this run: 5 requests, 9231 tokens
-### check 5/5 at 06:07
-  dup: nothing new (В статье впервые сообщается о возможности для государственных служащих Маврикия, работающих на острове, проголосовать по доверенности на региональных )
-Skipped duplicate (Top FM): Élections régionales à Rodrigues : les fonctionnaires en poste à Maurice pourront voter pa == Pailles: четверо детей и молодая женщина эвакуированы после предполагаемого поджога
-Posted (Top FM): Реформа пенсий по инвалидности: новый подход к оценке на фоне работы Конституционной комиссии по пересмотру прав людей с инвалидностью
-  dup check: new (В статье приведены новые конкретные цифры: 1 135 штрафов за три дня (с 18 по 20 декабря), количество проверенных автомобилей — 2 768, а также перечисл)
-Posted (Top FM): Безопасность на дорогах: с 18 по 20 декабря выписано 1 135 штрафов, в том числе за превышение скорости и вождение в нетрезвом виде
-  dup check: new (Суд отклонил иск Девендраната Хурнама против Суреса Чандра Сибаллука и Ширин Аумеруди-Циффры по делу о списке лиц, рекомендованных к помилованию; реше)
-Posted (Top FM): Президентские помилования: Devendranath Hurnam отказано в иске против двух высокопоставленных должностных лиц
-LLM usage this run: 9 requests, 11656 tokens
+  foreign words left: Supermarche
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): Потребление — барометр Piksou: акции в супермаркетах: возможна экономия, но базовые цены растут
+LLM usage this run: 11 requests, 16112 tokens
