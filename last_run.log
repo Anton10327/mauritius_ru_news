@@ -33,3 +33,14 @@ Skipped foreign news (Le Mauricien): Manchester United : un Noël en enfer
   dup check: new (La Cour suprême de Maurice a ordonné le gel d’avoirs d’Henriette Marie Jodhun le 11 décembre 2026, en application de la législation sur les sanctions )
 Posted (Inside News): Санкции ООН: Верховный суд Маврикия распорядился заморозить активы Henriette Marie Jodhun
 LLM usage this run: 6 requests, 13850 tokens
+### check 4/5 at 06:03
+  dup check: new ()
+  not about Mauritius: La Chine maintient ses taux de prêt : ce que les importateurs mauriciens doivent surveiller
+Skipped foreign news (Inside News): La Chine maintient ses taux de prêt : ce que les importateurs mauriciens doivent surveiller
+  not news (portrait/lifestyle): La météo de ce mardi 22 décembre
+Skipped foreign news (Le Mauricien): La météo de ce mardi 22 décembre
+  dup: nothing new ()
+Skipped duplicate (Inside News): Météo à Maurice : jusqu’à 36 °C ce mardi, avec des risques d’orages dans l’après-midi == На Маврикии жара до 35°C держится всю неделю
+  dup: nothing new ()
+Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce mardi 22 décembre 2026 == Через два дня после заявления Ramgoolam: королевское письмо 1560 года возрождает претензии
+LLM usage this run: 5 requests, 9231 tokens
