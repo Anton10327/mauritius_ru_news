@@ -33,3 +33,16 @@ Skipped duplicate (Defimedia): Importante fuite d’eau à Pierrefonds : la CWA 
   proofread: edit rejected (changed numbers, names or length)
 Posted (Le Mauricien): Чемпионат Африки по тяжёлой атлетике (южная зона) — Маврикий занял второе место в Антананариву
 LLM usage this run: 9 requests, 15524 tokens
+### check 4/5 at 20:20
+  dup check: new (Заявление премьер-министра Маврикия Navin Ramgoolam о том, что технология одна не обеспечивает морскую безопасность и акцент на необходимости професси)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Les
+  leftovers fixed by GigaChat-3-Pro; still left: Les
+Posted (Defimedia): Navin Ramgoolam: «Одной лишь технологии недостаточно для обеспечения морской безопасности»
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Plus de 90 000 Rs collectés pour les travailleurs de World Knits avant la manifestation de == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Fuite d’eau à Pierrefonds – La police arrête le planteur soupçonné d’avoir manipulé la van == Утечка воды в La Ferme: перебои затронули пять регионов
+  dup check: new (В статье говорится о временной приостановке допросов по делу Lilram Deal из-за участия трёх иностранных следователей без предоставления квалификаций и)
+Posted (Defimedia): Deal о системах наблюдения: допросы ACP Lilram Deal временно приостановлены
+LLM usage this run: 9 requests, 11090 tokens
