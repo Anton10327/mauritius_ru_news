@@ -1,66 +1,12 @@
-### check 1/5 at 12:33
+### check 1/5 at 20:08
+New source Inside News: skipped backlog, posting newest only
   dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : la forte chaleur persiste, jusqu’à 36 degrés Celsius sur le littoral ce mardi == Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
-  dup check: new (В Китае зарегистрированы три случая заражения коронавирусом MERS-CoV, один из которых оказался смертельным; все случаи зафиксированы в Урумчи (Синьцзя)
-  not about Mauritius: Chine – Trois cas de coronavirus MERS signalés, dont un mortel
-Skipped foreign news (Le Mauricien): Chine – Trois cas de coronavirus MERS signalés, dont un mortel
-  dup check: new (Сообщается о крупной утечке воды на трубопроводе в районе Ла-Ферм, затрагивающей пять регионов (Альбьон, Пуант-о-Салин, Гро-Кайу, Петит-Риер и Короман)
-  proofread: Ouest → Западный регион; могут быть перебои с водоснабжением в регионах Ouest → возможны перебои с водоснабжением в регионах Западного региона
-  foreign words left: Ouest
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Утечка воды в La Ferme: перебои затронули пять регионов
-  dup check: new (Статья содержит анализ промо-акций в супермаркетах и указывает возможную экономию для домохозяйств (Rs 604–966 в месяц), а также отмечает рост базовых)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Supermarche
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Потребление — барометр Piksou: акции в супермаркетах: возможна экономия, но базовые цены растут
-LLM usage this run: 11 requests, 16112 tokens
-### check 2/5 at 12:37
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): ПОЛИТИКА | Arianne Navarre-Marie: «MMM сохранил свою политическую идентичность»
+Skipped duplicate (Defimedia): Rodrigues : un avertissement de fortes pluies en vigueur jusqu’à 19 heures == Rodrigues: предупреждение о сильных дождях действует до 18:00 вторника
   dup: nothing new ()
-Skipped duplicate (Inside News): Jusqu’à 36 °C annoncés à Maurice : les signes d’alerte à ne pas ignorer == Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Le briani gratuit le plus cher du monde == Борьба с домашним насилием: от Реюньона до Маврикия, IBL продолжает диалог через кино
-  dup check: new (Статья рассказывает о ценах на вход в Jardin de Pamplemousses для местных и иностранных туристов, а также о влиянии гражданства на стоимость посещения)
-  not news (portrait/lifestyle): Jardin de Pamplemousses en famille, qui paie Rs 100 et qui paie Rs 1 200 ?
-Skipped foreign news (Inside News): Jardin de Pamplemousses en famille, qui paie Rs 100 et qui paie Rs 1 200 ?
-LLM usage this run: 6 requests, 11492 tokens
-### check 3/5 at 12:41
-  dup check: new (Собрано более 90 000 рупий за пять дней для фонда солидарности работников World Knits; анонсирована демонстрация перед министерством труда 23 декабря;)
-Posted (Defimedia): World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста запланирована на эту среду
-  dup check: new (Заявление Paul Bérenger о повышении компенсации для пенсионеров с 4,7% до 5,6%, что ранее не упоминалось в опубликованных материалах.)
+Skipped duplicate (Defimedia): Dossier Chagos - Dharam Gokhool : «Tous les efforts déployés pour un accord satisfaisant» == В Индии Dharambeer Gokhool выступает за укрепление связей с Маврикием на фоне дискуссий по
+  dup check: new (В статье указано количество поданных заявлений на получение государственной пенсии по старости за январь (9 883) и информация о досрочном перечислении)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Политические шахматы | Компенсация зарплат — Bérenger: компенсация 5,6% для пенсионеров
-  dup check: new (Опубликован призыв Комиссии по общественным инфраструктурам к осторожности из-за затопленных водостоков на юге острова Родригес; предупреждение для ав)
-  proofread: Комиссия по общественной инфраструктуре → Комиссия по общественной инфраструктуре (название оставлено как в оригинале); Родригеса → Родригес (остров)
-Posted (Le Mauricien): Юг Rodrigues — призыв к осторожности из-за затопленных бродов
-  dup check: new (Объявлено о введении метеовахты по сильным дождям на острове Родригес до 18:00 вторника, 22 декабря; ожидаются сильные ливни с грозами и локальные под)
-  proofread: 
-Posted (Defimedia): Rodrigues: предупреждение о сильных дождях действует до 18:00 вторника
-LLM usage this run: 12 requests, 20597 tokens
-### check 4/5 at 12:45
-  dup check: new (В статье перечислены 173 профиля для трудоустройства на Маврикии, Родригесе и за рубежом с указанием работодателей, секторов (частный — 159 профилей, )
-  foreign words left: Inside, goFLUENT, Officer
-  leftovers fixed by GigaChat-3-Pro; still left: Inside, goFLUENT, Officer
-Posted (Inside News): Работа на Маврикии: 173 профиля для отклика — от первого рабочего места до руководящих должностей
-  dup check: new (Новый случай мошенничества в интернете: итальянец на Маврикии потерял Rs 230 000 после встречи через Tinder; MBA призывает к бдительности против банко)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Мошенничество в интернете на Маврикии: 24-летний итальянец заявляет о потере 230 000 рупий после знакомства в Tinder, MBA призывает к бдительности
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Государственная служба — AIPSI станет основным центром подготовки госслужащих на Маврикии
-  dup check: new (В статье впервые подробно разъяснены условия оплачиваемого и неоплачиваемого отпуска по отцовству на Маврикии: четыре недели подряд, оплата зависит от)
-  not news (portrait/lifestyle): Congé de paternité à Maurice : quatre semaines, avec ou sans solde
-Skipped foreign news (Inside News): Congé de paternité à Maurice : quatre semaines, avec ou sans solde
-LLM usage this run: 11 requests, 19777 tokens
-### check 5/5 at 12:49
-  dup check: new (Пик потребления электроэнергии 578,3 MW в понедельник вечером и призыв CEB снизить потребление с конкретными мерами (температура кондиционеров, выключ)
-Posted (Defimedia): Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
+Posted (Le Mauricien): ПЕНСИЯ ПО СТАРОСТИ: зарегистрировано 9 883 заявки за январь
   dup: nothing new ()
-Skipped duplicate (Wazaa): Perturbations de l’approvisionnement en eau touchent 5 districts de l’ouest après la ruptu == Утечка воды в La Ferme: перебои затронули пять регионов
-  dup check: new (В статье сообщается о проведении 17 декабря в Институте Атал Бихари Ваджпаи общественного обсуждения по финансированию перехода на электрические автоб)
-  proofread: Institut Atal Bihari Vajpayee de la Fonction publique et de l'Innovation → Институт Atal Bihari Vajpayee
-Posted (Le Mauricien): Электробусы на Маврикии: генеральный менеджер хочет ускорить переход
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Pensions d’invalidité : une réforme des évaluations qui concernent 50 000 personnes par an == Реформа пенсий по инвалидности: новый подход к оценке на фоне работы Конституционной комис
-LLM usage this run: 8 requests, 13433 tokens
+Skipped duplicate (Defimedia): Pension d’invalidité : les critères médicaux d’évaluation revus == Реформа пенсий по инвалидности: новый подход к оценке на фоне работы Конституционной комис
+LLM usage this run: 6 requests, 8120 tokens
