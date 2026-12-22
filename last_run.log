@@ -1,58 +1,13 @@
-### check 1/5 at 20:08
-New source Inside News: skipped backlog, posting newest only
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Rodrigues : un avertissement de fortes pluies en vigueur jusqu’à 19 heures == Rodrigues: предупреждение о сильных дождях действует до 18:00 вторника
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Dossier Chagos - Dharam Gokhool : «Tous les efforts déployés pour un accord satisfaisant» == В Индии Dharambeer Gokhool выступает за укрепление связей с Маврикием на фоне дискуссий по
-  dup check: new (В статье указано количество поданных заявлений на получение государственной пенсии по старости за январь (9 883) и информация о досрочном перечислении)
+### check 1/5 at 01:26
+  dup check: new (Япония предоставила Маврикию финансирование в размере 460 млн рупий для модернизации системы морской радиолокации: приобретение нового берегового комп)
+GigaChat balance: GigaChat-Ultra 42,296,959, GigaChat-Pro 33,782,190, GigaChat-Max 23,843,934, GigaChat 249,589,075; 301 days to go
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): ПЕНСИЯ ПО СТАРОСТИ: зарегистрировано 9 883 заявки за январь
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Pension d’invalidité : les critères médicaux d’évaluation revus == Реформа пенсий по инвалидности: новый подход к оценке на фоне работы Конституционной комис
-LLM usage this run: 6 requests, 8120 tokens
-### check 2/5 at 20:12
-  proofread: Dinesh Pandoo → Dinesh Pandoo; Nigel Augustine → Nigel Augustine; Ketty Lent → Ketty Lent; Eetu Matias Hautaniemi → Eetu Matias Hautaniemi; Доха (Катар) → Доха (Катар); Игры 2028 года в Лос-Анджелесе → Игры 2028 года в Лос-Анджелесе
-Posted (Le Mauricien): ТЯЖЁЛАЯ АТЛЕТИКА — Олимпийская квалификация Лос-Анджелес-2028 — Девять национальных рекордов маврикийцев в Дохе
-  dup: nothing new (Упоминание о том, что расходы домохозяйств на Маврикии в декабре могут вырасти до 50% по сравнению с обычными месячными тратами; цитата директора King)
-Skipped duplicate (Defimedia): Courses de fin d’année : les Mauriciens déboursent jusqu’à 50 % de plus == Ипподром: санкции отменены по апелляции, HRID под вопросом перед дедлайном 21 декабря
-  dup check: new (Отчёт сингапурских экспертов по потерям воды передан властям; предложены меры для снижения объёма Non-Revenue Water (NRW); начало реализации мер запла)
+Posted (Le Mauricien): Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
+  dup check: new (Адвокат Rama Valayden обратился к премьер-министру Navin Ramgoolam с письмом 22 декабря, выразив обеспокоенность судьбой Mounawwar Begum и призвав уси)
+  proofread: адвокат Rama Valayden → адвокат Рам Валайден
+Posted (Defimedia): Исчезновение Mounawwar Begum: адвокат Rama Valayden обращается к премьер-министру
+  dup: nothing new (Статья посвящена 50-летию парламентской карьеры Поля Беренера: его избранию в 1976 году, участию в 12 выборах, трём победам партии с результатом 60-0 )
+Skipped duplicate (Defimedia): Parcours - Paul Bérenger : 50 ans d’alliances, de victoires et de ruptures == Гора Montagne du Pouce — французский турист спасён с помощью вертолёта
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Потери воды: сингапурский доклад открывает путь к первым мерам
-  dup check: new (Министр образования Mahend Gungapersad объявил о планах ввести меры по реинтеграции учащихся с поведенческими проблемами в школы уже с января 2027 год)
-Posted (Defimedia): Возвращение в школу в 2027 году: рассматриваются меры по возвращению в классы с января учеников с проблемами поведения
-LLM usage this run: 9 requests, 15294 tokens
-### check 3/5 at 20:16
-  proofread: «просьюмеры» → «просьюмеров»
-Posted (Le Mauricien): ЭНЕРГЕТИКА: Упрощённое регулирование для просьюмеров
-  dup check: new (Маврикийцы в Италии (около 19 000 человек) требуют открытия посольства или консульства, лучшей поддержки для граждан за рубежом, права голоса на выбор)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Италия: маврикийцы требуют открытия посольства или консульства
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Importante fuite d’eau à Pierrefonds : la CWA soupçonne un planteur de cresson d’avoir man == Утечка воды в La Ferme: перебои затронули пять регионов
-  dup check: new (Результаты чемпионата по тяжёлой атлетике в Антананариву: Маврикий занял 2-е место после Мадагаскара; Лори Лабут (категория -69 кг) завоевала золото, )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Чемпионат Африки по тяжёлой атлетике (южная зона) — Маврикий занял второе место в Антананариву
-LLM usage this run: 9 requests, 15524 tokens
-### check 4/5 at 20:20
-  dup check: new (Заявление премьер-министра Маврикия Navin Ramgoolam о том, что технология одна не обеспечивает морскую безопасность и акцент на необходимости професси)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Les
-  leftovers fixed by GigaChat-3-Pro; still left: Les
-Posted (Defimedia): Navin Ramgoolam: «Одной лишь технологии недостаточно для обеспечения морской безопасности»
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Plus de 90 000 Rs collectés pour les travailleurs de World Knits avant la manifestation de == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Fuite d’eau à Pierrefonds – La police arrête le planteur soupçonné d’avoir manipulé la van == Утечка воды в La Ferme: перебои затронули пять регионов
-  dup check: new (В статье говорится о временной приостановке допросов по делу Lilram Deal из-за участия трёх иностранных следователей без предоставления квалификаций и)
-Posted (Defimedia): Deal о системах наблюдения: допросы ACP Lilram Deal временно приостановлены
-LLM usage this run: 9 requests, 11090 tokens
-### check 5/5 at 20:24
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Le ministre de l’Éducation rejette les punitions contre les élèves présentant des troubles == Возвращение в школу в 2027 году: рассматриваются меры по возвращению в классы с января уче
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Message de Noël : Mgr Jean Michael Durhône appelle au dialogue et à la justice sociale == Пуэнт-о-Пим — тело 58-летнего рыбака найдено у скал: вскрытие выявило множественные травмы
-  dup check: new ()
-Posted (Defimedia): Рекордная конфискация 331,87 кг кристаллического метамфетамина: ADsu выходит на организаторов через изъятые телефоны
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): AMBIANCE DES FÊTES —  L’esprit de Noël réchauffe les cœurs == Пуэнт-о-Пим — тело 58-летнего рыбака найдено у скал: вскрытие выявило множественные травмы
-LLM usage this run: 6 requests, 9055 tokens
+Posted (Le Mauricien): Dewan Quedou, президент Mauritius Trade Union Congress (MTUC): «Социальный диалог должен быть постоянным и искренним»
+LLM usage this run: 9 requests, 15379 tokens
