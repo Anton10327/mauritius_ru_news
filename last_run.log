@@ -46,3 +46,13 @@ Skipped duplicate (Le Mauricien): Fuite d’eau à Pierrefonds – La police arr
   dup check: new (В статье говорится о временной приостановке допросов по делу Lilram Deal из-за участия трёх иностранных следователей без предоставления квалификаций и)
 Posted (Defimedia): Deal о системах наблюдения: допросы ACP Lilram Deal временно приостановлены
 LLM usage this run: 9 requests, 11090 tokens
+### check 5/5 at 20:24
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Le ministre de l’Éducation rejette les punitions contre les élèves présentant des troubles == Возвращение в школу в 2027 году: рассматриваются меры по возвращению в классы с января уче
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Message de Noël : Mgr Jean Michael Durhône appelle au dialogue et à la justice sociale == Пуэнт-о-Пим — тело 58-летнего рыбака найдено у скал: вскрытие выявило множественные травмы
+  dup check: new ()
+Posted (Defimedia): Рекордная конфискация 331,87 кг кристаллического метамфетамина: ADsu выходит на организаторов через изъятые телефоны
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): AMBIANCE DES FÊTES —  L’esprit de Noël réchauffe les cœurs == Пуэнт-о-Пим — тело 58-летнего рыбака найдено у скал: вскрытие выявило множественные травмы
+LLM usage this run: 6 requests, 9055 tokens
