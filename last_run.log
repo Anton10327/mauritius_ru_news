@@ -39,3 +39,17 @@ Posted (Le Mauricien): Юг Rodrigues — призыв к осторожност
   proofread: 
 Posted (Defimedia): Rodrigues: предупреждение о сильных дождях действует до 18:00 вторника
 LLM usage this run: 12 requests, 20597 tokens
+### check 4/5 at 12:45
+  dup check: new (В статье перечислены 173 профиля для трудоустройства на Маврикии, Родригесе и за рубежом с указанием работодателей, секторов (частный — 159 профилей, )
+  foreign words left: Inside, goFLUENT, Officer
+  leftovers fixed by GigaChat-3-Pro; still left: Inside, goFLUENT, Officer
+Posted (Inside News): Работа на Маврикии: 173 профиля для отклика — от первого рабочего места до руководящих должностей
+  dup check: new (Новый случай мошенничества в интернете: итальянец на Маврикии потерял Rs 230 000 после встречи через Tinder; MBA призывает к бдительности против банко)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Мошенничество в интернете на Маврикии: 24-летний итальянец заявляет о потере 230 000 рупий после знакомства в Tinder, MBA призывает к бдительности
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Государственная служба — AIPSI станет основным центром подготовки госслужащих на Маврикии
+  dup check: new (В статье впервые подробно разъяснены условия оплачиваемого и неоплачиваемого отпуска по отцовству на Маврикии: четыре недели подряд, оплата зависит от)
+  not news (portrait/lifestyle): Congé de paternité à Maurice : quatre semaines, avec ou sans solde
+Skipped foreign news (Inside News): Congé de paternité à Maurice : quatre semaines, avec ou sans solde
+LLM usage this run: 11 requests, 19777 tokens
