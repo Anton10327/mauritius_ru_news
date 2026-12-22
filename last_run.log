@@ -26,3 +26,16 @@ Skipped duplicate (Defimedia): Le briani gratuit le plus cher du monde == Бор
   not news (portrait/lifestyle): Jardin de Pamplemousses en famille, qui paie Rs 100 et qui paie Rs 1 200 ?
 Skipped foreign news (Inside News): Jardin de Pamplemousses en famille, qui paie Rs 100 et qui paie Rs 1 200 ?
 LLM usage this run: 6 requests, 11492 tokens
+### check 3/5 at 12:41
+  dup check: new (Собрано более 90 000 рупий за пять дней для фонда солидарности работников World Knits; анонсирована демонстрация перед министерством труда 23 декабря;)
+Posted (Defimedia): World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста запланирована на эту среду
+  dup check: new (Заявление Paul Bérenger о повышении компенсации для пенсионеров с 4,7% до 5,6%, что ранее не упоминалось в опубликованных материалах.)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Политические шахматы | Компенсация зарплат — Bérenger: компенсация 5,6% для пенсионеров
+  dup check: new (Опубликован призыв Комиссии по общественным инфраструктурам к осторожности из-за затопленных водостоков на юге острова Родригес; предупреждение для ав)
+  proofread: Комиссия по общественной инфраструктуре → Комиссия по общественной инфраструктуре (название оставлено как в оригинале); Родригеса → Родригес (остров)
+Posted (Le Mauricien): Юг Rodrigues — призыв к осторожности из-за затопленных бродов
+  dup check: new (Объявлено о введении метеовахты по сильным дождям на острове Родригес до 18:00 вторника, 22 декабря; ожидаются сильные ливни с грозами и локальные под)
+  proofread: 
+Posted (Defimedia): Rodrigues: предупреждение о сильных дождях действует до 18:00 вторника
+LLM usage this run: 12 requests, 20597 tokens
