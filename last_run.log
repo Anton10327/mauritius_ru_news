@@ -35,3 +35,15 @@ Skipped duplicate (Wazaa): PME mauriciennes : plus durement touchées que la pan
   dup: nothing new ()
 Skipped duplicate (Defimedia): Pierrefonds : un planteur de cresson arrêté après une importante fuite d’eau == Утечка воды в La Ferme: перебои затронули пять регионов
 LLM usage this run: 6 requests, 9173 tokens
+### check 4/5 at 01:38
+  dup check: new (CTSP выступает против интеграции PRGF и NSF в национальный пенсионный фонд; встреча с министром социальной интеграции и соцобеспечения Ашоком Суброном)
+  proofread: Portable Retirement Gratuity Fund → Переносной пенсионный бонусный фонд; National Savings Fund → Национальный сберегательный фонд; National Pension and Provident Fund → Национальный пенсионно-провидентный фонд
+Posted (Defimedia): Реформа пенсионной системы: CTSP выступает против включения PRGF и NSF
+  dup check: new (Статья сообщает о новом случае мошенничества: 84-летний пенсионер стал жертвой телефонного обмана с угрозой ареста и потерял Rs 12 000. Это отдельный )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Фиктивный штраф и поддельный ордер на арест: 84-летнего пенсионера обманули на 12 000 рупий
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Période festive - Vos achats, vos droits : ne vous laissez pas avoir ! == Гора Montagne du Pouce — французский турист спасён с помощью вертолёта
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Incident à Casela : la direction fait le point après l’incident impliquant un guépard et u == После 19 дней госпитализации туристка подаёт жалобу на Casela, где ранее суд уже поднимал 
+LLM usage this run: 8 requests, 11833 tokens
