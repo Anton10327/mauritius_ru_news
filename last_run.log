@@ -1,80 +1,13 @@
-### check 1/5 at 23:31
-New source Le Mauricien: skipped backlog, posting newest only
-New source Inside News: skipped backlog, posting newest only
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Abus sexuels présumés sur sa nièce de six ans : Jean François Veckranges reste en détentio == Приём МММ: руководители заявляют о своих амбициях на 2027 год
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Сексуальное насилие над несовершеннолетней на Rodrigues: пастор Jacquelin Lisette осуждён на шесть лет тюрьмы
-  dup check: new (В статье приведены новые данные ВОЗ о плотности врачей на Маврикии (30,15 на 10 000 жителей в 2023 году) и сравнение с другими странами Африки — это н)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Рейтинг ВОЗ — плотность врачей: Маврикий увеличивает отрыв в Африке
-Posted (Wazaa): Kavi Lutchmiah возглавил Westin Turtle Bay после дебюта в 2002 году
-LLM usage this run: 8 requests, 15592 tokens
-### check 2/5 at 23:35
-  dup check: new (Les Maldives ont présenté une lettre royale de 1560 comme preuve de leurs liens historiques avec les îles Chagos, introduisant une nouvelle revendicat)
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Через два дня после заявления Ramgoolam: королевское письмо 1560 года возрождает претензии Мальдив на архипелаг Chagos
-  dup check: new (estimated market value of the seized crystal meth is Rs 4.98 billion, and the initial announced weight was 360 kg before actual weighing at 331.87 kg)
-  proofread by qwen/qwen3.8-27b
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Рекордная конфискация 331,87 кг кристаллического метамфетамина: ADSU вышел на след сети, связанной с Ближним Востоком
-  dup check: new (Nestenn Île Maurice a remporté trois distinctions aux Mauritius Real Estate Awards 2026, dont «Agency of the Year – Transactions», «Agency of the Year)
-  not news (portrait/lifestyle): Valéry de Falbaire, directeur de l’agence immobilière Nestenn Île Maurice : «Les acheteurs recherche
-Skipped foreign news (Defimedia): Valéry de Falbaire, directeur de l’agence immobilière Nestenn Île Maurice : «Les acheteurs recherche
-  dup check: new (Retail Scan Services reports that Mauritian Christmas gift budgets are shrinking, with a shift from material gifts to cash, and a contraction in mid‑r)
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Исследование Retail Scan Services: рождественские подарки — бюджеты урезаны
-LLM usage this run: 11 requests, 21798 tokens
-### check 3/5 at 23:39
-  dup check: new (Les acheteurs immobiliers à Maurice privilégient les projets à faible densité et proches de la nature; le directeur de Nestenn Maurice, Valéry de Falb)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-  proofread: Валери де Фальбара → Valéry de Falbaire
-  foreign words left: Nestenn, Mauritius
-  leftovers fixed by qwen/qwen3.8-27b; still left: Nestenn, Mauritius
-Posted (Wazaa): Покупатели недвижимости на Маврикии выбирают малоэтажные проекты ближе к природе
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Fortes chaleurs - Maurice étouffe : sous le soleil, une île à bout de souffle == Маврикий: до 35 °C в понедельник, ожидается сильная жара перед Рождеством
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice étend son avance dans les classements de densité des médecins en Afrique == Рейтинг ВОЗ — плотность врачей: Маврикий увеличивает отрыв в Африке
-  dup check: new (Le Forestry Service maintient le prix des sapins de Noël à Rs 200 et indique que la production a chuté de 6 000 à 1 000‑1 200 sapins, reflétant le pas)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Ёлки на Рождество: Служба лесного хозяйства сохраняет цену на уровне 200 рупий
-LLM usage this run: 9 requests, 15399 tokens
-### check 4/5 at 23:43
-  dup check: new (Record temperature of 35 °C recorded on 21 December, highest since the start of 2026; confirmation that the heat will persist until the end of the wee)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): На Маврикии жара до 35°C держится всю неделю
-  dup check: new (Divorce à l'amiable entre l'épouse du policier et le policier impliqué dans l'affaire Lily Lisa Romain, avec la déclaration de l'épouse voulant faire )
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-  proofread: Лили Лизы Ромэн → Lily Lisa Romain; Лили Лизой Ромэн → Lily Lisa Romain
-Posted (Defimedia): Дело Lily Lisa Romain: жена полицейского соглашается на развод полюбовно
-  dup check: new (Interview with writer Ananda Devi about her novel "Chronique d’un royaume perdu" being selected for the Prix Goncourt 2024 and her comments on the wri)
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Ananda Devi : «Quand j’écris, j’ai besoin de sentir que c’est mon corps qui écrit. C’est pas juste u
-Skipped foreign news (L'Express): Ananda Devi : «Quand j’écris, j’ai besoin de sentir que c’est mon corps qui écrit. C’est pas juste u
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Vidisha Khettur : «Notre ambition est de devenir une compagnie de référence»
-Skipped foreign news (L'Express): Vidisha Khettur : «Notre ambition est de devenir une compagnie de référence»
-LLM usage this run: 9 requests, 10185 tokens
-### check 5/5 at 23:47
-  dup check: new (Introduction of the Tea Replantation Scheme (TRS) with a subsidy of Rs 25,000 per arpent for tea farmers, applications opening on Monday 21 December, )
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (L'Express): На Маврикии запустят программу поддержки производителей чая
-  dup check: new (Adoption of the Domestic Abuse Act 2026 voted by Deputy Prime Minister Arianne Navarre-Marie, marking a new legislative decision on domestic abuse.)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (L'Express): Закон против домашнего насилия принят, другие реформы ждут своего часа
-  dup check: new (Annonce d'une aide financière élargie pour les personnes en situation de handicap (extension de l'Inclusive Living Allowance aux taux d'incapacité de )
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Расширенная финансовая помощь инвалидам
+### check 1/5 at 05:51
   dup check: new ()
-  written by GigaChat-2-Max
-  not about Mauritius: Noël dans le monde : Une fête, mille traditions
-Skipped foreign news (L'Express): Noël dans le monde : Une fête, mille traditions
-LLM usage this run: 11 requests, 14496 tokens
+GigaChat balance: GigaChat-Ultra 42,397,199, GigaChat-Pro 33,882,431, GigaChat-Max 23,843,934, GigaChat 249,589,075; 302 days to go
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
+  dup check: new (Встреча детей из Lakaz A с премьер-министром и его супругой 21 декабря; дети нарисовали иллюстрации для новогодней открытки премьера и получили подарк)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Премьер-министр Navin Ramgoolam и его супруга Veena Ramgoolam приняли маленьких артистов из Lakaz A
+  dup: nothing new ()
+Skipped duplicate (L'Express): Regards croisés de la diaspora | Dr Shameem Jaumdally : «Rentrer doit être un projet d’ave == Pailles: четверо детей и молодая женщина эвакуированы после предполагаемого поджога
+  dup: nothing new ()
+Skipped duplicate (L'Express): Solitude des seniors pendant les fêtes : «Un appel ne remplace pas une présence» == Pailles: четверо детей и молодая женщина эвакуированы после предполагаемого поджога
+LLM usage this run: 8 requests, 12350 tokens
