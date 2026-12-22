@@ -25,3 +25,13 @@ Posted (Defimedia): Экономические перспективы: Мавр�
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (Le Mauricien): Традиция Рождества — суббота: группа ABC принимает 125 детей из малообеспеченных семей
 LLM usage this run: 11 requests, 18745 tokens
+### check 3/5 at 01:34
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Forte chaleur : la demande d’électricité attendue à 590 MW, le CEB en alerte jaune == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
+  dup check: new (Réserves d’eau : Mare-aux-Vacoas à seulement 30 % de sa capacité — уровень воды в водохранилище Mare-aux-Vacoas снизился до 30%, что является новым фа)
+Posted (Defimedia): Водохранилище Mare-aux-Vacoas заполнено лишь на 30%: власти призывают маврикийцев экономить воду
+  dup: nothing new ()
+Skipped duplicate (Wazaa): PME mauriciennes : plus durement touchées que la pandémie après 25 ans d’activité == «Ситуация в мсп хуже, чем во время Covid-19», — Ajay Beedassy, президент SME Chambers
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Pierrefonds : un planteur de cresson arrêté après une importante fuite d’eau == Утечка воды в La Ferme: перебои затронули пять регионов
+LLM usage this run: 6 requests, 9173 tokens
