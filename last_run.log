@@ -21,3 +21,15 @@ Posted (Defimedia): Потери воды: сингапурский доклад
   dup check: new (Министр образования Mahend Gungapersad объявил о планах ввести меры по реинтеграции учащихся с поведенческими проблемами в школы уже с января 2027 год)
 Posted (Defimedia): Возвращение в школу в 2027 году: рассматриваются меры по возвращению в классы с января учеников с проблемами поведения
 LLM usage this run: 9 requests, 15294 tokens
+### check 3/5 at 20:16
+  proofread: «просьюмеры» → «просьюмеров»
+Posted (Le Mauricien): ЭНЕРГЕТИКА: Упрощённое регулирование для просьюмеров
+  dup check: new (Маврикийцы в Италии (около 19 000 человек) требуют открытия посольства или консульства, лучшей поддержки для граждан за рубежом, права голоса на выбор)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Италия: маврикийцы требуют открытия посольства или консульства
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Importante fuite d’eau à Pierrefonds : la CWA soupçonne un planteur de cresson d’avoir man == Утечка воды в La Ferme: перебои затронули пять регионов
+  dup check: new (Результаты чемпионата по тяжёлой атлетике в Антананариву: Маврикий занял 2-е место после Мадагаскара; Лори Лабут (категория -69 кг) завоевала золото, )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Чемпионат Африки по тяжёлой атлетике (южная зона) — Маврикий занял второе место в Антананариву
+LLM usage this run: 9 requests, 15524 tokens
