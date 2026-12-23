@@ -1,62 +1,11 @@
-### check 1/5 at 11:50
+### check 1/5 at 19:34
 New source Inside News: skipped backlog, posting newest only
   dup: nothing new ()
-Skipped duplicate (Wazaa): Chaleur étouffante déclenche un pic de demande de 578,3 MW, alors que la CEB appelle à des == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
-  dup check: new (Starlink обсуждает с ICTA регуляторные условия для предоставления своих услуг на Маврикии; формальная заявка на лицензию ещё не подана и дата коммерче)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Act, Point, of
-  leftovers fixed by GigaChat-3-Pro; still left: Act, Point, of
-Posted (Defimedia): Спутниковый интернет: Starlink ведёт переговоры с ICTA
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Régions côtières de l’Île Maurice : chaleur de 36 °C et orages isolés == На Маврикии жара до 35°C держится всю неделю
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : jusqu’à 36 °C sur le littoral et un risque d’orages isolés cet après-midi == На Маврикии жара до 35°C держится всю неделю
-LLM usage this run: 7 requests, 9493 tokens
-### check 2/5 at 11:54
-  dup check: new (В Аргентине суд приговорил к 10 годам тюрьмы врача Диего Марадоны Леопольдо Луке за его роль в смерти футболиста; также осуждены психиатр Агустина Кос)
-  not about Mauritius: Mort de Maradona : son médecin condamné à dix ans de prison
-Skipped foreign news (Defimedia): Mort de Maradona : son médecin condamné à dix ans de prison
-  dup check: new (Рост цен на нефть Brent и WTI более чем на 3% из-за эскалации напряженности в Ближнем Востоке и атак на торговые суда; указаны новые котировки: Brent )
-  not about Mauritius: Les prix du pétrole bondissent de plus de 3 %, les tensions au Moyen-Orient menaçant l'approvisionne
-Skipped foreign news (Defimedia): Les prix du pétrole bondissent de plus de 3 %, les tensions au Moyen-Orient menaçant l'approvisionne
-  not about Mauritius: L’acteur et réalisateur Clint Eastwood est décédé à l’âge de 96 ans
-Skipped foreign news (Defimedia): L’acteur et réalisateur Clint Eastwood est décédé à l’âge de 96 ans
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Consommation : La joie des fêtes cache difficilement des inquiétudes sur l’évolution des p == Региональная демократия — после роспуска «Не давай времени»: Rodrigues на пороге политичес
-LLM usage this run: 6 requests, 11990 tokens
-### check 3/5 at 11:58
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Météo Maurice – Chaleur et averses orageuses attendues cet après-midi == Региональная демократия — после роспуска «Не давай времени»: Rodrigues на пороге политичес
-  dup check: new (Арест мужчины 33 лет после конфликта с угрозой оружием в Rivière-du-Rempart; детали инцидента: спор после ДТП, изъятие предмета, похожего на револьвер)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Rivière-du-Rempart: мужчина задержан после угрозы водителю с применением оружия
-  dup: nothing new (Рекордный пик потребления электроэнергии — 606 МВт во вторник вечером (новый рекорд по сравнению с предыдущим пиком в 578,3 МВт), что на 29 МВт выше п)
-Skipped duplicate (Defimedia): Électricité : un record de 606 mégawatts enregistré mardi soir == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
-  dup check: new (Смерть Клина Иствуда в возрасте 96 лет — новое событие.)
-  not about Mauritius: Clint Eastwood, légende du cinéma américain, s’éteint à 96 ans
-Skipped foreign news (Le Mauricien): Clint Eastwood, légende du cinéma américain, s’éteint à 96 ans
-LLM usage this run: 7 requests, 11281 tokens
-### check 4/5 at 12:02
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Tenues de fêtes 2026 – Quelles tenues adopter pour rayonner à Noël ? == Региональная демократия — после роспуска «Не давай времени»: Rodrigues на пороге политичес
-  dup check: new (Noël Allas направил в FCC четыре жалобы на региональных чиновников и требует ответа от директора комиссии; упоминается имя Johnson Roussety как одного)
-  proofread: Financial Crimes Commission → Федеральная комиссия по финансовым преступлениям; Johnson Roussety → Джонсон Руссети
-  foreign words left: Baie-aux-Huîtres, Maréchal
-  leftovers fixed by GigaChat-3-Pro; still left: Baie-aux-Huîtres, Maréchal
-Posted (Le Mauricien): Rodrigues — Целенаправленные расследования: Noël Allas требует от FCC разъяснений по четырём жалобам
-  dup check: new (В Аргентине суд признал шестерых медицинских работников виновными в смерти Диего Марадоны и приговорил их к тюремным срокам до 10 лет; названы конкрет)
-  not about Mauritius: Mort de Diego Maradona – Six professionnels de santé condamnés en Argentine
-Skipped foreign news (Le Mauricien): Mort de Diego Maradona – Six professionnels de santé condamnés en Argentine
-  proofread: 
-Posted (Le Mauricien): РЫНОК ТРУДА: рассматривается технико-экономическое обоснование 40-часовой рабочей недели
-LLM usage this run: 9 requests, 16373 tokens
-### check 5/5 at 12:06
-Posted (L'Express): Tamarina: мотоциклист погиб в столкновении с грузовиком
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice prévoit un système de consigne des bouteilles en 2027 après 168 millions de bo == Бутылки из ПЭТ: Маврикий готовит систему залога для борьбы с пластиковым загрязнением
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Приватизация казино: мобилизация работников сдвинула ситуацию с мёртвой точки
-  dup check: new (В статье указано, что уровень воды в семи главных водохранилищах Маврикия снизился до 37,93 млрд литров (на 23,17 млрд меньше, чем год назад — падение)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Резервуары: La Ferme может достичь критического уровня уже в начале января
-LLM usage this run: 8 requests, 14543 tokens
+Skipped duplicate (Defimedia): Questions à... Yovin Gyadin, président de la Mauritius Weightlifting Federation : «Le prob == Сексуальное насилие над несовершеннолетней на Rodrigues: пастор Jacquelin Lisette осуждён 
+Posted (Defimedia): Баскетбол — Афробаскет U16: полезный опыт для маврикийцев
+  dup check: new (Статья рассказывает о спортивных достижениях боксёра Merven Clair в 2026 году: бронзовая медаль на Играх Содружества и серебряная — на чемпионате Афри)
+  not news (portrait/lifestyle): Boxe : 2027, l’année de tous les défis pour Merven Clair?
+Skipped foreign news (Defimedia): Boxe : 2027, l’année de tous les défis pour Merven Clair?
+  proofread: на Индийском океане → в Индийском океане; производят фурор → производят фурор
+Posted (Defimedia): Плавание — Встреча в Индийском океане: маврикийцы производят фурор на Реюньоне
+LLM usage this run: 7 requests, 13621 tokens
