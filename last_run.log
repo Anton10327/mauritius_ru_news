@@ -9,3 +9,19 @@ Skipped foreign news (Defimedia): Boxe : 2027, l’année de tous les défis pou
   proofread: на Индийском океане → в Индийском океане; производят фурор → производят фурор
 Posted (Defimedia): Плавание — Встреча в Индийском океане: маврикийцы производят фурор на Реюньоне
 LLM usage this run: 7 requests, 13621 tokens
+### check 2/5 at 19:38
+  dup check: new (Опровержение от Défi Media Group о двух фейковых публикациях об атаках на журналистов Jean-Luc Émile и Finlay Salesse; предупреждение о возможных суде)
+  proofread: «фейк-ньюс» → «фейковые новости»; Le Défi Media Group attire l’attention du public sur deux fausses publications qui circulent sur les réseaux sociaux et qui font état de prétendues agressions contre les journalistes Jean-Luc Émile et Finlay Salesse. → Défi Media Group предупреждает о двух ложных пу
+  foreign words left: ga, Information, and
+  leftovers fixed by GigaChat-3-Pro; still left: ga, Information, and
+Posted (Defimedia): Внимание на «фейк-ньюс»!
+  dup check: new (Запуск первой прямой авиасвязи между Ташкентом и Маврикием 26 декабря 2026 года; четыре рейса в декабре-январе 2027 для тестирования маршрута.)
+  foreign words left: Ouzbékistan, Kazakhstan
+  leftovers fixed by GigaChat-3-Pro; still left: Kazakhstan
+Posted (Defimedia): Туризм — Узбекистан—Маврикий: 26 декабря будет запущено первое прямое авиасообщение
+  dup check: new (DPP подал апелляцию на оправдательный приговор по делу о выращивании каннабиса и незаконном хранении оружия против Вишала Шибчурна, его жены и сына; п)
+Failed to post https://defimedia.info/arme-feu-et-plants-de-cannabis-le-dpp-conteste-lacquittement-de-vishal-shibchurn-de-son-epouse-et-de: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+  dup check: new (Статья рассказывает о группе Renaissance du Nord и их волонтёрской деятельности (раздача еды бедным, игрушки детям на Рождество, уборка пляжей), не уп)
+  not news (portrait/lifestyle): Citoyens de l’année 2026 - Groupe Renaissance du Nord : le bonheur de donner sans rien attendre en r
+Skipped foreign news (Defimedia): Citoyens de l’année 2026 - Groupe Renaissance du Nord : le bonheur de donner sans rien attendre en r
+LLM usage this run: 13 requests, 18911 tokens
