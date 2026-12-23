@@ -12,3 +12,15 @@ Skipped duplicate (Wazaa): Régions côtières de l’Île Maurice : chaleur de 
   dup: nothing new ()
 Skipped duplicate (Defimedia): Météo : jusqu’à 36 °C sur le littoral et un risque d’orages isolés cet après-midi == На Маврикии жара до 35°C держится всю неделю
 LLM usage this run: 7 requests, 9493 tokens
+### check 2/5 at 11:54
+  dup check: new (В Аргентине суд приговорил к 10 годам тюрьмы врача Диего Марадоны Леопольдо Луке за его роль в смерти футболиста; также осуждены психиатр Агустина Кос)
+  not about Mauritius: Mort de Maradona : son médecin condamné à dix ans de prison
+Skipped foreign news (Defimedia): Mort de Maradona : son médecin condamné à dix ans de prison
+  dup check: new (Рост цен на нефть Brent и WTI более чем на 3% из-за эскалации напряженности в Ближнем Востоке и атак на торговые суда; указаны новые котировки: Brent )
+  not about Mauritius: Les prix du pétrole bondissent de plus de 3 %, les tensions au Moyen-Orient menaçant l'approvisionne
+Skipped foreign news (Defimedia): Les prix du pétrole bondissent de plus de 3 %, les tensions au Moyen-Orient menaçant l'approvisionne
+  not about Mauritius: L’acteur et réalisateur Clint Eastwood est décédé à l’âge de 96 ans
+Skipped foreign news (Defimedia): L’acteur et réalisateur Clint Eastwood est décédé à l’âge de 96 ans
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Consommation : La joie des fêtes cache difficilement des inquiétudes sur l’évolution des p == Региональная демократия — после роспуска «Не давай времени»: Rodrigues на пороге политичес
+LLM usage this run: 6 requests, 11990 tokens
