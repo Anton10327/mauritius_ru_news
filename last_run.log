@@ -1,59 +1,14 @@
-### check 1/5 at 05:37
-  dup check: new (Премьер-министр Navin Ramgoolam выступит с обращением к нации по телевидению 22 декабря в 20:00 из-за засухи; это первое официальное объявление о врем)
-Posted (Le Mauricien): Засуха: Navin Ramgoolam обратится к нации в 20:00
-  dup check: new (Операция по очистке острова Мангений от мусора в мангровых зарослях; объявление министерства окружающей среды о начале уборки после публикации фотогра)
-  proofread: хрупкого экосистемы → хрупкой экосистемы
-Posted (L'Express): Îlot Mangénie: началась операция по уборке
-  same headline as #64: Sécheresse : Navin Ramgoolam s’adressera à la nation à 20 heures
-Skipped duplicate (Defimedia): Sécheresse à Maurice : Navin Ramgoolam s’adressera à la nation à 20 h == Засуха: Navin Ramgoolam обратится к нации в 20:00
-  dup check: new (В статье сообщается о подготовке Маврикием системы залоговой тары (consigne) для бутылок PET в рамках расширенной ответственности производителей (REP))
+### check 1/5 at 11:50
+New source Inside News: skipped backlog, posting newest only
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Chaleur étouffante déclenche un pic de demande de 578,3 MW, alors que la CEB appelle à des == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
+  dup check: new (Starlink обсуждает с ICTA регуляторные условия для предоставления своих услуг на Маврикии; формальная заявка на лицензию ещё не подана и дата коммерче)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Бутылки из ПЭТ: Маврикий готовит систему залога для борьбы с пластиковым загрязнением
-LLM usage this run: 9 requests, 14423 tokens
-### check 2/5 at 05:41
+  foreign words left: Act, Point, of
+  leftovers fixed by GigaChat-3-Pro; still left: Act, Point, of
+Posted (Defimedia): Спутниковый интернет: Starlink ведёт переговоры с ICTA
   dup: nothing new ()
-Skipped duplicate (L'Express): «Fashion Maurice 2026» : Quand le style rencontre l’élégance sur le podium de The Capsule == В Индии Dharambeer Gokhool выступает за укрепление связей с Маврикием на фоне дискуссий по
+Skipped duplicate (Wazaa): Régions côtières de l’Île Maurice : chaleur de 36 °C et orages isolés == На Маврикии жара до 35°C держится всю неделю
   dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « SERVI KLIMATIZER LAO 26 DEGRE » == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
-  not news (portrait/lifestyle): Rapport sur les générations à Maurice : Des différences qui peuvent devenir une force collective
-Skipped foreign news (L'Express): Rapport sur les générations à Maurice : Des différences qui peuvent devenir une force collective
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Sécheresse : «Une telle situation pourrait nous contraindre à revoir les conditions de dis == Засуха: Navin Ramgoolam обратится к нации в 20:00
-LLM usage this run: 4 requests, 7183 tokens
-### check 3/5 at 05:45
-  dup check: new ()
-  not news (portrait/lifestyle): Pétards et feux d’artifice : Une nuit de fête qui peut virer au cauchemar pour les animaux
-Skipped foreign news (L'Express): Pétards et feux d’artifice : Une nuit de fête qui peut virer au cauchemar pour les animaux
-  dup: nothing new ()
-Skipped duplicate (L'Express): Bilan des ministères : Le temps des semis, pas encore celui des récoltes == В Индии Dharambeer Gokhool выступает за укрепление связей с Маврикием на фоне дискуссий по
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): OI | SAISIE DE 331,8 KG DE CRYSTAL METH : Des enquêteurs face au défi de retracer le parco == Рекордная конфискация 331,87 кг кристаллического метамфетамина: ADSU вышел на след сети, с
-  not news (portrait/lifestyle): Farah Yerally : «La force de la société civile réside dans sa proximité avec les communautés»
-Skipped foreign news (L'Express): Farah Yerally : «La force de la société civile réside dans sa proximité avec les communautés»
-LLM usage this run: 5 requests, 9329 tokens
-### check 4/5 at 05:49
-  not news (portrait/lifestyle): Pour Noël et le Nouvel an : Des Mauriciens privilégient les retrouvailles et les plaisirs simples
-Skipped foreign news (L'Express): Pour Noël et le Nouvel an : Des Mauriciens privilégient les retrouvailles et les plaisirs simples
-  not news (portrait/lifestyle): Tariq Sohawon : «Nous innovons pour proposer des peintures adaptées à notre climat»
-Skipped foreign news (L'Express): Tariq Sohawon : «Nous innovons pour proposer des peintures adaptées à notre climat»
-  foreign words left: Workers, Programme
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Итоги CSG Solidarité/GWF: битва за социальную справедливость в центре профсоюзных приоритетов на 2027 год
-  dup check: new (Объявлено о переходе от разработки Vision 2050 к реализации программы из десяти мер с измеримыми результатами для домохозяйств и бизнеса в период 2027)
-  foreign words left: Maurice
-  leftovers fixed by GigaChat-3-Pro; still left: Maurice
-Posted (Inside News): Maurice Vision 2050: десять мер, четыре года результатов под контролем
-LLM usage this run: 9 requests, 16503 tokens
-### check 5/5 at 05:53
-  dup: nothing new ()
-Skipped duplicate (L'Express): Pensions d’invalidité : Vers une évaluation axée sur la dignité humaine == Реформа пенсий по инвалидности: новый подход к оценке на фоне работы Конституционной комис
-  dup: nothing new ()
-Skipped duplicate (L'Express): Investissements : Les PME veulent aussi leur part du gâteau == «Ситуация в мсп хуже, чем во время Covid-19», — Ajay Beedassy, президент SME Chambers
-  dup: nothing new ()
-Skipped duplicate (L'Express): Navin Ramgoolam : "Nou pe fer maximum pou larg dilo" == Засуха: Navin Ramgoolam обратится к нации в 20:00
-  dup check: new (Предложения по реформе BRC: пять судей, строгие сроки для ходатайств об освобождении под залог, электронные браслеты и пересмотр полицейских практик; )
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Resolution, for
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): BRC: адвокат Sanjeev Teeluckdharry требует глубокой реформы к 2027 году
-LLM usage this run: 7 requests, 7585 tokens
+Skipped duplicate (Defimedia): Météo : jusqu’à 36 °C sur le littoral et un risque d’orages isolés cet après-midi == На Маврикии жара до 35°C держится всю неделю
+LLM usage this run: 7 requests, 9493 tokens
