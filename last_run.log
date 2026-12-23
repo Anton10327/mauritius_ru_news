@@ -21,3 +21,13 @@ Skipped duplicate (Wazaa): Île Maurice face à d’éventuels changements dans 
   dup: nothing new (Упоминание новой формы мошенничества и призыв полиции к бдительности через сообщение сержанта Моте; ранее MBA уже призывала к осторожности в связи с о)
 Skipped duplicate (Le Mauricien): Nouvelle forme d’escroquerie : la police appelle à la vigilance == Мошенничество в интернете на Маврикии: 24-летний итальянец заявляет о потере 230 000 рупий
 LLM usage this run: 4 requests, 5251 tokens
+### check 3/5 at 01:01
+  dup: nothing new (Radio Plus organise un déjeuner et des activités pour les enfants dans le besoin le 23 décembre au Vallée Advenature Park.)
+Skipped duplicate (Defimedia): [En Images] Radio Plus offre un moment de bonheur aux enfants dans le besoin == Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Faux policiers, fausses contraventions : attention à cette nouvelle arnaque == Фиктивный штраф и поддельный ордер на арест: 84-летнего пенсионера обманули на 12 000 рупи
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Les employés de World Knits : « Nou pa pou kile tan ki nou pa gagn la zistis » == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
+  dup check: new (В статье приведены новые данные о сумме наличных денег в обращении на Маврикии: Rs 73,87 млрд по состоянию на ноябрь 2026 года и рост на 9% за год; та)
+Posted (Defimedia): Денежная масса в обращении: на Маврикии в обращении находится 73,87 млрд рупий в банкнотах и монетах
+LLM usage this run: 6 requests, 8074 tokens
