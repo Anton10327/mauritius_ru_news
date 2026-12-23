@@ -25,3 +25,14 @@ Failed to post https://defimedia.info/arme-feu-et-plants-de-cannabis-le-dpp-cont
   not news (portrait/lifestyle): Citoyens de l’année 2026 - Groupe Renaissance du Nord : le bonheur de donner sans rien attendre en r
 Skipped foreign news (Defimedia): Citoyens de l’année 2026 - Groupe Renaissance du Nord : le bonheur de donner sans rien attendre en r
 LLM usage this run: 13 requests, 18911 tokens
+### check 3/5 at 19:42
+  dup check: new (DPP подал апелляцию на оправдательный приговор по делу о выращивании каннабиса и незаконном хранении оружия против Вишала Шибчурна, его жены и сына; п)
+  proofread: Maheswaree → Махесвари; Mayur → Майюр; канвабиса → конопли
+Posted (Defimedia): Генпрокурор оспаривает оправдание Vishal Shibchurn, его жены и сына по делу об оружии и кустах каннабиса
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Changement climatique — Crise hydrique — Le PM à la télévision : « Les pluies pas avant la == Засуха: Navin Ramgoolam обратится к нации в 20:00
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Sapins de Noël — Naturel ou artificiel : voici revenue la sempiternelle question… == Ёлки на Рождество: Служба лесного хозяйства сохраняет цену на уровне 200 рупий
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Flic-en-Flac : un motocycliste de 59 ans tué dans une collision avec un camion == Tamarina: мотоциклист погиб в столкновении с грузовиком
+LLM usage this run: 6 requests, 9750 tokens
