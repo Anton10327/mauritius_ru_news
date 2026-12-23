@@ -1,69 +1,13 @@
-### check 1/5 at 19:34
-New source Inside News: skipped backlog, posting newest only
+### check 1/5 at 00:53
   dup: nothing new ()
-Skipped duplicate (Defimedia): Questions à... Yovin Gyadin, président de la Mauritius Weightlifting Federation : «Le prob == Сексуальное насилие над несовершеннолетней на Rodrigues: пастор Jacquelin Lisette осуждён 
-Posted (Defimedia): Баскетбол — Афробаскет U16: полезный опыт для маврикийцев
-  dup check: new (Статья рассказывает о спортивных достижениях боксёра Merven Clair в 2026 году: бронзовая медаль на Играх Содружества и серебряная — на чемпионате Афри)
-  not news (portrait/lifestyle): Boxe : 2027, l’année de tous les défis pour Merven Clair?
-Skipped foreign news (Defimedia): Boxe : 2027, l’année de tous les défis pour Merven Clair?
-  proofread: на Индийском океане → в Индийском океане; производят фурор → производят фурор
-Posted (Defimedia): Плавание — Встреча в Индийском океане: маврикийцы производят фурор на Реюньоне
-LLM usage this run: 7 requests, 13621 tokens
-### check 2/5 at 19:38
-  dup check: new (Опровержение от Défi Media Group о двух фейковых публикациях об атаках на журналистов Jean-Luc Émile и Finlay Salesse; предупреждение о возможных суде)
-  proofread: «фейк-ньюс» → «фейковые новости»; Le Défi Media Group attire l’attention du public sur deux fausses publications qui circulent sur les réseaux sociaux et qui font état de prétendues agressions contre les journalistes Jean-Luc Émile et Finlay Salesse. → Défi Media Group предупреждает о двух ложных пу
-  foreign words left: ga, Information, and
-  leftovers fixed by GigaChat-3-Pro; still left: ga, Information, and
-Posted (Defimedia): Внимание на «фейк-ньюс»!
-  dup check: new (Запуск первой прямой авиасвязи между Ташкентом и Маврикием 26 декабря 2026 года; четыре рейса в декабре-январе 2027 для тестирования маршрута.)
-  foreign words left: Ouzbékistan, Kazakhstan
-  leftovers fixed by GigaChat-3-Pro; still left: Kazakhstan
-Posted (Defimedia): Туризм — Узбекистан—Маврикий: 26 декабря будет запущено первое прямое авиасообщение
-  dup check: new (DPP подал апелляцию на оправдательный приговор по делу о выращивании каннабиса и незаконном хранении оружия против Вишала Шибчурна, его жены и сына; п)
-Failed to post https://defimedia.info/arme-feu-et-plants-de-cannabis-le-dpp-conteste-lacquittement-de-vishal-shibchurn-de-son-epouse-et-de: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-  dup check: new (Статья рассказывает о группе Renaissance du Nord и их волонтёрской деятельности (раздача еды бедным, игрушки детям на Рождество, уборка пляжей), не уп)
-  not news (portrait/lifestyle): Citoyens de l’année 2026 - Groupe Renaissance du Nord : le bonheur de donner sans rien attendre en r
-Skipped foreign news (Defimedia): Citoyens de l’année 2026 - Groupe Renaissance du Nord : le bonheur de donner sans rien attendre en r
-LLM usage this run: 13 requests, 18911 tokens
-### check 3/5 at 19:42
-  dup check: new (DPP подал апелляцию на оправдательный приговор по делу о выращивании каннабиса и незаконном хранении оружия против Вишала Шибчурна, его жены и сына; п)
-  proofread: Maheswaree → Махесвари; Mayur → Майюр; канвабиса → конопли
-Posted (Defimedia): Генпрокурор оспаривает оправдание Vishal Shibchurn, его жены и сына по делу об оружии и кустах каннабиса
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Changement climatique — Crise hydrique — Le PM à la télévision : « Les pluies pas avant la == Засуха: Navin Ramgoolam обратится к нации в 20:00
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Sapins de Noël — Naturel ou artificiel : voici revenue la sempiternelle question… == Ёлки на Рождество: Служба лесного хозяйства сохраняет цену на уровне 200 рупий
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Flic-en-Flac : un motocycliste de 59 ans tué dans une collision avec un camion == Tamarina: мотоциклист погиб в столкновении с грузовиком
-LLM usage this run: 6 requests, 9750 tokens
-### check 4/5 at 19:46
-  dup check: new (Запуск Night Market au Champ-de-Mars с 500 торговцами и его расписание до 3 января; объяснение властей о замене ярмарки на улице Desforges.)
+Skipped duplicate (Le Mauricien): Après des semaines d’attente : Rodrigues subit 2 jours de pluies intenses == Rodrigues: предупреждение о сильных дождях действует до 18:00 вторника
+GigaChat balance: GigaChat-Max 23,843,934, GigaChat 249,589,075, GigaChat-Ultra 42,167,749, GigaChat-Pro 33,669,416; 300 days to go
+  dup check: new (Агентство по контролю за наркотиками (NADC) предупреждает о таблетках экстази с высокой концентрацией, которые могут вызвать тяжелое отравление и смер)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Ночной рынок на Champ-de-Mars: торговцы из центра города считают себя ущемлёнными
-  dup check: new (Организована праздничная акция «Рождество солидарности и экологии» на эспланаде здания Ренганен Синеевассан в Порт-Луи с 10:30. Мероприятие посвящено )
-  proofread: «Рождество солидарности и экологии» → «Рождество солидарности и экологии»
-Posted (Le Mauricien): Рождество солидарности и экологии на эспланаде здания Renganaden Seeneevassen в Port-Louis
-  same headline as #72: AUJOURD’HUI | Sur l’esplanade du bâtiment Renganaden Seeneevassen : Un Noël plac
-Skipped duplicate (Le Mauricien): AUJOURD’HUI | Sur l’esplanade du bâtiment Renganaden Seeneevassen : Un Noël placé sous le  == Рождество солидарности и экологии на эспланаде здания Renganaden Seeneevassen в Port-Louis
-  same subject as #37: rentrée scolaire 2027
-Skipped duplicate (Defimedia): Rentrée scolaire 2027 : le ministère mise sur une meilleure préparation == Возвращение в школу в 2027 году: рассматриваются меры по возвращению в классы с января уче
-LLM usage this run: 6 requests, 10888 tokens
-### check 5/5 at 19:50
-  dup check: new (Vol de 16 kg 33 g d'argent d'une valeur d'environ Rs 1 306 400 dans un atelier de bijouterie à Port‑Louis, découvert le 18 décembre alors que le bijou)
-  proofread by qwen/qwen3.8-27b
-  proofread: Порт-Луи → Port-Louis; подразделения CID Metro Nord и DCIU → подразделения Criminal Investigation Division (CID) de Metro Nord и Divisional Crime Intelligence Unit (DCIU)
-Posted (Le Mauricien): PORT-LOUIS: исчезновение серебра на 1,3 млн рупий из ювелирной мастерской
-  dup check: new (Meeting between the Fédération des managers (FOM) and the education minister discussing private college issues: case of Arvind Bhojun, new grant‑aided)
-  proofread by qwen/qwen3.8-27b
-  foreign words left: grant-aided
-  leftovers fixed by qwen/qwen3.8-27b; still left: none
-Posted (Defimedia): Частные колледжи: федерация менеджеров и министр обсудили нерешённые вопросы
-  dup check: new (CTSP opposes transfer of PRGF and NSF funds to NPPF; meeting with minister Ashok Subron where CTSP voiced concerns about expert committee recommendati)
-  proofread by qwen/qwen3.8-27b
-Posted (Le Mauricien): ПЕНСИИ — Встреча с министром Subron вчера: CTSP выражает сомнения по докладу экспертного комитета
-  dup check: new (Le manager du Keats College signale que les autorités prévoient de fermer trois collèges à partir de janvier 2027, ce qui menace la survie de son étab)
-  proofread by qwen/qwen3.8-27b
-  foreign words left: Pro
-  leftovers fixed by qwen/qwen3.8-27b; still left: Pro
-Posted (Defimedia): Приём в 7-й класс в Keats College, директор Clément Wong Ah Sui: «власти вынуждают меня закрыться»
-LLM usage this run: 14 requests, 22368 tokens
+Posted (Defimedia): Наркотики: NADC предупреждает о появлении на Маврикии таблеток экстази с высокой концентрацией
+  dup check: new (В статье сообщается о рекордной температуре 36,9 °C в Riche-Terre и других максимальных температурах по острову (Port-Louis — 36 °C, Riche-en-Eau — 35)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
+  dup: nothing new ()
+Skipped duplicate (Defimedia): World Knits : Chetan Baboolall dénonce une situation « critique » == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
+LLM usage this run: 8 requests, 12477 tokens
