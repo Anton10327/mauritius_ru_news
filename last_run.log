@@ -36,3 +36,17 @@ Skipped duplicate (Defimedia): Électricité : un record de 606 mégawatts enreg
   not about Mauritius: Clint Eastwood, légende du cinéma américain, s’éteint à 96 ans
 Skipped foreign news (Le Mauricien): Clint Eastwood, légende du cinéma américain, s’éteint à 96 ans
 LLM usage this run: 7 requests, 11281 tokens
+### check 4/5 at 12:02
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Tenues de fêtes 2026 – Quelles tenues adopter pour rayonner à Noël ? == Региональная демократия — после роспуска «Не давай времени»: Rodrigues на пороге политичес
+  dup check: new (Noël Allas направил в FCC четыре жалобы на региональных чиновников и требует ответа от директора комиссии; упоминается имя Johnson Roussety как одного)
+  proofread: Financial Crimes Commission → Федеральная комиссия по финансовым преступлениям; Johnson Roussety → Джонсон Руссети
+  foreign words left: Baie-aux-Huîtres, Maréchal
+  leftovers fixed by GigaChat-3-Pro; still left: Baie-aux-Huîtres, Maréchal
+Posted (Le Mauricien): Rodrigues — Целенаправленные расследования: Noël Allas требует от FCC разъяснений по четырём жалобам
+  dup check: new (В Аргентине суд признал шестерых медицинских работников виновными в смерти Диего Марадоны и приговорил их к тюремным срокам до 10 лет; названы конкрет)
+  not about Mauritius: Mort de Diego Maradona – Six professionnels de santé condamnés en Argentine
+Skipped foreign news (Le Mauricien): Mort de Diego Maradona – Six professionnels de santé condamnés en Argentine
+  proofread: 
+Posted (Le Mauricien): РЫНОК ТРУДА: рассматривается технико-экономическое обоснование 40-часовой рабочей недели
+LLM usage this run: 9 requests, 16373 tokens
