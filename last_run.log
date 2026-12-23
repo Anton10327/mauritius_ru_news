@@ -1,59 +1,12 @@
-### check 1/5 at 01:26
-  dup check: new (Япония предоставила Маврикию финансирование в размере 460 млн рупий для модернизации системы морской радиолокации: приобретение нового берегового комп)
-GigaChat balance: GigaChat-Ultra 42,296,959, GigaChat-Pro 33,782,190, GigaChat-Max 23,843,934, GigaChat 249,589,075; 301 days to go
+### check 1/5 at 05:37
+  dup check: new (Премьер-министр Navin Ramgoolam выступит с обращением к нации по телевидению 22 декабря в 20:00 из-за засухи; это первое официальное объявление о врем)
+Posted (Le Mauricien): Засуха: Navin Ramgoolam обратится к нации в 20:00
+  dup check: new (Операция по очистке острова Мангений от мусора в мангровых зарослях; объявление министерства окружающей среды о начале уборки после публикации фотогра)
+  proofread: хрупкого экосистемы → хрупкой экосистемы
+Posted (L'Express): Îlot Mangénie: началась операция по уборке
+  same headline as #64: Sécheresse : Navin Ramgoolam s’adressera à la nation à 20 heures
+Skipped duplicate (Defimedia): Sécheresse à Maurice : Navin Ramgoolam s’adressera à la nation à 20 h == Засуха: Navin Ramgoolam обратится к нации в 20:00
+  dup check: new (В статье сообщается о подготовке Маврикием системы залоговой тары (consigne) для бутылок PET в рамках расширенной ответственности производителей (REP))
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
-  dup check: new (Адвокат Rama Valayden обратился к премьер-министру Navin Ramgoolam с письмом 22 декабря, выразив обеспокоенность судьбой Mounawwar Begum и призвав уси)
-  proofread: адвокат Rama Valayden → адвокат Рам Валайден
-Posted (Defimedia): Исчезновение Mounawwar Begum: адвокат Rama Valayden обращается к премьер-министру
-  dup: nothing new (Статья посвящена 50-летию парламентской карьеры Поля Беренера: его избранию в 1976 году, участию в 12 выборах, трём победам партии с результатом 60-0 )
-Skipped duplicate (Defimedia): Parcours - Paul Bérenger : 50 ans d’alliances, de victoires et de ruptures == Гора Montagne du Pouce — французский турист спасён с помощью вертолёта
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Dewan Quedou, президент Mauritius Trade Union Congress (MTUC): «Социальный диалог должен быть постоянным и искренним»
-LLM usage this run: 9 requests, 15379 tokens
-### check 2/5 at 01:30
-  dup check: new (Заявление президента SME Chambers о том, что ситуация для малых и средних предприятий (PME) хуже, чем во время COVID-19; упоминание фиксированной комп)
-Posted (Defimedia): «Ситуация в мсп хуже, чем во время Covid-19», — Ajay Beedassy, президент SME Chambers
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Surveillance maritime : le Japon offre un système de radars de Rs 460 millions à Maurice == Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
-  dup check: new (Прогноз роста экономики Маврикия на 2026 год (3%), ожидаемый рост инфляции до 4,7%, прогнозируемое количество туристических прибытий (1,47 млн), а так)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Économique
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Экономические перспективы: Маврикию предстоит не недооценивать пять рисков в 2027 году
-  foreign words left: CSR-менеджер
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Традиция Рождества — суббота: группа ABC принимает 125 детей из малообеспеченных семей
-LLM usage this run: 11 requests, 18745 tokens
-### check 3/5 at 01:34
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Forte chaleur : la demande d’électricité attendue à 590 MW, le CEB en alerte jaune == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
-  dup check: new (Réserves d’eau : Mare-aux-Vacoas à seulement 30 % de sa capacité — уровень воды в водохранилище Mare-aux-Vacoas снизился до 30%, что является новым фа)
-Posted (Defimedia): Водохранилище Mare-aux-Vacoas заполнено лишь на 30%: власти призывают маврикийцев экономить воду
-  dup: nothing new ()
-Skipped duplicate (Wazaa): PME mauriciennes : plus durement touchées que la pandémie après 25 ans d’activité == «Ситуация в мсп хуже, чем во время Covid-19», — Ajay Beedassy, президент SME Chambers
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Pierrefonds : un planteur de cresson arrêté après une importante fuite d’eau == Утечка воды в La Ferme: перебои затронули пять регионов
-LLM usage this run: 6 requests, 9173 tokens
-### check 4/5 at 01:38
-  dup check: new (CTSP выступает против интеграции PRGF и NSF в национальный пенсионный фонд; встреча с министром социальной интеграции и соцобеспечения Ашоком Суброном)
-  proofread: Portable Retirement Gratuity Fund → Переносной пенсионный бонусный фонд; National Savings Fund → Национальный сберегательный фонд; National Pension and Provident Fund → Национальный пенсионно-провидентный фонд
-Posted (Defimedia): Реформа пенсионной системы: CTSP выступает против включения PRGF и NSF
-  dup check: new (Статья сообщает о новом случае мошенничества: 84-летний пенсионер стал жертвой телефонного обмана с угрозой ареста и потерял Rs 12 000. Это отдельный )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Фиктивный штраф и поддельный ордер на арест: 84-летнего пенсионера обманули на 12 000 рупий
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Période festive - Vos achats, vos droits : ne vous laissez pas avoir ! == Гора Montagne du Pouce — французский турист спасён с помощью вертолёта
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Incident à Casela : la direction fait le point après l’incident impliquant un guépard et u == После 19 дней госпитализации туристка подаёт жалобу на Casela, где ранее суд уже поднимал 
-LLM usage this run: 8 requests, 11833 tokens
-### check 5/5 at 01:42
-  same headline as #20: Abus sexuels sur une mineure à Rodrigues : le pasteur Jacquelin Lisette condamné
-Skipped duplicate (Le Mauricien): RODRIGUES : Six ans de prison pour un ancien pasteur == Сексуальное насилие над несовершеннолетней на Rodrigues: пастор Jacquelin Lisette осуждён 
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Résident italien de 24 ans perd 230 000 Rs après une rencontre Tinder à l’île Maurice == Мошенничество в интернете на Маврикии: 24-летний итальянец заявляет о потере 230 000 рупий
-  dup: nothing new (Упоминание о человеке, снятом камерами Safe City на месте происшествия и манипулирующем объектами; полиция пытается выяснить, были ли перемещены потен)
-Skipped duplicate (Defimedia): Accident mortel à Pavillon : un homme filmé en train de manipuler des objets sur les lieux == Cap-Malheureux: один погиб в ДТП, водитель в розыске
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): (IN)Sécurité routière | CAP-MALHEUREUX : Williams Prosper (47 ans) victime d’un délit de f == Cap-Malheureux: один погиб в ДТП, водитель в розыске
-LLM usage this run: 3 requests, 4090 tokens
+Posted (Defimedia): Бутылки из ПЭТ: Маврикий готовит систему залога для борьбы с пластиковым загрязнением
+LLM usage this run: 9 requests, 14423 tokens
