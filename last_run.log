@@ -20,3 +20,14 @@ Skipped foreign news (L'Express): Rapport sur les générations à Maurice : Des
   dup: nothing new ()
 Skipped duplicate (Defimedia): Sécheresse : «Une telle situation pourrait nous contraindre à revoir les conditions de dis == Засуха: Navin Ramgoolam обратится к нации в 20:00
 LLM usage this run: 4 requests, 7183 tokens
+### check 3/5 at 05:45
+  dup check: new ()
+  not news (portrait/lifestyle): Pétards et feux d’artifice : Une nuit de fête qui peut virer au cauchemar pour les animaux
+Skipped foreign news (L'Express): Pétards et feux d’artifice : Une nuit de fête qui peut virer au cauchemar pour les animaux
+  dup: nothing new ()
+Skipped duplicate (L'Express): Bilan des ministères : Le temps des semis, pas encore celui des récoltes == В Индии Dharambeer Gokhool выступает за укрепление связей с Маврикием на фоне дискуссий по
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): OI | SAISIE DE 331,8 KG DE CRYSTAL METH : Des enquêteurs face au défi de retracer le parco == Рекордная конфискация 331,87 кг кристаллического метамфетамина: ADSU вышел на след сети, с
+  not news (portrait/lifestyle): Farah Yerally : «La force de la société civile réside dans sa proximité avec les communautés»
+Skipped foreign news (L'Express): Farah Yerally : «La force de la société civile réside dans sa proximité avec les communautés»
+LLM usage this run: 5 requests, 9329 tokens
