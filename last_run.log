@@ -31,3 +31,17 @@ Skipped duplicate (Defimedia): Les employés de World Knits : « Nou pa pou kile
   dup check: new (В статье приведены новые данные о сумме наличных денег в обращении на Маврикии: Rs 73,87 млрд по состоянию на ноябрь 2026 года и рост на 9% за год; та)
 Posted (Defimedia): Денежная масса в обращении: на Маврикии в обращении находится 73,87 млрд рупий в банкнотах и монетах
 LLM usage this run: 6 requests, 8074 tokens
+### check 4/5 at 01:05
+  dup check: new (В статье говорится о текущей острой нехватке воды в Триоле: у примерно сотни семей нет доступа к воде, жители вынуждены собирать воду для утренних нуж)
+  proofread: 
+Posted (Le Mauricien): НЕХВАТКА ВОДЫ: в Triolet нарастает недовольство
+  dup check: new (Призыв ограничить потребление электроэнергии с 18:00 до 21:30 из-за жары и нагрузки на сеть; рекомендации для домохозяйств по настройке кондиционеров,)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Integrated, Electricity
+  leftovers fixed by GigaChat-3-Pro; still left: Integrated, Electricity
+Posted (Le Mauricien): Волна жары: призыв сократить потребление электроэнергии с 18:00 до 21:30
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Prévisions - Croissance : statistics Mauritius maintient le cap des 3 % pour 2026 == Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
+  not news (portrait/lifestyle): Papa Nowèl par Serge Restog
+Skipped foreign news (Le Mauricien): Papa Nowèl par Serge Restog
+LLM usage this run: 9 requests, 14170 tokens
