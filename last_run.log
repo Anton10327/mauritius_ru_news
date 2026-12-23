@@ -48,3 +48,22 @@ Skipped duplicate (Le Mauricien): AUJOURD’HUI | Sur l’esplanade du bâtiment
   same subject as #37: rentrée scolaire 2027
 Skipped duplicate (Defimedia): Rentrée scolaire 2027 : le ministère mise sur une meilleure préparation == Возвращение в школу в 2027 году: рассматриваются меры по возвращению в классы с января уче
 LLM usage this run: 6 requests, 10888 tokens
+### check 5/5 at 19:50
+  dup check: new (Vol de 16 kg 33 g d'argent d'une valeur d'environ Rs 1 306 400 dans un atelier de bijouterie à Port‑Louis, découvert le 18 décembre alors que le bijou)
+  proofread by qwen/qwen3.8-27b
+  proofread: Порт-Луи → Port-Louis; подразделения CID Metro Nord и DCIU → подразделения Criminal Investigation Division (CID) de Metro Nord и Divisional Crime Intelligence Unit (DCIU)
+Posted (Le Mauricien): PORT-LOUIS: исчезновение серебра на 1,3 млн рупий из ювелирной мастерской
+  dup check: new (Meeting between the Fédération des managers (FOM) and the education minister discussing private college issues: case of Arvind Bhojun, new grant‑aided)
+  proofread by qwen/qwen3.8-27b
+  foreign words left: grant-aided
+  leftovers fixed by qwen/qwen3.8-27b; still left: none
+Posted (Defimedia): Частные колледжи: федерация менеджеров и министр обсудили нерешённые вопросы
+  dup check: new (CTSP opposes transfer of PRGF and NSF funds to NPPF; meeting with minister Ashok Subron where CTSP voiced concerns about expert committee recommendati)
+  proofread by qwen/qwen3.8-27b
+Posted (Le Mauricien): ПЕНСИИ — Встреча с министром Subron вчера: CTSP выражает сомнения по докладу экспертного комитета
+  dup check: new (Le manager du Keats College signale que les autorités prévoient de fermer trois collèges à partir de janvier 2027, ce qui menace la survie de son étab)
+  proofread by qwen/qwen3.8-27b
+  foreign words left: Pro
+  leftovers fixed by qwen/qwen3.8-27b; still left: Pro
+Posted (Defimedia): Приём в 7-й класс в Keats College, директор Clément Wong Ah Sui: «власти вынуждают меня закрыться»
+LLM usage this run: 14 requests, 22368 tokens
