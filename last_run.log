@@ -31,3 +31,16 @@ Skipped duplicate (Le Mauricien): OI | SAISIE DE 331,8 KG DE CRYSTAL METH : Des
   not news (portrait/lifestyle): Farah Yerally : «La force de la société civile réside dans sa proximité avec les communautés»
 Skipped foreign news (L'Express): Farah Yerally : «La force de la société civile réside dans sa proximité avec les communautés»
 LLM usage this run: 5 requests, 9329 tokens
+### check 4/5 at 05:49
+  not news (portrait/lifestyle): Pour Noël et le Nouvel an : Des Mauriciens privilégient les retrouvailles et les plaisirs simples
+Skipped foreign news (L'Express): Pour Noël et le Nouvel an : Des Mauriciens privilégient les retrouvailles et les plaisirs simples
+  not news (portrait/lifestyle): Tariq Sohawon : «Nous innovons pour proposer des peintures adaptées à notre climat»
+Skipped foreign news (L'Express): Tariq Sohawon : «Nous innovons pour proposer des peintures adaptées à notre climat»
+  foreign words left: Workers, Programme
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (L'Express): Итоги CSG Solidarité/GWF: битва за социальную справедливость в центре профсоюзных приоритетов на 2027 год
+  dup check: new (Объявлено о переходе от разработки Vision 2050 к реализации программы из десяти мер с измеримыми результатами для домохозяйств и бизнеса в период 2027)
+  foreign words left: Maurice
+  leftovers fixed by GigaChat-3-Pro; still left: Maurice
+Posted (Inside News): Maurice Vision 2050: десять мер, четыре года результатов под контролем
+LLM usage this run: 9 requests, 16503 tokens
