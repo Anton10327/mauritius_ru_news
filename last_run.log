@@ -34,3 +34,17 @@ Skipped duplicate (Inside News): Acheter des euros à Maurice : combien coûtent
   dup: nothing new ()
 Skipped duplicate (Defimedia): World Knits : Ashraff Peerbaccus promet une répartition équitable des fonds collectés entr == World Knits: Ashraff Peerbaccus вызван в CCID, сбор средств должен быть узаконен в понедел
 LLM usage this run: 6 requests, 8384 tokens
+### check 4/5 at 19:15
+  dup check: new (Renganaden Padayachy получил разрешение на поездку в Дубай несмотря на временный запрет и обвинение в заговоре с целью мошенничества; ранее он подал з)
+  proofread: Девинаш Узагир → Девинаш Узагир
+Posted (Defimedia): Под запретом на выезд: Renganaden Padayachy разрешили поездку в Дубай
+  dup check: new (Усиление полицейского присутствия в местах массового скопления людей во время праздников — это новая информация о мерах безопасности, не дублирующая р)
+  foreign words left: Police, Office
+  leftovers fixed by GigaChat-3-Pro; still left: Police, Office
+Posted (Defimedia): Безопасность в праздники: полиция усиливает присутствие в местах массового скопления людей
+  dup: nothing new ()
+Skipped duplicate (Defimedia): World Knits : Rama Valayden répond à Aadil Ameer Meea et réclame la publication de l’accor == World Knits: Ashraff Peerbaccus вызван в CCID, сбор средств должен быть узаконен в понедел
+  dup check: new (Мать Джеффа Акселя Перрина подала иск на 100 млн рупий против государства и нескольких органов после смерти её сына в тюрьме. В документе указаны конк)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Смерть в тюрьме: мать Jeff Axel Perrine требует 100 млн рупий
+LLM usage this run: 11 requests, 16212 tokens
