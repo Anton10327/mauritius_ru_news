@@ -10,3 +10,15 @@ Skipped duplicate (Wazaa): Île Maurice évite de justesse une coupure de couran
   dup: nothing new ()
 Skipped duplicate (Defimedia): Météo : le mercure grimpera jusqu’à 37 °C ce jeudi == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
 LLM usage this run: 6 requests, 8987 tokens
+### check 2/5 at 11:33
+  dup check: new ()
+  not about Mauritius: Sommet de l’AES : la France « va vous entraîner dans sa chute », lance le président du Burkina Faso 
+Skipped foreign news (Defimedia): Sommet de l’AES : la France « va vous entraîner dans sa chute », lance le président du Burkina Faso 
+  not news (portrait/lifestyle): RENCONTRE :  Les pas solidaires d’une Mère Noël artiste
+Skipped foreign news (Le Mauricien): RENCONTRE :  Les pas solidaires d’une Mère Noël artiste
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Météo Maurice – Une journée particulièrement chaude == Утечка воды в La Ferme: перебои затронули пять регионов
+  dup check: new (Арестован новый подозреваемый Ali Asghar Wahedally за мошенничество под видом полицейского через WhatsApp; изъяты ножи; операция проведена сотрудникам)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Camp-Levieux: мужчина задержан за то, что выдавал себя за полицейского в WhatsApp
+LLM usage this run: 7 requests, 13293 tokens
