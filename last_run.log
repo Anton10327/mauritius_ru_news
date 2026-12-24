@@ -1,60 +1,12 @@
-### check 1/5 at 05:13
-  dup check: new (Организация Maison Dawah объявила о сборе и раздаче продовольственных наборов стоимостью 1500 рупий для 300 нуждающихся семей. Сбор проходит в Port-Lo)
+### check 1/5 at 11:29
+New source Inside News: skipped backlog, posting newest only
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Monnaie en circulation à Maurice atteint un record de 73,87 milliards de roupies, les bill == Денежная масса в обращении: на Маврикии в обращении находится 73,87 млрд рупий в банкнотах
+  dup check: new (Patrick Belcourt (En Avant Moris) выражает обеспокоенность наличием 80 вакантных мест в своей муниципальной администрации и призывает министров принят)
   proofread: edit rejected (changed numbers, names or length)
-Failed to post https://www.lemauricien.com/actualites/societe/solidarite-maison-dawah-des-colis-alimentaires-distribues-a-300-familles/726395/: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)
+Posted (Defimedia): Праздники в конце года: Patrick Belcourt призывает правительство заполнить вакантные должности
   dup: nothing new ()
-Skipped duplicate (Defimedia): Accident mortel : Antoine Seerunghen, 59 ans, tué sur le chemin du travail == Tamarina: мотоциклист погиб в столкновении с грузовиком
+Skipped duplicate (Wazaa): Île Maurice évite de justesse une coupure de courant alors que la demande d’électricité at == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
   dup: nothing new ()
-Skipped duplicate (Defimedia): Fortes chaleurs : des températures supérieures à la normale jusqu’à samedi == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
-  dup check: new ()
-  not news (portrait/lifestyle): Les rues de Port-Louis s’animent et prennent des airs de fête
-Skipped foreign news (Le Mauricien): Les rues de Port-Louis s’animent et prennent des airs de fête
-LLM usage this run: 7 requests, 11542 tokens
-### check 2/5 at 05:17
-  dup check: new (Maison Dawah запускает проект по раздаче продуктовых наборов на сумму 1500 рупий для 300 нуждающихся семей; сбор продуктов начался в воскресенье и про)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Dan, Pov
-  leftovers fixed by GigaChat-3-Pro; still left: Dan, Pov
-Posted (Le Mauricien): СОЛИДАРНОСТЬ — Maison Dawah: продуктовые наборы для 300 семей
-  dup check: new (В статье приведены новые данные по импорту собак на Маврикий: 326 собак за 11 месяцев 2026 года на сумму Rs 6,25 млн, рост импорта с 290 в 2024 году д)
-  proofread: 
-Posted (Defimedia): За одиннадцать месяцев: Маврикий импортировал 326 собак на сумму 6,25 млн рупий
-  proofread: д-р Файзала Суллимана → д-ра Файзала Суллимана
-Posted (L'Express): Вопросы к… д-ру Fayzal Sulliman: «NADC должна усилить компетенции в токсикологии, эпидемиологии и анализе данных здравоохранения»
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Justice, to, La, vérité, bizin, triompher
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): [В фотографиях] Убийство Divesh Ramadoo: марш в белом с требованием справедливости
-LLM usage this run: 12 requests, 20340 tokens
-### check 3/5 at 05:21
-  dup: nothing new ()
-Skipped duplicate (L'Express): Bilan des ministères l  Du test de 2027 à Vision 2050 : Une année de réformes à confirmer == Maurice Vision 2050: десять мер, четыре года результатов под контролем
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Météo : des conditions torrides jusqu’au samedi 26 décembre == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : «  PE SANTI NOU TOUFE EK SA SALER LA  » == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
-  dup: nothing new ()
-Skipped duplicate (L'Express): «Africa Banking Survey» : KPMG examine le rôle de Maurice dans le financement de l’expansi == Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
-LLM usage this run: 4 requests, 5401 tokens
-### check 4/5 at 05:25
-  dup check: new (Подана информация о приостановке работы насосной станции Tamarind Falls из-за цветения водорослей и критически низком уровне заполнения резервуаров (н)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Приостановка закачки воды на Tamarind Falls: проект на 175 млн рупий оказался в ловушке из-за водорослей
-  dup check: new ()
-  proofread: E-health → Э-здравоохранение (или оставить как термин); ПРООН → Программа развития ООН
-Posted (L'Express): Общественное здравоохранение и E-health: потрачены миллионы, есть уязвимости безопасности, а внедрение затягивается
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Noël sous les tropiques : les îles au rythme des fêtes == Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
-  dup: nothing new ()
-Skipped duplicate (Inside News): Pensions d’invalidité : Maurice revoit ses critères d’évaluation, 27 552 bénéficiaires con == Реформа пенсий по инвалидности: новый подход к оценке на фоне работы Конституционной комис
-LLM usage this run: 8 requests, 12862 tokens
-### check 5/5 at 05:29
-  dup: nothing new ()
-Skipped duplicate (L'Express): World Knits : Les employés manifestent devant le Bureau du travail == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
-  not news (portrait/lifestyle): Questions à…  Jean Claude : «Les municipalités sont devenues des antennes du gouvernement central»
-Skipped foreign news (L'Express): Questions à…  Jean Claude : «Les municipalités sont devenues des antennes du gouvernement central»
-  dup: nothing new (Полиция в Пайях: кража бананов у женщины-полицейской на сумму 1000 рупий и повреждение забора на 10 000 рупий; подозреваемый был замечен камерой наблю)
-Skipped duplicate (Le Mauricien): PAILLES : Des bananes volées chez une policière == Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
-  not news (portrait/lifestyle): Girija Banymandhub-Teeluck : «Et si nous commencions par nous donner la permission nous-mêmes ?»
-Skipped foreign news (L'Express): Girija Banymandhub-Teeluck : «Et si nous commencions par nous donner la permission nous-mêmes ?»
-LLM usage this run: 4 requests, 7697 tokens
+Skipped duplicate (Defimedia): Météo : le mercure grimpera jusqu’à 37 °C ce jeudi == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
+LLM usage this run: 6 requests, 8987 tokens
