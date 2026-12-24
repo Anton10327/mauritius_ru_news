@@ -39,3 +39,15 @@ Skipped duplicate (Wazaa): Île Maurice : Pannes d’électricité et restrictio
   dup: nothing new ()
 Skipped duplicate (Defimedia): Hygiène et désinfection : le manque de moyens décrié == Общественное здравоохранение: в больницах супербактерии становятся эндемичными
 LLM usage this run: 8 requests, 11368 tokens
+### check 4/5 at 00:48
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup: nothing new ()
+Skipped duplicate (L'Express): Précarité à Anba Larivier l Le ministre Mohamed : «Notre objectif est d’éliminer définitiv == Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
+  not about Mauritius: Le 24 décembre 1814, le traité de Gand ouvre la paix entre Londres et Washington
+Skipped foreign news (Inside News): Le 24 décembre 1814, le traité de Gand ouvre la paix entre Londres et Washington
+  dup check: new (Введены новые санкции для операторов недвижимости без регистрации: до Rs 100 000 штрафа и два года тюрьмы; установлен срок подачи заявок на регистраци)
+  proofread: 
+Posted (Inside News): Недвижимость на Маврикии: штраф до 100 000 рупий для незарегистрированных операторов
+  dup: nothing new ()
+Skipped duplicate (L'Express): Repas de Noël : Quand les traditions culinaires fusionnent avec les saveurs locales == Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
+LLM usage this run: 6 requests, 9837 tokens
