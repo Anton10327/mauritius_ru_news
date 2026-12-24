@@ -1,58 +1,12 @@
-### check 1/5 at 00:53
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Après des semaines d’attente : Rodrigues subit 2 jours de pluies intenses == Rodrigues: предупреждение о сильных дождях действует до 18:00 вторника
-GigaChat balance: GigaChat-Max 23,843,934, GigaChat 249,589,075, GigaChat-Ultra 42,167,749, GigaChat-Pro 33,669,416; 300 days to go
-  dup check: new (Агентство по контролю за наркотиками (NADC) предупреждает о таблетках экстази с высокой концентрацией, которые могут вызвать тяжелое отравление и смер)
+### check 1/5 at 05:13
+  dup check: new (Организация Maison Dawah объявила о сборе и раздаче продовольственных наборов стоимостью 1500 рупий для 300 нуждающихся семей. Сбор проходит в Port-Lo)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Наркотики: NADC предупреждает о появлении на Маврикии таблеток экстази с высокой концентрацией
-  dup check: new (В статье сообщается о рекордной температуре 36,9 °C в Riche-Terre и других максимальных температурах по острову (Port-Louis — 36 °C, Riche-en-Eau — 35)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
+Failed to post https://www.lemauricien.com/actualites/societe/solidarite-maison-dawah-des-colis-alimentaires-distribues-a-300-familles/726395/: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)
   dup: nothing new ()
-Skipped duplicate (Defimedia): World Knits : Chetan Baboolall dénonce une situation « critique » == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
-LLM usage this run: 8 requests, 12477 tokens
-### check 2/5 at 00:57
+Skipped duplicate (Defimedia): Accident mortel : Antoine Seerunghen, 59 ans, tué sur le chemin du travail == Tamarina: мотоциклист погиб в столкновении с грузовиком
   dup: nothing new ()
-Skipped duplicate (Defimedia): Réseau électrique sous pression : Patrick Assirvaden appelle à réduire la consommation == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
-  dup: nothing new ()
-Skipped duplicate (Defimedia): World Knits : plus de Rs 1 million récoltées grâce à l’élan de solidarité sur Radio Plus == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice face à d’éventuels changements dans la distribution d’eau alors que la séchere == Засуха: Navin Ramgoolam обратится к нации в 20:00
-  dup: nothing new (Упоминание новой формы мошенничества и призыв полиции к бдительности через сообщение сержанта Моте; ранее MBA уже призывала к осторожности в связи с о)
-Skipped duplicate (Le Mauricien): Nouvelle forme d’escroquerie : la police appelle à la vigilance == Мошенничество в интернете на Маврикии: 24-летний итальянец заявляет о потере 230 000 рупий
-LLM usage this run: 4 requests, 5251 tokens
-### check 3/5 at 01:01
-  dup: nothing new (Radio Plus organise un déjeuner et des activités pour les enfants dans le besoin le 23 décembre au Vallée Advenature Park.)
-Skipped duplicate (Defimedia): [En Images] Radio Plus offre un moment de bonheur aux enfants dans le besoin == Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Faux policiers, fausses contraventions : attention à cette nouvelle arnaque == Фиктивный штраф и поддельный ордер на арест: 84-летнего пенсионера обманули на 12 000 рупи
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Les employés de World Knits : « Nou pa pou kile tan ki nou pa gagn la zistis » == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
-  dup check: new (В статье приведены новые данные о сумме наличных денег в обращении на Маврикии: Rs 73,87 млрд по состоянию на ноябрь 2026 года и рост на 9% за год; та)
-Posted (Defimedia): Денежная масса в обращении: на Маврикии в обращении находится 73,87 млрд рупий в банкнотах и монетах
-LLM usage this run: 6 requests, 8074 tokens
-### check 4/5 at 01:05
-  dup check: new (В статье говорится о текущей острой нехватке воды в Триоле: у примерно сотни семей нет доступа к воде, жители вынуждены собирать воду для утренних нуж)
-  proofread: 
-Posted (Le Mauricien): НЕХВАТКА ВОДЫ: в Triolet нарастает недовольство
-  dup check: new (Призыв ограничить потребление электроэнергии с 18:00 до 21:30 из-за жары и нагрузки на сеть; рекомендации для домохозяйств по настройке кондиционеров,)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Integrated, Electricity
-  leftovers fixed by GigaChat-3-Pro; still left: Integrated, Electricity
-Posted (Le Mauricien): Волна жары: призыв сократить потребление электроэнергии с 18:00 до 21:30
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Prévisions - Croissance : statistics Mauritius maintient le cap des 3 % pour 2026 == Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
-  not news (portrait/lifestyle): Papa Nowèl par Serge Restog
-Skipped foreign news (Le Mauricien): Papa Nowèl par Serge Restog
-LLM usage this run: 9 requests, 14170 tokens
-### check 5/5 at 01:09
-  not about Mauritius: RELIGION  :Noël, chemin d’humilité et d’amour
-Skipped foreign news (Le Mauricien): RELIGION  :Noël, chemin d’humilité et d’amour
-  dup: nothing new ()
-Skipped duplicate (Defimedia): World Knits : Rama Valayden dénonce l’«inaction» de Reza Uteem et réclame une table ronde == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
-  dup check: new (В статье приведены новые макроэкономические прогнозы по инвестициям на 2026 год: ожидаемое сокращение инвестиций в целом на 0,5% (без учёта самолётов )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): К более чем 175 млрд рупий инвестиций в этом году
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Alerte jaune au CEB : un nouveau pic de consommation attendu ce soir == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
-LLM usage this run: 6 requests, 11017 tokens
+Skipped duplicate (Defimedia): Fortes chaleurs : des températures supérieures à la normale jusqu’à samedi == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
+  dup check: new ()
+  not news (portrait/lifestyle): Les rues de Port-Louis s’animent et prennent des airs de fête
+Skipped foreign news (Le Mauricien): Les rues de Port-Louis s’animent et prennent des airs de fête
+LLM usage this run: 7 requests, 11542 tokens
