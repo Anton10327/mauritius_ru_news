@@ -32,3 +32,14 @@ Skipped duplicate (Le Mauricien): Zone Economique Exclusive — SAISIE DE 331 KI
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): La caricature du Mauricien du 23 décembre 2026 == Волна жары: призыв сократить потребление электроэнергии с 18:00 до 21:30
 LLM usage this run: 4 requests, 4068 tokens
+### check 4/5 at 11:41
+Posted (Defimedia): Политика: бывший депутат Jean-Claude Barbier объявил о возвращении на политическую арену
+  dup check: new (В статье описываются экологические мероприятия для детей в Port-Louis во время праздников: раздача растений, рождественские подарки, макияж и музыкаль)
+  foreign words left: Minister
+  leftovers fixed by GigaChat-3-Pro; still left: Minister
+Posted (Le Mauricien): Новогодние торжества: помимо подарков — научиться беречь природу
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): BASKET-BALL – AfroBasket U16 2027 (Éliminatoires Zone 7) – Maurice sur le podium, Madagasc == Баскетбол — Афробаскет U16: полезный опыт для маврикийцев
+  dup: nothing new ()
+Skipped duplicate (L'Express): Près de 37 °C : La chaleur persiste == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
+LLM usage this run: 8 requests, 12764 tokens
