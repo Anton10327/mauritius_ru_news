@@ -24,3 +24,13 @@ Posted (Defimedia): Операции против наркотиков в Mahéb
   not about Mauritius: [Blog] Pray for the Children of Palestine... Oh God! Please! Please!
 Skipped foreign news (Defimedia): [Blog] Pray for the Children of Palestine... Oh God! Please! Please!
 LLM usage this run: 10 requests, 18555 tokens
+### check 3/5 at 19:11
+  dup check: new (Ashraff Peerbaccus был вызван в CCID; полиция организует ускоренную процедуру для легализации сбора средств для работников World Knits; дата подачи до)
+Posted (Defimedia): World Knits: Ashraff Peerbaccus вызван в CCID, сбор средств должен быть узаконен в понедельник
+  dup: nothing new ()
+Skipped duplicate (Defimedia): À Cascavelle : un motocycliste de 59 ans tué dans une collision avec un camion == Tamarina: мотоциклист погиб в столкновении с грузовиком
+  dup: nothing new ()
+Skipped duplicate (Inside News): Acheter des euros à Maurice : combien coûtent réellement vos devises avant les fêtes ? == ПЕНСИЯ ПО СТАРОСТИ: зарегистрировано 9 883 заявки за январь
+  dup: nothing new ()
+Skipped duplicate (Defimedia): World Knits : Ashraff Peerbaccus promet une répartition équitable des fonds collectés entr == World Knits: Ashraff Peerbaccus вызван в CCID, сбор средств должен быть узаконен в понедел
+LLM usage this run: 6 requests, 8384 tokens
