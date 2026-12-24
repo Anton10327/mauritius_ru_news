@@ -1,65 +1,13 @@
-### check 1/5 at 19:03
-New source Le Mauricien: skipped backlog, posting newest only
-  not about Mauritius: Palestine : Abbas et Macron s’entretiennent par téléphone des derniers développements dans la région
-Skipped foreign news (Defimedia): Palestine : Abbas et Macron s’entretiennent par téléphone des derniers développements dans la région
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : jusqu’à 37 °C attendus à Maurice pour Noël == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
-  dup check: new (В статье говорится о том, что спрос на электроэнергию в Маврикии растёт быстрее ожидаемого и уже не могут быть удовлетворены около 23 МВт из-за ограни)
+### check 1/5 at 00:36
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup check: new (Около 500 сотрудников компании La Tour Koenig не получили зарплату и годовой бонус; адвокат Rama Valayden обратился к министру труда Reza Uteem с прос)
+GigaChat balance: GigaChat-Ultra 42,055,665, GigaChat-Pro 33,556,673, GigaChat-Max 23,843,934, GigaChat 249,589,075; 299 days to go
+  proofread: Валайден → Валайден
+Posted (Defimedia): La Tour Koenig: около 500 сотрудников без зарплаты и годовой премии, Valayden обращается к Uteem
+  dup check: new (В статье приведены свежие данные по занятости и безработице на Маврикии за третий квартал 2026 года: число занятых — 550 400 (снижение на 1,1% к треть)
+Posted (Defimedia): Рынок труда: 550 400 маврикийцев заняты, 30 900 — безработные
+  dup check: new (Прогнозируется сокращение активности экспортно-ориентированных предприятий на 6,2% в 2026 году и потеря 2 075 рабочих мест за год до июня 2026 года; э)
+Posted (Inside News): Экспортно-ориентированная промышленность: минус 2075 рабочих мест за год к июню, спад активности на 6,2% в 2026 году
   proofread: edit rejected (changed numbers, names or length)
-Failed to post https://defimedia.info/plan-strategique-2026-2030-le-ceb-face-une-demande-qui-le-depasse: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-  dup check: new ()
-  not news (portrait/lifestyle): Messes de Noël à Maurice : la veillée de Vacoas à 19 h et les contacts utiles des paroisses
-Skipped foreign news (Inside News): Messes de Noël à Maurice : la veillée de Vacoas à 19 h et les contacts utiles des paroisses
-LLM usage this run: 7 requests, 13977 tokens
-### check 2/5 at 19:07
-  dup check: new (В статье говорится о том, что спрос на электроэнергию в Маврикии растёт быстрее ожидаемого: около 23 МВт новой нагрузки не могут быть покрыты из-за су)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
-  proofread: 
-Posted (Defimedia): Утечка в резервуаре La Ferme: 38-летний производитель кресс-салата отрицает любые манипуляции с задвижкой
-  dup check: new (Операция AD SU в Махебурге и на Западе: 8 арестов, изъятие наркотиков, денег и ювелирных изделий; подробности об арестах, количестве изъятых веществ и)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Операции против наркотиков в Mahébourg и на западе: восемь арестов, изъятия наркотиков, денег и ювелирных изделий
-  dup check: new (В статье говорится о тяжёлом положении детей в Газе и приводятся новые данные от гуманитарных организаций (IRC, Save the Children UK) — более полумилл)
-  not about Mauritius: [Blog] Pray for the Children of Palestine... Oh God! Please! Please!
-Skipped foreign news (Defimedia): [Blog] Pray for the Children of Palestine... Oh God! Please! Please!
-LLM usage this run: 10 requests, 18555 tokens
-### check 3/5 at 19:11
-  dup check: new (Ashraff Peerbaccus был вызван в CCID; полиция организует ускоренную процедуру для легализации сбора средств для работников World Knits; дата подачи до)
-Posted (Defimedia): World Knits: Ashraff Peerbaccus вызван в CCID, сбор средств должен быть узаконен в понедельник
-  dup: nothing new ()
-Skipped duplicate (Defimedia): À Cascavelle : un motocycliste de 59 ans tué dans une collision avec un camion == Tamarina: мотоциклист погиб в столкновении с грузовиком
-  dup: nothing new ()
-Skipped duplicate (Inside News): Acheter des euros à Maurice : combien coûtent réellement vos devises avant les fêtes ? == ПЕНСИЯ ПО СТАРОСТИ: зарегистрировано 9 883 заявки за январь
-  dup: nothing new ()
-Skipped duplicate (Defimedia): World Knits : Ashraff Peerbaccus promet une répartition équitable des fonds collectés entr == World Knits: Ashraff Peerbaccus вызван в CCID, сбор средств должен быть узаконен в понедел
-LLM usage this run: 6 requests, 8384 tokens
-### check 4/5 at 19:15
-  dup check: new (Renganaden Padayachy получил разрешение на поездку в Дубай несмотря на временный запрет и обвинение в заговоре с целью мошенничества; ранее он подал з)
-  proofread: Девинаш Узагир → Девинаш Узагир
-Posted (Defimedia): Под запретом на выезд: Renganaden Padayachy разрешили поездку в Дубай
-  dup check: new (Усиление полицейского присутствия в местах массового скопления людей во время праздников — это новая информация о мерах безопасности, не дублирующая р)
-  foreign words left: Police, Office
-  leftovers fixed by GigaChat-3-Pro; still left: Police, Office
-Posted (Defimedia): Безопасность в праздники: полиция усиливает присутствие в местах массового скопления людей
-  dup: nothing new ()
-Skipped duplicate (Defimedia): World Knits : Rama Valayden répond à Aadil Ameer Meea et réclame la publication de l’accor == World Knits: Ashraff Peerbaccus вызван в CCID, сбор средств должен быть узаконен в понедел
-  dup check: new (Мать Джеффа Акселя Перрина подала иск на 100 млн рупий против государства и нескольких органов после смерти её сына в тюрьме. В документе указаны конк)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Смерть в тюрьме: мать Jeff Axel Perrine требует 100 млн рупий
-LLM usage this run: 11 requests, 16212 tokens
-### check 5/5 at 19:19
-  dup check: new ()
-  proofread by qwen/qwen3.8-27b
-  proofread: Курон → Couronne
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Inside News): Тайный совет: разъяснён отказ в удовлетворении ходатайства генпрокурора по делу Couronne
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice : 326 chiens importés pour 6,25 millions de roupies mauriciennes en 11 mois, f == За одиннадцать месяцев: Маврикий импортировал 326 собак на сумму 6,25 млн рупий
-  dup check: new (Publication des états financiers de la Banque de Maurice (exercice clos 30 juin 2026) au Government Gazette du 12 décembre 2026, montrant que la filia)
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Финансовая отчётность: MIC концентрирует основные уязвимости баланса Банка Маврикия
-  dup check: new (Explanation of how the Public Holidays Act (article 5) handles judicial or administrative deadlines that fall on a public holiday, specifically Christ)
-  not news (portrait/lifestyle): Justice : une échéance judiciaire tombe le jour de Noël, que prévoit la loi ?
-Skipped foreign news (Inside News): Justice : une échéance judiciaire tombe le jour de Noël, que prévoit la loi ?
-LLM usage this run: 9 requests, 16819 tokens
+Posted (Defimedia): Видео богохульного содержания в соцсетях: арестована 40-летняя женщина
+LLM usage this run: 11 requests, 19076 tokens
