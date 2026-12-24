@@ -26,3 +26,13 @@ Posted (L'Express): Вопросы к… д-ру Fayzal Sulliman: «NADC дол�
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (Defimedia): [В фотографиях] Убийство Divesh Ramadoo: марш в белом с требованием справедливости
 LLM usage this run: 12 requests, 20340 tokens
+### check 3/5 at 05:21
+  dup: nothing new ()
+Skipped duplicate (L'Express): Bilan des ministères l  Du test de 2027 à Vision 2050 : Une année de réformes à confirmer == Maurice Vision 2050: десять мер, четыре года результатов под контролем
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Météo : des conditions torrides jusqu’au samedi 26 décembre == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : «  PE SANTI NOU TOUFE EK SA SALER LA  » == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
+  dup: nothing new ()
+Skipped duplicate (L'Express): «Africa Banking Survey» : KPMG examine le rôle de Maurice dans le financement de l’expansi == Парламентский итог: 37 заседаний, 28 принятых законопроектов и 32 срочных вопроса
+LLM usage this run: 4 requests, 5401 tokens
