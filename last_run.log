@@ -10,3 +10,19 @@ Skipped duplicate (Defimedia): Fortes chaleurs : des températures supérieures 
   not news (portrait/lifestyle): Les rues de Port-Louis s’animent et prennent des airs de fête
 Skipped foreign news (Le Mauricien): Les rues de Port-Louis s’animent et prennent des airs de fête
 LLM usage this run: 7 requests, 11542 tokens
+### check 2/5 at 05:17
+  dup check: new (Maison Dawah запускает проект по раздаче продуктовых наборов на сумму 1500 рупий для 300 нуждающихся семей; сбор продуктов начался в воскресенье и про)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Dan, Pov
+  leftovers fixed by GigaChat-3-Pro; still left: Dan, Pov
+Posted (Le Mauricien): СОЛИДАРНОСТЬ — Maison Dawah: продуктовые наборы для 300 семей
+  dup check: new (В статье приведены новые данные по импорту собак на Маврикий: 326 собак за 11 месяцев 2026 года на сумму Rs 6,25 млн, рост импорта с 290 в 2024 году д)
+  proofread: 
+Posted (Defimedia): За одиннадцать месяцев: Маврикий импортировал 326 собак на сумму 6,25 млн рупий
+  proofread: д-р Файзала Суллимана → д-ра Файзала Суллимана
+Posted (L'Express): Вопросы к… д-ру Fayzal Sulliman: «NADC должна усилить компетенции в токсикологии, эпидемиологии и анализе данных здравоохранения»
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Justice, to, La, vérité, bizin, triompher
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): [В фотографиях] Убийство Divesh Ramadoo: марш в белом с требованием справедливости
+LLM usage this run: 12 requests, 20340 tokens
