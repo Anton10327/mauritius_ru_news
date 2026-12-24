@@ -1,56 +1,13 @@
-### check 1/5 at 11:29
-New source Inside News: skipped backlog, posting newest only
+### check 1/5 at 19:03
+New source Le Mauricien: skipped backlog, posting newest only
+  not about Mauritius: Palestine : Abbas et Macron s’entretiennent par téléphone des derniers développements dans la région
+Skipped foreign news (Defimedia): Palestine : Abbas et Macron s’entretiennent par téléphone des derniers développements dans la région
   dup: nothing new ()
-Skipped duplicate (Wazaa): Monnaie en circulation à Maurice atteint un record de 73,87 milliards de roupies, les bill == Денежная масса в обращении: на Маврикии в обращении находится 73,87 млрд рупий в банкнотах
-  dup check: new (Patrick Belcourt (En Avant Moris) выражает обеспокоенность наличием 80 вакантных мест в своей муниципальной администрации и призывает министров принят)
+Skipped duplicate (Defimedia): Météo : jusqu’à 37 °C attendus à Maurice pour Noël == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
+  dup check: new (В статье говорится о том, что спрос на электроэнергию в Маврикии растёт быстрее ожидаемого и уже не могут быть удовлетворены около 23 МВт из-за ограни)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Праздники в конце года: Patrick Belcourt призывает правительство заполнить вакантные должности
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice évite de justesse une coupure de courant alors que la demande d’électricité at == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : le mercure grimpera jusqu’à 37 °C ce jeudi == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
-LLM usage this run: 6 requests, 8987 tokens
-### check 2/5 at 11:33
+Failed to post https://defimedia.info/plan-strategique-2026-2030-le-ceb-face-une-demande-qui-le-depasse: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
   dup check: new ()
-  not about Mauritius: Sommet de l’AES : la France « va vous entraîner dans sa chute », lance le président du Burkina Faso 
-Skipped foreign news (Defimedia): Sommet de l’AES : la France « va vous entraîner dans sa chute », lance le président du Burkina Faso 
-  not news (portrait/lifestyle): RENCONTRE :  Les pas solidaires d’une Mère Noël artiste
-Skipped foreign news (Le Mauricien): RENCONTRE :  Les pas solidaires d’une Mère Noël artiste
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Météo Maurice – Une journée particulièrement chaude == Утечка воды в La Ferme: перебои затронули пять регионов
-  dup check: new (Арестован новый подозреваемый Ali Asghar Wahedally за мошенничество под видом полицейского через WhatsApp; изъяты ножи; операция проведена сотрудникам)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Camp-Levieux: мужчина задержан за то, что выдавал себя за полицейского в WhatsApp
-LLM usage this run: 7 requests, 13293 tokens
-### check 3/5 at 11:37
-  dup: nothing new ()
-Skipped duplicate (Defimedia): World Knits : Aadil Ameer Meea répond à Rama Valayden == World Knits: более 90 000 рупий собрано за пять дней в фонд солидарности, акция протеста з
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Coupures d'électricité : le CEB écarte tout délestage malgré un pic de 605,6 MW == Электроэнергия: зафиксирован пиковый спрос в 578,3 МВт в понедельник вечером
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Zone Economique Exclusive — SAISIE DE 331 KILOS DE DROGUE — Le PM : « Les retombées de la  == Navin Ramgoolam: «Одной лишь технологии недостаточно для обеспечения морской безопасности»
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): La caricature du Mauricien du 23 décembre 2026 == Волна жары: призыв сократить потребление электроэнергии с 18:00 до 21:30
-LLM usage this run: 4 requests, 4068 tokens
-### check 4/5 at 11:41
-Posted (Defimedia): Политика: бывший депутат Jean-Claude Barbier объявил о возвращении на политическую арену
-  dup check: new (В статье описываются экологические мероприятия для детей в Port-Louis во время праздников: раздача растений, рождественские подарки, макияж и музыкаль)
-  foreign words left: Minister
-  leftovers fixed by GigaChat-3-Pro; still left: Minister
-Posted (Le Mauricien): Новогодние торжества: помимо подарков — научиться беречь природу
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): BASKET-BALL – AfroBasket U16 2027 (Éliminatoires Zone 7) – Maurice sur le podium, Madagasc == Баскетбол — Афробаскет U16: полезный опыт для маврикийцев
-  dup: nothing new ()
-Skipped duplicate (L'Express): Près de 37 °C : La chaleur persiste == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
-LLM usage this run: 8 requests, 12764 tokens
-### check 5/5 at 11:45
-  dup check: new (В статье анонсированы новые заголовки и темы номера: 1) статья о ситуации с увольнениями и программой 'Workfare Programme'; 2) материал о проекте выку)
-  not news (portrait/lifestyle): Les grands titres de l'express de ce jeudi 24 décembre 2026
-Skipped foreign news (L'Express): Les grands titres de l'express de ce jeudi 24 décembre 2026
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): RELIGION | DIOCÈSE DE PORT-LOUIS — Noël, un appel à la solidarité == Рождество солидарности и экологии на эспланаде здания Renganaden Seeneevassen в Port-Louis
-  not about Mauritius: [Blog] Prompting is a way of thinking, not just giving orders
-Skipped foreign news (Defimedia): [Blog] Prompting is a way of thinking, not just giving orders
-  proofread: 
-Posted (Defimedia): Ещё десять деревенских советов: строим ли мы «умный остров» или ещё больше дробим Маврикий?
-LLM usage this run: 6 requests, 11311 tokens
+  not news (portrait/lifestyle): Messes de Noël à Maurice : la veillée de Vacoas à 19 h et les contacts utiles des paroisses
+Skipped foreign news (Inside News): Messes de Noël à Maurice : la veillée de Vacoas à 19 h et les contacts utiles des paroisses
+LLM usage this run: 7 requests, 13977 tokens
