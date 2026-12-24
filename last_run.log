@@ -51,3 +51,15 @@ Posted (Inside News): Недвижимость на Маврикии: штраф
   dup: nothing new ()
 Skipped duplicate (L'Express): Repas de Noël : Quand les traditions culinaires fusionnent avec les saveurs locales == Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
 LLM usage this run: 6 requests, 9837 tokens
+### check 5/5 at 00:52
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Паломничества Thaipoosam Cavadee и Maha Shivaratri 2027: подготовка к передвижениям верующих набирает обороты
+  dup: nothing new ()
+Skipped duplicate (L'Express): Comptes nationaux l Croissance en 2026 : Maurice ralentit à 3 %, le textile et la construc == Экспортно-ориентированная промышленность: минус 2075 рабочих мест за год к июню, спад акти
+  dup check: new (В статье впервые упоминается Audrey Hardy и её организация NouZanimo Humane Trust, а также их призыв к защите животных от фейерверков в период праздни)
+  not news (portrait/lifestyle): Pétards et feux d’artifice : Audrey Hardy appelle à protéger les animaux
+Skipped foreign news (Defimedia): Pétards et feux d’artifice : Audrey Hardy appelle à protéger les animaux
+  dup: nothing new ()
+Skipped duplicate (Inside News): Shanghai à Noël : trois choses à préparer avant de sortir de l’aéroport == Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
+LLM usage this run: 6 requests, 10676 tokens
