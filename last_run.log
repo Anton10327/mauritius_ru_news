@@ -48,3 +48,18 @@ Skipped duplicate (Defimedia): World Knits : Rama Valayden répond à Aadil Amee
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Смерть в тюрьме: мать Jeff Axel Perrine требует 100 млн рупий
 LLM usage this run: 11 requests, 16212 tokens
+### check 5/5 at 19:19
+  dup check: new ()
+  proofread by qwen/qwen3.8-27b
+  proofread: Курон → Couronne
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Inside News): Тайный совет: разъяснён отказ в удовлетворении ходатайства генпрокурора по делу Couronne
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Île Maurice : 326 chiens importés pour 6,25 millions de roupies mauriciennes en 11 mois, f == За одиннадцать месяцев: Маврикий импортировал 326 собак на сумму 6,25 млн рупий
+  dup check: new (Publication des états financiers de la Banque de Maurice (exercice clos 30 juin 2026) au Government Gazette du 12 décembre 2026, montrant que la filia)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Финансовая отчётность: MIC концентрирует основные уязвимости баланса Банка Маврикия
+  dup check: new (Explanation of how the Public Holidays Act (article 5) handles judicial or administrative deadlines that fall on a public holiday, specifically Christ)
+  not news (portrait/lifestyle): Justice : une échéance judiciaire tombe le jour de Noël, que prévoit la loi ?
+Skipped foreign news (Inside News): Justice : une échéance judiciaire tombe le jour de Noël, que prévoit la loi ?
+LLM usage this run: 9 requests, 16819 tokens
