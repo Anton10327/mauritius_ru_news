@@ -43,3 +43,14 @@ Skipped duplicate (Le Mauricien): BASKET-BALL – AfroBasket U16 2027 (Éliminat
   dup: nothing new ()
 Skipped duplicate (L'Express): Près de 37 °C : La chaleur persiste == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
 LLM usage this run: 8 requests, 12764 tokens
+### check 5/5 at 11:45
+  dup check: new (В статье анонсированы новые заголовки и темы номера: 1) статья о ситуации с увольнениями и программой 'Workfare Programme'; 2) материал о проекте выку)
+  not news (portrait/lifestyle): Les grands titres de l'express de ce jeudi 24 décembre 2026
+Skipped foreign news (L'Express): Les grands titres de l'express de ce jeudi 24 décembre 2026
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): RELIGION | DIOCÈSE DE PORT-LOUIS — Noël, un appel à la solidarité == Рождество солидарности и экологии на эспланаде здания Renganaden Seeneevassen в Port-Louis
+  not about Mauritius: [Blog] Prompting is a way of thinking, not just giving orders
+Skipped foreign news (Defimedia): [Blog] Prompting is a way of thinking, not just giving orders
+  proofread: 
+Posted (Defimedia): Ещё десять деревенских советов: строим ли мы «умный остров» или ещё больше дробим Маврикий?
+LLM usage this run: 6 requests, 11311 tokens
