@@ -23,3 +23,14 @@ Posted (Defimedia): Constance: 36-летняя мотоциклистка пок
   not news (portrait/lifestyle): Khalil Elahee : «Il faut refroidir intelligemment, pas davantage»
 Skipped foreign news (Defimedia): Khalil Elahee : «Il faut refroidir intelligemment, pas davantage»
 LLM usage this run: 9 requests, 14423 tokens
+### check 3/5 at 00:23
+  dup check: new ()
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Изъятие 331,87 кг кристаллического метамфетамина: «провокационные» надписи на посылках с наркотиками вызывают вопросы
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): АФРИКА — Платформа финансирования: Маврикий и группа Dangote изучают стратегическое партнёрство
+  dup: nothing new (Организация мастер-класса по приготовлению сэндвичей и визит Деда Мороза для детей в Britannia под эгидой An Angel Platform и других организаций; цель)
+Skipped duplicate (Inside News): À Britannia, des enfants apprennent à grandir dans un esprit de partage == Наркотики: NADC предупреждает о появлении на Маврикии таблеток экстази с высокой концентра
+  not news (portrait/lifestyle): [En images] Noël au bord de la mer à Trou-aux-Biches et Mont-Choisy
+Skipped foreign news (Defimedia): [En images] Noël au bord de la mer à Trou-aux-Biches et Mont-Choisy
+LLM usage this run: 7 requests, 12549 tokens
