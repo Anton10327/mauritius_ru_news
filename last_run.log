@@ -43,3 +43,14 @@ Posted (L'Express): Праздничный период: поставки нап
   dup check: new (В статье говорится о том, что Маврикий остаётся освобождённым от виз в Шенгенской зоне, но могут появиться новые формальности. Это новая информация по)
 Posted (L'Express): Шенген: Маврикий остаётся безвизовым, но на горизонте новые формальности
 LLM usage this run: 11 requests, 18197 tokens
+### check 5/5 at 05:00
+  dup check: new (В статье говорится о запуске новой компании MED360 Ltd, которая принадлежит на 100% ассоциации Enn Rev Enn Sourir и предлагает новый подход к медицинс)
+  not news (portrait/lifestyle): Tourisme médical à Maurice : MED360 veut placer la santé des patients avant le profit
+Skipped foreign news (L'Express): Tourisme médical à Maurice : MED360 veut placer la santé des patients avant le profit
+  not about Mauritius: [Junior] Cartes de vœux : À tes ciseaux, prêt, crée !
+Skipped foreign news (L'Express): [Junior] Cartes de vœux : À tes ciseaux, prêt, crée !
+  not news (portrait/lifestyle): Noël : Bélinda Léonce donne une touche personnelle aux décorations importées
+Skipped foreign news (L'Express): Noël : Bélinda Léonce donne une touche personnelle aux décorations importées
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): AMBIANCE — À quelques heures de Noël : Entre canicule et achats de dernière minute == Засуха: Navin Ramgoolam обратится к нации в 20:00
+LLM usage this run: 5 requests, 8989 tokens
