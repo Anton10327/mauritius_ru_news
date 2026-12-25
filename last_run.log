@@ -1,53 +1,10 @@
-### check 1/5 at 11:04
-  dup check: new (Объявлено о проведении второй международной конференции по сердечно-сосудистым, почечным и метаболическим заболеваниям в октябре 2027 года на Маврикии)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Inside News): Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Police renforce les patrouilles festives dans 3 pôles clés avec tolérance zéro pour l’alco == Безопасность в праздники: полиция усиливает присутствие в местах массового скопления людей
-  dup check: new (Интервью с пострадавшей туристкой о её состоянии и опасениях по поводу лечения в Индии; дата отъезда (25 декабря) и подробности обращения в полицию 16)
-  proofread: Sandhya Faugdar → Сандхья Фогдар; Casela Nature Parks → парк Casela Nature Parks; Bambous → Бамбу
-Posted (Defimedia): Нападение гепарда в Casela Nature Parks: индийская туристка рассказала о пережитом, покидая Маврикий
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Chômage à l’Île Maurice tombe à 5,3 % et l’emploi recule de 6 000 sur l’année == Рынок труда: 550 400 маврикийцев заняты, 30 900 — безработные
-LLM usage this run: 8 requests, 12438 tokens
-### check 2/5 at 11:08
-  dup check: new (Статья рассказывает о выходе в открытый космос двух астронавтов 24 декабря для ремонта системы охлаждения на МКС и упоминает механическую проблему, тр)
-  not about Mauritius: Noël dans l’espace : 6 h 20 à l’extérieur de l’ISS, mais la réparation reste inachevée
-Skipped foreign news (Inside News): Noël dans l’espace : 6 h 20 à l’extérieur de l’ISS, mais la réparation reste inachevée
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Inside News): Путешествие в Европу: система ETIAS с 2027 года, что изменится для маврикийцев
-  dup: nothing new ()
-Skipped duplicate (Inside News): Assurances à Maurice : une taxe de 5 % dès le 1er janvier, combien allez-vous payer ? == Налоговая мера: 5%-ный налог на страховые взносы с 1 января
-  dup check: new (Прогноз температуры до 37°C на Рождество и описание погодных условий (ветер, волны) — это новые детали о погоде в день праздника, которых нет среди оп)
-Posted (Inside News): Рождество при 37 °C: сильная жара сохраняется на Маврикии
-LLM usage this run: 8 requests, 14260 tokens
-### check 3/5 at 11:12
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Banque de Maurice : bénéfice net de 5,0 milliards de roupies malgré les dépréciations MIC == Финансовая отчётность: MIC концентрирует основные уязвимости баланса Банка Маврикия
-  dup: nothing new ()
-Skipped duplicate (L'Express): Les grands titres de l'express de ce vendredi 25 décembre 2026 == Спутниковый интернет: Starlink ведёт переговоры с ICTA
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : jusqu’à 37 °C en ce jour de Noël == Рождество при 37 °C: сильная жара сохраняется на Маврикии
-  foreign words left: Maurice
-  leftovers fixed by GigaChat-3-Pro; still left: Maurice
-Posted (Le Mauricien): КООПЕРАТИВЫ: новый импульс для экономической деятельности на Rodrigues
-LLM usage this run: 6 requests, 7458 tokens
-### check 4/5 at 11:16
-Posted (Inside News): Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
-  not about Mauritius: Italie : près de 835 000 cas d’infections respiratoires en une semaine
-Skipped foreign news (Defimedia): Italie : près de 835 000 cas d’infections respiratoires en une semaine
-  not about Mauritius: Tempêtes hivernales : 22 Palestiniens morts à Gaza, tandis que les inondations menacent 400 000 autr
-Skipped foreign news (Defimedia): Tempêtes hivernales : 22 Palestiniens morts à Gaza, tandis que les inondations menacent 400 000 autr
-  dup: nothing new ()
-Skipped duplicate (Inside News): Noël, le jour où le ciel a offert à la terre ce qu’elle ne pouvait s’offrir == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
-LLM usage this run: 5 requests, 10407 tokens
-### check 5/5 at 11:20
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Météo Maurice – Chaleur persistante : jusqu’à 37°C sur les côtes == Рождество при 37 °C: сильная жара сохраняется на Маврикии
+### check 1/5 at 18:43
   not news (portrait/lifestyle): Message de Noël — Mgr Jean Michael Durhône : « Dans notre réalité mauricienne, le peuple aussi est e
 Skipped foreign news (Le Mauricien): Message de Noël — Mgr Jean Michael Durhône : « Dans notre réalité mauricienne, le peuple aussi est e
-  not about Mauritius: Covid-19 : l’OMS recommande de maintenir la composition antigénique des vaccins
-Skipped foreign news (Defimedia): Covid-19 : l’OMS recommande de maintenir la composition antigénique des vaccins
   dup: nothing new ()
-Skipped duplicate (L'Express): Températures extrêmes :  Un Noël chauffé à blanc == Рождество при 37 °C: сильная жара сохраняется на Маврикии
-LLM usage this run: 4 requests, 7812 tokens
+Skipped duplicate (Le Mauricien): Cim Finance : Faire grandir les talents et cultiver le sentiment d’appartenance == Баскетбол — Афробаскет U16: полезный опыт для маврикийцев
+  not about Mauritius: RD Congo – Au moins 115 morts dans des inondations à Kinshasa
+Skipped foreign news (Le Mauricien): RD Congo – Au moins 115 morts dans des inondations à Kinshasa
+  not about Mauritius: Noël 2026 : la foi au cœur, la famille au rendez-vous
+Skipped foreign news (Defimedia): Noël 2026 : la foi au cœur, la famille au rendez-vous
+LLM usage this run: 4 requests, 9832 tokens
