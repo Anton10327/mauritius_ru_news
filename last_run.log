@@ -13,3 +13,14 @@ Skipped duplicate (Defimedia): Consommation de fin d’année : le boni stimule 
   leftovers fixed by GigaChat-3-Pro; still left: none
 Posted (L'Express): Театр Port-Louis: долгожданное завершение работ близко
 LLM usage this run: 10 requests, 17253 tokens
+### check 2/5 at 04:48
+Posted (L'Express): ДТП в Terre-Rouge: 66-летняя Amina Mohun скончалась от полученных травм в больнице
+  dup check: new (Упоминается конкретная группа работников (около 15 человек), уволенных в сентябре из ресторана в регионе Мока и ожидающих участия в программе Workfare)
+  proofread: «Workfare Programme» → «программе Workfare Programme»
+Posted (L'Express): Работа: уволенные в сентябре, они всё ещё ждут «Workfare Programme»
+  dup: nothing new ()
+Skipped duplicate (L'Express): Accident mortel à Clarence  : Un motocycliste de 59 ans perd la vie == ДТП в Terre-Rouge: 66-летняя Amina Mohun скончалась от полученных травм в больнице
+  dup check: new (Статья рассказывает о миссии Apollo 8 — первом полёте людей вокруг Луны 24 декабря 1968 года. Это историческое событие не связано с ранее опубликованн)
+  not about Mauritius: Le 24 décembre 1968, le premier réveillon autour de la Lune
+Skipped foreign news (Inside News): Le 24 décembre 1968, le premier réveillon autour de la Lune
+LLM usage this run: 8 requests, 14743 tokens
