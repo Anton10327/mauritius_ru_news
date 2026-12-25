@@ -32,3 +32,12 @@ Skipped duplicate (Defimedia): Météo : jusqu’à 37 °C en ce jour de Noël =
   leftovers fixed by GigaChat-3-Pro; still left: Maurice
 Posted (Le Mauricien): КООПЕРАТИВЫ: новый импульс для экономической деятельности на Rodrigues
 LLM usage this run: 6 requests, 7458 tokens
+### check 4/5 at 11:16
+Posted (Inside News): Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
+  not about Mauritius: Italie : près de 835 000 cas d’infections respiratoires en une semaine
+Skipped foreign news (Defimedia): Italie : près de 835 000 cas d’infections respiratoires en une semaine
+  not about Mauritius: Tempêtes hivernales : 22 Palestiniens morts à Gaza, tandis que les inondations menacent 400 000 autr
+Skipped foreign news (Defimedia): Tempêtes hivernales : 22 Palestiniens morts à Gaza, tandis que les inondations menacent 400 000 autr
+  dup: nothing new ()
+Skipped duplicate (Inside News): Noël, le jour où le ciel a offert à la terre ce qu’elle ne pouvait s’offrir == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
+LLM usage this run: 5 requests, 10407 tokens
