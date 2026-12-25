@@ -20,3 +20,14 @@ Posted (Defimedia): Результаты экзаменов SC: кандидат
   dup: nothing new ()
 Skipped duplicate (Defimedia): Noël : ces secteurs qui resteront en activité ce vendredi 25 décembre == Рождество при 37 °C: сильная жара сохраняется на Маврикии
 LLM usage this run: 7 requests, 10452 tokens
+### check 3/5 at 18:51
+  proofread: Suttyhudeo Tengur → Suttyhudeo Tengur (имя не требует перевода); Price Stabilisation Fund → Price Stabilization Fund (корректное написание по-русски); Observatoire des prix → Обсерватория цен (перевод названия организации); ministère du Commerce et de la Protection des consommateurs → Министерство т
+Posted (Le Mauricien): АРЕК: миллиарды на субсидии, но потребители продолжают страдать
+  dup: nothing new ()
+Skipped duplicate (Inside News): À Port-Louis, les enfants découvrent un Noël qui prend soin de la planète == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
+  dup check: new (Указан новый прогнозируемый пик потребления электроэнергии до 600 МВт к 27 декабря и конкретный пик 565,7 МВт 24 декабря при температуре 29,8 °C и вла)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Спрос на электроэнергию: Central Electricity Board (CEB) в сложной ситуации из-за высоких пиков потребления
+  dup check: new (Случай изъятия 101 кг каннабиса из Индии с арестом двух подозреваемых и поиском других; стоимость груза — Rs 300 млн.)
+Posted (Defimedia): Изъятие 101 кг каннабиса из Индии: задержаны двое подозреваемых
+LLM usage this run: 9 requests, 12954 tokens
