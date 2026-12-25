@@ -1,65 +1,15 @@
-### check 1/5 at 00:36
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup check: new (Около 500 сотрудников компании La Tour Koenig не получили зарплату и годовой бонус; адвокат Rama Valayden обратился к министру труда Reza Uteem с прос)
-GigaChat balance: GigaChat-Ultra 42,055,665, GigaChat-Pro 33,556,673, GigaChat-Max 23,843,934, GigaChat 249,589,075; 299 days to go
-  proofread: Валайден → Валайден
-Posted (Defimedia): La Tour Koenig: около 500 сотрудников без зарплаты и годовой премии, Valayden обращается к Uteem
-  dup check: new (В статье приведены свежие данные по занятости и безработице на Маврикии за третий квартал 2026 года: число занятых — 550 400 (снижение на 1,1% к треть)
-Posted (Defimedia): Рынок труда: 550 400 маврикийцев заняты, 30 900 — безработные
-  dup check: new (Прогнозируется сокращение активности экспортно-ориентированных предприятий на 6,2% в 2026 году и потеря 2 075 рабочих мест за год до июня 2026 года; э)
-Posted (Inside News): Экспортно-ориентированная промышленность: минус 2075 рабочих мест за год к июню, спад активности на 6,2% в 2026 году
+### check 1/5 at 04:44
+  dup check: new (Открытие полностью переосмысленного музея L'Aventure du Sucre в 2026 году с новым маршрутом на площади более 5 000 м², охватывающим историю Маврикия о)
+  not news (portrait/lifestyle): L'Aventure du Sucre : Un musée repensé pour redécouvrir l'histoire de Maurice
+Skipped foreign news (L'Express): L'Aventure du Sucre : Un musée repensé pour redécouvrir l'histoire de Maurice
+  dup check: new (Работники World Knits провели акцию протеста перед министерством труда 23 декабря из-за невыплаты зарплаты и неопределённости будущего; ранее публиков)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Видео богохульного содержания в соцсетях: арестована 40-летняя женщина
-LLM usage this run: 11 requests, 19076 tokens
-### check 2/5 at 00:40
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup check: new (Le ministère annonce la reprise du pompage à Tamarind Falls avec deux nouvelles pompes installées les 22 et 23 décembre, permettant de mobiliser envir)
-Posted (Defimedia): Вода и электричество: Министерство энергетики и общественных услуг сообщает о ситуации с поставками на Маврикии
-  dup check: new (Прогнозируется рост потребления домохозяйств на 2,3% в 2026 году; ожидается, что расходы превысят Rs 600 млрд (Rs 606,79 млрд); приведены новые значен)
-Posted (Defimedia): Потребление домохозяйств: более 600 млрд рупий в этом году
-  dup check: new (Новый спортивный комплекс в Petite Julie стоимостью 41 млн рупий и площадью 500 м²; открыт 20 декабря 2026 года с оборудованием для волейбола и бадмин)
-  proofread: два раздевалки → две раздевалки
-Posted (Inside News): Инвестиции в размере 41 млн рупий в Petite Julie: открыт новый спортивный комплекс
-  dup check: new (В статье говорится о том, что в больницах появились суперрезистентные бактерии, ставшие эндемичными, и описаны вспышки, длящиеся более трёх лет. Также)
-  proofread: NOHARM → NOHARM (National One Health Antimicrobial Resistance Monitoring); ВОЗ → ВОЗ (Organisation mondiale de la santé)
-Posted (Defimedia): Общественное здравоохранение: в больницах супербактерии становятся эндемичными
-LLM usage this run: 12 requests, 18177 tokens
-### check 3/5 at 00:44
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup check: new ()
-  not news (portrait/lifestyle): Noël au soleil : les traditions mauriciennes qui donnent au réveillon sa couleur particulière
-Skipped foreign news (Inside News): Noël au soleil : les traditions mauriciennes qui donnent au réveillon sa couleur particulière
-  dup check: new (В статье сообщается о 50 пассажирах Metro Express, пойманных на безбилетном проезде в ходе двух проверок (22 случая в Curepipe и 28 в Port-Louis), а т)
+Posted (L'Express): World Knits: план по выкупу не успокаивает тревогу 450 работников без зарплаты
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Consommation de fin d’année : le boni stimule les achats, mais les ménages restent prudent == Потребление домохозяйств: более 600 млрд рупий в этом году
+  dup check: new (В статье сообщается о завершении на 95% работ по реновации театра в Порт-Луи и цитируется архитектор-консультант проекта, который утверждает, что рабо)
   proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Card, Ltd
-  leftovers fixed by GigaChat-3-Pro; still left: ME-карту, Ltd
-Posted (Defimedia): Metro Express: 50 пассажиров уличены в мошенничестве во время проверок
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Île Maurice : Pannes d’électricité et restrictions d’eau maîtrisées grâce à une reprise du == Вода и электричество: Министерство энергетики и общественных услуг сообщает о ситуации с п
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Hygiène et désinfection : le manque de moyens décrié == Общественное здравоохранение: в больницах супербактерии становятся эндемичными
-LLM usage this run: 8 requests, 11368 tokens
-### check 4/5 at 00:48
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup: nothing new ()
-Skipped duplicate (L'Express): Précarité à Anba Larivier l Le ministre Mohamed : «Notre objectif est d’éliminer définitiv == Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
-  not about Mauritius: Le 24 décembre 1814, le traité de Gand ouvre la paix entre Londres et Washington
-Skipped foreign news (Inside News): Le 24 décembre 1814, le traité de Gand ouvre la paix entre Londres et Washington
-  dup check: new (Введены новые санкции для операторов недвижимости без регистрации: до Rs 100 000 штрафа и два года тюрьмы; установлен срок подачи заявок на регистраци)
-  proofread: 
-Posted (Inside News): Недвижимость на Маврикии: штраф до 100 000 рупий для незарегистрированных операторов
-  dup: nothing new ()
-Skipped duplicate (L'Express): Repas de Noël : Quand les traditions culinaires fusionnent avec les saveurs locales == Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
-LLM usage this run: 6 requests, 9837 tokens
-### check 5/5 at 00:52
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Паломничества Thaipoosam Cavadee и Maha Shivaratri 2027: подготовка к передвижениям верующих набирает обороты
-  dup: nothing new ()
-Skipped duplicate (L'Express): Comptes nationaux l Croissance en 2026 : Maurice ralentit à 3 %, le textile et la construc == Экспортно-ориентированная промышленность: минус 2075 рабочих мест за год к июню, спад акти
-  dup check: new (В статье впервые упоминается Audrey Hardy и её организация NouZanimo Humane Trust, а также их призыв к защите животных от фейерверков в период праздни)
-  not news (portrait/lifestyle): Pétards et feux d’artifice : Audrey Hardy appelle à protéger les animaux
-Skipped foreign news (Defimedia): Pétards et feux d’artifice : Audrey Hardy appelle à protéger les animaux
-  dup: nothing new ()
-Skipped duplicate (Inside News): Shanghai à Noël : trois choses à préparer avant de sortir de l’aéroport == Морское наблюдение: 460 млн рупий от Японии на модернизацию радиолокационной сети
-LLM usage this run: 6 requests, 10676 tokens
+  foreign words left: testing, commissioning
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (L'Express): Театр Port-Louis: долгожданное завершение работ близко
+LLM usage this run: 10 requests, 17253 tokens
