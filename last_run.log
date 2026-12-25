@@ -34,3 +34,12 @@ Posted (L'Express): Близость без власти
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): [Вечерний выпуск]: «гепард смотрел мне прямо В глаза»
 LLM usage this run: 6 requests, 8418 tokens
+### check 4/5 at 04:56
+  dup check: new (В статье сообщается о результатах Africa Cycling Excellence Awards 2026: Кимберли Ле Курт-Пьянар подтвердила свой успех, выиграв этап на Tour de Franc)
+Posted (L'Express): Велоспорт — Africa Cycling Excellence Awards 2026: Kimberley Court-Pienaar подтверждает статус, Tristan Hardy заявляет о себе
+Posted (L'Express): Налоговая мера: 5%-ный налог на страховые взносы с 1 января
+  dup check: new (Статья сообщает о задержках в поставках газированных напитков во время праздничного сезона на Маврикии и реакции Phoenix Beverages Limited. Это новое )
+Posted (L'Express): Праздничный период: поставки напитков под давлением
+  dup check: new (В статье говорится о том, что Маврикий остаётся освобождённым от виз в Шенгенской зоне, но могут появиться новые формальности. Это новая информация по)
+Posted (L'Express): Шенген: Маврикий остаётся безвизовым, но на горизонте новые формальности
+LLM usage this run: 11 requests, 18197 tokens
