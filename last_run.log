@@ -31,3 +31,12 @@ Posted (Defimedia): Спрос на электроэнергию: Central Electr
   dup check: new (Случай изъятия 101 кг каннабиса из Индии с арестом двух подозреваемых и поиском других; стоимость груза — Rs 300 млн.)
 Posted (Defimedia): Изъятие 101 кг каннабиса из Индии: задержаны двое подозреваемых
 LLM usage this run: 9 requests, 12954 tokens
+### check 4/5 at 18:55
+  dup: nothing new (В новой статье указано новое пиковое значение температуры — 38 °C в Riche-Terre (вместо 36,9 °C ранее), а также уточнены значения для Champ de Mars (3)
+Skipped duplicate (Defimedia): Fortes chaleurs : 38 °C à Riche-Terre, l’humidité accentue l’inconfort == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): VILLE-NOIRE — Réseau de distribution de drogue : Des messages vocaux sur WhatsApp font tom == Операции против наркотиков в Mahébourg и на западе: восемь арестов, изъятия наркотиков, де
+  not about Mauritius: Maldives : les autorités ordonnent l’interdiction de Noël, même dans les hôtels touristiques
+Skipped foreign news (Inside News): Maldives : les autorités ordonnent l’interdiction de Noël, même dans les hôtels touristiques
+Posted (Defimedia): Montagne-Blanche: подозреваемый угрожал полицейским саблей, укусил инспектора и скрылся
+LLM usage this run: 5 requests, 9246 tokens
