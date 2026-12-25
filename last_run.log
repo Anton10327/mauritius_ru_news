@@ -34,3 +34,14 @@ Skipped duplicate (Inside News): À Britannia, des enfants apprennent à grandir
   not news (portrait/lifestyle): [En images] Noël au bord de la mer à Trou-aux-Biches et Mont-Choisy
 Skipped foreign news (Defimedia): [En images] Noël au bord de la mer à Trou-aux-Biches et Mont-Choisy
 LLM usage this run: 7 requests, 12549 tokens
+### check 4/5 at 00:27
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Trinquer autrement : moins de sucre, plus de fraîcheur et de la convivialité sans les excè == Наркотики: NADC предупреждает о появлении на Маврикии таблеток экстази с высокой концентра
+  dup: nothing new (Папа Франциск (Льва XIV в реальности не существует) выразил обеспокоенность недостаточной гуманитарной помощью в Газе и бесконечной войной в Судане во)
+Skipped duplicate (Defimedia): Noël : le pape Léon XIV déplore l’insuffisance de l’aide humanitaire à Gaza et la guerre « == Наркотики: NADC предупреждает о появлении на Маврикии таблеток экстази с высокой концентра
+  dup check: new (В статье указано конкретное число пожарных — более 280 человек, мобилизованных для обеспечения безопасности в праздники. В ранее опубликованных постах)
+Posted (L'Express): Праздники в конце года: более 280 пожарных мобилизованы для обеспечения безопасности населения
+  dup check: new ()
+  not news (portrait/lifestyle): Portrait d’un chef exécutif : Daren Armoogum, la passion du goût et le respect du produit
+Skipped foreign news (L'Express): Portrait d’un chef exécutif : Daren Armoogum, la passion du goût et le respect du produit
+LLM usage this run: 7 requests, 11512 tokens
