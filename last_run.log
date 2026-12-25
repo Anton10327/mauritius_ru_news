@@ -41,3 +41,13 @@ Skipped foreign news (Defimedia): Tempêtes hivernales : 22 Palestiniens morts �
   dup: nothing new ()
 Skipped duplicate (Inside News): Noël, le jour où le ciel a offert à la terre ce qu’elle ne pouvait s’offrir == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
 LLM usage this run: 5 requests, 10407 tokens
+### check 5/5 at 11:20
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Météo Maurice – Chaleur persistante : jusqu’à 37°C sur les côtes == Рождество при 37 °C: сильная жара сохраняется на Маврикии
+  not news (portrait/lifestyle): Message de Noël — Mgr Jean Michael Durhône : « Dans notre réalité mauricienne, le peuple aussi est e
+Skipped foreign news (Le Mauricien): Message de Noël — Mgr Jean Michael Durhône : « Dans notre réalité mauricienne, le peuple aussi est e
+  not about Mauritius: Covid-19 : l’OMS recommande de maintenir la composition antigénique des vaccins
+Skipped foreign news (Defimedia): Covid-19 : l’OMS recommande de maintenir la composition antigénique des vaccins
+  dup: nothing new ()
+Skipped duplicate (L'Express): Températures extrêmes :  Un Noël chauffé à blanc == Рождество при 37 °C: сильная жара сохраняется на Маврикии
+LLM usage this run: 4 requests, 7812 tokens
