@@ -1,58 +1,12 @@
-### check 1/5 at 18:43
-  not news (portrait/lifestyle): Message de Noël — Mgr Jean Michael Durhône : « Dans notre réalité mauricienne, le peuple aussi est e
-Skipped foreign news (Le Mauricien): Message de Noël — Mgr Jean Michael Durhône : « Dans notre réalité mauricienne, le peuple aussi est e
+### check 1/5 at 00:15
+  not news (portrait/lifestyle): Noël chez les Lajoie : traditions, partage et retrouvailles à Vacoas
+Skipped foreign news (Defimedia): Noël chez les Lajoie : traditions, partage et retrouvailles à Vacoas
+GigaChat balance: GigaChat-Ultra 41,913,682, GigaChat-Pro 33,446,194, GigaChat-Max 23,843,934, GigaChat 249,589,075; 298 days to go
+  dup check: new (Арестован тюремный охранник по подозрению в попытке пронести наркотики в тюрьму Grande-Rivière-Nord-Ouest; изъяты различные виды наркотиков и деньги.)
+  proofread: подозрение в попытке проноса → подозрению в попытке проноса
+Posted (Defimedia): GRNO: охранник тюрьмы арестован по подозрению в попытке проноса наркотиков
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): Cim Finance : Faire grandir les talents et cultiver le sentiment d’appartenance == Баскетбол — Афробаскет U16: полезный опыт для маврикийцев
-  not about Mauritius: RD Congo – Au moins 115 morts dans des inondations à Kinshasa
-Skipped foreign news (Le Mauricien): RD Congo – Au moins 115 morts dans des inondations à Kinshasa
-  not about Mauritius: Noël 2026 : la foi au cœur, la famille au rendez-vous
-Skipped foreign news (Defimedia): Noël 2026 : la foi au cœur, la famille au rendez-vous
-LLM usage this run: 4 requests, 9832 tokens
-### check 2/5 at 18:47
+Skipped duplicate (Defimedia): Real Garments Limited : les 523 employés devraient être payés mardi == La Tour Koenig: около 500 сотрудников без зарплаты и годовой премии, Valayden обращается к
   dup: nothing new ()
-Skipped duplicate (Wazaa): Fournisseur d’électricité mauricien confronté à un déficit de 23 MW alors que la stratégie == Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
-  not about Mauritius: Apéritif de fête: Mini-quiches sur tortilla
-Skipped foreign news (Le Mauricien): Apéritif de fête: Mini-quiches sur tortilla
-  dup check: new (Указана точная дата и время публикации результатов экзаменов SC и GCE O Level — 14 января 2027 года в 10:00; уточнено, что доступ будет через платформ)
-  foreign words left: Level, Direct
-  leftovers fixed by GigaChat-3-Pro; still left: Level, Direct
-Posted (Defimedia): Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Noël : ces secteurs qui resteront en activité ce vendredi 25 décembre == Рождество при 37 °C: сильная жара сохраняется на Маврикии
-LLM usage this run: 7 requests, 10452 tokens
-### check 3/5 at 18:51
-  proofread: Suttyhudeo Tengur → Suttyhudeo Tengur (имя не требует перевода); Price Stabilisation Fund → Price Stabilization Fund (корректное написание по-русски); Observatoire des prix → Обсерватория цен (перевод названия организации); ministère du Commerce et de la Protection des consommateurs → Министерство т
-Posted (Le Mauricien): АРЕК: миллиарды на субсидии, но потребители продолжают страдать
-  dup: nothing new ()
-Skipped duplicate (Inside News): À Port-Louis, les enfants découvrent un Noël qui prend soin de la planète == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
-  dup check: new (Указан новый прогнозируемый пик потребления электроэнергии до 600 МВт к 27 декабря и конкретный пик 565,7 МВт 24 декабря при температуре 29,8 °C и вла)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Спрос на электроэнергию: Central Electricity Board (CEB) в сложной ситуации из-за высоких пиков потребления
-  dup check: new (Случай изъятия 101 кг каннабиса из Индии с арестом двух подозреваемых и поиском других; стоимость груза — Rs 300 млн.)
-Posted (Defimedia): Изъятие 101 кг каннабиса из Индии: задержаны двое подозреваемых
-LLM usage this run: 9 requests, 12954 tokens
-### check 4/5 at 18:55
-  dup: nothing new (В новой статье указано новое пиковое значение температуры — 38 °C в Riche-Terre (вместо 36,9 °C ранее), а также уточнены значения для Champ de Mars (3)
-Skipped duplicate (Defimedia): Fortes chaleurs : 38 °C à Riche-Terre, l’humidité accentue l’inconfort == Погода: сильная жара сохраняется, до 36,9 °C в Riche-Terre
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): VILLE-NOIRE — Réseau de distribution de drogue : Des messages vocaux sur WhatsApp font tom == Операции против наркотиков в Mahébourg и на западе: восемь арестов, изъятия наркотиков, де
-  not about Mauritius: Maldives : les autorités ordonnent l’interdiction de Noël, même dans les hôtels touristiques
-Skipped foreign news (Inside News): Maldives : les autorités ordonnent l’interdiction de Noël, même dans les hôtels touristiques
-Posted (Defimedia): Montagne-Blanche: подозреваемый угрожал полицейским саблей, укусил инспектора и скрылся
-LLM usage this run: 5 requests, 9246 tokens
-### check 5/5 at 18:59
-  dup check: new (Уровень заполнения водохранилища Mare-aux-Vacoas снизился до 29,5%, что значительно ниже показателя на ту же дату в прошлом году (63,9%). Это новое ва)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Засуха: уровень воды в водохранилище Mare-aux-Vacoas упал до 29,5%
-  dup check: new (Запуск стратегии Blue Economy 2026-35 с инвестициями $325 млн и ожидаемыми доходами $2 млрд; представлены 124 рекомендации и детальный план действий.)
-  proofread: Arvin Boolell → Арвин Бунелль
-  foreign words left: National, Council
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Синяя экономика: инвестиции в $325 млн для доходов в $2 млрд
-  dup check: new (Новая статья сообщает о запуске кампании Generation Espoir от ассоциации Future Hope для поддержки 40 подростков на острове Сен-Круа в течение учебног)
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Inside News): В Sainte-Croix маленькие кулоны помогут обеспечить будущее 40 подросткам
-  dup check: new (Статистика импорта игрушек на Маврикии за 2023–2026 годы: общая стоимость Rs 1,38 млрд, общий вес 4,39 млн кг; в 2026 году (январь-ноябрь) импортирова)
-  proofread: общим весом 4,39 млн кг → общим весом 4,39 млн кг; на 988,025 кг → на 988 025 кг; +8,2% к ноябрю 2025 по весу → +8,2% к ноябрю 2025 по весу
-Posted (Defimedia): Игрушки: импорт на 1,38 млрд рупий за четыре года
-LLM usage this run: 13 requests, 19936 tokens
+Skipped duplicate (Defimedia): Électricité : 60 mégawatts de réserve pour passer le cap des fêtes == Спрос на электроэнергию: Central Electricity Board (CEB) в сложной ситуации из-за высоких 
+LLM usage this run: 6 requests, 9389 tokens
