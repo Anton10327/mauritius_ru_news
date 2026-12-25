@@ -10,3 +10,16 @@ Skipped duplicate (Defimedia): Real Garments Limited : les 523 employés devraie
   dup: nothing new ()
 Skipped duplicate (Defimedia): Électricité : 60 mégawatts de réserve pour passer le cap des fêtes == Спрос на электроэнергию: Central Electricity Board (CEB) в сложной ситуации из-за высоких 
 LLM usage this run: 6 requests, 9389 tokens
+### check 2/5 at 00:19
+  dup check: new (Компания Everest Wealth намерена продолжить переговоры по инвестиционным и финансовым операциям в Южной Африке на сумму около 100 млн долларов после у)
+  foreign words left: Africa, US-Africa
+  leftovers fixed by GigaChat-3-Pro; still left: Africa, US-Africa
+Posted (Le Mauricien): ЮЖНАЯ АФРИКА — После саммита US/Africa Business Summit: Everest Wealth продолжит переговоры на $100 млн
+  dup: nothing new ()
+Skipped duplicate (Inside News): Eau et électricité : une amélioration aux Plaines Wilhems, mais la vigilance reste nécessa == Вода и электричество: Министерство энергетики и общественных услуг сообщает о ситуации с п
+  dup check: new (В новой статье сообщается о ДТП с участием 36-летней мотоциклистки из Belle Mare, которая после аварии дала положительный тест на алкоголь (120 мкг/л))
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Constance: 36-летняя мотоциклистка показала положительный результат алкотеста после ДТП
+  not news (portrait/lifestyle): Khalil Elahee : «Il faut refroidir intelligemment, pas davantage»
+Skipped foreign news (Defimedia): Khalil Elahee : «Il faut refroidir intelligemment, pas davantage»
+LLM usage this run: 9 requests, 14423 tokens
