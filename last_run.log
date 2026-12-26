@@ -18,3 +18,25 @@ Posted (Le Mauricien): Beachcomber — Fondation Espoir Développement: упор
   proofread by qwen/qwen3.8-27b
 Posted (Defimedia): Baie-du-Tombeau: мужчину подозревают в угрозе полицейским с саблей
 LLM usage this run: 8 requests, 16531 tokens
+### check 2/5 at 02:08
+Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f98304042f0>, 'Connection to api.giga.chat timed out. (connect timeout=120)'))
+  dup check: new (Amputé Steven Antoine cherche 148 000 Rs pour une prothèse après une amputation suite à une mauvaise foulure; il n'avait pas de fracture selon le méde)
+LLM request failed (GigaChat-3-Ultra): ConnectTimeout HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f98303a2d
+  written by qwen/qwen3.8-27b
+  not news (portrait/lifestyle): Pour retrouver sa mobilité : Amputé, Steven Antoine cherche Rs 148 000 pour une prothèse
+Skipped foreign news (L'Express): Pour retrouver sa mobilité : Amputé, Steven Antoine cherche Rs 148 000 pour une prothèse
+  dup check: new (Interview with Paul Foo Kune, patron of the champion 2026 racing stable, providing new personal statements and insights about his comeback after 12 ye)
+  written by qwen/qwen3.8-27b
+  not news (portrait/lifestyle): Interview l Paul Foo Kune : «J’avais quelque chose à prouver»
+Skipped foreign news (L'Express): Interview l Paul Foo Kune : «J’avais quelque chose à prouver»
+  dup check: new (Police vehicle was rear‑ended by a BMW at the roundabout of Réduit; both police officers unharmed; drivers tested negative for alcohol; vehicles towed)
+LLM per-minute limit, waiting 2s
+  written by qwen/qwen3.8-27b
+Proofreading qwen/qwen3.8-27b failed 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m4t67t6ken0s8cq0enr24qdn` se
+Posted (Defimedia): Réduit: полицейская машина столкнулась с BMW
+  dup check: new (Premier vol direct d'Uzbekistan Airways depuis Tachkent vers l'aéroport international SSR à Maurice, marquant une nouvelle liaison aérienne vers l'Asi)
+LLM per-minute limit, waiting 30s
+  written by qwen/qwen3.8-27b
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Авиация: Маврикий открывает новые ворота в Центральную Азию
+LLM usage this run: 9 requests, 17687 tokens
