@@ -33,3 +33,14 @@ Posted (Defimedia): Инфляция, наркотики и преступнос
   proofread: потребителей → потребителей
 Posted (Inside News): 9 223 акции на Маврикии: как найти настоящие скидки перед Новым годом
 LLM usage this run: 12 requests, 18696 tokens
+### check 4/5 at 10:24
+  not news (portrait/lifestyle): Les sens ciel
+Skipped foreign news (L'Express): Les sens ciel
+  proofread: 
+Posted (L'Express): Предполагаемые злоупотребления: фаворитизм и финансовые нарушения, руководительницу якобы уволили
+  dup check: new (В статье говорится о том, что в 2026 году политическая ситуация для правительства Навина Рамгулама стала более сложной: несмотря на сохранение численн)
+  proofread: Navin Ramgoolam → Навин Рамгулам; "Assemblée nationale" → "Национальное собрание"; "Mouvement Militant Mauricien" → "Движение воинствующих маврикийцев"; "Alliance du Changement" → "Альянс за перемены"; "Fron Militan Progresis" → "Фронт воинского прогресса"
+Posted (Le Mauricien): Политическая шахматная доска: 2026, неспокойный год с расколотым большинством «Альянса за перемены» 60-0
+  dup check: new (В статье приведены новые данные о снижении числа получателей пенсии по старости на 6011 человек за год (−2,1%), с конкретными цифрами: 273 310 в ноябр)
+Posted (Defimedia): Пенсия по старости: на 6011 получателей меньше за год
+LLM usage this run: 9 requests, 14538 tokens
