@@ -1,60 +1,12 @@
-### check 1/5 at 00:15
-  not news (portrait/lifestyle): Noël chez les Lajoie : traditions, partage et retrouvailles à Vacoas
-Skipped foreign news (Defimedia): Noël chez les Lajoie : traditions, partage et retrouvailles à Vacoas
-GigaChat balance: GigaChat-Ultra 41,913,682, GigaChat-Pro 33,446,194, GigaChat-Max 23,843,934, GigaChat 249,589,075; 298 days to go
-  dup check: new (Арестован тюремный охранник по подозрению в попытке пронести наркотики в тюрьму Grande-Rivière-Nord-Ouest; изъяты различные виды наркотиков и деньги.)
-  proofread: подозрение в попытке проноса → подозрению в попытке проноса
-Posted (Defimedia): GRNO: охранник тюрьмы арестован по подозрению в попытке проноса наркотиков
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Real Garments Limited : les 523 employés devraient être payés mardi == La Tour Koenig: около 500 сотрудников без зарплаты и годовой премии, Valayden обращается к
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Électricité : 60 mégawatts de réserve pour passer le cap des fêtes == Спрос на электроэнергию: Central Electricity Board (CEB) в сложной ситуации из-за высоких 
-LLM usage this run: 6 requests, 9389 tokens
-### check 2/5 at 00:19
-  dup check: new (Компания Everest Wealth намерена продолжить переговоры по инвестиционным и финансовым операциям в Южной Африке на сумму около 100 млн долларов после у)
-  foreign words left: Africa, US-Africa
-  leftovers fixed by GigaChat-3-Pro; still left: Africa, US-Africa
-Posted (Le Mauricien): ЮЖНАЯ АФРИКА — После саммита US/Africa Business Summit: Everest Wealth продолжит переговоры на $100 млн
-  dup: nothing new ()
-Skipped duplicate (Inside News): Eau et électricité : une amélioration aux Plaines Wilhems, mais la vigilance reste nécessa == Вода и электричество: Министерство энергетики и общественных услуг сообщает о ситуации с п
-  dup check: new (В новой статье сообщается о ДТП с участием 36-летней мотоциклистки из Belle Mare, которая после аварии дала положительный тест на алкоголь (120 мкг/л))
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Constance: 36-летняя мотоциклистка показала положительный результат алкотеста после ДТП
-  not news (portrait/lifestyle): Khalil Elahee : «Il faut refroidir intelligemment, pas davantage»
-Skipped foreign news (Defimedia): Khalil Elahee : «Il faut refroidir intelligemment, pas davantage»
-LLM usage this run: 9 requests, 14423 tokens
-### check 3/5 at 00:23
-  dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Изъятие 331,87 кг кристаллического метамфетамина: «провокационные» надписи на посылках с наркотиками вызывают вопросы
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): АФРИКА — Платформа финансирования: Маврикий и группа Dangote изучают стратегическое партнёрство
-  dup: nothing new (Организация мастер-класса по приготовлению сэндвичей и визит Деда Мороза для детей в Britannia под эгидой An Angel Platform и других организаций; цель)
-Skipped duplicate (Inside News): À Britannia, des enfants apprennent à grandir dans un esprit de partage == Наркотики: NADC предупреждает о появлении на Маврикии таблеток экстази с высокой концентра
-  not news (portrait/lifestyle): [En images] Noël au bord de la mer à Trou-aux-Biches et Mont-Choisy
-Skipped foreign news (Defimedia): [En images] Noël au bord de la mer à Trou-aux-Biches et Mont-Choisy
-LLM usage this run: 7 requests, 12549 tokens
-### check 4/5 at 00:27
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Trinquer autrement : moins de sucre, plus de fraîcheur et de la convivialité sans les excè == Наркотики: NADC предупреждает о появлении на Маврикии таблеток экстази с высокой концентра
-  dup: nothing new (Папа Франциск (Льва XIV в реальности не существует) выразил обеспокоенность недостаточной гуманитарной помощью в Газе и бесконечной войной в Судане во)
-Skipped duplicate (Defimedia): Noël : le pape Léon XIV déplore l’insuffisance de l’aide humanitaire à Gaza et la guerre « == Наркотики: NADC предупреждает о появлении на Маврикии таблеток экстази с высокой концентра
-  dup check: new (В статье указано конкретное число пожарных — более 280 человек, мобилизованных для обеспечения безопасности в праздники. В ранее опубликованных постах)
-Posted (L'Express): Праздники в конце года: более 280 пожарных мобилизованы для обеспечения безопасности населения
-  dup check: new ()
-  not news (portrait/lifestyle): Portrait d’un chef exécutif : Daren Armoogum, la passion du goût et le respect du produit
-Skipped foreign news (L'Express): Portrait d’un chef exécutif : Daren Armoogum, la passion du goût et le respect du produit
-LLM usage this run: 7 requests, 11512 tokens
-### check 5/5 at 00:31
-  dup: nothing new (Организация рождественского праздника для детей и их семей в полицейском участке Curepipe по инициативе Deputy Commissioner of Police Mohunlall Madhow)
-Skipped duplicate (L'Express): Noël au poste de police de Curepipe : Les uniformes au service du partage et de la magie == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
-  proofread: Раджеш Багван → Rajesh Bhagwan
-  foreign words left: to
-  leftovers fixed by GigaChat-3-Pro; still left: to
-Posted (L'Express): Оценка работы министерств: экологическая угроза на фоне обещаний
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « MALGRE BANN DIFIKILTE, NOU BIZIN ENA LA FWA  » == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
-  dup check: new (Sheikh Hasina должна вернуться в Бангладеш 28 декабря после более чем двух лет изгнания в Индии; это объявлено её партией Awami League через заявление)
-  not about Mauritius: Bangladesh : le parti de Sheikh Hasina annonce son retour après deux ans d’exil
-Skipped foreign news (Defimedia): Bangladesh : le parti de Sheikh Hasina annonce son retour après deux ans d’exil
-LLM usage this run: 7 requests, 9187 tokens
+### check 1/5 at 04:14
+  dup check: new (Статья сообщает о влиянии ограничений на воду и нехватки осадков на традиционные домашние уборки в конце года, что вынуждает домохозяйства менять свои)
+  not news (portrait/lifestyle): Nettoyage de fin d’année : Quand chaque goutte compte
+Skipped foreign news (L'Express): Nettoyage de fin d’année : Quand chaque goutte compte
+  proofread: «Dream big – Make it happen» → «Мечтай по-крупному — осуществи это»; Quand les rêves des jeunes prennent forme → когда мечты молодых обретают форму
+  foreign words left: big, Make, it, happen
+  leftovers fixed by GigaChat-3-Pro; still left: big, Make, it, happen
+Posted (L'Express): «Мечтай по-крупному — осуществи это»: когда мечты молодых обретают форму
+Posted (L'Express): Внешняя торговля: цены на импорт снизились на 2,9%
+  not news (portrait/lifestyle): Manière de voir | Saison de «Grosse bouffe» : Conseils pratiques contre le diabète de type 2
+Skipped foreign news (L'Express): Manière de voir | Saison de «Grosse bouffe» : Conseils pratiques contre le diabète de type 2
+LLM usage this run: 8 requests, 15780 tokens
