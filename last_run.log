@@ -60,3 +60,24 @@ Posted (Defimedia): Синдром Гийена-Барре: 30-летний от
   leftovers fixed by qwen/qwen3.8-27b; still left: none
 Posted (Defimedia): Я так и не смог найти ни одной мусорной корзины на улице Дефорж
 LLM usage this run: 10 requests, 17278 tokens
+### check 4/5 at 02:20
+Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7fc648584c20>, 'Connection to api.giga.chat timed out. (connect timeout=120)'))
+  dup: nothing new ()
+Skipped duplicate (L'Express): Saisie de Rs 182 millions de cannabis la veille de Noël  : La filière d’importation sous l == Изъятие 101 кг каннабиса из Индии: задержаны двое подозреваемых
+Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7fc6485858b0>, 'Connection to api.giga.chat timed out. (connect timeout=120)'))
+  dup check: new (Le mari Mohit Purohit a également été blessé en secourant sa femme, le couple a engagé deux avocats, le guide avait affirmé qu’il n’y avait rien à cra)
+LLM request failed (GigaChat-3-Ultra): ConnectTimeout HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7fc6485844
+  written by qwen/qwen3.8-27b
+  proofread by qwen/qwen3.8-27b
+  foreign words left: Casela
+  leftovers fixed by qwen/qwen3.8-27b; still left: Casela
+Posted (L'Express): Атака гепарда в Casela: через месяц индийская пара дает показания: «Гид сказал нам, что бояться нечего»
+  dup check: new (Annonce du concert All Black Everything (Soldat Kerjo Edition) le dimanche 27 décembre 2026 au stade Germain Comarmond à Bambous, avec la participatio)
+  written by qwen/qwen3.8-27b
+  proofread by qwen/qwen3.8-27b
+Posted (Le Mauricien): Концерт All Black Everything — Завтра: Музыкальный вечер в Bambous с участием Joker Kartel
+  dup check: new (Le ministère des Services financiers et de la Planification économique a annoncé un nouveau plan en dix points pour le développement économique et soc)
+  written by qwen/qwen3.8-27b
+  proofread by qwen/qwen3.8-27b
+Posted (Inside News): Маврикий 2035: план из десяти пунктов, результаты которого должны быть измеримыми
+LLM usage this run: 11 requests, 19807 tokens
