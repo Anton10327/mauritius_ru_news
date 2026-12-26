@@ -26,3 +26,21 @@ Skipped duplicate (Inside News): Théâtre de Port-Louis : après 18 ans de ferm
   dup: nothing new ()
 Skipped duplicate (Defimedia): Chaleur : la température au-dessus de la normale et jusqu’à 37 °C sur le littoral == Погода: сильная жара сохранится, до 36 °C в эту субботу
 LLM usage this run: 4 requests, 3656 tokens
+### check 3/5 at 22:24
+  dup check: new (Maurice accueillera le premier EU–ESA Business Forum du 21 au 23 avril 2027 après la conclusion des négociations sur un accord commercial approfondi e)
+  written by GigaChat-2-Max
+Posted (Le Mauricien): На Маврикии пройдет первый бизнес-форум ЕС и государств Восточной и Южной Африки
+  dup check: new (Air India планирует расширить международные рейсы из Мумбаи в 2027 году с использованием двенадцати новых широкофюзеляжных самолётов; это может улучши)
+  written by GigaChat-2-Max
+  not about Mauritius: Air India mise sur Mumbai : davantage de vols internationaux en 2027, quelles perspectives pour Maur
+Skipped foreign news (Inside News): Air India mise sur Mumbai : davantage de vols internationaux en 2027, quelles perspectives pour Maur
+  dup check: new (Maldives authorities reversed a controversial Christmas ban: they admitted the December 21 circular was issued without required authorizations, announ)
+  written by GigaChat-2-Max
+  not about Mauritius: Interdiction de Noël : face au tollé international, les Maldives font marche arrière
+Skipped foreign news (Inside News): Interdiction de Noël : face au tollé international, les Maldives font marche arrière
+  dup check: new (Hariharan will perform in Mauritius on 27 December at the Trianon Convention Centre, his first visit in ten years.)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+  proofread: Харихаран → Hariharan
+Posted (Inside News): Индийский певец Hariharan выступит на Маврикии впервые за десять лет
+LLM usage this run: 10 requests, 13591 tokens
