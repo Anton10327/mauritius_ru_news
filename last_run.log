@@ -1,60 +1,16 @@
-### check 1/5 at 17:26
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Supplément Spécial] Idées Cadeaux : Mille et une façons de faire plaisir == Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Réseau électrique : nuit blanche pour le CEB à Petit-Raffray == Спрос на электроэнергию: Central Electricity Board (CEB) в сложной ситуации из-за высоких 
-  dup check: new (Статья рассказывает о новом издании «Défi Santé» — 64-страничном гиде по заботе о здоровье летом с участием около двадцати специалистов (врачи, диетол)
-  not about Mauritius: Défi Santé, un guide pour prendre soin de soi tout au long de l’été
-Skipped foreign news (Defimedia): Défi Santé, un guide pour prendre soin de soi tout au long de l’été
-  dup check: new (Financial Crimes Commission направила 16 запросов о правовой помощи в 12 юрисдикций за 2026 год; указаны конкретные страны (Индия, Великобритания, США)
-Posted (Defimedia): Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
-LLM usage this run: 7 requests, 11903 tokens
-### check 2/5 at 17:30
-  dup check: new (Статья рассказывает о 50-летии исторического вхождения MMM (Mouvement militant mauricien) в парламент Маврикия на выборах 20 декабря 1976 года и его в)
-  not news (portrait/lifestyle): MMM : cinquante ans après son entrée historique au Parlement
-Skipped foreign news (Le Mauricien): MMM : cinquante ans après son entrée historique au Parlement
-  dup check: new (В статье названы имена двух новых жертв дорожных происшествий: Ameena Mohun (66 лет) и Kreshna Rammondhur (59 лет), а также уточнены обстоятельства их)
-  proofread: скончался от черепно-мозговых травм → скончался от полученных черепно-мозговых травм; тесты на алкоголь у водителей отрицательные → тесты на алкоголь у водителей показали отрицательный результат
-Posted (Le Mauricien): (Не)безопасность на дорогах: две новые жертвы за несколько часов
-  dup check: new (Власти Пакистана аннулировали разрешения Al Jazeera на работу бюро в Исламабаде; решение было уведомлено 24 декабря 2026 года и объявлено публично на )
-  not about Mauritius: Pakistan : pourquoi les autorités ferment le bureau d’Al Jazeera à Islamabad
-Skipped foreign news (Inside News): Pakistan : pourquoi les autorités ferment le bureau d’Al Jazeera à Islamabad
-  dup check: new (Fabindia открыла второй магазин в Морисе 10 декабря 2026 года в Cœur de Ville Flacq; первый был открыт в сентябре 2025 года в CentrePoint Mall.)
-  proofread: 
-Posted (Le Mauricien): Розничная торговля — Fabindia открывает свой второй магазин на Маврикии, в Cœur de Ville Flacq
-LLM usage this run: 10 requests, 17679 tokens
-### check 3/5 at 17:34
-  dup check: new (Статья сообщает о мероприятии 19 декабря в Rose-Hill с участием 125 детей и спортсменки Noemi Alphonse, что не было описано ранее. В опубликованных по)
-  proofread: Мемориальном центре → Мемориальном центре
-  foreign words left: Ah-Chuen
-  leftovers fixed by GigaChat-3-Pro; still left: Ah-Chuen
-Posted (Inside News): В Rose-Hill Noemi Alphonse преподала 125 детям урок мужества
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): MONTAGNE-BLANCHE : Sept femmes font obstruction à l’arrestation d’un suspect == Montagne-Blanche: подозреваемый угрожал полицейским саблей, укусил инспектора и скрылся
-  proofread: IT-провайдера → IT-провайдеров
-  foreign words left: IT-провайдеров, онлайн-FAQ
-  leftovers fixed by GigaChat-3-Pro; still left: IT-провайдеров, онлайн-FAQ
-Posted (Le Mauricien): CIM Financial Services пострадала от инцидента кибербезопасности — скомпрометированы данные клиентов
-  dup check: new (Упоминание о планах на 2027 год по проектам водоснабжения и запуске технико-экономического обоснования для завода опреснения воды в Северном регионе; )
-Posted (Defimedia): Nita Deerpalsing: «Зачем вкладываться в крупные проекты, если трубы по-прежнему неисправны?»
-LLM usage this run: 11 requests, 12692 tokens
-### check 4/5 at 17:38
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Réforme du Code de déontologie - Me Angélique Desvaux de Marigny : «Sans innovation, notre == Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
-  dup: nothing new (Арест подозреваемого после двух месяцев розыска в Bel-Air-Rivière-Sèche)
-Skipped duplicate (Le Mauricien): BEL-AIR-RIVIÈRE-SÈCHE : Un présumé voleur arrêté après deux mois de cavale == Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
-  dup: nothing new ()
-Skipped duplicate (Inside News): Mort en prison à 27 ans : une mère réclame Rs 100 millions à l’État mauricien == Смерть в тюрьме: мать Jeff Axel Perrine требует 100 млн рупий
-  not about Mauritius: Nigeria – 19 morts dans un mouvement de foule après une rumeur de distribution alimentaire
-Skipped foreign news (Le Mauricien): Nigeria – 19 morts dans un mouvement de foule après une rumeur de distribution alimentaire
-LLM usage this run: 4 requests, 5400 tokens
-### check 5/5 at 17:42
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Message de Noël et de fin d’année du président de la République : « Différentes opinions,  == Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Touriste indien de 33 ans quitte l’île Maurice après une attaque de guépard le 25 décembre == Нападение гепарда в Casela Nature Parks: индийская туристка рассказала о пережитом, покида
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Noël : 925 contraventions dressées en une journée, 29 arrestations enregistrées == Рождество на дорогах Маврикия: 563 нарушения и семь положительных алкотестов
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Trafic de drogue : saisie de 101,2 kg de cannabis dissimulés dans sept tables == Изъятие 101 кг каннабиса из Индии: задержаны двое подозреваемых
-LLM usage this run: 4 requests, 4200 tokens
+### check 1/5 at 22:16
+  not news (portrait/lifestyle): Escapade marine pour des enfants de la Résidence Mère Teresa à Odysseo — À la découverte des trésors
+Skipped foreign news (Le Mauricien): Escapade marine pour des enfants de la Résidence Mère Teresa à Odysseo — À la découverte des trésors
+  dup check: new (Статья содержит список из 15 новых вакансий в технических профессиях на Маврикии и Родригесе с указанием зарплат до 30 000 рупий и дат закрытия заявок)
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Emploi à Maurice et Rodrigues : 15 offres à saisir, jusqu’à Rs 30 000 dans les métiers techniques
+Skipped foreign news (Inside News): Emploi à Maurice et Rodrigues : 15 offres à saisir, jusqu’à Rs 30 000 dans les métiers techniques
+  dup check: new (Упоминается конкретная локальная авария в Pereybère и Bain-Bœuf с указанием времени отключения (22:00 25 декабря) и жалоб жителей на отсутствие информ)
+  written by GigaChat-2-Max
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Отключение электричества в Pereybère и Bain-Bœuf: жители жалуются на отсутствие информации
+  dup check: new (Импорт смартфонов, бытовой техники и кондиционеров на Маврикий за 11 месяцев 2026 года превысил 10,9 млрд рупий (около 11 000 тонн).)
+  written by GigaChat-2-Max
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Defimedia): Импорт смартфонов, холодильников и кондиционеров превысил 10,9 млрд рупий
+LLM usage this run: 9 requests, 11819 tokens
