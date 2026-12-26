@@ -62,3 +62,20 @@ Posted (Wazaa): На Маврикии треть населения обеспо
   not news (portrait/lifestyle): Selon une étude de Retail Scan Services - Nouvel An : près de 9 Mauriciens sur 10 prêts à gâter leur
 Skipped foreign news (Defimedia): Selon une étude de Retail Scan Services - Nouvel An : près de 9 Mauriciens sur 10 prêts à gâter leur
 LLM usage this run: 10 requests, 11557 tokens
+### check 5/5 at 22:32
+  dup check: new (В статье рассматриваются проблемы и задержки в работе Министерства искусств и культуры под руководством министра Mahen Gondeea, чего ранее не публиков)
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Bilan des ministères l Mahen Gondeea : Éternel jeu de patience
+Skipped foreign news (L'Express): Bilan des ministères l Mahen Gondeea : Éternel jeu de patience
+  dup check: new (Prévisions de Statistics Mauritius : croissance du PIB à 3 % en 2026, PIB prévu de Rs 877,5 milliards, troisième année consécutive de ralentissement.)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Le Mauricien): Прогноз экономического роста Маврикия замедлится до 3% в 2026 году
+  dup: nothing new ()
+Skipped duplicate (Inside News): Vie chère à Maurice : le fonds de Rs 10 milliards à l’épreuve d’une inflation de 6,5 % == АРЕК: миллиарды на субсидии, но потребители продолжают страдать
+  dup check: new (Death of Antoine Roubu Seerunghen in a road accident near Casela; driver of the van tested negative for alcohol, faced provisional charge of involunta)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+  proofread: Казелы → Casela; Тамарин → Tamarin; Бамбуса → Bambous; Антуана Рубу Сирунгена → Antoine Roubu Seerunghen; Ханслей → Hansley
+Posted (Defimedia): Гибель Antoine Roubu Seerunghen в аварии возле Casela: сын верит, что Иисус позвал отца к себе
+LLM usage this run: 9 requests, 11589 tokens
