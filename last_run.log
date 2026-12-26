@@ -20,3 +20,16 @@ Posted (Defimedia): Компенсация зарплат: надбавка в 1
   dup: nothing new ()
 Skipped duplicate (Defimedia): Aveux sous la torture : Jusqu’où peut-on aller au nom de la vérité? == Праздники в конце года: Patrick Belcourt призывает правительство заполнить вакантные должн
 LLM usage this run: 9 requests, 15244 tokens
+### check 3/5 at 10:20
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): ОБРАЗОВАНИЕ — Начало учебного года — Gungapersad: «Буллинг и математика — 2 приоритета к 2027 году»
+  dup check: new (Caritas Ile Maurice объявила о запуске онлайн-сбора средств 11 декабря для поддержки программ школьного сопровождения, грамотности взрослых, социально)
+  foreign words left: Caritas, Juice
+  leftovers fixed by GigaChat-3-Pro; still left: Caritas, Juice
+Posted (Le Mauricien): «Каждый дар имеет значение… Вместе изменим жизнь!» — Caritas призывает к пожертвованиям в течение всего года
+  dup check: new (В статье обсуждаются результаты опроса Afrobarometer по Маврикию и другим островным государствам Африки: инфляция, наркотики, преступность и оценка де)
+Posted (Defimedia): Инфляция, наркотики и преступность: за что критикуют правительство Маврикия — исследование Afrobarometer
+  dup check: new (Барометр Retail Scan Services зафиксировал 9 223 рекламных акции в ноябре 2026 года (рост на 5,8% по сравнению с октябрем), что составляет отдельную с)
+  proofread: потребителей → потребителей
+Posted (Inside News): 9 223 акции на Маврикии: как найти настоящие скидки перед Новым годом
+LLM usage this run: 12 requests, 18696 tokens
