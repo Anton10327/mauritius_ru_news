@@ -44,3 +44,14 @@ Skipped foreign news (Inside News): France : gaz, transports, timbres, soldes…
   not news (portrait/lifestyle): Jours fériés 2027 à Maurice : jusqu’à cinq jours de repos fin octobre, voici les dates à retenir
 Skipped foreign news (Inside News): Jours fériés 2027 à Maurice : jusqu’à cinq jours de repos fin octobre, voici les dates à retenir
 LLM usage this run: 9 requests, 13063 tokens
+### check 5/5 at 04:30
+  dup check: new (История о бездомном Кристофе Кеддуне и его желании найти сестру на Рождество — это новый сюжет, не связанный с ранее опубликованными материалами. В от)
+  not news (portrait/lifestyle): Noël dans la rue : pour Christophe Khedun, sans-abri depuis dix ans, le plus beau cadeau serait de r
+Skipped foreign news (Top FM): Noël dans la rue : pour Christophe Khedun, sans-abri depuis dix ans, le plus beau cadeau serait de r
+  dup: nothing new ()
+Skipped duplicate (Top FM): Noël : des retrouvailles en famille autour d'un déjeuner placé sous le signe du partage et == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
+  dup: nothing new ()
+Skipped duplicate (Top FM): Noël à la cathédrale Saint-Louis : ferveur, prières et recueillement pour célébrer la nais == Рождество при 37 °C: сильная жара сохраняется на Маврикии
+  dup: nothing new ()
+Skipped duplicate (Top FM): Real Garments Ltd s’engage à payer les bonis et salaires de décembre malgré un retard de t == La Tour Koenig: около 500 сотрудников без зарплаты и годовой премии, Valayden обращается к
+LLM usage this run: 5 requests, 6865 tokens
