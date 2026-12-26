@@ -23,3 +23,18 @@ Skipped foreign news (Inside News): Pakistan : pourquoi les autorités ferment l
   proofread: 
 Posted (Le Mauricien): Розничная торговля — Fabindia открывает свой второй магазин на Маврикии, в Cœur de Ville Flacq
 LLM usage this run: 10 requests, 17679 tokens
+### check 3/5 at 17:34
+  dup check: new (Статья сообщает о мероприятии 19 декабря в Rose-Hill с участием 125 детей и спортсменки Noemi Alphonse, что не было описано ранее. В опубликованных по)
+  proofread: Мемориальном центре → Мемориальном центре
+  foreign words left: Ah-Chuen
+  leftovers fixed by GigaChat-3-Pro; still left: Ah-Chuen
+Posted (Inside News): В Rose-Hill Noemi Alphonse преподала 125 детям урок мужества
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): MONTAGNE-BLANCHE : Sept femmes font obstruction à l’arrestation d’un suspect == Montagne-Blanche: подозреваемый угрожал полицейским саблей, укусил инспектора и скрылся
+  proofread: IT-провайдера → IT-провайдеров
+  foreign words left: IT-провайдеров, онлайн-FAQ
+  leftovers fixed by GigaChat-3-Pro; still left: IT-провайдеров, онлайн-FAQ
+Posted (Le Mauricien): CIM Financial Services пострадала от инцидента кибербезопасности — скомпрометированы данные клиентов
+  dup check: new (Упоминание о планах на 2027 год по проектам водоснабжения и запуске технико-экономического обоснования для завода опреснения воды в Северном регионе; )
+Posted (Defimedia): Nita Deerpalsing: «Зачем вкладываться в крупные проекты, если трубы по-прежнему неисправны?»
+LLM usage this run: 11 requests, 12692 tokens
