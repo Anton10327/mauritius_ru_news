@@ -1,81 +1,20 @@
-### check 1/5 at 22:16
-  not news (portrait/lifestyle): Escapade marine pour des enfants de la Résidence Mère Teresa à Odysseo — À la découverte des trésors
-Skipped foreign news (Le Mauricien): Escapade marine pour des enfants de la Résidence Mère Teresa à Odysseo — À la découverte des trésors
-  dup check: new (Статья содержит список из 15 новых вакансий в технических профессиях на Маврикии и Родригесе с указанием зарплат до 30 000 рупий и дат закрытия заявок)
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Emploi à Maurice et Rodrigues : 15 offres à saisir, jusqu’à Rs 30 000 dans les métiers techniques
-Skipped foreign news (Inside News): Emploi à Maurice et Rodrigues : 15 offres à saisir, jusqu’à Rs 30 000 dans les métiers techniques
-  dup check: new (Упоминается конкретная локальная авария в Pereybère и Bain-Bœuf с указанием времени отключения (22:00 25 декабря) и жалоб жителей на отсутствие информ)
-  written by GigaChat-2-Max
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Отключение электричества в Pereybère и Bain-Bœuf: жители жалуются на отсутствие информации
-  dup check: new (Импорт смартфонов, бытовой техники и кондиционеров на Маврикий за 11 месяцев 2026 года превысил 10,9 млрд рупий (около 11 000 тонн).)
-  written by GigaChat-2-Max
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Defimedia): Импорт смартфонов, холодильников и кондиционеров превысил 10,9 млрд рупий
-LLM usage this run: 9 requests, 11819 tokens
-### check 2/5 at 22:20
-  written by GigaChat-2-Max
-  not about Mauritius: Léon XIV lance un appel au réveil des consciences : « Réveillons-nous »
-Skipped foreign news (Le Mauricien): Léon XIV lance un appel au réveil des consciences : « Réveillons-nous »
-  written by GigaChat-2-Max
-  not about Mauritius: Brésil : au moins 14 morts dans l’incendie d’une maison de retraite
-Skipped foreign news (Le Mauricien): Brésil : au moins 14 morts dans l’incendie d’une maison de retraite
-  dup: nothing new ()
-Skipped duplicate (Inside News): Théâtre de Port-Louis : après 18 ans de fermeture, l’espoir d’une réouverture se précise == Театр Port-Louis: долгожданное завершение работ близко
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Chaleur : la température au-dessus de la normale et jusqu’à 37 °C sur le littoral == Погода: сильная жара сохранится, до 36 °C в эту субботу
-LLM usage this run: 4 requests, 3656 tokens
-### check 3/5 at 22:24
-  dup check: new (Maurice accueillera le premier EU–ESA Business Forum du 21 au 23 avril 2027 après la conclusion des négociations sur un accord commercial approfondi e)
-  written by GigaChat-2-Max
-Posted (Le Mauricien): На Маврикии пройдет первый бизнес-форум ЕС и государств Восточной и Южной Африки
-  dup check: new (Air India планирует расширить международные рейсы из Мумбаи в 2027 году с использованием двенадцати новых широкофюзеляжных самолётов; это может улучши)
-  written by GigaChat-2-Max
-  not about Mauritius: Air India mise sur Mumbai : davantage de vols internationaux en 2027, quelles perspectives pour Maur
-Skipped foreign news (Inside News): Air India mise sur Mumbai : davantage de vols internationaux en 2027, quelles perspectives pour Maur
-  dup check: new (Maldives authorities reversed a controversial Christmas ban: they admitted the December 21 circular was issued without required authorizations, announ)
-  written by GigaChat-2-Max
-  not about Mauritius: Interdiction de Noël : face au tollé international, les Maldives font marche arrière
-Skipped foreign news (Inside News): Interdiction de Noël : face au tollé international, les Maldives font marche arrière
-  dup check: new (Hariharan will perform in Mauritius on 27 December at the Trianon Convention Centre, his first visit in ten years.)
-  written by GigaChat-2-Max
+### check 1/5 at 02:04
+LLM request failed (GigaChat-3-Ultra): ConnectTimeout HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7fc6306f10
+  written by qwen/qwen3.8-27b
+  not news (portrait/lifestyle): Au Gymkhana Club l Musicothérapie : Les propriétés d’une substance naturelle qui pourraient soulager
+Skipped foreign news (L'Express): Au Gymkhana Club l Musicothérapie : Les propriétés d’une substance naturelle qui pourraient soulager
+  written by qwen/qwen3.8-27b
   proofread by qwen/qwen3.8-27b
-  proofread: Харихаран → Hariharan
-Posted (Inside News): Индийский певец Hariharan выступит на Маврикии впервые за десять лет
-LLM usage this run: 10 requests, 13591 tokens
-### check 4/5 at 22:28
-  dup check: new (Introduction of Dr Reshad Kurrimbokus with health advice and prevention measures for heat, new expert quote and focus on health impacts.)
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Protégez votre santé en période de fortes chaleurs
-Skipped foreign news (Defimedia): Protégez votre santé en période de fortes chaleurs
-  dup check: new (FSC (Financial Services Commission) issued a circular on 24 December 2026 calling all licensed financial institutions to review and immediately streng)
-  written by GigaChat-2-Max
+  foreign words left: Anjalay
+Posted (L'Express): Фестиваль Atmosphere Music Festival: афро-хаус забирает себе стадион Anjalay
+  dup check: new (Award ceremony of the Fondation Espoir Développement (FED Awards 2026) held on 14 at J&J Auditorium, honoring 186 beneficiaries of three programmes (W)
+LLM per-minute limit, waiting 13s
+  written by qwen/qwen3.8-27b
+Proofreading qwen/qwen3.8-27b failed 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m4t67t6ken0s8cq0enr24qdn` se
+  foreign words left: Auditorium, Awards, Programme, Employabilité, Jeunes, to
+Posted (Le Mauricien): Beachcomber — Fondation Espoir Développement: упорство 186 получателей помощи отмечено наградами
+  dup check: new (Incident of a 21‑year‑old man threatening police with a sabre in Baie‑du‑Tombeau, fleeing into a cane field, later caught at Riche‑Terre, injured but )
+  written by qwen/qwen3.8-27b
   proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Финансовому сектору Маврикия рекомендовано усилить кибербезопасность
-  dup check: new (27 % des Mauriciens condamnent les taux de criminalité, chiffre absent du précédent article.)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (Wazaa): На Маврикии треть населения обеспокоена проблемой наркотиков
-  dup check: new (Retail Scan Services study shows 87.1% of Mauritians plan to give New Year gifts, up from 69.3% in previous survey.)
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Selon une étude de Retail Scan Services - Nouvel An : près de 9 Mauriciens sur 10 prêts à gâter leur
-Skipped foreign news (Defimedia): Selon une étude de Retail Scan Services - Nouvel An : près de 9 Mauriciens sur 10 prêts à gâter leur
-LLM usage this run: 10 requests, 11557 tokens
-### check 5/5 at 22:32
-  dup check: new (В статье рассматриваются проблемы и задержки в работе Министерства искусств и культуры под руководством министра Mahen Gondeea, чего ранее не публиков)
-  written by GigaChat-2-Max
-  not news (portrait/lifestyle): Bilan des ministères l Mahen Gondeea : Éternel jeu de patience
-Skipped foreign news (L'Express): Bilan des ministères l Mahen Gondeea : Éternel jeu de patience
-  dup check: new (Prévisions de Statistics Mauritius : croissance du PIB à 3 % en 2026, PIB prévu de Rs 877,5 milliards, troisième année consécutive de ralentissement.)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-Posted (Le Mauricien): Прогноз экономического роста Маврикия замедлится до 3% в 2026 году
-  dup: nothing new ()
-Skipped duplicate (Inside News): Vie chère à Maurice : le fonds de Rs 10 milliards à l’épreuve d’une inflation de 6,5 % == АРЕК: миллиарды на субсидии, но потребители продолжают страдать
-  dup check: new (Death of Antoine Roubu Seerunghen in a road accident near Casela; driver of the van tested negative for alcohol, faced provisional charge of involunta)
-  written by GigaChat-2-Max
-  proofread by qwen/qwen3.8-27b
-  proofread: Казелы → Casela; Тамарин → Tamarin; Бамбуса → Bambous; Антуана Рубу Сирунгена → Antoine Roubu Seerunghen; Ханслей → Hansley
-Posted (Defimedia): Гибель Antoine Roubu Seerunghen в аварии возле Casela: сын верит, что Иисус позвал отца к себе
-LLM usage this run: 9 requests, 11589 tokens
+Posted (Defimedia): Baie-du-Tombeau: мужчину подозревают в угрозе полицейским с саблей
+LLM usage this run: 8 requests, 16531 tokens
