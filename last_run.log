@@ -9,3 +9,17 @@ Skipped foreign news (Defimedia): Défi Santé, un guide pour prendre soin de so
   dup check: new (Financial Crimes Commission направила 16 запросов о правовой помощи в 12 юрисдикций за 2026 год; указаны конкретные страны (Индия, Великобритания, США)
 Posted (Defimedia): Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
 LLM usage this run: 7 requests, 11903 tokens
+### check 2/5 at 17:30
+  dup check: new (Статья рассказывает о 50-летии исторического вхождения MMM (Mouvement militant mauricien) в парламент Маврикия на выборах 20 декабря 1976 года и его в)
+  not news (portrait/lifestyle): MMM : cinquante ans après son entrée historique au Parlement
+Skipped foreign news (Le Mauricien): MMM : cinquante ans après son entrée historique au Parlement
+  dup check: new (В статье названы имена двух новых жертв дорожных происшествий: Ameena Mohun (66 лет) и Kreshna Rammondhur (59 лет), а также уточнены обстоятельства их)
+  proofread: скончался от черепно-мозговых травм → скончался от полученных черепно-мозговых травм; тесты на алкоголь у водителей отрицательные → тесты на алкоголь у водителей показали отрицательный результат
+Posted (Le Mauricien): (Не)безопасность на дорогах: две новые жертвы за несколько часов
+  dup check: new (Власти Пакистана аннулировали разрешения Al Jazeera на работу бюро в Исламабаде; решение было уведомлено 24 декабря 2026 года и объявлено публично на )
+  not about Mauritius: Pakistan : pourquoi les autorités ferment le bureau d’Al Jazeera à Islamabad
+Skipped foreign news (Inside News): Pakistan : pourquoi les autorités ferment le bureau d’Al Jazeera à Islamabad
+  dup check: new (Fabindia открыла второй магазин в Морисе 10 декабря 2026 года в Cœur de Ville Flacq; первый был открыт в сентябре 2025 года в CentrePoint Mall.)
+  proofread: 
+Posted (Le Mauricien): Розничная торговля — Fabindia открывает свой второй магазин на Маврикии, в Cœur de Ville Flacq
+LLM usage this run: 10 requests, 17679 tokens
