@@ -44,3 +44,21 @@ Skipped foreign news (Inside News): Interdiction de Noël : face au tollé inter
   proofread: Харихаран → Hariharan
 Posted (Inside News): Индийский певец Hariharan выступит на Маврикии впервые за десять лет
 LLM usage this run: 10 requests, 13591 tokens
+### check 4/5 at 22:28
+  dup check: new (Introduction of Dr Reshad Kurrimbokus with health advice and prevention measures for heat, new expert quote and focus on health impacts.)
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Protégez votre santé en période de fortes chaleurs
+Skipped foreign news (Defimedia): Protégez votre santé en période de fortes chaleurs
+  dup check: new (FSC (Financial Services Commission) issued a circular on 24 December 2026 calling all licensed financial institutions to review and immediately streng)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Финансовому сектору Маврикия рекомендовано усилить кибербезопасность
+  dup check: new (27 % des Mauriciens condamnent les taux de criminalité, chiffre absent du précédent article.)
+  written by GigaChat-2-Max
+  proofread by qwen/qwen3.8-27b
+Posted (Wazaa): На Маврикии треть населения обеспокоена проблемой наркотиков
+  dup check: new (Retail Scan Services study shows 87.1% of Mauritians plan to give New Year gifts, up from 69.3% in previous survey.)
+  written by GigaChat-2-Max
+  not news (portrait/lifestyle): Selon une étude de Retail Scan Services - Nouvel An : près de 9 Mauriciens sur 10 prêts à gâter leur
+Skipped foreign news (Defimedia): Selon une étude de Retail Scan Services - Nouvel An : près de 9 Mauriciens sur 10 prêts à gâter leur
+LLM usage this run: 10 requests, 11557 tokens
