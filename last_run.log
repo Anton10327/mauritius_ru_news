@@ -81,3 +81,20 @@ Posted (Le Mauricien): Концерт All Black Everything — Завтра: М�
   proofread by qwen/qwen3.8-27b
 Posted (Inside News): Маврикий 2035: план из десяти пунктов, результаты которого должны быть измеримыми
 LLM usage this run: 11 requests, 19807 tokens
+### check 5/5 at 02:29
+Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f959245d2e0>, 'Connection to api.giga.chat timed out. (connect timeout=120)'))
+  dup check: new (Décès de Kwok Chung Yee Soon Hin à 101 ans le 11 novembre 2026 à Belle‑Rose, avec le témoignage de son fils Patrick.)
+LLM request failed (GigaChat-3-Ultra): ConnectTimeout HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f95924217
+  written by qwen/qwen3.8-27b
+  not news (portrait/lifestyle): Décès de Kwok Chung Yee Soon Hin à 101 ans - Patrick, son fils : «À son âge, il ne voulait pas reste
+Skipped foreign news (Defimedia): Décès de Kwok Chung Yee Soon Hin à 101 ans - Patrick, son fils : «À son âge, il ne voulait pas reste
+  written by qwen/qwen3.8-27b
+  proofread by qwen/qwen3.8-27b
+Posted (L'Express): Тронная речь: объявление о муниципальных выборах и референдуме о провозглашении республики
+  dup check: new (Sheikh Hasina plans to return to Bangladesh on 28 December after more than two years in exile; Awami League announced the intention; authorities deman)
+  written by qwen/qwen3.8-27b
+  not about Mauritius: Bangladesh : Sheikh Hasina annonce son retour le 28 décembre, un nouveau test politique pour Dacca
+Skipped foreign news (Inside News): Bangladesh : Sheikh Hasina annonce son retour le 28 décembre, un nouveau test politique pour Dacca
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Pensions de vieillesse : chute de 6 011 dossiers en un an, tandis que les bénéficiaires co == Пенсия по старости: на 6011 получателей меньше за год
+LLM usage this run: 7 requests, 14959 tokens
