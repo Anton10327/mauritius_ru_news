@@ -1,59 +1,11 @@
-### check 1/5 at 10:12
-  not news (portrait/lifestyle): La météo de ce samedi 26 décembre
-Skipped foreign news (Le Mauricien): La météo de ce samedi 26 décembre
+### check 1/5 at 17:26
   dup: nothing new ()
-Skipped duplicate (Inside News): Météo à Maurice ce samedi 26 décembre : jusqu’à 36 °C et des averses localisées == Рождество при 37 °C: сильная жара сохраняется на Маврикии
+Skipped duplicate (Defimedia): [Supplément Spécial] Idées Cadeaux : Mille et une façons de faire plaisir == Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
   dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce samedi 26 décembre 2026 == [Вечерний выпуск]: «гепард смотрел мне прямо В глаза»
-  dup check: new (Прогноз погоды на 26 декабря: температура до 36°C в прибрежных районах и от 29 до 31°C на центральном плато; ожидается временная облачность с локальны)
-Posted (Defimedia): Погода: сильная жара сохранится, до 36 °C в эту субботу
-LLM usage this run: 6 requests, 9450 tokens
-### check 2/5 at 10:16
-  proofread: edit rejected (changed numbers, names or length)
-Failed to post https://www.lemauricien.com/actualites/societe/education-rentree-scolaire-gungapersad-le-bullying-et-les-maths-2-priorites-pour-2027/726498/: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-  dup check: new (В статье приведены новые данные о количестве нарушений (563), положительных алкотестах (7) и подробности по категориям проверок: 493 нарушения при про)
-  proofread: организовать → организовать
-Posted (Inside News): Рождество на дорогах Маврикия: 563 нарушения и семь положительных алкотестов
-  dup check: new (Одобрена ежемесячная компенсация в размере 1000 рупий для всех работников с 1 января 2027 года; количество бенефициаров — 469 600 (в том числе 110 200)
-  proofread: 
-Posted (Defimedia): Компенсация зарплат: надбавка в 1000 рупий, но какой ценой для экономики?
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Aveux sous la torture : Jusqu’où peut-on aller au nom de la vérité? == Праздники в конце года: Patrick Belcourt призывает правительство заполнить вакантные должн
-LLM usage this run: 9 requests, 15244 tokens
-### check 3/5 at 10:20
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): ОБРАЗОВАНИЕ — Начало учебного года — Gungapersad: «Буллинг и математика — 2 приоритета к 2027 году»
-  dup check: new (Caritas Ile Maurice объявила о запуске онлайн-сбора средств 11 декабря для поддержки программ школьного сопровождения, грамотности взрослых, социально)
-  foreign words left: Caritas, Juice
-  leftovers fixed by GigaChat-3-Pro; still left: Caritas, Juice
-Posted (Le Mauricien): «Каждый дар имеет значение… Вместе изменим жизнь!» — Caritas призывает к пожертвованиям в течение всего года
-  dup check: new (В статье обсуждаются результаты опроса Afrobarometer по Маврикию и другим островным государствам Африки: инфляция, наркотики, преступность и оценка де)
-Posted (Defimedia): Инфляция, наркотики и преступность: за что критикуют правительство Маврикия — исследование Afrobarometer
-  dup check: new (Барометр Retail Scan Services зафиксировал 9 223 рекламных акции в ноябре 2026 года (рост на 5,8% по сравнению с октябрем), что составляет отдельную с)
-  proofread: потребителей → потребителей
-Posted (Inside News): 9 223 акции на Маврикии: как найти настоящие скидки перед Новым годом
-LLM usage this run: 12 requests, 18696 tokens
-### check 4/5 at 10:24
-  not news (portrait/lifestyle): Les sens ciel
-Skipped foreign news (L'Express): Les sens ciel
-  proofread: 
-Posted (L'Express): Предполагаемые злоупотребления: фаворитизм и финансовые нарушения, руководительницу якобы уволили
-  dup check: new (В статье говорится о том, что в 2026 году политическая ситуация для правительства Навина Рамгулама стала более сложной: несмотря на сохранение численн)
-  proofread: Navin Ramgoolam → Навин Рамгулам; "Assemblée nationale" → "Национальное собрание"; "Mouvement Militant Mauricien" → "Движение воинствующих маврикийцев"; "Alliance du Changement" → "Альянс за перемены"; "Fron Militan Progresis" → "Фронт воинского прогресса"
-Posted (Le Mauricien): Политическая шахматная доска: 2026, неспокойный год с расколотым большинством «Альянса за перемены» 60-0
-  dup check: new (В статье приведены новые данные о снижении числа получателей пенсии по старости на 6011 человек за год (−2,1%), с конкретными цифрами: 273 310 в ноябр)
-Posted (Defimedia): Пенсия по старости: на 6011 получателей меньше за год
-LLM usage this run: 9 requests, 14538 tokens
-### check 5/5 at 10:28
-  dup: nothing new ()
-Skipped duplicate (Inside News): Metro Express : 50 voyageurs sans ticket détectés, les contrôles vont s’intensifier == Metro Express: 50 пассажиров уличены в мошенничестве во время проверок
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): BAIE-DU-TOMBEAU — Importation en provenance de l’Inde : Rs 300 M de cannabis dissimulées d == Изъятие 101 кг каннабиса из Индии: задержаны двое подозреваемых
-  dup check: new (В статье впервые сообщается о привлечении NHRC и IPCC к расследованию смерти Djamal Augustin в полицейском участке: руководитель поста полиции вызван )
-  proofread: Djamal Augustin → Джамаль Огюстен; cité Sainte-Claire → Ситэ-Сен-Клер; Goodlands → Гудлендс
-  foreign words left: Jeetoo
-  leftovers fixed by GigaChat-3-Pro; still left: Jeetoo
-Posted (L'Express): Смерть Djamal Augustin в полицейском участке: NHRC и IPCC взялись за дело
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Fortes chaleurs à Maurice : une serviette humide pour se rafraîchir == Рождество при 37 °C: сильная жара сохраняется на Маврикии
-LLM usage this run: 7 requests, 9007 tokens
+Skipped duplicate (Defimedia): Réseau électrique : nuit blanche pour le CEB à Petit-Raffray == Спрос на электроэнергию: Central Electricity Board (CEB) в сложной ситуации из-за высоких 
+  dup check: new (Статья рассказывает о новом издании «Défi Santé» — 64-страничном гиде по заботе о здоровье летом с участием около двадцати специалистов (врачи, диетол)
+  not about Mauritius: Défi Santé, un guide pour prendre soin de soi tout au long de l’été
+Skipped foreign news (Defimedia): Défi Santé, un guide pour prendre soin de soi tout au long de l’été
+  dup check: new (Financial Crimes Commission направила 16 запросов о правовой помощи в 12 юрисдикций за 2026 год; указаны конкретные страны (Индия, Великобритания, США)
+Posted (Defimedia): Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
+LLM usage this run: 7 requests, 11903 tokens
