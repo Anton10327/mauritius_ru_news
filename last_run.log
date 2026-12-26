@@ -30,3 +30,17 @@ Skipped foreign news (L'Express): Promotions : 9 223 offres recensées dans les 
 Posted (L'Express): Camp-Chapelon | Желтоватая вода из-под крана: жители требуют объяснений
 Posted (L'Express): Analyse: Фондовая биржа Маврикия сохраняет восходящий тренд и устанавливает новые рекорды
 LLM usage this run: 7 requests, 14374 tokens
+### check 4/5 at 04:26
+  dup check: new (Kreshna Rammondhur, 59 ans, décédé le 24 décembre à l'hôpital sir Anerood Jugnauth après plus de deux mois d’hospitalisation suite à un accident de la)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): ДТП в Belle-Mare: после более чем двух месяцев в больнице Kreshna Rammondhur скончался от полученных травм
+  dup check: new (В статье сообщается о 749 отменённых и более чем 7400 задержанных авиарейсах в США накануне Рождества (24 декабря), а также об инциденте с самолётом в)
+  not about Mauritius: Tempêtes aux États-Unis : 749 vols annulés et plus de 7 400 retardés à la veille de Noël
+Skipped foreign news (Inside News): Tempêtes aux États-Unis : 749 vols annulés et plus de 7 400 retardés à la veille de Noël
+  dup check: new (В статье указаны новые изменения тарифов на газ (рост цены репера на 3,9% с 1 января 2027) и тарифы транспорта в Париже и Иль-де-Франс, которые вступя)
+  not about Mauritius: France : gaz, transports, timbres, soldes… les changements qui vous attendent en janvier 2027
+Skipped foreign news (Inside News): France : gaz, transports, timbres, soldes… les changements qui vous attendent en janvier 2027
+  dup check: new (Опубликован официальный календарь праздничных дней на Маврикии в 2027 году с указанием дат и описанием возможностей для длинных выходных, включая пери)
+  not news (portrait/lifestyle): Jours fériés 2027 à Maurice : jusqu’à cinq jours de repos fin octobre, voici les dates à retenir
+Skipped foreign news (Inside News): Jours fériés 2027 à Maurice : jusqu’à cinq jours de repos fin octobre, voici les dates à retenir
+LLM usage this run: 9 requests, 13063 tokens
