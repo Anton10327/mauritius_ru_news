@@ -38,3 +38,13 @@ Posted (Le Mauricien): CIM Financial Services пострадала от инци
   dup check: new (Упоминание о планах на 2027 год по проектам водоснабжения и запуске технико-экономического обоснования для завода опреснения воды в Северном регионе; )
 Posted (Defimedia): Nita Deerpalsing: «Зачем вкладываться в крупные проекты, если трубы по-прежнему неисправны?»
 LLM usage this run: 11 requests, 12692 tokens
+### check 4/5 at 17:38
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Réforme du Code de déontologie - Me Angélique Desvaux de Marigny : «Sans innovation, notre == Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
+  dup: nothing new (Арест подозреваемого после двух месяцев розыска в Bel-Air-Rivière-Sèche)
+Skipped duplicate (Le Mauricien): BEL-AIR-RIVIÈRE-SÈCHE : Un présumé voleur arrêté après deux mois de cavale == Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
+  dup: nothing new ()
+Skipped duplicate (Inside News): Mort en prison à 27 ans : une mère réclame Rs 100 millions à l’État mauricien == Смерть в тюрьме: мать Jeff Axel Perrine требует 100 млн рупий
+  not about Mauritius: Nigeria – 19 morts dans un mouvement de foule après une rumeur de distribution alimentaire
+Skipped foreign news (Le Mauricien): Nigeria – 19 morts dans un mouvement de foule après une rumeur de distribution alimentaire
+LLM usage this run: 4 requests, 5400 tokens
