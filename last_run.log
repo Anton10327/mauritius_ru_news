@@ -48,3 +48,13 @@ Skipped duplicate (Inside News): Mort en prison à 27 ans : une mère réclame R
   not about Mauritius: Nigeria – 19 morts dans un mouvement de foule après une rumeur de distribution alimentaire
 Skipped foreign news (Le Mauricien): Nigeria – 19 morts dans un mouvement de foule après une rumeur de distribution alimentaire
 LLM usage this run: 4 requests, 5400 tokens
+### check 5/5 at 17:42
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Message de Noël et de fin d’année du président de la République : « Différentes opinions,  == Стратегический план 2026–2030: Central Electricity Board не справляется с растущим спросом
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Touriste indien de 33 ans quitte l’île Maurice après une attaque de guépard le 25 décembre == Нападение гепарда в Casela Nature Parks: индийская туристка рассказала о пережитом, покида
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Noël : 925 contraventions dressées en une journée, 29 arrestations enregistrées == Рождество на дорогах Маврикия: 563 нарушения и семь положительных алкотестов
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Trafic de drogue : saisie de 101,2 kg de cannabis dissimulés dans sept tables == Изъятие 101 кг каннабиса из Индии: задержаны двое подозреваемых
+LLM usage this run: 4 requests, 4200 tokens
