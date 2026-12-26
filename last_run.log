@@ -21,3 +21,12 @@ Posted (L'Express): Региональные выборы 2027 на Rodrigues: �
   not news (portrait/lifestyle): Noël en maison de retraite : Quand la chaleur humaine chasse la solitude
 Skipped foreign news (L'Express): Noël en maison de retraite : Quand la chaleur humaine chasse la solitude
 LLM usage this run: 6 requests, 13925 tokens
+### check 3/5 at 04:22
+  not news (portrait/lifestyle): Plumes engagées : December people
+Skipped foreign news (L'Express): Plumes engagées : December people
+  dup check: new (Статья сообщает о количестве рекламных предложений (9 223) в крупных магазинах за ноябрь 2026 года и росте на 5,8% по сравнению с октябрем. Это новая )
+  not about Mauritius: Promotions : 9 223 offres recensées dans les grandes surfaces
+Skipped foreign news (L'Express): Promotions : 9 223 offres recensées dans les grandes surfaces
+Posted (L'Express): Camp-Chapelon | Желтоватая вода из-под крана: жители требуют объяснений
+Posted (L'Express): Analyse: Фондовая биржа Маврикия сохраняет восходящий тренд и устанавливает новые рекорды
+LLM usage this run: 7 requests, 14374 tokens
