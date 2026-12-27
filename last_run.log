@@ -1,56 +1,11 @@
-### check 1/5 at 11:41
-New source Inside News: skipped backlog, posting newest only
+### check 1/5 at 18:51
   dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : jusqu’à 35 °C ce dimanche, des averses localisées attendues dans l’Est et sur le p == Погода: сильная жара сохранится, до 36 °C в эту субботу
-  dup check: new (В статье впервые сообщается о конкретном случае насилия со стороны израильской полиции в отношении 70-летней палестинки Siham Tantash, включая публика)
-  not about Mauritius: Une Palestinienne de 70 ans, photographiée inconsciente par la police israélienne, témoigne
-Skipped foreign news (Defimedia): Une Palestinienne de 70 ans, photographiée inconsciente par la police israélienne, témoigne
-  dup check: new (Проект AMÉO: образовательные морские зоны в Индийском океане для школьников по защите коралловых экосистем; участие школ Маврикия и других островов ре)
-  not news (portrait/lifestyle): Environnement- Projet AMÉO — Aires marines éducatives de l’océan Indien — Des élèves sensibilisés à 
-Skipped foreign news (Le Mauricien): Environnement- Projet AMÉO — Aires marines éducatives de l’océan Indien — Des élèves sensibilisés à 
+Skipped duplicate (Inside News): Casela : un mois après l’attaque du guépard, la touriste se confie et l’enquête se poursui == Атака гепарда в Casela: через месяц индийская пара дает показания: «Гид сказал нам, что бо
   dup: nothing new ()
-Skipped duplicate (Defimedia): CYBERSÉCURITÉ - Intrusion informatique chez Cim Finance : des données clients compromises == CIM Financial Services пострадала от инцидента кибербезопасности — скомпрометированы данны
-LLM usage this run: 6 requests, 11178 tokens
-### check 2/5 at 11:45
-  dup check: new (Сообщается о решении двух Senior Advisers (Dr Vassen Pauvaday и Dr Vasantrao Gujadhur) не продлевать контракты с министерством здравоохранения после у)
-Posted (L'Express): Здравоохранение: «старшие советники» уходят
-  not news (portrait/lifestyle): ENTREPRISE — Maison ODD : L’univers poétique de la broderie d’Audrey
-Skipped foreign news (Le Mauricien): ENTREPRISE — Maison ODD : L’univers poétique de la broderie d’Audrey
-  dup: nothing new (Усиление полицейского присутствия в торговых центрах, ночных рынках и других местах во время праздников; политика нулевой терпимости к нетрезвым водит)
-Skipped duplicate (Defimedia): Fêtes de fin d’année : la police déploie ses unités sur plusieurs fronts == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
-  dup check: new (Статья рассказывает о новой выставке 'Archipel | Mauritia', организованной художником Yacine Aït Kaci в Порт-Луи. Выставка продлится 15 месяцев и пред)
-  not news (portrait/lifestyle): Archipel | Mauritia : Maurice réinventée en îles flottantes
-Skipped foreign news (Defimedia): Archipel | Mauritia : Maurice réinventée en îles flottantes
-LLM usage this run: 7 requests, 12505 tokens
-### check 3/5 at 11:49
+Skipped duplicate (Defimedia): À Flic-en-Flac,la fête continue au soleil == АРЕК: миллиарды на субсидии, но потребители продолжают страдать
   dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce dimanche 27 décembre 2026 == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
-  dup: nothing new (CEB призывает абонентов обновлять декларацию нагрузки при изменении оборудования для корректного планирования электросети.)
-Skipped duplicate (Defimedia): Équipements des foyers : le CEB appelle les abonnés à actualiser leur déclaration de charg == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
-  dup check: new (В статье описан новый случай домашнего насилия: женщина 33 лет тяжело ранена саблей (panga) своим мужем в L’Escalier вечером 25 декабря; муж арестован)
-  foreign words left: Л’Escalier, Л’Escalier
-  leftovers fixed by GigaChat-3-Pro; still left: Л’Escalier
-Posted (L'Express): Л’Эскалье: 33-летнюю женщину зарубили саблей, её 40-летний муж задержан
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): PENDU EN DÉTENTION POLICIÈRE : L’IPCC ouvre une enquête sur le décès de Donatelo Augustin == Смерть Djamal Augustin в полицейском участке: NHRC и IPCC взялись за дело
-LLM usage this run: 7 requests, 6403 tokens
-### check 4/5 at 11:53
-  dup: nothing new ()
-Skipped duplicate (L'Express): À nouveau dans le miroir de Trump == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
-  not about Mauritius: [Blog] Christmas Wishes for Manchester United
-Skipped foreign news (Defimedia): [Blog] Christmas Wishes for Manchester United
-  dup: nothing new ()
-Skipped duplicate (L'Express): Météo : Chaleur persistante ce dimanche et mer forte attendue durant la nuit == Погода: сильная жара сохранится, до 36 °C в эту субботу
-  not news (portrait/lifestyle): Zeebah Boodhoo: Teacher, Volunteer, and the Meaning of Being Mauritian
-Skipped foreign news (Defimedia): Zeebah Boodhoo: Teacher, Volunteer, and the Meaning of Being Mauritian
-LLM usage this run: 4 requests, 7000 tokens
-### check 5/5 at 11:57
-  dup: nothing new (В статье говорится о задержке выплаты зарплат сотрудникам R.E.A.L. Garments и упоминается вмешательство Fron Militan Progresis (FMP), который 25 декаб)
-Skipped duplicate (Defimedia): R.E.A.L. Garments : le boni suspendu à l’arrivée de fonds en devises == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
-  dup: nothing new (Maurice accueillera la conférence annuelle de la Commonwealth Association of Law Reform Agencies (CALRAs) en juin 2027)
-Skipped duplicate (L'Express): Réformes législatives : Maurice accueillera une conférence du Commonwealth en 2027 == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Thaipoosam Cavadee и Маха Шиваратри 2027 — подготовка началась, призыв к дисциплине
-  dup: nothing new ()
-Skipped duplicate (Top FM): Cyberattaque chez Cim Finance : des données personnelles de clients dérobées, la vigilance == CIM Financial Services пострадала от инцидента кибербезопасности — скомпрометированы данны
-LLM usage this run: 5 requests, 6164 tokens
+Skipped duplicate (Le Mauricien): RÉVEILLON 2026 : Les bons plans de Momopartou == АРЕК: миллиарды на субсидии, но потребители продолжают страдать
+  dup check: new (Статья сообщает о решении Conseil privé от 6 октября 2026 года отказать Celestin в разрешении оспорить его приговор. Также упоминается дата осуждения )
+  not news (portrait/lifestyle): Affaire Celestin : le Conseil privé a refusé d’entendre un recours sur la peine
+Skipped foreign news (Inside News): Affaire Celestin : le Conseil privé a refusé d’entendre un recours sur la peine
+LLM usage this run: 5 requests, 6342 tokens
