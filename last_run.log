@@ -1,60 +1,13 @@
-### check 1/5 at 05:27
-GigaChat balance: GigaChat-Max 23,826,035, GigaChat 249,589,075, GigaChat-Ultra 41,771,324, GigaChat-Pro 33,333,832; 297 days to go
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Mouvement, militant, mauricien
-  leftovers fixed by GigaChat-3-Pro; still left: Mouvement, militant, mauricien
-Posted (L'Express): Первое заседание IV Законодательного собрания: инаугурация бойкотирована Маврикийским боевым движением
+### check 1/5 at 11:41
+New source Inside News: skipped backlog, posting newest only
   dup: nothing new ()
-Skipped duplicate (Top FM): Boxing Day : une tradition britannique qui fait vibrer les passionnés de football au lende == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
+Skipped duplicate (Defimedia): Météo : jusqu’à 35 °C ce dimanche, des averses localisées attendues dans l’Est et sur le p == Погода: сильная жара сохранится, до 36 °C в эту субботу
+  dup check: new (В статье впервые сообщается о конкретном случае насилия со стороны израильской полиции в отношении 70-летней палестинки Siham Tantash, включая публика)
+  not about Mauritius: Une Palestinienne de 70 ans, photographiée inconsciente par la police israélienne, témoigne
+Skipped foreign news (Defimedia): Une Palestinienne de 70 ans, photographiée inconsciente par la police israélienne, témoigne
+  dup check: new (Проект AMÉO: образовательные морские зоны в Индийском океане для школьников по защите коралловых экосистем; участие школ Маврикия и других островов ре)
+  not news (portrait/lifestyle): Environnement- Projet AMÉO — Aires marines éducatives de l’océan Indien — Des élèves sensibilisés à 
+Skipped foreign news (Le Mauricien): Environnement- Projet AMÉO — Aires marines éducatives de l’océan Indien — Des élèves sensibilisés à 
   dup: nothing new ()
-Skipped duplicate (Top FM): Mont Choisy au rythme de l'été : baignades, détente et retrouvailles == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
-  not about Mauritius: Cinéma en 2027 : Hollywood, Bollywood et la Corée du Sud préparent une avalanche de films très atten
-Skipped foreign news (Top FM): Cinéma en 2027 : Hollywood, Bollywood et la Corée du Sud préparent une avalanche de films très atten
-LLM usage this run: 6 requests, 9183 tokens
-### check 2/5 at 05:31
-  dup: nothing new ()
-Skipped duplicate (Top FM): Entre convivialité autour de la table et chaleur estivale, les Mauriciens célèbrent Noël == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
-  dup check: new (Рост показателей COVID-19 на Реюньоне за вторую неделю подряд; более 58% обращений в неотложку по поводу COVID-19 среди детей до 15 лет; уровень позит)
-  not about Mauritius: Covid-19 à La Réunion : les indicateurs sanitaires repartent à la hausse à l’approche des fêtes…
-Skipped foreign news (Top FM): Covid-19 à La Réunion : les indicateurs sanitaires repartent à la hausse à l’approche des fêtes…
-  dup: nothing new ()
-Skipped duplicate (Top FM): Sécurité routière : 563 contraventions dressées lors des contrôles policiers de Noël == Рождество на дорогах Маврикия: 563 нарушения и семь положительных алкотестов
-  dup: nothing new ()
-Skipped duplicate (Top FM): Forte chaleur : le mercure grimpe jusqu’à 38 degrés à Riche-Terre == Погода: сильная жара сохранится, до 36 °C в эту субботу
-LLM usage this run: 5 requests, 6150 tokens
-### check 3/5 at 05:35
-  dup: nothing new ()
-Skipped duplicate (Top FM): Noël : entre retrouvailles familiales, sorties et obligations professionnelles, chacun cél == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
-  dup check: new (В статье впервые упоминается проблема с водоснабжением в Camp-Créole: жители утверждают, что уже пять дней остаются без воды и проводят протесты. Это )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Проблема с водой в Albion: распределение, которое не доходит до всех, жалобы на линии 170 остаются без ответа… В Camp-Créole жители утверждают, что провели пять дней без воды
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Authority
-  leftovers fixed by GigaChat-3-Pro; still left: Authority
-Posted (Top FM): Морские прогулки в праздничный период: Niven Muneesamy, директор Mauritius Tourism Authority, настаивает на соблюдении правил безопасности яхтсменами и гостиницами
-  dup: nothing new ()
-Skipped duplicate (Top FM): Noël à Rodrigues : entre ferveur religieuse, retrouvailles familiales et moments de partag == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
-LLM usage this run: 8 requests, 9276 tokens
-### check 4/5 at 05:39
-  dup: nothing new (Статья содержит новые личные истории жителей (потеря продуктов, рыбы в аквариуме, приостановка работы пекарни), которые не были упомянуты в ранее опуб)
-Skipped duplicate (Top FM): Coupure d'électricité : plusieurs habitants reviennent sur cette nuit du 23 au 24 décembre == Спрос на электроэнергию: Central Electricity Board (CEB) в сложной ситуации из-за высоких 
-  dup check: new (Женщина арестована за видео с богохульными высказываниями и освобождена под залог 15 000 рупий; дата ареста — 24 декабря, расследование начато после о)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Видео с высказываниями, сочтенными богохульными: женщина арестована, затем освобождена под залог в 15 000 рупий
-  dup check: new ()
-Posted (Top FM): Отключения электричества на Маврикии: министерство опровергает общенациональное отключение и исключает плановое веерное отключение
-  dup: nothing new ()
-Skipped duplicate (Top FM): Drogue, insécurité routière et délinquance juvénile : le Conseil des Religions tire la son == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
-LLM usage this run: 8 requests, 10140 tokens
-### check 5/5 at 05:43
-  dup check: new (В статье говорится о том, что наличие learner permit не даёт автоматического права выезжать на дорогу, и приводится цитата Sub-Inspector Boodhun. Это )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Ученическое удостоверение на мотоцикл: Learner не даёт автоматического права ездить по дорогам
-  dup: nothing new ()
-Skipped duplicate (Top FM): Meurtre de Jyoti Dussoye en 2021 : plus de cinq ans après, son époux toujours en cavale == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
-  dup: nothing new ()
-Skipped duplicate (Top FM): Boni de fin d’année et dépenses : établir un budget et mettre de l’argent de côté pour jan == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
-  dup check: new (Протест сотрудников World Knits с требованием выплаты зарплаты за шесть месяцев и заявление адвоката о возможном ожидании до февраля решения по выплат)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): World Knits: шесть месяцев без зарплаты, сотрудники оказывают давление за два дня до Рождества
-LLM usage this run: 8 requests, 10733 tokens
+Skipped duplicate (Defimedia): CYBERSÉCURITÉ - Intrusion informatique chez Cim Finance : des données clients compromises == CIM Financial Services пострадала от инцидента кибербезопасности — скомпрометированы данны
+LLM usage this run: 6 requests, 11178 tokens
