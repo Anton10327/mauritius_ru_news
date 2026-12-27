@@ -22,3 +22,15 @@ Skipped duplicate (Defimedia): Fêtes de fin d’année : la police déploie ses
   not news (portrait/lifestyle): Archipel | Mauritia : Maurice réinventée en îles flottantes
 Skipped foreign news (Defimedia): Archipel | Mauritia : Maurice réinventée en îles flottantes
 LLM usage this run: 7 requests, 12505 tokens
+### check 3/5 at 11:49
+  dup: nothing new ()
+Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce dimanche 27 décembre 2026 == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
+  dup: nothing new (CEB призывает абонентов обновлять декларацию нагрузки при изменении оборудования для корректного планирования электросети.)
+Skipped duplicate (Defimedia): Équipements des foyers : le CEB appelle les abonnés à actualiser leur déclaration de charg == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
+  dup check: new (В статье описан новый случай домашнего насилия: женщина 33 лет тяжело ранена саблей (panga) своим мужем в L’Escalier вечером 25 декабря; муж арестован)
+  foreign words left: Л’Escalier, Л’Escalier
+  leftovers fixed by GigaChat-3-Pro; still left: Л’Escalier
+Posted (L'Express): Л’Эскалье: 33-летнюю женщину зарубили саблей, её 40-летний муж задержан
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): PENDU EN DÉTENTION POLICIÈRE : L’IPCC ouvre une enquête sur le décès de Donatelo Augustin == Смерть Djamal Augustin в полицейском участке: NHRC и IPCC взялись за дело
+LLM usage this run: 7 requests, 6403 tokens
