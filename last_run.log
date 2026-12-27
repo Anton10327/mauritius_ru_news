@@ -24,3 +24,14 @@ Posted (Defimedia): Авария в La Vigie: автомобилист скон�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Udit Narayan et son fils Aditya font vibrer le SVICC au rythme des grands succès de Bollyw == Концерт Udit Narayan сегодня вечером: «Мы исполним все ваши любимые песни»
 LLM usage this run: 11 requests, 15950 tokens
+### check 3/5 at 18:59
+  dup check: new (В статье упоминается новый рекорд температуры в Риш-Тер (38 °C) и предупреждение экспертов о том, что такие волны жары станут новой нормой для Маврики)
+  not news (portrait/lifestyle): Fortes chaleurs : Maurice face à une nouvelle normalité climatique
+Skipped foreign news (Defimedia): Fortes chaleurs : Maurice face à une nouvelle normalité climatique
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): A l’initiative du Mont Choisy Group — De la toile à la scène, des jeunes du Nord osent s’e == Засуха: уровень воды в водохранилище Mare-aux-Vacoas упал до 29,5%
+  dup: nothing new ()
+Skipped duplicate (Inside News): Maurice mise sur l’Asie centrale : les vols directs annoncés depuis Tachkent et leurs pers == Авиация: Маврикий открывает новые ворота в Центральную Азию
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Fauché par une camionnette : Antoine Roubu Seerunghen préparait déjà son voyage en Austral == Гибель Antoine Roubu Seerunghen в аварии возле Casela: сын верит, что Иисус позвал отца к 
+LLM usage this run: 5 requests, 6629 tokens
