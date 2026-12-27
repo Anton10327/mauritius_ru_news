@@ -21,3 +21,14 @@ Posted (L'Express): Sébastien Lamy: «Сделать 2027 год годом к�
   not news (portrait/lifestyle): L’Aventure du Sucre : l’histoire de Maurice à partager en famille
 Skipped foreign news (Le Mauricien): L’Aventure du Sucre : l’histoire de Maurice à partager en famille
 LLM usage this run: 7 requests, 13741 tokens
+### check 3/5 at 23:35
+  not news (portrait/lifestyle): Lavishka Dewan Narrainen : de la finance aux couleurs de l'art
+Skipped foreign news (L'Express): Lavishka Dewan Narrainen : de la finance aux couleurs de l'art
+  dup check: new (Арест 71-летнего мужчины по подозрению в сексуальных домогательствах к своей 8-летней внучке; дата ареста — 26 декабря; жалоба матери подана 21 декабр)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Curepipe: 71-летнего мужчину арестовали по подозрению в домогательствах к 8-летней внучке
+  dup check: new (Банк Маврикия и FSC выпустили предупреждения о мошенничестве с использованием ИИ и онлайн-фрода перед Новым годом; ранее не публиковались подобные офи)
+Posted (Inside News): Мошенничество с банковскими операциями: Банк Маврикия предупреждает население перед Новым годом
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Chez les Narayanen, le teckel a sa chaise à table == GRNO: охранник тюрьмы арестован по подозрению в попытке проноса наркотиков
+LLM usage this run: 8 requests, 13320 tokens
