@@ -1,100 +1,13 @@
-### check 1/5 at 02:04
-LLM request failed (GigaChat-3-Ultra): ConnectTimeout HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7fc6306f10
-  written by qwen/qwen3.8-27b
-  not news (portrait/lifestyle): Au Gymkhana Club l Musicothérapie : Les propriétés d’une substance naturelle qui pourraient soulager
-Skipped foreign news (L'Express): Au Gymkhana Club l Musicothérapie : Les propriétés d’une substance naturelle qui pourraient soulager
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-  foreign words left: Anjalay
-Posted (L'Express): Фестиваль Atmosphere Music Festival: афро-хаус забирает себе стадион Anjalay
-  dup check: new (Award ceremony of the Fondation Espoir Développement (FED Awards 2026) held on 14 at J&J Auditorium, honoring 186 beneficiaries of three programmes (W)
-LLM per-minute limit, waiting 13s
-  written by qwen/qwen3.8-27b
-Proofreading qwen/qwen3.8-27b failed 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m4t67t6ken0s8cq0enr24qdn` se
-  foreign words left: Auditorium, Awards, Programme, Employabilité, Jeunes, to
-Posted (Le Mauricien): Beachcomber — Fondation Espoir Développement: упорство 186 получателей помощи отмечено наградами
-  dup check: new (Incident of a 21‑year‑old man threatening police with a sabre in Baie‑du‑Tombeau, fleeing into a cane field, later caught at Riche‑Terre, injured but )
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Baie-du-Tombeau: мужчину подозревают в угрозе полицейским с саблей
-LLM usage this run: 8 requests, 16531 tokens
-### check 2/5 at 02:08
-Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f98304042f0>, 'Connection to api.giga.chat timed out. (connect timeout=120)'))
-  dup check: new (Amputé Steven Antoine cherche 148 000 Rs pour une prothèse après une amputation suite à une mauvaise foulure; il n'avait pas de fracture selon le méde)
-LLM request failed (GigaChat-3-Ultra): ConnectTimeout HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f98303a2d
-  written by qwen/qwen3.8-27b
-  not news (portrait/lifestyle): Pour retrouver sa mobilité : Amputé, Steven Antoine cherche Rs 148 000 pour une prothèse
-Skipped foreign news (L'Express): Pour retrouver sa mobilité : Amputé, Steven Antoine cherche Rs 148 000 pour une prothèse
-  dup check: new (Interview with Paul Foo Kune, patron of the champion 2026 racing stable, providing new personal statements and insights about his comeback after 12 ye)
-  written by qwen/qwen3.8-27b
-  not news (portrait/lifestyle): Interview l Paul Foo Kune : «J’avais quelque chose à prouver»
-Skipped foreign news (L'Express): Interview l Paul Foo Kune : «J’avais quelque chose à prouver»
-  dup check: new (Police vehicle was rear‑ended by a BMW at the roundabout of Réduit; both police officers unharmed; drivers tested negative for alcohol; vehicles towed)
-LLM per-minute limit, waiting 2s
-  written by qwen/qwen3.8-27b
-Proofreading qwen/qwen3.8-27b failed 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m4t67t6ken0s8cq0enr24qdn` se
-Posted (Defimedia): Réduit: полицейская машина столкнулась с BMW
-  dup check: new (Premier vol direct d'Uzbekistan Airways depuis Tachkent vers l'aéroport international SSR à Maurice, marquant une nouvelle liaison aérienne vers l'Asi)
-LLM per-minute limit, waiting 30s
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Авиация: Маврикий открывает новые ворота в Центральную Азию
-LLM usage this run: 9 requests, 17687 tokens
-### check 3/5 at 02:14
-Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f62406793a0>, 'Connection to api.giga.chat timed out. (connect timeout=120)'))
+### check 1/5 at 05:27
+GigaChat balance: GigaChat-Max 23,826,035, GigaChat 249,589,075, GigaChat-Ultra 41,771,324, GigaChat-Pro 33,333,832; 297 days to go
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Mouvement, militant, mauricien
+  leftovers fixed by GigaChat-3-Pro; still left: Mouvement, militant, mauricien
+Posted (L'Express): Первое заседание IV Законодательного собрания: инаугурация бойкотирована Маврикийским боевым движением
   dup: nothing new ()
-Skipped duplicate (L'Express): Consommation des fêtes : Le plaisir, mais à budget compté == 9 223 акции на Маврикии: как найти настоящие скидки перед Новым годом
-LLM request failed (GigaChat-3-Ultra): ConnectTimeout HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f62407bb0
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-Posted (L'Express): Концерт Udit Narayan сегодня вечером: «Мы исполним все ваши любимые песни»
-  dup check: new (First report of a 30‑year‑old father, Pawansingh Ramdanee, developing Guillain‑Barré syndrome and paralysis after a restaurant meal on 5 October 2026,)
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-  foreign words left: hôpital, du, Nord
-Posted (Defimedia): Синдром Гийена-Барре: 30-летний отец семейства парализован после пищевого отравления
-  dup check: new (Signalement des problèmes d'hygiène chez certains marchands de rue à Port‑Louis (viande mal cuite, conservation douteuse, déchets à ciel ouvert) et le)
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-  foreign words left: Desforges
-  leftovers fixed by qwen/qwen3.8-27b; still left: none
-Posted (Defimedia): Я так и не смог найти ни одной мусорной корзины на улице Дефорж
-LLM usage this run: 10 requests, 17278 tokens
-### check 4/5 at 02:20
-Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7fc648584c20>, 'Connection to api.giga.chat timed out. (connect timeout=120)'))
+Skipped duplicate (Top FM): Boxing Day : une tradition britannique qui fait vibrer les passionnés de football au lende == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
   dup: nothing new ()
-Skipped duplicate (L'Express): Saisie de Rs 182 millions de cannabis la veille de Noël  : La filière d’importation sous l == Изъятие 101 кг каннабиса из Индии: задержаны двое подозреваемых
-Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7fc6485858b0>, 'Connection to api.giga.chat timed out. (connect timeout=120)'))
-  dup check: new (Le mari Mohit Purohit a également été blessé en secourant sa femme, le couple a engagé deux avocats, le guide avait affirmé qu’il n’y avait rien à cra)
-LLM request failed (GigaChat-3-Ultra): ConnectTimeout HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7fc6485844
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-  foreign words left: Casela
-  leftovers fixed by qwen/qwen3.8-27b; still left: Casela
-Posted (L'Express): Атака гепарда в Casela: через месяц индийская пара дает показания: «Гид сказал нам, что бояться нечего»
-  dup check: new (Annonce du concert All Black Everything (Soldat Kerjo Edition) le dimanche 27 décembre 2026 au stade Germain Comarmond à Bambous, avec la participatio)
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-Posted (Le Mauricien): Концерт All Black Everything — Завтра: Музыкальный вечер в Bambous с участием Joker Kartel
-  dup check: new (Le ministère des Services financiers et de la Planification économique a annoncé un nouveau plan en dix points pour le développement économique et soc)
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-Posted (Inside News): Маврикий 2035: план из десяти пунктов, результаты которого должны быть измеримыми
-LLM usage this run: 11 requests, 19807 tokens
-### check 5/5 at 02:29
-Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f959245d2e0>, 'Connection to api.giga.chat timed out. (connect timeout=120)'))
-  dup check: new (Décès de Kwok Chung Yee Soon Hin à 101 ans le 11 novembre 2026 à Belle‑Rose, avec le témoignage de son fils Patrick.)
-LLM request failed (GigaChat-3-Ultra): ConnectTimeout HTTPSConnectionPool(host='api.giga.chat', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.giga.chat', port=443) at 0x7f95924217
-  written by qwen/qwen3.8-27b
-  not news (portrait/lifestyle): Décès de Kwok Chung Yee Soon Hin à 101 ans - Patrick, son fils : «À son âge, il ne voulait pas reste
-Skipped foreign news (Defimedia): Décès de Kwok Chung Yee Soon Hin à 101 ans - Patrick, son fils : «À son âge, il ne voulait pas reste
-  written by qwen/qwen3.8-27b
-  proofread by qwen/qwen3.8-27b
-Posted (L'Express): Тронная речь: объявление о муниципальных выборах и референдуме о провозглашении республики
-  dup check: new (Sheikh Hasina plans to return to Bangladesh on 28 December after more than two years in exile; Awami League announced the intention; authorities deman)
-  written by qwen/qwen3.8-27b
-  not about Mauritius: Bangladesh : Sheikh Hasina annonce son retour le 28 décembre, un nouveau test politique pour Dacca
-Skipped foreign news (Inside News): Bangladesh : Sheikh Hasina annonce son retour le 28 décembre, un nouveau test politique pour Dacca
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Pensions de vieillesse : chute de 6 011 dossiers en un an, tandis que les bénéficiaires co == Пенсия по старости: на 6011 получателей меньше за год
-LLM usage this run: 7 requests, 14959 tokens
+Skipped duplicate (Top FM): Mont Choisy au rythme de l'été : baignades, détente et retrouvailles == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
+  not about Mauritius: Cinéma en 2027 : Hollywood, Bollywood et la Corée du Sud préparent une avalanche de films très atten
+Skipped foreign news (Top FM): Cinéma en 2027 : Hollywood, Bollywood et la Corée du Sud préparent une avalanche de films très atten
+LLM usage this run: 6 requests, 9183 tokens
