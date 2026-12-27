@@ -46,3 +46,15 @@ Posted (Top FM): Отключения электричества на Маври
   dup: nothing new ()
 Skipped duplicate (Top FM): Drogue, insécurité routière et délinquance juvénile : le Conseil des Religions tire la son == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
 LLM usage this run: 8 requests, 10140 tokens
+### check 5/5 at 05:43
+  dup check: new (В статье говорится о том, что наличие learner permit не даёт автоматического права выезжать на дорогу, и приводится цитата Sub-Inspector Boodhun. Это )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Top FM): Ученическое удостоверение на мотоцикл: Learner не даёт автоматического права ездить по дорогам
+  dup: nothing new ()
+Skipped duplicate (Top FM): Meurtre de Jyoti Dussoye en 2021 : plus de cinq ans après, son époux toujours en cavale == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
+  dup: nothing new ()
+Skipped duplicate (Top FM): Boni de fin d’année et dépenses : établir un budget et mettre de l’argent de côté pour jan == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
+  dup check: new (Протест сотрудников World Knits с требованием выплаты зарплаты за шесть месяцев и заявление адвоката о возможном ожидании до февраля решения по выплат)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Top FM): World Knits: шесть месяцев без зарплаты, сотрудники оказывают давление за два дня до Рождества
+LLM usage this run: 8 requests, 10733 tokens
