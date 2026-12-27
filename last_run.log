@@ -1,61 +1,12 @@
-### check 1/5 at 23:27
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Bois-Chéri : plus de Rs 100 000 saisies dans une maison de jeux clandestine == Bois-Chéri: облава на нелегальные азартные игры, изъято 107 491 рупий
-  dup check: new (Qabeel Soobratty, 12 лет, выиграл бронзовую медаль на мировом чемпионате по MMA в категории до 14 лет (весовая категория 42 кг) и теперь мечтает о зол)
+### check 1/5 at 03:10
+GigaChat balance: GigaChat-Pro 33,255,637, GigaChat-Max 23,826,035, GigaChat 249,589,075, GigaChat-Ultra 41,660,400; 296 days to go
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Qabeel Soobratty, 12 лет: после бронзы он думает о золоте
+Posted (L'Express): Narendranath Gopee: «Одних речей уже недостаточно перед лицом климатической угрозы»
   dup: nothing new ()
-Skipped duplicate (Inside News): Économie mauricienne : croissance à 3 %, textile en recul et investissement public en bais == Прогноз экономического роста Маврикия замедлится до 3% в 2026 году
+Skipped duplicate (L'Express): Mo Kiltir | Musique locale : vers l’international ? == «Мечтай по-крупному — осуществи это»: когда мечты молодых обретают форму
+  dup check: new (Renault a demandé l’immobilisation de 1 152 Alpine A390 pour risque d’incendie et contacte les propriétaires concernés; le constructeur a confirmé la )
+  not about Mauritius: France : Renault demande l’immobilisation de 1 152 Alpine A390 pour risque d’incendie
+Skipped foreign news (Inside News): France : Renault demande l’immobilisation de 1 152 Alpine A390 pour risque d’incendie
   dup: nothing new ()
-Skipped duplicate (Defimedia): Panne d’électricité : tous les foyers concernés réalimentés == Авария на подстанции в Wooton: «Идут ремонтные работы, чтобы как можно скорее восстановить
-LLM usage this run: 6 requests, 8855 tokens
-### check 2/5 at 23:31
-  dup check: new (Статья рассказывает о получении диплома Сарой Балдео в возрасте 38 лет после многих лет усилий и жертв. Это новое событие, не связанное с ранее опубли)
-  not news (portrait/lifestyle): À 38 ans, Sarah Baldeo décroche enfin son diplôme
-Skipped foreign news (Defimedia): À 38 ans, Sarah Baldeo décroche enfin son diplôme
-  not news (portrait/lifestyle): De la vente auto aux encombrants, le pari assumé de Cédric Rasé
-Skipped foreign news (Defimedia): De la vente auto aux encombrants, le pari assumé de Cédric Rasé
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Sébastien Lamy: «Сделать 2027 год годом конкретных улучшений, напрямую влияющих на повседневную жизнь жителей Agaléga»
-  dup check: new (Статья рассказывает о полном переосмыслении музея L’Aventure du Sucre в 2026 году и предлагает новый взгляд на историю Маврикия для семейного посещени)
-  not news (portrait/lifestyle): L’Aventure du Sucre : l’histoire de Maurice à partager en famille
-Skipped foreign news (Le Mauricien): L’Aventure du Sucre : l’histoire de Maurice à partager en famille
-LLM usage this run: 7 requests, 13741 tokens
-### check 3/5 at 23:35
-  not news (portrait/lifestyle): Lavishka Dewan Narrainen : de la finance aux couleurs de l'art
-Skipped foreign news (L'Express): Lavishka Dewan Narrainen : de la finance aux couleurs de l'art
-  dup check: new (Арест 71-летнего мужчины по подозрению в сексуальных домогательствах к своей 8-летней внучке; дата ареста — 26 декабря; жалоба матери подана 21 декабр)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Curepipe: 71-летнего мужчину арестовали по подозрению в домогательствах к 8-летней внучке
-  dup check: new (Банк Маврикия и FSC выпустили предупреждения о мошенничестве с использованием ИИ и онлайн-фрода перед Новым годом; ранее не публиковались подобные офи)
-Posted (Inside News): Мошенничество с банковскими операциями: Банк Маврикия предупреждает население перед Новым годом
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Chez les Narayanen, le teckel a sa chaise à table == GRNO: охранник тюрьмы арестован по подозрению в попытке проноса наркотиков
-LLM usage this run: 8 requests, 13320 tokens
-### check 4/5 at 23:39
-  dup: nothing new ()
-Skipped duplicate (L'Express): Bilan des ministères : De la digitalisation des services publics aux défis de l’intelligen == GRNO: охранник тюрьмы арестован по подозрению в попытке проноса наркотиков
-  dup check: new (В статье впервые упоминается о рождении близнецов у Vydhia и Akshaye Seesahye — жертв кризиса World Knits, а также о критическом снижении уровня воды )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): [Вечерний выпуск]: «Без работы наши мечты разбиты»
-  dup check: new (Статья рассказывает о проблеме наркотрафика в квартале Résidence Hibiscus – Flacq и его влиянии на местных жителей. Это совершенно новая тема, не связ)
-  proofread: «Рекреационный сад» → «Сад для отдыха»
-  foreign words left: Simik, simik
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Репортаж | Résidence Hibiscus – Flacq: «Сими сеет разрушения»
-  not news (portrait/lifestyle): Depuis 2017 — Sarav’ART au service du patrimoine dravidien
-Skipped foreign news (Le Mauricien): Depuis 2017 — Sarav’ART au service du patrimoine dravidien
-LLM usage this run: 9 requests, 13177 tokens
-### check 5/5 at 23:43
-  dup: nothing new ()
-Skipped duplicate (L'Express): Rétrospective parlementaire 2026 : «Disan kolon», «Bourik», «Bachara»... Ces mots qui ont  == Политическая шахматная доска: 2026, неспокойный год с расколотым большинством «Альянса за 
-  dup check: new (В статье представлен стратегический план CEB на 2026-2030 годы и впервые озвучена проблема финансовой уязвимости компании из-за отсутствия полного тар)
-  foreign words left: Regulatory
-  leftovers fixed by GigaChat-3-Pro; still left: Regulatory
-Posted (L'Express): Стратегический план 2026–2030 | CEB: хрупкие финансы, будущее под напряжением
-  not news (portrait/lifestyle): Emploi : Ces métiers que l’intelligence artificielle pourrait rendre obsolètes
-Skipped foreign news (L'Express): Emploi : Ces métiers que l’intelligence artificielle pourrait rendre obsolètes
-  dup check: new (В новой статье сообщается, что число смертей от эпидемии Эбола в ДР Конго превысило 7000 человек (ранее было 6800), а количество подтверждённых инфекц)
-  not about Mauritius: Ebola en RDC : le bilan dépasse 7 000 morts, l’OMS alerte sur les obstacles aux soins
-Skipped foreign news (Inside News): Ebola en RDC : le bilan dépasse 7 000 morts, l’OMS alerte sur les obstacles aux soins
-LLM usage this run: 8 requests, 13035 tokens
+Skipped duplicate (Inside News): Pereybère et Bain-Bœuf : des coupures d’électricité gâchent les fêtes == Отключение электричества в Pereybère и Bain-Bœuf: жители жалуются на отсутствие информации
+LLM usage this run: 6 requests, 9914 tokens
