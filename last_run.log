@@ -11,3 +11,14 @@ Skipped duplicate (Top FM): Mont Choisy au rythme de l'été : baignades, déten
   not about Mauritius: Cinéma en 2027 : Hollywood, Bollywood et la Corée du Sud préparent une avalanche de films très atten
 Skipped foreign news (Top FM): Cinéma en 2027 : Hollywood, Bollywood et la Corée du Sud préparent une avalanche de films très atten
 LLM usage this run: 6 requests, 9183 tokens
+### check 2/5 at 05:31
+  dup: nothing new ()
+Skipped duplicate (Top FM): Entre convivialité autour de la table et chaleur estivale, les Mauriciens célèbrent Noël == Ёлка, подарки и много любви: солидарное Рождество для маврикийских детей
+  dup check: new (Рост показателей COVID-19 на Реюньоне за вторую неделю подряд; более 58% обращений в неотложку по поводу COVID-19 среди детей до 15 лет; уровень позит)
+  not about Mauritius: Covid-19 à La Réunion : les indicateurs sanitaires repartent à la hausse à l’approche des fêtes…
+Skipped foreign news (Top FM): Covid-19 à La Réunion : les indicateurs sanitaires repartent à la hausse à l’approche des fêtes…
+  dup: nothing new ()
+Skipped duplicate (Top FM): Sécurité routière : 563 contraventions dressées lors des contrôles policiers de Noël == Рождество на дорогах Маврикия: 563 нарушения и семь положительных алкотестов
+  dup: nothing new ()
+Skipped duplicate (Top FM): Forte chaleur : le mercure grimpe jusqu’à 38 degrés à Riche-Terre == Погода: сильная жара сохранится, до 36 °C в эту субботу
+LLM usage this run: 5 requests, 6150 tokens
