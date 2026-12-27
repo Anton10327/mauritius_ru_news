@@ -22,3 +22,16 @@ Skipped duplicate (Top FM): Sécurité routière : 563 contraventions dressées 
   dup: nothing new ()
 Skipped duplicate (Top FM): Forte chaleur : le mercure grimpe jusqu’à 38 degrés à Riche-Terre == Погода: сильная жара сохранится, до 36 °C в эту субботу
 LLM usage this run: 5 requests, 6150 tokens
+### check 3/5 at 05:35
+  dup: nothing new ()
+Skipped duplicate (Top FM): Noël : entre retrouvailles familiales, sorties et obligations professionnelles, chacun cél == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
+  dup check: new (В статье впервые упоминается проблема с водоснабжением в Camp-Créole: жители утверждают, что уже пять дней остаются без воды и проводят протесты. Это )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Top FM): Проблема с водой в Albion: распределение, которое не доходит до всех, жалобы на линии 170 остаются без ответа… В Camp-Créole жители утверждают, что провели пять дней без воды
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Authority
+  leftovers fixed by GigaChat-3-Pro; still left: Authority
+Posted (Top FM): Морские прогулки в праздничный период: Niven Muneesamy, директор Mauritius Tourism Authority, настаивает на соблюдении правил безопасности яхтсменами и гостиницами
+  dup: nothing new ()
+Skipped duplicate (Top FM): Noël à Rodrigues : entre ferveur religieuse, retrouvailles familiales et moments de partag == Диабет, сердце и почки: Маврикий примет международную конференцию в октябре 2027 года
+LLM usage this run: 8 requests, 9276 tokens
