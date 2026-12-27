@@ -10,3 +10,16 @@ Skipped foreign news (Inside News): France : Renault demande l’immobilisation 
   dup: nothing new ()
 Skipped duplicate (Inside News): Pereybère et Bain-Bœuf : des coupures d’électricité gâchent les fêtes == Отключение электричества в Pereybère и Bain-Bœuf: жители жалуются на отсутствие информации
 LLM usage this run: 6 requests, 9914 tokens
+### check 2/5 at 03:14
+  dup check: new (В Камеруне в Яунде перед концертом Tiakola произошла трагедия: 21 погибший и 31 пострадавший; это новое событие с новыми жертвами, не связанное с ране)
+  not about Mauritius: Cameroun : 21 morts avant un concert de Tiakola, le drame qui endeuille Yaoundé
+Skipped foreign news (Inside News): Cameroun : 21 morts avant un concert de Tiakola, le drame qui endeuille Yaoundé
+  dup check: new (Упоминание о новых минимальных нормах энергоэффективности для холодильников и кондиционеров на Маврикии с 1 октября 2026 года (введены EEMO) — это нов)
+  not news (portrait/lifestyle): Réfrigérateurs et climatiseurs : le détail à vérifier avant les achats de fin d’année
+Skipped foreign news (Inside News): Réfrigérateurs et climatiseurs : le détail à vérifier avant les achats de fin d’année
+  dup: nothing new ()
+Skipped duplicate (Top FM): Période festive : l’hôpital Sir Anerood Jugnauth se prépare à une éventuelle hausse des ad == «Мечтай по-крупному — осуществи это»: когда мечты молодых обретают форму
+  dup check: new (В статье сообщается о двух смертях иностранных граждан (китайца и украинца) в разных местах Маврикия с указанием результатов вскрытия — смерть по есте)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Top FM): Двое иностранных граждан найдены мёртвыми в Baie-du-Tombeau и Mahébourg: вскрытия указывают на естественные причины смерти, криминальная версия на данном этапе исключена
+LLM usage this run: 8 requests, 12790 tokens
