@@ -46,3 +46,12 @@ Skipped foreign news (Top FM): E-commerce : Global Ducan, la plateforme de Mauri
   not news (portrait/lifestyle): Journée internationale de la préparation aux épidémies : anticiper pour mieux protéger les populatio
 Skipped foreign news (Top FM): Journée internationale de la préparation aux épidémies : anticiper pour mieux protéger les populatio
 LLM usage this run: 4 requests, 8460 tokens
+### check 5/5 at 03:26
+  dup: nothing new ()
+Skipped duplicate (Top FM): Politique à Rodrigues : la santé et la sécurité alimentaire au cœur des priorités du Mouve == Региональные выборы 2027 на Rodrigues: регион 5 в центре всех сражений
+  dup: nothing new ()
+Skipped duplicate (Top FM): Chaleur intense : 36 degrés enregistrés à Riche-Terre et Saint-Félix hier, jusqu'à 35 degr == Погода: сильная жара сохранится, до 36 °C в эту субботу
+Posted (Top FM): Сезон дождей: Land Drainage Authority запускает национальную кампанию по рискам наводнений
+  dup: nothing new ()
+Skipped duplicate (Top FM): World Knits : près de 500 travailleurs toujours dans l’attente de leurs salaires == World Knits: шесть месяцев без зарплаты, сотрудники оказывают давление за два дня до Рожде
+LLM usage this run: 5 requests, 6299 tokens
