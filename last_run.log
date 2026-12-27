@@ -44,3 +44,13 @@ Skipped duplicate (L'Express): Météo : Chaleur persistante ce dimanche et mer 
   not news (portrait/lifestyle): Zeebah Boodhoo: Teacher, Volunteer, and the Meaning of Being Mauritian
 Skipped foreign news (Defimedia): Zeebah Boodhoo: Teacher, Volunteer, and the Meaning of Being Mauritian
 LLM usage this run: 4 requests, 7000 tokens
+### check 5/5 at 11:57
+  dup: nothing new (В статье говорится о задержке выплаты зарплат сотрудникам R.E.A.L. Garments и упоминается вмешательство Fron Militan Progresis (FMP), который 25 декаб)
+Skipped duplicate (Defimedia): R.E.A.L. Garments : le boni suspendu à l’arrivée de fonds en devises == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
+  dup: nothing new (Maurice accueillera la conférence annuelle de la Commonwealth Association of Law Reform Agencies (CALRAs) en juin 2027)
+Skipped duplicate (L'Express): Réformes législatives : Maurice accueillera une conférence du Commonwealth en 2027 == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Thaipoosam Cavadee и Маха Шиваратри 2027 — подготовка началась, призыв к дисциплине
+  dup: nothing new ()
+Skipped duplicate (Top FM): Cyberattaque chez Cim Finance : des données personnelles de clients dérobées, la vigilance == CIM Financial Services пострадала от инцидента кибербезопасности — скомпрометированы данны
+LLM usage this run: 5 requests, 6164 tokens
