@@ -1,71 +1,11 @@
-### check 1/5 at 18:51
+### check 1/5 at 23:27
   dup: nothing new ()
-Skipped duplicate (Inside News): Casela : un mois après l’attaque du guépard, la touriste se confie et l’enquête se poursui == Атака гепарда в Casela: через месяц индийская пара дает показания: «Гид сказал нам, что бо
-  dup: nothing new ()
-Skipped duplicate (Defimedia): À Flic-en-Flac,la fête continue au soleil == АРЕК: миллиарды на субсидии, но потребители продолжают страдать
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): RÉVEILLON 2026 : Les bons plans de Momopartou == АРЕК: миллиарды на субсидии, но потребители продолжают страдать
-  dup check: new (Статья сообщает о решении Conseil privé от 6 октября 2026 года отказать Celestin в разрешении оспорить его приговор. Также упоминается дата осуждения )
-  not news (portrait/lifestyle): Affaire Celestin : le Conseil privé a refusé d’entendre un recours sur la peine
-Skipped foreign news (Inside News): Affaire Celestin : le Conseil privé a refusé d’entendre un recours sur la peine
-LLM usage this run: 5 requests, 6342 tokens
-### check 2/5 at 18:55
-Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='ngw.devices.sberbank.ru', port=9443): Read timed out. (read timeout=30)
-  dup check: new (Panne à la sous‑station de Wooton affectant des milliers de foyers dans plusieurs localités (Vacoas, Rose‑Belle, Belle‑Rive, Curepipe, Quartier‑Milita)
+Skipped duplicate (Defimedia): Bois-Chéri : plus de Rs 100 000 saisies dans une maison de jeux clandestine == Bois-Chéri: облава на нелегальные азартные игры, изъято 107 491 рупий
+  dup check: new (Qabeel Soobratty, 12 лет, выиграл бронзовую медаль на мировом чемпионате по MMA в категории до 14 лет (весовая категория 42 кг) и теперь мечтает о зол)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Авария на подстанции в Wooton: «Идут ремонтные работы, чтобы как можно скорее восстановить электроснабжение», — сообщает CEB
-  dup check: new (В статье говорится о намерении Маврикия расширить свой тунецовый флот к апрелю 2027 года и упоминается получение страной в мае 2026 года увеличения кв)
-Proofreading GigaChat-3-Pro failed: Expecting ',' delimiter: line 1 column 1785 (char 1784)
-  proofread by qwen/qwen3.8-27b
-Posted (Defimedia): Синяя экономика: Маврикий намерен расширить свой тунцовый флот к апрелю 2027 года
-  dup check: new (В новой статье сообщается о смерти 31-летнего водителя после аварии на круговом перекрестке La Vigie в Кюрпипе. Указано, что причиной смерти стала моз)
-  proofread: водитель из Wooton → водитель из Вутон
-Posted (Defimedia): Авария в La Vigie: автомобилист скончался через несколько дней после госпитализации
+Posted (Defimedia): Qabeel Soobratty, 12 лет: после бронзы он думает о золоте
   dup: nothing new ()
-Skipped duplicate (Defimedia): Udit Narayan et son fils Aditya font vibrer le SVICC au rythme des grands succès de Bollyw == Концерт Udit Narayan сегодня вечером: «Мы исполним все ваши любимые песни»
-LLM usage this run: 11 requests, 15950 tokens
-### check 3/5 at 18:59
-  dup check: new (В статье упоминается новый рекорд температуры в Риш-Тер (38 °C) и предупреждение экспертов о том, что такие волны жары станут новой нормой для Маврики)
-  not news (portrait/lifestyle): Fortes chaleurs : Maurice face à une nouvelle normalité climatique
-Skipped foreign news (Defimedia): Fortes chaleurs : Maurice face à une nouvelle normalité climatique
+Skipped duplicate (Inside News): Économie mauricienne : croissance à 3 %, textile en recul et investissement public en bais == Прогноз экономического роста Маврикия замедлится до 3% в 2026 году
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): A l’initiative du Mont Choisy Group — De la toile à la scène, des jeunes du Nord osent s’e == Засуха: уровень воды в водохранилище Mare-aux-Vacoas упал до 29,5%
-  dup: nothing new ()
-Skipped duplicate (Inside News): Maurice mise sur l’Asie centrale : les vols directs annoncés depuis Tachkent et leurs pers == Авиация: Маврикий открывает новые ворота в Центральную Азию
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Fauché par une camionnette : Antoine Roubu Seerunghen préparait déjà son voyage en Austral == Гибель Antoine Roubu Seerunghen в аварии возле Casela: сын верит, что Иисус позвал отца к 
-LLM usage this run: 5 requests, 6629 tokens
-### check 4/5 at 19:03
-GigaChat certificate download failed: HTTPSConnectionPool(host='gu-st.ru', port=443): Max retries exceeded with url: /content/lending/russian_trusted_root_ca_pem.crt (Caused by NameResolutionError("HTTPSConnection(host='gu-st.ru', port=443): Failed to resolve 'gu-st.ru' ([Errno -5] No address associated with hostname)"))
-Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='ngw.devices.sberbank.ru', port=9443): Max retries exceeded with url: /api/v2/oauth (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))
-  dup check: new (Les statuts du FMI sont entrés en vigueur le 27 décembre 1945, les opérations financières ont commencé le 1er mars 1947, la France a été le premier pa)
-LLM request failed (GigaChat-3-Ultra): SSLError HTTPSConnectionPool(host='ngw.devices.sberbank.ru', port=9443): Max retries exceeded with url: /api/v2/oauth (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certifica
-  written by qwen/qwen3.8-27b
-  not news (portrait/lifestyle): Le 27 décembre 1945, les statuts du FMI entrent en vigueur
-Skipped foreign news (Inside News): Le 27 décembre 1945, les statuts du FMI entrent en vigueur
-  dup check: new (Reportage about a Mauritian vendor Vishul Daby selling in São Paulo during festive period, recalling childhood street scenes in Port‑Louis; police int)
-  written by qwen/qwen3.8-27b
-  not news (portrait/lifestyle): «Nwel morisien enn jalsa diferan… pena so deziem !»
-Skipped foreign news (Defimedia): «Nwel morisien enn jalsa diferan… pena so deziem !»
-LLM per-minute limit, waiting 16s
-LLM limit reached for qwen/qwen3.8-27b: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m4t67t6ken0s8cq0enr24qdn` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 
-  written by openai/gpt-oss-120b
-  foreign words left: Advance, at
-Posted (L'Express): Налоги: несколько обязательств, которые нужно выполнить до конца 2026 года
-  dup check: new ()
-  written by openai/gpt-oss-120b
-  foreign words left: ne, pas, lâoublier
-Posted (Le Mauricien): Вышел первый роман Diane Maigrot о дружбе и детских тайнах
-LLM usage this run: 7 requests, 16337 tokens
-### check 5/5 at 19:07
-  dup check: new (Операция полиции в Bois-Chéri против нелегальных азартных игр: задержаны 8 человек и изъято Rs 107 491 наличными и игорное оборудование.)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Bois-Chéri: облава на нелегальные азартные игры, изъято 107 491 рупий
-  not about Mauritius: Cameroun : au moins neuf morts dans une bousculade avant un concert de Tiakola
-Skipped foreign news (Le Mauricien): Cameroun : au moins neuf morts dans une bousculade avant un concert de Tiakola
-  dup check: new ()
-  not news (portrait/lifestyle): Pour les chiens errants, Jaya est devenue un rendez-vous
-Skipped foreign news (Defimedia): Pour les chiens errants, Jaya est devenue un rendez-vous
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Panne d’électricité : 90 % des foyers touchés réalimentés, indique le CEB == Авария на подстанции в Wooton: «Идут ремонтные работы, чтобы как можно скорее восстановить
-LLM usage this run: 7 requests, 12578 tokens
+Skipped duplicate (Defimedia): Panne d’électricité : tous les foyers concernés réalimentés == Авария на подстанции в Wooton: «Идут ремонтные работы, чтобы как можно скорее восстановить
+LLM usage this run: 6 requests, 8855 tokens
