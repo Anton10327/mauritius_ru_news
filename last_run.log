@@ -11,3 +11,14 @@ Skipped foreign news (Le Mauricien): Environnement- Projet AMÉO — Aires marin
   dup: nothing new ()
 Skipped duplicate (Defimedia): CYBERSÉCURITÉ - Intrusion informatique chez Cim Finance : des données clients compromises == CIM Financial Services пострадала от инцидента кибербезопасности — скомпрометированы данны
 LLM usage this run: 6 requests, 11178 tokens
+### check 2/5 at 11:45
+  dup check: new (Сообщается о решении двух Senior Advisers (Dr Vassen Pauvaday и Dr Vasantrao Gujadhur) не продлевать контракты с министерством здравоохранения после у)
+Posted (L'Express): Здравоохранение: «старшие советники» уходят
+  not news (portrait/lifestyle): ENTREPRISE — Maison ODD : L’univers poétique de la broderie d’Audrey
+Skipped foreign news (Le Mauricien): ENTREPRISE — Maison ODD : L’univers poétique de la broderie d’Audrey
+  dup: nothing new (Усиление полицейского присутствия в торговых центрах, ночных рынках и других местах во время праздников; политика нулевой терпимости к нетрезвым водит)
+Skipped duplicate (Defimedia): Fêtes de fin d’année : la police déploie ses unités sur plusieurs fronts == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
+  dup check: new (Статья рассказывает о новой выставке 'Archipel | Mauritia', организованной художником Yacine Aït Kaci в Порт-Луи. Выставка продлится 15 месяцев и пред)
+  not news (portrait/lifestyle): Archipel | Mauritia : Maurice réinventée en îles flottantes
+Skipped foreign news (Defimedia): Archipel | Mauritia : Maurice réinventée en îles flottantes
+LLM usage this run: 7 requests, 12505 tokens
