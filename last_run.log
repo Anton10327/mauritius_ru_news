@@ -57,3 +57,15 @@ Posted (L'Express): Налоги: несколько обязательств, �
   foreign words left: ne, pas, lâoublier
 Posted (Le Mauricien): Вышел первый роман Diane Maigrot о дружбе и детских тайнах
 LLM usage this run: 7 requests, 16337 tokens
+### check 5/5 at 19:07
+  dup check: new (Операция полиции в Bois-Chéri против нелегальных азартных игр: задержаны 8 человек и изъято Rs 107 491 наличными и игорное оборудование.)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Bois-Chéri: облава на нелегальные азартные игры, изъято 107 491 рупий
+  not about Mauritius: Cameroun : au moins neuf morts dans une bousculade avant un concert de Tiakola
+Skipped foreign news (Le Mauricien): Cameroun : au moins neuf morts dans une bousculade avant un concert de Tiakola
+  dup check: new ()
+  not news (portrait/lifestyle): Pour les chiens errants, Jaya est devenue un rendez-vous
+Skipped foreign news (Defimedia): Pour les chiens errants, Jaya est devenue un rendez-vous
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Panne d’électricité : 90 % des foyers touchés réalimentés, indique le CEB == Авария на подстанции в Wooton: «Идут ремонтные работы, чтобы как можно скорее восстановить
+LLM usage this run: 7 requests, 12578 tokens
