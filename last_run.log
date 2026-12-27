@@ -32,3 +32,17 @@ Posted (Inside News): Мошенничество с банковскими оп�
   dup: nothing new ()
 Skipped duplicate (Defimedia): Chez les Narayanen, le teckel a sa chaise à table == GRNO: охранник тюрьмы арестован по подозрению в попытке проноса наркотиков
 LLM usage this run: 8 requests, 13320 tokens
+### check 4/5 at 23:39
+  dup: nothing new ()
+Skipped duplicate (L'Express): Bilan des ministères : De la digitalisation des services publics aux défis de l’intelligen == GRNO: охранник тюрьмы арестован по подозрению в попытке проноса наркотиков
+  dup check: new (В статье впервые упоминается о рождении близнецов у Vydhia и Akshaye Seesahye — жертв кризиса World Knits, а также о критическом снижении уровня воды )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): [Вечерний выпуск]: «Без работы наши мечты разбиты»
+  dup check: new (Статья рассказывает о проблеме наркотрафика в квартале Résidence Hibiscus – Flacq и его влиянии на местных жителей. Это совершенно новая тема, не связ)
+  proofread: «Рекреационный сад» → «Сад для отдыха»
+  foreign words left: Simik, simik
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (L'Express): Репортаж | Résidence Hibiscus – Flacq: «Сими сеет разрушения»
+  not news (portrait/lifestyle): Depuis 2017 — Sarav’ART au service du patrimoine dravidien
+Skipped foreign news (Le Mauricien): Depuis 2017 — Sarav’ART au service du patrimoine dravidien
+LLM usage this run: 9 requests, 13177 tokens
