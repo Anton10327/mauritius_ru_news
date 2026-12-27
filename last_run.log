@@ -23,3 +23,15 @@ Skipped duplicate (Top FM): Période festive : l’hôpital Sir Anerood Jugnauth
   proofread: edit rejected (changed numbers, names or length)
 Posted (Top FM): Двое иностранных граждан найдены мёртвыми в Baie-du-Tombeau и Mahébourg: вскрытия указывают на естественные причины смерти, криминальная версия на данном этапе исключена
 LLM usage this run: 8 requests, 12790 tokens
+### check 3/5 at 03:18
+  dup: nothing new ()
+Skipped duplicate (Top FM): Sécurité routière : 3 310 véhicules contrôlés, 462 contraventions dressées et 15 alcootest == Рождество на дорогах Маврикия: 563 нарушения и семь положительных алкотестов
+  dup: nothing new ()
+Skipped duplicate (Top FM): Décès en détention policière à Rivière-du-Rempart : l’IPCC dément avoir interdit aux avoca == Смерть Djamal Augustin в полицейском участке: NHRC и IPCC взялись за дело
+Bad LLM answer from GigaChat-3-Ultra: Expecting ',' delimiter: line 39 column 6 (char 621); raw: {"choices":[{"message":{"content":"{\n  \"mauritius\": true,\n  \"news\": true,\n  \"names\": [\n    {\n      \"orig\": \"Air Mauritius\",\n      \"type\": \"org\",\n      \"ru\": \"\"\n    },\n    {\n      \"orig\": \"Uzbekistan Airways\",\n      \"type\": \"org\",\n      \"ru\": \"\"\n    },\n    
+  written by GigaChat-2-Max
+  proofread: Airbus A350-900 → Airbus A350-900
+Posted (Top FM): Самолёт Airbus A350 для Air Mauritius перейдёт Uzbekistan Airways
+  not about Mauritius: Liban : Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne, le cessez-l
+Skipped foreign news (Top FM): Liban : Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne, le cessez-l
+LLM usage this run: 6 requests, 11675 tokens
