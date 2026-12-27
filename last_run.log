@@ -34,3 +34,13 @@ Posted (L'Express): Л’Эскалье: 33-летнюю женщину зару
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): PENDU EN DÉTENTION POLICIÈRE : L’IPCC ouvre une enquête sur le décès de Donatelo Augustin == Смерть Djamal Augustin в полицейском участке: NHRC и IPCC взялись за дело
 LLM usage this run: 7 requests, 6403 tokens
+### check 4/5 at 11:53
+  dup: nothing new ()
+Skipped duplicate (L'Express): À nouveau dans le miroir de Trump == Результаты экзаменов SC: кандидаты узнают свой результат 14 января 2027 года
+  not about Mauritius: [Blog] Christmas Wishes for Manchester United
+Skipped foreign news (Defimedia): [Blog] Christmas Wishes for Manchester United
+  dup: nothing new ()
+Skipped duplicate (L'Express): Météo : Chaleur persistante ce dimanche et mer forte attendue durant la nuit == Погода: сильная жара сохранится, до 36 °C в эту субботу
+  not news (portrait/lifestyle): Zeebah Boodhoo: Teacher, Volunteer, and the Meaning of Being Mauritian
+Skipped foreign news (Defimedia): Zeebah Boodhoo: Teacher, Volunteer, and the Meaning of Being Mauritian
+LLM usage this run: 4 requests, 7000 tokens
