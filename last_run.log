@@ -9,3 +9,18 @@ Skipped duplicate (Le Mauricien): RÉVEILLON 2026 : Les bons plans de Momoparto
   not news (portrait/lifestyle): Affaire Celestin : le Conseil privé a refusé d’entendre un recours sur la peine
 Skipped foreign news (Inside News): Affaire Celestin : le Conseil privé a refusé d’entendre un recours sur la peine
 LLM usage this run: 5 requests, 6342 tokens
+### check 2/5 at 18:55
+Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='ngw.devices.sberbank.ru', port=9443): Read timed out. (read timeout=30)
+  dup check: new (Panne à la sous‑station de Wooton affectant des milliers de foyers dans plusieurs localités (Vacoas, Rose‑Belle, Belle‑Rive, Curepipe, Quartier‑Milita)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Авария на подстанции в Wooton: «Идут ремонтные работы, чтобы как можно скорее восстановить электроснабжение», — сообщает CEB
+  dup check: new (В статье говорится о намерении Маврикия расширить свой тунецовый флот к апрелю 2027 года и упоминается получение страной в мае 2026 года увеличения кв)
+Proofreading GigaChat-3-Pro failed: Expecting ',' delimiter: line 1 column 1785 (char 1784)
+  proofread by qwen/qwen3.8-27b
+Posted (Defimedia): Синяя экономика: Маврикий намерен расширить свой тунцовый флот к апрелю 2027 года
+  dup check: new (В новой статье сообщается о смерти 31-летнего водителя после аварии на круговом перекрестке La Vigie в Кюрпипе. Указано, что причиной смерти стала моз)
+  proofread: водитель из Wooton → водитель из Вутон
+Posted (Defimedia): Авария в La Vigie: автомобилист скончался через несколько дней после госпитализации
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Udit Narayan et son fils Aditya font vibrer le SVICC au rythme des grands succès de Bollyw == Концерт Udit Narayan сегодня вечером: «Мы исполним все ваши любимые песни»
+LLM usage this run: 11 requests, 15950 tokens
