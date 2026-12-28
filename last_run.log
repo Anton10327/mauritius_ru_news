@@ -38,3 +38,14 @@ Skipped duplicate (Wazaa): Contrôles de police sur 3 310 véhicules : 40 conduc
   leftovers fixed by GigaChat-3-Pro; still left: Africa
 Posted (Defimedia): Соглашение по кабелю Mauritius Africa-Asia Cable — MT и Emtel: сделать Маврикий цифровым хабом Африки
 LLM usage this run: 10 requests, 12762 tokens
+### check 4/5 at 01:37
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Текстиль: сотрудники Real Garments получат зарплату во вторник
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Érosion côtière : Maurice lance une stratégie nationale avec un appui de Rs 117 M == Эрозия побережья: Belle-Mare — следующий тест для защиты маврикийских пляжей
+  dup check: new (Упоминается новый инцидент кибербезопасности от 24 декабря 2026 года, связанный с Cim Finance и утечкой клиентских данных через технологического прова)
+  not news (portrait/lifestyle): [Blog] Quand la conformité devient algorithmique : Intelligence artificielle, supervision financière
+Skipped foreign news (Defimedia): [Blog] Quand la conformité devient algorithmique : Intelligence artificielle, supervision financière
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Décès de Serge Clair : le Premier ministre salue son engagement pour l’autonomie de Rodrig == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+LLM usage this run: 6 requests, 10065 tokens
