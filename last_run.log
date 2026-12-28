@@ -1,57 +1,12 @@
-### check 1/5 at 14:56
-New source Inside News: skipped backlog, posting newest only
-  dup: nothing new (Смерть Serge Clair в возрасте 86 лет и его вклад в политическую автономию Rodrigues.)
-Skipped duplicate (Defimedia): Rodrigues : décès de Serge Clair à l’âge de 86 ans == Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
-  dup check: new (Признание Фрасиса Хоро в убийстве Анни и его задержание; информация о судебных слушаниях и заключении под стражу.)
-  not about Mauritius: La Réunion – L’ancien compagnon, suspecté du meurtre d’Anny, reconnaît l’avoir tuée
-Skipped foreign news (Le Mauricien): La Réunion – L’ancien compagnon, suspecté du meurtre d’Anny, reconnaît l’avoir tuée
-  dup check: new (Смерть Serge Clair, бывшего главного комиссара Родригеса и основателя OPR; его вклад в борьбу за автономию острова.)
-Posted (Le Mauricien): Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+### check 1/5 at 01:25
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): SÉCHERESSE, CHALEUR ET COUPURES DE COURANT A MAURICE ET DANS L’OCEAN INDIEN — L’île étouff == Отключения электричества на Маврикии: министерство опровергает общенациональное отключение
-LLM usage this run: 7 requests, 10406 tokens
-### check 2/5 at 15:00
-  dup check: new (В статье приведены новые данные о количестве проверок на дорогах: 3310 транспортных средств проверено за день и выписано 462 штрафа; из них 882 мотоци)
+Skipped duplicate (Le Mauricien): PÉRIODE FESTIVE — Un seul réflexe face aux fraudeurs — Tchombo : Appels de la MCB à la vig == Фестиваль Atmosphere Music Festival: афро-хаус забирает себе стадион Anjalay
+GigaChat balance: GigaChat-Ultra 41,578,845, GigaChat-Pro 33,200,593, GigaChat-Max 23,823,392, GigaChat 249,589,075; 295 days to go
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Décès de Serge Clair : les drapeaux en berne jusqu’à mercredi à 18 heures == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup check: new (В статье говорится о неиспользованных операционных слотах в государственных больницах (5 031 из 18 227) и увеличении числа пациентов в очереди на опер)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Дорожные проверки: 462 штрафа за один день
-  dup check: new (Объявлено о усилении контроля полиции на дорогах во время праздников и введении строгих санкций для водителей в состоянии алкогольного или наркотическ)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Безопасность на дорогах: полиция усиливает контроль во время праздников
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Décès de Serge Clair : Pravind Jugnauth salue « ene monument » == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  proofread: Жан Адольф Жоли → Жан Брэндон Адольф Жоли
-Posted (Le Mauricien): Оправдание Jean Adolphe Joli: генпрокурор оспаривает напутствие судьи присяжным
-LLM usage this run: 9 requests, 13301 tokens
-### check 3/5 at 15:04
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Décès de Serge Clair : Pravind Jugnauth rend hommage à une figure marquante de Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): RODRIGUES — Des alliances se redessinent — Les régions 3 et 5 au cœur d’une bataille élect == Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Serge Clair, père de l’autonomie de Rodrigues, décède à 86 ans == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  proofread: второй акт вандализма → второй акт вандализма
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Defimedia): Pierrefonds: второй акт вандализма менее чем за неделю на объектах CWA
-LLM usage this run: 5 requests, 4159 tokens
-### check 4/5 at 15:08
-  dup check: new (Участие Mauritius Tourism Promotion Authority в IBTM World 2026 и проведение 33 деловых встреч с международными покупателями — это новая информация о )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Туризм — IBTM World 2026 — MICE: Маврикий укрепляет свои позиции
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): La réaction de la DPM, Arianne Navarre-Marie, après l’annonce du décès de Serge Clair == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup check: new (Потеря 2709 рабочих мест в секторе экспортно-ориентированных предприятий за год; общее число работников снизилось до 25725 (минус 9.5%); снижение затр)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Export: 2 709 рабочих мест потеряно в компаниях экспортной ориентации за год
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : chaleur persistante, inconfort en recul jusqu’au Nouvel An == Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
-LLM usage this run: 8 requests, 12507 tokens
-### check 5/5 at 15:12
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Décès de Serge Clair : Arianne Navarre-Marie rend hommage à «un homme de combat et de conv == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup check: new (В статье говорится о новой версии расследования: рассматривается версия об использовании личных данных получателя для доставки партии каннабиса (101,2)
-Posted (Defimedia): Обнаружение 101,2 кг каннабиса, спрятанного в семи столах: предполагаемый получатель стал жертвой кражи личности
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Décès de Serge Clair : les drapeaux mis en berne à Maurice et à Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Entreprises tournées vers l’exportation : 2 709 emplois perdus en un an == Export: 2 709 рабочих мест потеряно в компаниях экспортной ориентации за год
-LLM usage this run: 6 requests, 9011 tokens
+Posted (Defimedia): Здравоохранение — операционные блоки: более 5000 неиспользованных слотов на фоне растущих листов ожидания
+  dup check: new ()
+Posted (Le Mauricien): Тропическая жара: более 28 градусов в тени? Нам хорошо… или почти
+LLM usage this run: 8 requests, 12651 tokens
