@@ -1,42 +1,12 @@
-### check 1/5 at 06:51
-  not about Mauritius: Grippe en France : les indicateurs repartent à la hausse, vigilance pour les fêtes
-Skipped foreign news (Inside News): Grippe en France : les indicateurs repartent à la hausse, vigilance pour les fêtes
-  proofread: 
-Posted (Inside News): Эрозия побережья: Belle-Mare — следующий тест для защиты маврикийских пляжей
-  not news (portrait/lifestyle): Un temps généralement ensoleillé, quelques averses possibles à l’ouest
-Skipped foreign news (Le Mauricien): Un temps généralement ensoleillé, quelques averses possibles à l’ouest
+### check 1/5 at 14:56
+New source Inside News: skipped backlog, posting newest only
+  dup: nothing new (Смерть Serge Clair в возрасте 86 лет и его вклад в политическую автономию Rodrigues.)
+Skipped duplicate (Defimedia): Rodrigues : décès de Serge Clair à l’âge de 86 ans == Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
+  dup check: new (Признание Фрасиса Хоро в убийстве Анни и его задержание; информация о судебных слушаниях и заключении под стражу.)
+  not about Mauritius: La Réunion – L’ancien compagnon, suspecté du meurtre d’Anny, reconnaît l’avoir tuée
+Skipped foreign news (Le Mauricien): La Réunion – L’ancien compagnon, suspecté du meurtre d’Anny, reconnaît l’avoir tuée
+  dup check: new (Смерть Serge Clair, бывшего главного комиссара Родригеса и основателя OPR; его вклад в борьбу за автономию острова.)
+Posted (Le Mauricien): Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
   dup: nothing new ()
-Skipped duplicate (Inside News): Météo à Maurice : 35 °C ce lundi et des houles de 2,5 mètres, prudence en mer == Погода: сильная жара сохранится, до 36 °C в эту субботу
-LLM usage this run: 5 requests, 10356 tokens
-### check 2/5 at 06:55
-  dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce lundi 28 décembre 2026 == Погода: сильная жара сохранится, до 36 °C в эту субботу
-  not about Mauritius: Sri Lanka – La marine sauve un éléphant en difficulté au large des côtes
-Skipped foreign news (Le Mauricien): Sri Lanka – La marine sauve un éléphant en difficulté au large des côtes
-  not news (portrait/lifestyle): Climatiseur, chauffe-eau, électroménager : comment actualiser votre déclaration de charge au CEB
-Skipped foreign news (Inside News): Climatiseur, chauffe-eau, électroménager : comment actualiser votre déclaration de charge au CEB
-  dup check: new ()
-  not news (portrait/lifestyle): Météo : des averses localisées attendues ce lundi
-Skipped foreign news (Defimedia): Météo : des averses localisées attendues ce lundi
-LLM usage this run: 5 requests, 9214 tokens
-### check 3/5 at 06:59
-  not about Mauritius: Gaza : le blocage israélien du carburant et du matériel de maintenance aggrave la crise électrique d
-Skipped foreign news (Defimedia): Gaza : le blocage israélien du carburant et du matériel de maintenance aggrave la crise électrique d
-  dup: nothing new (В статье упоминается новый максимум температуры — 38 °C (ранее сообщалось о 36 °C), а также предупреждение врача Dr Vasant Goodoory о рисках теплового)
-Skipped duplicate (Top FM): Jusqu’à 38 °C à Maurice : le Dr Vasant Goodoory met en garde contre les risques de coup de == Погода: сильная жара сохранится, до 36 °C в эту субботу
-  dup check: new (Статья сообщает о заявлении Ашвина Гаддая из Федерации работников по поводу закрытия предприятий и угрозе новых закрытий в ближайшие недели. Также упо)
-  proofread: Ashvin Gudday → Ашвин Гудай (имя оставлено латиницей по инструкции); General Workers Federation → Федерация рабочих общего профиля (название организации переведено с французского, но оставлено как есть согласно инструкции); он раскритиковал законодательство и работодателей, которые после получения п
-Posted (Top FM): Закрытия предприятий: «За каждой потерей работы стоит человеческая драма», предупреждает Ashvin Gudday
-  dup check: new (Сумма выплаченных средств (Rs 22,8 миллионов), количество работников (557 человек: 433 маврикийца и 124 иностранца) и распределение выплат по компания)
-Posted (Top FM): World Knits, Kline Textiles и Universal Fabrics: 22,8 млн рупий выплачены 557 работникам
-LLM usage this run: 8 requests, 11822 tokens
-### check 4/5 at 07:03
-  not news (portrait/lifestyle): A Dystopian Solution to the Problems of Mauritius : When Utopia Becomes Possible Only Through Dystop
-Skipped foreign news (L'Express): A Dystopian Solution to the Problems of Mauritius : When Utopia Becomes Possible Only Through Dystop
-  dup check: new (Lalit a déposé un document devant le Select Committee concernant l'introduction du kreol morisien à l'Assemblée nationale; Lindsey Collen a souligné q)
-  proofread: Select Committee → комитетом Select Committee; Deputy Prime Minister, Arianne Navarre-Marie, которая возглавляет вице-премьер Arianne Navarre-Marie; kreol morisien → креольский язык; Assemblée nationale → Национальное собрание; Lindsey Collen a mis en avant le fait que → Представитель партии Lindsey
-Posted (Le Mauricien): РОДНОЙ ЯЗЫК — Консультации — Креольский в парламенте: Lalit выступил перед Select Committee
-  not news (portrait/lifestyle): De Mumbai au désert de Pokhran, dans les coulisses de la défense indienne
-Skipped foreign news (Top FM): De Mumbai au désert de Pokhran, dans les coulisses de la défense indienne
-LLM usage this run: 5 requests, 10992 tokens
-### check 5/5 at 07:07
+Skipped duplicate (Le Mauricien): SÉCHERESSE, CHALEUR ET COUPURES DE COURANT A MAURICE ET DANS L’OCEAN INDIEN — L’île étouff == Отключения электричества на Маврикии: министерство опровергает общенациональное отключение
+LLM usage this run: 7 requests, 10406 tokens
