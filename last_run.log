@@ -24,3 +24,17 @@ Posted (Defimedia): Социальный пакет: рекомендации Н
   leftovers fixed by GigaChat-3-Pro; still left: Sustainability
 Posted (Le Mauricien): Декабрь 2026: Clency Roméo получил звание Most Impactful Sustainability Leader на Всемирном конгрессе по устойчивому развитию
 LLM usage this run: 9 requests, 11984 tokens
+### check 3/5 at 01:33
+  dup: nothing new (Nicolas Von Mally рассказал о примирении с Serge Clair и процитировал его последние слова: «On doit travailler pour le peuple».)
+Skipped duplicate (Defimedia): Décès de Serge Clair – Nicolas Von Mally : «Nous avons fait la paix» == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup check: new (В статье цитируется Kevin Sumputh, Chief Security Officer d’Absa Maurice, который объясняет, как искусственный интеллект делает онлайн-мошенничества б)
+  foreign words left: QR-кодом, Absa, Mauritius
+  leftovers fixed by GigaChat-3-Pro; still left: QR-кодом, Absa, Mauritius
+Posted (Defimedia): Kevin Sumputh, директор по безопасности Absa Mauritius: «Искусственный интеллект делает некоторые онлайн-мошенничества более правдоподобными»
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Contrôles de police sur 3 310 véhicules : 40 conducteurs ivres interceptés pendant les 3 j == Дорожные проверки: 462 штрафа за один день
+  dup check: new (В статье анонсируется новый проект Mauritius Africa-Asia Cable (MAAC), в котором MT и Emtel сотрудничают с Google для создания цифрового хаба Маврикия)
+  foreign words left: Africa
+  leftovers fixed by GigaChat-3-Pro; still left: Africa
+Posted (Defimedia): Соглашение по кабелю Mauritius Africa-Asia Cable — MT и Emtel: сделать Маврикий цифровым хабом Африки
+LLM usage this run: 10 requests, 12762 tokens
