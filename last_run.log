@@ -33,3 +33,15 @@ Skipped duplicate (Wazaa): Serge Clair, père de l’autonomie de Rodrigues, dé
 Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
 Posted (Defimedia): Pierrefonds: второй акт вандализма менее чем за неделю на объектах CWA
 LLM usage this run: 5 requests, 4159 tokens
+### check 4/5 at 15:08
+  dup check: new (Участие Mauritius Tourism Promotion Authority в IBTM World 2026 и проведение 33 деловых встреч с международными покупателями — это новая информация о )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Туризм — IBTM World 2026 — MICE: Маврикий укрепляет свои позиции
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): La réaction de la DPM, Arianne Navarre-Marie, après l’annonce du décès de Serge Clair == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup check: new (Потеря 2709 рабочих мест в секторе экспортно-ориентированных предприятий за год; общее число работников снизилось до 25725 (минус 9.5%); снижение затр)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Export: 2 709 рабочих мест потеряно в компаниях экспортной ориентации за год
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Météo : chaleur persistante, inconfort en recul jusqu’au Nouvel An == Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
+LLM usage this run: 8 requests, 12507 tokens
