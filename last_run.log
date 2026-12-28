@@ -10,3 +10,17 @@ Posted (Defimedia): Здравоохранение — операционные 
   dup check: new ()
 Posted (Le Mauricien): Тропическая жара: более 28 градусов в тени? Нам хорошо… или почти
 LLM usage this run: 8 requests, 12651 tokens
+### check 2/5 at 01:29
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Décès de Serge Clair – Sa petite-fille Kinga Ravina : «Pépé était mon guide» == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Décès de Serge Clair : Paul Bérenger salue leur combat commun pour l’autonomie de Rodrigue == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Social, of, Mauritius
+  leftovers fixed by GigaChat-3-Pro; still left: Social, of, Mauritius
+Posted (Defimedia): Социальный пакет: рекомендации НПО будут переданы в Совет министров
+  dup check: new (Clency Roméo получила международную награду Most Impactful Sustainability Leader на World Sustainability Congress 2026 за вклад в устойчивый туризм.)
+  foreign words left: Sustainability
+  leftovers fixed by GigaChat-3-Pro; still left: Sustainability
+Posted (Le Mauricien): Декабрь 2026: Clency Roméo получил звание Most Impactful Sustainability Leader на Всемирном конгрессе по устойчивому развитию
+LLM usage this run: 9 requests, 11984 tokens
