@@ -1,57 +1,10 @@
-### check 1/5 at 03:10
-GigaChat balance: GigaChat-Pro 33,255,637, GigaChat-Max 23,826,035, GigaChat 249,589,075, GigaChat-Ultra 41,660,400; 296 days to go
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Narendranath Gopee: «Одних речей уже недостаточно перед лицом климатической угрозы»
+### check 1/5 at 06:51
+  not about Mauritius: Grippe en France : les indicateurs repartent à la hausse, vigilance pour les fêtes
+Skipped foreign news (Inside News): Grippe en France : les indicateurs repartent à la hausse, vigilance pour les fêtes
+  proofread: 
+Posted (Inside News): Эрозия побережья: Belle-Mare — следующий тест для защиты маврикийских пляжей
+  not news (portrait/lifestyle): Un temps généralement ensoleillé, quelques averses possibles à l’ouest
+Skipped foreign news (Le Mauricien): Un temps généralement ensoleillé, quelques averses possibles à l’ouest
   dup: nothing new ()
-Skipped duplicate (L'Express): Mo Kiltir | Musique locale : vers l’international ? == «Мечтай по-крупному — осуществи это»: когда мечты молодых обретают форму
-  dup check: new (Renault a demandé l’immobilisation de 1 152 Alpine A390 pour risque d’incendie et contacte les propriétaires concernés; le constructeur a confirmé la )
-  not about Mauritius: France : Renault demande l’immobilisation de 1 152 Alpine A390 pour risque d’incendie
-Skipped foreign news (Inside News): France : Renault demande l’immobilisation de 1 152 Alpine A390 pour risque d’incendie
-  dup: nothing new ()
-Skipped duplicate (Inside News): Pereybère et Bain-Bœuf : des coupures d’électricité gâchent les fêtes == Отключение электричества в Pereybère и Bain-Bœuf: жители жалуются на отсутствие информации
-LLM usage this run: 6 requests, 9914 tokens
-### check 2/5 at 03:14
-  dup check: new (В Камеруне в Яунде перед концертом Tiakola произошла трагедия: 21 погибший и 31 пострадавший; это новое событие с новыми жертвами, не связанное с ране)
-  not about Mauritius: Cameroun : 21 morts avant un concert de Tiakola, le drame qui endeuille Yaoundé
-Skipped foreign news (Inside News): Cameroun : 21 morts avant un concert de Tiakola, le drame qui endeuille Yaoundé
-  dup check: new (Упоминание о новых минимальных нормах энергоэффективности для холодильников и кондиционеров на Маврикии с 1 октября 2026 года (введены EEMO) — это нов)
-  not news (portrait/lifestyle): Réfrigérateurs et climatiseurs : le détail à vérifier avant les achats de fin d’année
-Skipped foreign news (Inside News): Réfrigérateurs et climatiseurs : le détail à vérifier avant les achats de fin d’année
-  dup: nothing new ()
-Skipped duplicate (Top FM): Période festive : l’hôpital Sir Anerood Jugnauth se prépare à une éventuelle hausse des ad == «Мечтай по-крупному — осуществи это»: когда мечты молодых обретают форму
-  dup check: new (В статье сообщается о двух смертях иностранных граждан (китайца и украинца) в разных местах Маврикия с указанием результатов вскрытия — смерть по есте)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Top FM): Двое иностранных граждан найдены мёртвыми в Baie-du-Tombeau и Mahébourg: вскрытия указывают на естественные причины смерти, криминальная версия на данном этапе исключена
-LLM usage this run: 8 requests, 12790 tokens
-### check 3/5 at 03:18
-  dup: nothing new ()
-Skipped duplicate (Top FM): Sécurité routière : 3 310 véhicules contrôlés, 462 contraventions dressées et 15 alcootest == Рождество на дорогах Маврикия: 563 нарушения и семь положительных алкотестов
-  dup: nothing new ()
-Skipped duplicate (Top FM): Décès en détention policière à Rivière-du-Rempart : l’IPCC dément avoir interdit aux avoca == Смерть Djamal Augustin в полицейском участке: NHRC и IPCC взялись за дело
-Bad LLM answer from GigaChat-3-Ultra: Expecting ',' delimiter: line 39 column 6 (char 621); raw: {"choices":[{"message":{"content":"{\n  \"mauritius\": true,\n  \"news\": true,\n  \"names\": [\n    {\n      \"orig\": \"Air Mauritius\",\n      \"type\": \"org\",\n      \"ru\": \"\"\n    },\n    {\n      \"orig\": \"Uzbekistan Airways\",\n      \"type\": \"org\",\n      \"ru\": \"\"\n    },\n    
-  written by GigaChat-2-Max
-  proofread: Airbus A350-900 → Airbus A350-900
-Posted (Top FM): Самолёт Airbus A350 для Air Mauritius перейдёт Uzbekistan Airways
-  not about Mauritius: Liban : Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne, le cessez-l
-Skipped foreign news (Top FM): Liban : Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne, le cessez-l
-LLM usage this run: 6 requests, 11675 tokens
-### check 4/5 at 03:22
-  same headline as #36: Aviation : Maurice ouvre une nouvelle porte vers l’Asie centrale
-Skipped duplicate (Top FM): Desserte aérienne : Uzbekistan Airways ouvre une nouvelle porte vers l’Asie centrale avec  == Авиация: Маврикий открывает новые ворота в Центральную Азию
-  not about Mauritius: Séisme de magnitude 4,9 dans l’océan Indien : Une secousse enregistrée à près de 2 000 kilomètres de
-Skipped foreign news (Top FM): Séisme de magnitude 4,9 dans l’océan Indien : Une secousse enregistrée à près de 2 000 kilomètres de
-  dup check: new (Упоминание о запуске платформы Global Ducan от Mauritius Post и росте заказов через почтовые сервисы в ноябре-декабре; это новое событие, не связанное)
-  not news (portrait/lifestyle): E-commerce : Global Ducan, la plateforme de Mauritius Post qui facilite l’accès aux grandes marques 
-Skipped foreign news (Top FM): E-commerce : Global Ducan, la plateforme de Mauritius Post qui facilite l’accès aux grandes marques 
-  not news (portrait/lifestyle): Journée internationale de la préparation aux épidémies : anticiper pour mieux protéger les populatio
-Skipped foreign news (Top FM): Journée internationale de la préparation aux épidémies : anticiper pour mieux protéger les populatio
-LLM usage this run: 4 requests, 8460 tokens
-### check 5/5 at 03:26
-  dup: nothing new ()
-Skipped duplicate (Top FM): Politique à Rodrigues : la santé et la sécurité alimentaire au cœur des priorités du Mouve == Региональные выборы 2027 на Rodrigues: регион 5 в центре всех сражений
-  dup: nothing new ()
-Skipped duplicate (Top FM): Chaleur intense : 36 degrés enregistrés à Riche-Terre et Saint-Félix hier, jusqu'à 35 degr == Погода: сильная жара сохранится, до 36 °C в эту субботу
-Posted (Top FM): Сезон дождей: Land Drainage Authority запускает национальную кампанию по рискам наводнений
-  dup: nothing new ()
-Skipped duplicate (Top FM): World Knits : près de 500 travailleurs toujours dans l’attente de leurs salaires == World Knits: шесть месяцев без зарплаты, сотрудники оказывают давление за два дня до Рожде
-LLM usage this run: 5 requests, 6299 tokens
+Skipped duplicate (Inside News): Météo à Maurice : 35 °C ce lundi et des houles de 2,5 mètres, prudence en mer == Погода: сильная жара сохранится, до 36 °C в эту субботу
+LLM usage this run: 5 requests, 10356 tokens
