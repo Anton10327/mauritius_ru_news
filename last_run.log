@@ -45,3 +45,13 @@ Posted (Le Mauricien): Export: 2 709 рабочих мест потеряно в
   dup: nothing new ()
 Skipped duplicate (Defimedia): Météo : chaleur persistante, inconfort en recul jusqu’au Nouvel An == Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
 LLM usage this run: 8 requests, 12507 tokens
+### check 5/5 at 15:12
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Décès de Serge Clair : Arianne Navarre-Marie rend hommage à «un homme de combat et de conv == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup check: new (В статье говорится о новой версии расследования: рассматривается версия об использовании личных данных получателя для доставки партии каннабиса (101,2)
+Posted (Defimedia): Обнаружение 101,2 кг каннабиса, спрятанного в семи столах: предполагаемый получатель стал жертвой кражи личности
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Décès de Serge Clair : les drapeaux mis en berne à Maurice et à Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Entreprises tournées vers l’exportation : 2 709 emplois perdus en un an == Export: 2 709 рабочих мест потеряно в компаниях экспортной ориентации за год
+LLM usage this run: 6 requests, 9011 tokens
