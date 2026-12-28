@@ -22,3 +22,14 @@ Skipped duplicate (Le Mauricien): Décès de Serge Clair : Pravind Jugnauth sal
   proofread: Жан Адольф Жоли → Жан Брэндон Адольф Жоли
 Posted (Le Mauricien): Оправдание Jean Adolphe Joli: генпрокурор оспаривает напутствие судьи присяжным
 LLM usage this run: 9 requests, 13301 tokens
+### check 3/5 at 15:04
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Décès de Serge Clair : Pravind Jugnauth rend hommage à une figure marquante de Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): RODRIGUES — Des alliances se redessinent — Les régions 3 et 5 au cœur d’une bataille élect == Financial Crimes Commission: 16 запросов о судебной помощи направлены в 12 юрисдикций
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Serge Clair, père de l’autonomie de Rodrigues, décède à 86 ans == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  proofread: второй акт вандализма → второй акт вандализма
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Defimedia): Pierrefonds: второй акт вандализма менее чем за неделю на объектах CWA
+LLM usage this run: 5 requests, 4159 tokens
