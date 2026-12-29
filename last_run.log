@@ -42,3 +42,15 @@ Skipped duplicate (Defimedia): Décès de Serge Clair : à 16 ans, elle découvr
   dup: nothing new ()
 Skipped duplicate (Defimedia): « Ah, Valérie Perrine… » : ces quelques mots de Serge Clair qu’il n’oubliera jamais == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
 LLM usage this run: 4 requests, 3153 tokens
+### check 5/5 at 16:20
+  dup: nothing new (Укрепление маврикийской рупии по отношению к доллару и евро в ноябре 2026 года: курс Rs 47,80 за доллар (аппроксимация +1% за полгода), Rs 52,80 за ев)
+Skipped duplicate (Defimedia): La roupie se renforce face au dollar et à l’euro == Авария на подстанции в Wooton: «Идут ремонтные работы, чтобы как можно скорее восстановить
+  dup check: new (Сообщается о краже личных вещей у итальянских туристов на пляже в районе Case-Noyale, часть вещей найдена полицией. Это новое событие, не описанное ра)
+Posted (Defimedia): Помпонетт: на пляже ограблены итальянские туристы
+  dup check: new (Инцидент с пожаром на полигоне Mare-Chicose 28 декабря был локализован; возобновление работы запланировано на 12:00 29 декабря. Это новое событие, не )
+Posted (Defimedia): Пожар в Mare-Chicose потушен: возобновление работы запланировано на полдень
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: PIN-кодов
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): Утечка у Cim Finance — данные клиентов: слабое звено в ИТ-аутсорсинге
+LLM usage this run: 10 requests, 13138 tokens
