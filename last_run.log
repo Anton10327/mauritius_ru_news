@@ -36,3 +36,14 @@ Posted (Defimedia): Содружество наций: Маврикий доби
   dup: nothing new ()
 Skipped duplicate (Defimedia): Real Garments : les employés devront attendre jusqu'à ce mercredi pour toucher leur salair == Текстиль: сотрудники Real Garments получат зарплату во вторник
 LLM usage this run: 7 requests, 11120 tokens
+### check 4/5 at 00:05
+  dup check: new (Статья содержит экспертное мнение ветеринара Dr Priya Ragoonath о влиянии взрывов петард на домашних животных и физиологических реакциях у них. Это но)
+  not news (portrait/lifestyle): Dr Priya Ragoonath, médecin vétérinaire : «Le danger ne vient pas seulement du pétard»
+Skipped foreign news (Defimedia): Dr Priya Ragoonath, médecin vétérinaire : «Le danger ne vient pas seulement du pétard»
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Rodrigues : une île en deuil après la mort de Serge Clair, les arrivées officielles s’ench == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup: nothing new ()
+Skipped duplicate (Inside News): Beau-Bassin : placé en cellule à 19 ans pour le vol présumé d’un melon d’eau de Rs 600 == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Petits hôtels :  un taux d’occupation de 80% attendu jusqu’à fin janvier == Туризм: Маврикий преодолел отметку в 1,39 млн прибытий на 15 декабря
+LLM usage this run: 5 requests, 7906 tokens
