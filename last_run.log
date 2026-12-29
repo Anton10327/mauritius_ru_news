@@ -28,3 +28,13 @@ Posted (Defimedia): Туризм: Маврикий преодолел отмет
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): DÉCÈS DE SERGE CLAIR – Navin Ramgoolam : « Mo kamarad Serge Clair finn kit nou » == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
 LLM usage this run: 11 requests, 16261 tokens
+### check 3/5 at 08:02
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Décès de Serge Clair : le MMM salue la mémoire du père de l’autonomie de Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  same headline as #31: Exportations : 2 709 emplois perdus dans les EOE en un an
+Skipped duplicate (Wazaa): Entreprises exportatrices : 2 709 emplois perdus en un an, alors que les exportations augm == Export: 2 709 рабочих мест потеряно в компаниях экспортной ориентации за год
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Joyeux Noël et bonne année == Здравоохранение: «старшие советники» уходят
+  same headline as #43: Bambous : la police recherche un homme de 35 ans porté disparu depuis le 12 déce
+Skipped duplicate (Defimedia): Bambous : Jonathan Adam, 35 ans, porté disparu depuis le 12 décembre == Bambous: полиция разыскивает 35-летнего мужчину, пропавшего 12 декабря
+LLM usage this run: 2 requests, 859 tokens
