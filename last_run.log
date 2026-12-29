@@ -14,3 +14,17 @@ Posted (Le Mauricien): Bambous: полиция разыскивает 35-лет�
   dup: nothing new (Маврикий на Форуме ООН по интернету продвигает цифровую инклюзию и ответственное использование ИИ; акцентируется роль малых островных государств в фор)
 Skipped duplicate (Le Mauricien): INTELLIGENCE ARTIFICIELLE : Maurice veut faire entendre sa voix dans les décisions mondial == Kevin Sumputh, директор по безопасности Absa Mauritius: «Искусственный интеллект делает не
 LLM usage this run: 10 requests, 13849 tokens
+### check 2/5 at 07:58
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): FUNÉRAILLES DE SERGE CLAIR – Navin Ramgoolam conduira une délégation gouvernementale à Rod == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup check: new ()
+Bad LLM answer from GigaChat-3-Ultra: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Как и любая языковая модель, GigaChat не обладает собственным мнением и не транслирует мнение своих разработчиков. Ответ сгенерирован нейросетевой моделью, обученной на открытых данных, в которых может содержаться неточная или ошибочная информация. Во избежание неп
+Bad LLM answer from GigaChat-2-Max: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
+Bad LLM answer from GigaChat-3-Pro: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
+  written by qwen/qwen3.8-27b
+Posted (Defimedia): Plaisance: пассажирку задержали с кокаином на 13,6 млн рупий
+  dup check: new (В статье приведены новые статистические данные по туризму на Маврикии: общее число прибытий туристов с начала 2026 года превысило 1,39 миллиона (конкр)
+Posted (Defimedia): Туризм: Маврикий преодолел отметку в 1,39 млн прибытий на 15 декабря
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): DÉCÈS DE SERGE CLAIR – Navin Ramgoolam : « Mo kamarad Serge Clair finn kit nou » == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+LLM usage this run: 11 requests, 16261 tokens
