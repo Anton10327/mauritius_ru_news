@@ -49,3 +49,17 @@ Posted (Le Mauricien): Япония передала Маврикию новую
   proofread: edit rejected (changed numbers, names or length)
 Posted (Le Mauricien): Настроение — «президентские послания»
 LLM usage this run: 7 requests, 12104 tokens
+### check 5/5 at 08:10
+  dup check: new (Подана жалоба в Независимую комиссию по рассмотрению жалоб на действия полиции (IPCC) после смерти Донателло Огюстена в полицейском участке Ривьер-дю-)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Смерть Donatello Augustin под стражей: подана жалоба в комиссию по жалобам на полицию (IPCC)
+  dup check: new (Статья сообщает о 7499 случаях местной лихорадки денге за 10 лет на Маврикии и приводит результаты нового научного исследования, связывающего вспышки )
+  not news (portrait/lifestyle): Dengue en Île Maurice : 7 499 cas locaux sur 10 ans malgré les changements climatiques
+Skipped foreign news (Wazaa): Dengue en Île Maurice : 7 499 cas locaux sur 10 ans malgré les changements climatiques
+  proofread: «участники» → «человека»
+Posted (Le Mauricien): ДЕЛО CASELA — Те несколько минут, которых никто бы не пожелал…
+  proofread: «annus horribilis» → «ужасный год» (перевод термина); "Annus horribilis…" → "Факты и последствия — Annus horribilis…"
+  foreign words left: Annus, horribilis, annus
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): Факты и последствия — ужасный год…
+LLM usage this run: 10 requests, 14875 tokens
