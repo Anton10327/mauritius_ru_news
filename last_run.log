@@ -22,3 +22,13 @@ Skipped foreign news (Defimedia): Frappes américaines contre Cuba : l’ONU con
   dup check: new ()
 Posted (Defimedia): Питьевая вода: уровень в Mare-aux-Vacoas опустился ниже 30%
 LLM usage this run: 8 requests, 12663 tokens
+### check 3/5 at 16:12
+Posted (Defimedia): После Saint Bartholomew’s College — отзыв субсидий: Alpha College обращается в Верховный суд
+  proofread: Мальдивов → Мальдив
+Posted (Defimedia): [Блог] Чагос: не только вопрос Мальдивов — Маврикий должен учитывать стратегические расчёты Вашингтона
+  dup check: new (Статья посвящена применению искусственного интеллекта в бухгалтерии и финансовом управлении: автоматизация сверки данных, поиск аномалий, подготовка п)
+  not news (portrait/lifestyle): [Blog] Quand l’IA commence à clôturer les comptes - Du rapprochement automatisé aux estimations : ju
+Skipped foreign news (Defimedia): [Blog] Quand l’IA commence à clôturer les comptes - Du rapprochement automatisé aux estimations : ju
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Blog] CHAGOS : LA REVENDICATION DES MALDIVES À L’ÉPREUVE DU DROIT INTERNATIONAL == [Блог] Чагос: не только вопрос Мальдивов — Маврикий должен учитывать стратегические расчёт
+LLM usage this run: 7 requests, 10214 tokens
