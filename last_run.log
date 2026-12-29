@@ -9,3 +9,18 @@ Skipped duplicate (Defimedia): Prévisions météo : jusqu’à 37 °C à Mauric
   proofread: «Центр-де-Флак» → «Центр-де-Флак» (обязательное написание); "permis de conduire" → «права на вождение»; "détention de Moka" → «центр содержания Мока»
 Posted (Defimedia): В Saint-Pierre 21-летняя мотоциклистка ударила полицейского шлемом и была арестована
 LLM usage this run: 6 requests, 9592 tokens
+### check 2/5 at 23:57
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Нехватка воды: ночи, когда приходится наполнять вёдра
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Décédé à 86 ans : Serge Clair, l’infatigable artisan de l’émancipation de Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup check: new (Инцидент с 41-летним мужчиной на пляже Péreybère: он был спасён из воды в тяжёлом состоянии и госпитализирован; происшествие случилось вчера днём, муж)
+  proofread: 
+Posted (Defimedia): Péreybère: 41-летний мужчина в тяжёлом состоянии после спасения на море
+  dup check: new ()
+Bad LLM answer from GigaChat-3-Ultra: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Как и любая языковая модель, GigaChat не обладает собственным мнением и не транслирует мнение своих разработчиков. Ответ сгенерирован нейросетевой моделью, обученной на открытых данных, в которых может содержаться неточная или ошибочная информация. Во избежание неп
+Bad LLM answer from GigaChat-2-Max: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Генеративные языковые модели не обладают собственным мнением — их ответы являются обобщением информации, находящейся в открытом доступе. Чтобы избежать ошибок и неправильного толкования, разговоры на чувствительные темы могут быть ограничены.","role":"assistant"},"
+Bad LLM answer from GigaChat-3-Pro: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
+  written by qwen/qwen3.8-27b
+Posted (Wazaa): Пассажирка задержана в Plaisance после изъятия кокаина на 13,6 млн рупий
+LLM usage this run: 12 requests, 18351 tokens
