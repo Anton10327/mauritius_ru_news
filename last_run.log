@@ -1,65 +1,13 @@
-### check 1/5 at 07:54
+### check 1/5 at 16:04
+New source Le Mauricien: skipped backlog, posting newest only
 New source Inside News: skipped backlog, posting newest only
-  dup check: new (Арест 19-летнего юноши в Beau-Bassin за предполагаемую кражу арбуза у соседа (25–26 декабря), признание подозреваемого и его содержание под стражей в )
-Proofreading GigaChat-3-Pro failed: Unterminated string starting at: line 1 column 489 (char 488)
-  proofread by qwen/qwen3.8-27b
-  proofread: Бо-Бассен → Beau-Bassin; Стэнли → Stanley
-Posted (Defimedia): Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Funérailles de Serge Clair : Navin Ramgoolam conduira une délégation gouvernementale à Rod == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup check: new (Пропажа мужчины 35 лет Адама Джонатана Стюарда в Бамбу с 12 декабря 2026 года и обращение полиции к населению за помощью — это новое событие.)
-  foreign words left: Police, and, Centre
-  leftovers fixed by GigaChat-3-Pro; still left: Police, and, Centre
-Posted (Le Mauricien): Bambous: полиция разыскивает 35-летнего мужчину, пропавшего 12 декабря
-  dup: nothing new (Маврикий на Форуме ООН по интернету продвигает цифровую инклюзию и ответственное использование ИИ; акцентируется роль малых островных государств в фор)
-Skipped duplicate (Le Mauricien): INTELLIGENCE ARTIFICIELLE : Maurice veut faire entendre sa voix dans les décisions mondial == Kevin Sumputh, директор по безопасности Absa Mauritius: «Искусственный интеллект делает не
-LLM usage this run: 10 requests, 13849 tokens
-### check 2/5 at 07:58
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): FUNÉRAILLES DE SERGE CLAIR – Navin Ramgoolam conduira une délégation gouvernementale à Rod == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup check: new ()
-Bad LLM answer from GigaChat-3-Ultra: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Как и любая языковая модель, GigaChat не обладает собственным мнением и не транслирует мнение своих разработчиков. Ответ сгенерирован нейросетевой моделью, обученной на открытых данных, в которых может содержаться неточная или ошибочная информация. Во избежание неп
-Bad LLM answer from GigaChat-2-Max: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
-Bad LLM answer from GigaChat-3-Pro: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
-  written by qwen/qwen3.8-27b
-Posted (Defimedia): Plaisance: пассажирку задержали с кокаином на 13,6 млн рупий
-  dup check: new (В статье приведены новые статистические данные по туризму на Маврикии: общее число прибытий туристов с начала 2026 года превысило 1,39 миллиона (конкр)
-Posted (Defimedia): Туризм: Маврикий преодолел отметку в 1,39 млн прибытий на 15 декабря
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): DÉCÈS DE SERGE CLAIR – Navin Ramgoolam : « Mo kamarad Serge Clair finn kit nou » == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-LLM usage this run: 11 requests, 16261 tokens
-### check 3/5 at 08:02
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Décès de Serge Clair : le MMM salue la mémoire du père de l’autonomie de Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  same headline as #31: Exportations : 2 709 emplois perdus dans les EOE en un an
-Skipped duplicate (Wazaa): Entreprises exportatrices : 2 709 emplois perdus en un an, alors que les exportations augm == Export: 2 709 рабочих мест потеряно в компаниях экспортной ориентации за год
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Joyeux Noël et bonne année == Здравоохранение: «старшие советники» уходят
-  same headline as #43: Bambous : la police recherche un homme de 35 ans porté disparu depuis le 12 déce
-Skipped duplicate (Defimedia): Bambous : Jonathan Adam, 35 ans, porté disparu depuis le 12 décembre == Bambous: полиция разыскивает 35-летнего мужчину, пропавшего 12 декабря
-LLM usage this run: 2 requests, 859 tokens
-### check 4/5 at 08:06
-  not about Mauritius: Cuba : le gouvernement promet de résister après les annonces de frappes américaines
-Skipped foreign news (Le Mauricien): Cuba : le gouvernement promet de résister après les annonces de frappes américaines
-  dup: nothing new (Pravind Jugnauth и Lady Sarojini Jugnauth будут присутствовать на похоронах Serge Clair в Rodrigues; ранее не сообщалось о составе делегации.)
-Skipped duplicate (Defimedia): Funérailles de Serge Clair : Pravind Jugnauth fera le déplacement à Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  foreign words left: Rodrigues
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Япония передала Маврикию новую сеть радаров — усиленный контроль над Индийским океаном и маврикийскими берегами
+  dup check: new (Министр здравоохранения Anil Bachoo посетил новый фармацевтический склад в Valentina (Phoenix) для оценки инфраструктуры и подготовки к переводу медик)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Настроение — «президентские послания»
-LLM usage this run: 7 requests, 12104 tokens
-### check 5/5 at 08:10
-  dup check: new (Подана жалоба в Независимую комиссию по рассмотрению жалоб на действия полиции (IPCC) после смерти Донателло Огюстена в полицейском участке Ривьер-дю-)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Смерть Donatello Augustin под стражей: подана жалоба в комиссию по жалобам на полицию (IPCC)
-  dup check: new (Статья сообщает о 7499 случаях местной лихорадки денге за 10 лет на Маврикии и приводит результаты нового научного исследования, связывающего вспышки )
-  not news (portrait/lifestyle): Dengue en Île Maurice : 7 499 cas locaux sur 10 ans malgré les changements climatiques
-Skipped foreign news (Wazaa): Dengue en Île Maurice : 7 499 cas locaux sur 10 ans malgré les changements climatiques
-  proofread: «участники» → «человека»
-Posted (Le Mauricien): ДЕЛО CASELA — Те несколько минут, которых никто бы не пожелал…
-  proofread: «annus horribilis» → «ужасный год» (перевод термина); "Annus horribilis…" → "Факты и последствия — Annus horribilis…"
-  foreign words left: Annus, horribilis, annus
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): Факты и последствия — ужасный год…
-LLM usage this run: 10 requests, 14875 tokens
+Posted (Defimedia): Хранение лекарств: Anil Bachoo объявил о новых инфраструктурных объектах
+  dup: nothing new ()
+Skipped duplicate (Defimedia): «Personne n’est indispensable» : Anil Bachoo réagit au départ de deux Senior Advisors == Хранение лекарств: Anil Bachoo объявил о новых инфраструктурных объектах
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : « L'OMBRE SUR RODRIGUES APRÈS SERGE CLAIR » == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Hôpitaux publics: 5 031 séances opératoires vides alors que 4 293 patients attendent une c == Здравоохранение — операционные блоки: более 5000 неиспользованных слотов на фоне растущих 
+LLM usage this run: 6 requests, 8296 tokens
