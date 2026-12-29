@@ -1,62 +1,16 @@
-### check 1/5 at 01:25
+### check 1/5 at 07:54
+New source Inside News: skipped backlog, posting newest only
+  dup check: new (Арест 19-летнего юноши в Beau-Bassin за предполагаемую кражу арбуза у соседа (25–26 декабря), признание подозреваемого и его содержание под стражей в )
+Proofreading GigaChat-3-Pro failed: Unterminated string starting at: line 1 column 489 (char 488)
+  proofread by qwen/qwen3.8-27b
+  proofread: Бо-Бассен → Beau-Bassin; Стэнли → Stanley
+Posted (Defimedia): Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): PÉRIODE FESTIVE — Un seul réflexe face aux fraudeurs — Tchombo : Appels de la MCB à la vig == Фестиваль Atmosphere Music Festival: афро-хаус забирает себе стадион Anjalay
-GigaChat balance: GigaChat-Ultra 41,578,845, GigaChat-Pro 33,200,593, GigaChat-Max 23,823,392, GigaChat 249,589,075; 295 days to go
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Décès de Serge Clair : les drapeaux en berne jusqu’à mercredi à 18 heures == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup check: new (В статье говорится о неиспользованных операционных слотах в государственных больницах (5 031 из 18 227) и увеличении числа пациентов в очереди на опер)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Здравоохранение — операционные блоки: более 5000 неиспользованных слотов на фоне растущих листов ожидания
-  dup check: new ()
-Posted (Le Mauricien): Тропическая жара: более 28 градусов в тени? Нам хорошо… или почти
-LLM usage this run: 8 requests, 12651 tokens
-### check 2/5 at 01:29
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Décès de Serge Clair – Sa petite-fille Kinga Ravina : «Pépé était mon guide» == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Décès de Serge Clair : Paul Bérenger salue leur combat commun pour l’autonomie de Rodrigue == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Social, of, Mauritius
-  leftovers fixed by GigaChat-3-Pro; still left: Social, of, Mauritius
-Posted (Defimedia): Социальный пакет: рекомендации НПО будут переданы в Совет министров
-  dup check: new (Clency Roméo получила международную награду Most Impactful Sustainability Leader на World Sustainability Congress 2026 за вклад в устойчивый туризм.)
-  foreign words left: Sustainability
-  leftovers fixed by GigaChat-3-Pro; still left: Sustainability
-Posted (Le Mauricien): Декабрь 2026: Clency Roméo получил звание Most Impactful Sustainability Leader на Всемирном конгрессе по устойчивому развитию
-LLM usage this run: 9 requests, 11984 tokens
-### check 3/5 at 01:33
-  dup: nothing new (Nicolas Von Mally рассказал о примирении с Serge Clair и процитировал его последние слова: «On doit travailler pour le peuple».)
-Skipped duplicate (Defimedia): Décès de Serge Clair – Nicolas Von Mally : «Nous avons fait la paix» == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup check: new (В статье цитируется Kevin Sumputh, Chief Security Officer d’Absa Maurice, который объясняет, как искусственный интеллект делает онлайн-мошенничества б)
-  foreign words left: QR-кодом, Absa, Mauritius
-  leftovers fixed by GigaChat-3-Pro; still left: QR-кодом, Absa, Mauritius
-Posted (Defimedia): Kevin Sumputh, директор по безопасности Absa Mauritius: «Искусственный интеллект делает некоторые онлайн-мошенничества более правдоподобными»
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Contrôles de police sur 3 310 véhicules : 40 conducteurs ivres interceptés pendant les 3 j == Дорожные проверки: 462 штрафа за один день
-  dup check: new (В статье анонсируется новый проект Mauritius Africa-Asia Cable (MAAC), в котором MT и Emtel сотрудничают с Google для создания цифрового хаба Маврикия)
-  foreign words left: Africa
-  leftovers fixed by GigaChat-3-Pro; still left: Africa
-Posted (Defimedia): Соглашение по кабелю Mauritius Africa-Asia Cable — MT и Emtel: сделать Маврикий цифровым хабом Африки
-LLM usage this run: 10 requests, 12762 tokens
-### check 4/5 at 01:37
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Текстиль: сотрудники Real Garments получат зарплату во вторник
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Érosion côtière : Maurice lance une stratégie nationale avec un appui de Rs 117 M == Эрозия побережья: Belle-Mare — следующий тест для защиты маврикийских пляжей
-  dup check: new (Упоминается новый инцидент кибербезопасности от 24 декабря 2026 года, связанный с Cim Finance и утечкой клиентских данных через технологического прова)
-  not news (portrait/lifestyle): [Blog] Quand la conformité devient algorithmique : Intelligence artificielle, supervision financière
-Skipped foreign news (Defimedia): [Blog] Quand la conformité devient algorithmique : Intelligence artificielle, supervision financière
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Décès de Serge Clair : le Premier ministre salue son engagement pour l’autonomie de Rodrig == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-LLM usage this run: 6 requests, 10065 tokens
-### check 5/5 at 01:41
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Serge Clair : le dernier des Mohicans de Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Денге: температура и дожди связаны с ростом передачи вируса
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Туризм — Пилотный проект: в La-Citadelle скоро откроется ремесленный рынок
-  dup check: new (В статье сообщается о попытке возвращения в Бангладеш бывшего премьер-министра Шейх Хасины после двух лет изгнания и её неудаче; также упоминается, чт)
-  not about Mauritius: Bangladesh : condamnée à mort, Sheikh Hasina échoue à rentrer après deux ans d’exil
-Skipped foreign news (Inside News): Bangladesh : condamnée à mort, Sheikh Hasina échoue à rentrer après deux ans d’exil
-LLM usage this run: 7 requests, 13624 tokens
+Skipped duplicate (Defimedia): Funérailles de Serge Clair : Navin Ramgoolam conduira une délégation gouvernementale à Rod == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup check: new (Пропажа мужчины 35 лет Адама Джонатана Стюарда в Бамбу с 12 декабря 2026 года и обращение полиции к населению за помощью — это новое событие.)
+  foreign words left: Police, and, Centre
+  leftovers fixed by GigaChat-3-Pro; still left: Police, and, Centre
+Posted (Le Mauricien): Bambous: полиция разыскивает 35-летнего мужчину, пропавшего 12 декабря
+  dup: nothing new (Маврикий на Форуме ООН по интернету продвигает цифровую инклюзию и ответственное использование ИИ; акцентируется роль малых островных государств в фор)
+Skipped duplicate (Le Mauricien): INTELLIGENCE ARTIFICIELLE : Maurice veut faire entendre sa voix dans les décisions mondial == Kevin Sumputh, директор по безопасности Absa Mauritius: «Искусственный интеллект делает не
+LLM usage this run: 10 requests, 13849 tokens
