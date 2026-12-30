@@ -40,3 +40,13 @@ Posted (Le Mauricien): Ethiopian Airlines продлевает рейсы меж
   dup: nothing new ()
 Skipped duplicate (L'Express): Funérailles aujourd’hui à Rodrigues :  Hommage de toute la République à Serge Clair == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
 LLM usage this run: 8 requests, 11889 tokens
+### check 5/5 at 12:17
+  not news (portrait/lifestyle): Quatre associations, un même combat : L’éducation, un pari solidaire sur l’avenir
+Skipped foreign news (L'Express): Quatre associations, un même combat : L’éducation, un pari solidaire sur l’avenir
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): DÉCÈS DE DONATELO AUGUSTIN EN DÉTENTION : Les policiers en service convoqués par l’IPCC == Смерть Donatello Augustin под стражей: подана жалоба в комиссию по жалобам на полицию (IPC
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Новый год: Paul Bérenger призывает к большей смелости перед вызовами 2027 года
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Rodrigues — Décès du Père de l’Autonomie : Hommage unanime à un digne fils de la républiqu == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+LLM usage this run: 5 requests, 8433 tokens
