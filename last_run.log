@@ -11,3 +11,13 @@ Posted (Defimedia): Петарды и фейерверки: импорт упа�
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Décès de Subhasnee Luchmun Roy – Pravind Jugnauth : « Zamais li fine baisse les bras » == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
 LLM usage this run: 8 requests, 10535 tokens
+### check 2/5 at 05:17
+  dup check: new (В 2025 году на Маврикии зарегистрировано 683 ампутации по причине диабета (411 первых ампутаций у диабетиков), что является новым статистическим факто)
+Posted (Inside News): Диабет на Маврикии: 683 ампутации в 2025 году, из них 411 первых ампутаций у диабетиков
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Plus de 500 familles en attente des salaires et primes chez Real Garments == Текстиль: сотрудники Real Garments получат зарплату во вторник
+  dup: nothing new ()
+Skipped duplicate (Defimedia): « Zamais li fine baisse les bras » : l’hommage de Pravind Jugnauth à Subhasnee Luchmun Roy == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Академии: новый набор заявок на зачисление в 10-й класс 6 и 7 января
+LLM usage this run: 7 requests, 10743 tokens
