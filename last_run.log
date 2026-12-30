@@ -23,3 +23,15 @@ Posted (Defimedia): Водный кризис — Kreepalloo Sunghoon: «Нек�
   proofread: edit rejected (changed numbers, names or length)
 Posted (Le Mauricien): Борьба с оргпреступностью и отмыванием денег — Vallée-des-Prêtres | СКАНДАЛЬНЫЙ ОБЫСК: арестованы 6 полицейских, в центре расследования о коррупции — 7 млн рупий
 LLM usage this run: 10 requests, 12941 tokens
+### check 3/5 at 20:08
+  dup check: new (CP обязался не привлекать иностранных следователей к допросам ACP Lilram Deal без документов об их личности и квалификации; судья прекратила процедуру)
+Posted (Defimedia): Deal о системах наблюдения — Lilram Deal: никаких иностранных следователей без подтверждающих документов
+  not about Mauritius: Petit Papa Noël
+Skipped foreign news (Le Mauricien): Petit Papa Noël
+  dup check: new (Четыре полицейских официально обвинены в связи с инцидентом 9 октября, когда Элоди Томас была тяжело ранена; обвинения выдвинуты по рекомендации Незав)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Дело Élodie Thomas: четверо полицейских обвинены в Промежуточном суде
+  dup check: new (Pawansingh Ramdanee, 30 ans, a entamé des démarches judiciaires pour obtenir réparation après avoir développé de graves complications ayant entraîné u)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Паралич после предполагаемого пищевого отравления: Pawansingh Ramdanee требует более 12 млн рупий компенсации
+LLM usage this run: 10 requests, 17314 tokens
