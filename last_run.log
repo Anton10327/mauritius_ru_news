@@ -1,52 +1,11 @@
-### check 1/5 at 12:01
+### check 1/5 at 20:00
 New source Inside News: skipped backlog, posting newest only
-  dup check: new ()
-Posted (Wazaa): Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного фургона
   dup: nothing new ()
-Skipped duplicate (Wazaa): Décès de Subhasnee Luchmun Roy, ex-PPS en 2023, le 29 décembre == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+Skipped duplicate (Defimedia): Crise hydrique : la situation des réservoirs ravive les craintes de 2022 == Питьевая вода: уровень в Mare-aux-Vacoas опустился ниже 30%
   dup: nothing new ()
-Skipped duplicate (L'Express): Les grands titres de l'express de ce mercredi 30 décembre 2026 == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+Skipped duplicate (Wazaa): Prévisions MMS : Averses à l’île Maurice avec des maximales 2 à 3 °C au-dessus de la moyen == Погода: до 35 °C на побережье и волны высотой два метра ожидаются за рифами
   dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : des averses attendues dans l’est, le sud et sur le plateau central == Погода: до 35 °C на побережье и волны высотой два метра ожидаются за рифами
-LLM usage this run: 6 requests, 6388 tokens
-### check 2/5 at 12:05
-  dup: nothing new (Kreepalloo Sunghoon указывает на сокращение или остановку производства овощей мелкими фермерами из-за жары и нехватки воды; прогнозирует рост цен на о)
-Skipped duplicate (Defimedia): Kreepalloo Sunghoon : « Certains légumes se vendront plus cher d’ici fin janvier » == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Astra
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Контролируемая поставка: на Маврикии задержан индиец при получении 1,5 кг каннабиса
+Skipped duplicate (Defimedia): Hommage - Subhasnee Luchmun Roy : de la voix de Radio Plus à l’engagement politique == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): Palme d’Or 2026 de la saleté et de l’incivisme — La capitale encore et toujours == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Pétarades – Rajesh Bhagwan : «Une fête ne doit pas être le cauchemar d’autrui» == Петарды: министр Rajesh Bhagwan призывает к празднованиям с уважением ко всем
-LLM usage this run: 6 requests, 6726 tokens
-### check 3/5 at 12:09
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Météo Maurice – Quelques averses attendues cet après-midi == Погода: до 35 °C на побережье и волны высотой два метра ожидаются за рифами
-  proofread: в Casernes centrales → в штабе полиции; DSP Suhail Lidialam, du Police Press Office → заместитель пресс-секретаря полиции Suhail Lidialam; Central Criminal Investigation Division (CCID) → Отдел по расследованию уголовных преступлений центрального округа
-Posted (Defimedia): Сбор средств: сотрудники World Knits всё ещё ждут разрешения полиции
-  not about Mauritius: Frappes américaines contre Cuba : Lula dénonce l’« inaction » du Conseil de sécurité de l’ONU
-Skipped foreign news (Defimedia): Frappes américaines contre Cuba : Lula dénonce l’« inaction » du Conseil de sécurité de l’ONU
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Décès de Natacha Finette-Constantin, la soprano mauricienne qui faisait rayonner l’opéra à == Скончалась оперная певица Natacha Finette-Constantin
-LLM usage this run: 5 requests, 7592 tokens
-### check 4/5 at 12:13
-  dup check: new ()
-Posted (Le Mauricien): ADSU — изъято 101,2 кг каннабиса: морской брокер Jean-Marc в розыске
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): NLTA: около десяти мер для улучшения обслуживания пользователей
-Posted (Le Mauricien): Ethiopian Airlines продлевает рейсы между Маврикием и Аддис-Абебой до июня 2027 года
-  dup: nothing new ()
-Skipped duplicate (L'Express): Funérailles aujourd’hui à Rodrigues :  Hommage de toute la République à Serge Clair == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-LLM usage this run: 8 requests, 11889 tokens
-### check 5/5 at 12:17
-  not news (portrait/lifestyle): Quatre associations, un même combat : L’éducation, un pari solidaire sur l’avenir
-Skipped foreign news (L'Express): Quatre associations, un même combat : L’éducation, un pari solidaire sur l’avenir
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): DÉCÈS DE DONATELO AUGUSTIN EN DÉTENTION : Les policiers en service convoqués par l’IPCC == Смерть Donatello Augustin под стражей: подана жалоба в комиссию по жалобам на полицию (IPC
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Новый год: Paul Bérenger призывает к большей смелости перед вызовами 2027 года
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Rodrigues — Décès du Père de l’Autonomie : Hommage unanime à un digne fils de la républiqu == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-LLM usage this run: 5 requests, 8433 tokens
+Skipped duplicate (Le Mauricien): ÉDUCATION — Décision de la Cour : Le Saint Bartholomew’s College ne fermera pas pour le mo == После Saint Bartholomew’s College — отзыв субсидий: Alpha College обращается в Верховный с
+LLM usage this run: 4 requests, 4044 tokens
