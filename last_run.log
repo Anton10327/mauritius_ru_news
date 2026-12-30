@@ -45,3 +45,14 @@ Skipped foreign news (Le Mauricien): AGRILAND : Une immersion au cœur des mét
   dup: nothing new (Адвокат Рам Валайен обратился к министру образования с требованием очистить и дезинфицировать резервуары для воды в школах перед началом учебного года)
 Skipped duplicate (Defimedia): Rentrée scolaire : Me Rama Valayden demande le nettoyage et la désinfection des réservoirs == Здравоохранение — операционные блоки: более 5000 неиспользованных слотов на фоне растущих 
 LLM usage this run: 4 requests, 4847 tokens
+### check 5/5 at 20:16
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Dernier hommage à Serge Clair : moments de recueillement à Malabar == [Видео] Последнее прощание с Serge Clair
+  same headline as #52: Ethiopian Airlines prolonge ses vols entre Maurice et Addis-Abeba jusqu’en juin 
+Skipped duplicate (Defimedia): Ethiopian Airlines prolonge sa desserte entre Maurice et Addis-Abeba jusqu’en juin 2027 == Ethiopian Airlines продлевает рейсы между Маврикием и Аддис-Абебой до июня 2027 года
+  same headline as #38: Pétards et feux d’artifice : les importations plongent de 68%
+Skipped duplicate (Wazaa): Maurice: Importations de pétards et de feux d’artifice chutent de 68 % en raison des pertu == Петарды и фейерверки: импорт упал на 68%
+  dup check: new (Количество заявок на кемпинг (175) и даты периода (начало декабря 2026 — начало января 2027), а также упоминание популярных пляжей и комментарий дирек)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Кемпинг: Beach Authority зарегистрировала 175 заявок на праздники в конце года
+LLM usage this run: 4 requests, 3616 tokens
