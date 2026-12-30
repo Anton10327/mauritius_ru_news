@@ -21,3 +21,14 @@ Skipped duplicate (Defimedia): Lesjongard, Ganoo et des membres du gouvernement 
   dup: nothing new ()
 Skipped duplicate (Defimedia): Manger sans culpabilité pendant les fêtes == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
 LLM usage this run: 6 requests, 5664 tokens
+### check 3/5 at 02:06
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Intoxications alimentaires : le risque redouté des repas de fête == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): 100 ans d’Omnicane — Jérémie Brousse de Gersigny : « Le travail et le résultat de ceux qui == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
+  dup check: new (97 жалоб на невыплату бонуса к концу года зарегистрировано в Министерстве труда; 10 из них уже урегулированы, 2 отозваны, 85 остаются на рассмотрении.)
+  proofread: 
+Posted (Defimedia): Невыплаченная новогодняя премия: в министерство труда подано 97 жалоб
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Funérailles de Serge Clair : l’ultime adieu de Rodrigues à l’artisan de son autonomie == [Видео] Последнее прощание с Serge Clair
+LLM usage this run: 6 requests, 7430 tokens
