@@ -1,63 +1,11 @@
-### check 1/5 at 05:13
-  dup check: new (Смерть бывшей депутатки и ведущей Субхасни Лучмун Рой; её политическая карьера (депутат от округа №4, PPS с 2023 года), биографические детали и вклад )
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: экс-Parliamentary, Nord
-  leftovers fixed by GigaChat-3-Pro; still left: экс-Parliamentary, Nord
-Posted (Defimedia): Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
-  same headline as #49: Obituaire : décès de l’ancienne députée, PPS et animatrice Subhasnee Luchmun Roy
-Skipped duplicate (Le Mauricien): NÉCROLOGIE – L’ancienne PPS Subhasnee Luchmun Roy n’est plus == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
-  dup check: new (В статье говорится о резком снижении импорта фейерверков и петард на 68% за период с января по ноябрь 2026 года (с 763,4 тонн до 242,6 тонн), а также )
-Posted (Defimedia): Петарды и фейерверки: импорт упал на 68%
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Décès de Subhasnee Luchmun Roy – Pravind Jugnauth : « Zamais li fine baisse les bras » == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
-LLM usage this run: 8 requests, 10535 tokens
-### check 2/5 at 05:17
-  dup check: new (В 2025 году на Маврикии зарегистрировано 683 ампутации по причине диабета (411 первых ампутаций у диабетиков), что является новым статистическим факто)
-Posted (Inside News): Диабет на Маврикии: 683 ампутации в 2025 году, из них 411 первых ампутаций у диабетиков
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Plus de 500 familles en attente des salaires et primes chez Real Garments == Текстиль: сотрудники Real Garments получат зарплату во вторник
-  dup: nothing new ()
-Skipped duplicate (Defimedia): « Zamais li fine baisse les bras » : l’hommage de Pravind Jugnauth à Subhasnee Luchmun Roy == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Академии: новый набор заявок на зачисление в 10-й класс 6 и 7 января
-LLM usage this run: 7 requests, 10743 tokens
-### check 3/5 at 05:21
-  dup check: new (Смерть певицы Natacha Finette-Constantin в возрасте 46 лет во Франции; биографические детали и её карьера.)
-  proofread: 
-Posted (Defimedia): Скончалась оперная певица Natacha Finette-Constantin
-  not news (portrait/lifestyle): Claude Canabady, secrétaire de Consumers’ Eye Association : «2027 s’annonce tout aussi difficile pou
-Skipped foreign news (Defimedia): Claude Canabady, secrétaire de Consumers’ Eye Association : «2027 s’annonce tout aussi difficile pou
-  dup: nothing new ()
-Skipped duplicate (Inside News): Kuala Lumpur à quatre, faut-il payer 384 ringgits pour voir les tours Petronas ? == Эрозия побережья: Belle-Mare — следующий тест для защиты маврикийских пляжей
-  dup: nothing new ()
-Skipped duplicate (Defimedia): À Rodrigues, Pravind Jugnauth salue la mémoire de Serge Clair et de Subhasnee Luchmun Roy == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-LLM usage this run: 6 requests, 8476 tokens
-### check 4/5 at 05:25
-  dup: nothing new ()
-Skipped duplicate (Inside News): Commonwealth 2028 : le Kenya retenu, Maurice souligne son opposition à la candidature des  == Содружество наций: Маврикий добился своего, саммит 2028 года примет Кения
-  dup check: new (La Banque de Maurice a publié un communiqué ce 29 décembre pour alerter sur une tentative d'escroquerie via un faux courrier mentionnant 'Infinite Dig)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Infinite
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Defimedia): Попытка мошенничества: Bank Маврикия предупреждает о поддельном письме
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Петарды: министр Rajesh Bhagwan призывает к празднованиям с уважением ко всем
-  dup check: new (В статье приведены новые статистические данные о количестве импортированных посылок в Маврикии за 2023–2026 годы. Эти цифры ранее не публиковались.)
-  proofread: «Mauritius Revenue Authority» → «Mauritius Revenue Authority (MRA)»; «количество посылок» → «число посылок»
-Posted (L'Express): Онлайн-покупки: цена выгодных предложений под угрозой из-за сборов
-LLM usage this run: 10 requests, 14115 tokens
-### check 5/5 at 05:29
-  dup check: new (Статья описывает кризис водоснабжения в L’Espérance с октября 2026 года: жители сталкиваются с перебоями подачи воды, используют цистерны, не получают)
-  proofread: L’Espérance → L’Espérance; Quartier-Militaire → Quartier-Милитэр; CWA → CWA
-Posted (L'Express): [Видео] Водный кризис в L’Espérance: жители на пределе, к CWA обращаются с вопросами
-  dup: nothing new ()
-Skipped duplicate (L'Express): Liquidités en hausse : La masse monétaire franchirait la barre des Rs 75 milliards en déce == Эрозия побережья: Belle-Mare — следующий тест для защиты маврикийских пляжей
+### check 1/5 at 12:01
+New source Inside News: skipped backlog, posting newest only
   dup check: new ()
-Bad LLM answer from GigaChat-3-Ultra: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Генеративные языковые модели не обладают собственным мнением — их ответы являются обобщением информации, находящейся в открытом доступе. Чтобы избежать ошибок и неправильного толкования, разговоры на чувствительные темы могут быть ограничены.","role":"assistant"},"
-Bad LLM answer from GigaChat-2-Max: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
-Bad LLM answer from GigaChat-3-Pro: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
-  written by qwen/qwen3.8-27b
-Posted (Le Mauricien): Наркотрафик — Аэропорт SSR: 60 шариков с кокаином (стоимостью 13,6 млн рупий) в организме пассажирки
+Posted (Wazaa): Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного фургона
   dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « RODRIGUES SALUE LA MÉMOIRE DE SERGE CLAIR » == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-LLM usage this run: 11 requests, 15532 tokens
+Skipped duplicate (Wazaa): Décès de Subhasnee Luchmun Roy, ex-PPS en 2023, le 29 décembre == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+  dup: nothing new ()
+Skipped duplicate (L'Express): Les grands titres de l'express de ce mercredi 30 décembre 2026 == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Météo : des averses attendues dans l’est, le sud et sur le plateau central == Погода: до 35 °C на побережье и волны высотой два метра ожидаются за рифами
+LLM usage this run: 6 requests, 6388 tokens
