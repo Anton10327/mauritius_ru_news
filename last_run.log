@@ -21,3 +21,14 @@ Skipped duplicate (Defimedia): « Zamais li fine baisse les bras » : l’hommag
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Академии: новый набор заявок на зачисление в 10-й класс 6 и 7 января
 LLM usage this run: 7 requests, 10743 tokens
+### check 3/5 at 05:21
+  dup check: new (Смерть певицы Natacha Finette-Constantin в возрасте 46 лет во Франции; биографические детали и её карьера.)
+  proofread: 
+Posted (Defimedia): Скончалась оперная певица Natacha Finette-Constantin
+  not news (portrait/lifestyle): Claude Canabady, secrétaire de Consumers’ Eye Association : «2027 s’annonce tout aussi difficile pou
+Skipped foreign news (Defimedia): Claude Canabady, secrétaire de Consumers’ Eye Association : «2027 s’annonce tout aussi difficile pou
+  dup: nothing new ()
+Skipped duplicate (Inside News): Kuala Lumpur à quatre, faut-il payer 384 ringgits pour voir les tours Petronas ? == Эрозия побережья: Belle-Mare — следующий тест для защиты маврикийских пляжей
+  dup: nothing new ()
+Skipped duplicate (Defimedia): À Rodrigues, Pravind Jugnauth salue la mémoire de Serge Clair et de Subhasnee Luchmun Roy == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+LLM usage this run: 6 requests, 8476 tokens
