@@ -46,3 +46,18 @@ Posted (L'Express): Петарды: министр Rajesh Bhagwan призыва
   proofread: «Mauritius Revenue Authority» → «Mauritius Revenue Authority (MRA)»; «количество посылок» → «число посылок»
 Posted (L'Express): Онлайн-покупки: цена выгодных предложений под угрозой из-за сборов
 LLM usage this run: 10 requests, 14115 tokens
+### check 5/5 at 05:29
+  dup check: new (Статья описывает кризис водоснабжения в L’Espérance с октября 2026 года: жители сталкиваются с перебоями подачи воды, используют цистерны, не получают)
+  proofread: L’Espérance → L’Espérance; Quartier-Militaire → Quartier-Милитэр; CWA → CWA
+Posted (L'Express): [Видео] Водный кризис в L’Espérance: жители на пределе, к CWA обращаются с вопросами
+  dup: nothing new ()
+Skipped duplicate (L'Express): Liquidités en hausse : La masse monétaire franchirait la barre des Rs 75 milliards en déce == Эрозия побережья: Belle-Mare — следующий тест для защиты маврикийских пляжей
+  dup check: new ()
+Bad LLM answer from GigaChat-3-Ultra: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Генеративные языковые модели не обладают собственным мнением — их ответы являются обобщением информации, находящейся в открытом доступе. Чтобы избежать ошибок и неправильного толкования, разговоры на чувствительные темы могут быть ограничены.","role":"assistant"},"
+Bad LLM answer from GigaChat-2-Max: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
+Bad LLM answer from GigaChat-3-Pro: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
+  written by qwen/qwen3.8-27b
+Posted (Le Mauricien): Наркотрафик — Аэропорт SSR: 60 шариков с кокаином (стоимостью 13,6 млн рупий) в организме пассажирки
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : « RODRIGUES SALUE LA MÉMOIRE DE SERGE CLAIR » == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+LLM usage this run: 11 requests, 15532 tokens
