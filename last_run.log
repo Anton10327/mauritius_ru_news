@@ -31,3 +31,12 @@ Skipped foreign news (Defimedia): Frappes américaines contre Cuba : Lula dénon
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Décès de Natacha Finette-Constantin, la soprano mauricienne qui faisait rayonner l’opéra à == Скончалась оперная певица Natacha Finette-Constantin
 LLM usage this run: 5 requests, 7592 tokens
+### check 4/5 at 12:13
+  dup check: new ()
+Posted (Le Mauricien): ADSU — изъято 101,2 кг каннабиса: морской брокер Jean-Marc в розыске
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): NLTA: около десяти мер для улучшения обслуживания пользователей
+Posted (Le Mauricien): Ethiopian Airlines продлевает рейсы между Маврикием и Аддис-Абебой до июня 2027 года
+  dup: nothing new ()
+Skipped duplicate (L'Express): Funérailles aujourd’hui à Rodrigues :  Hommage de toute la République à Serge Clair == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
+LLM usage this run: 8 requests, 11889 tokens
