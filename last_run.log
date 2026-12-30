@@ -43,3 +43,14 @@ Skipped duplicate (Le Mauricien): SAINT-PIERRE : Ivre sur un scooter, elle agre
   proofread: edit rejected (changed numbers, names or length)
 Posted (Defimedia): Смертельное нападение на Chiranjeevi Ramadoo: трое свидетелей участвуют в реконструкции событий
 LLM usage this run: 7 requests, 10990 tokens
+### check 5/5 at 02:14
+  same headline as #49: Affaire Élodie Thomas : quatre policiers inculpés devant la Cour intermédiaire
+Skipped duplicate (Wazaa): Quatre policiers inculpés devant le tribunal intermédiaire dans l’affaire du tir visant Él == Дело Élodie Thomas: четверо полицейских обвинены в Промежуточном суде
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Océan Indien — Décolonisation et souveraineté — CHOGM : Maurice barre la route aux Maldive == Содружество наций: Маврикий добился своего, саммит 2028 года примет Кения
+  dup check: new (Объявлены новые ограничения: с 4 января в ряде регионов Юга и Запада страны будет введено водоснабжение по семь часов через день. Указаны конкретные р)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Кризис водоснабжения: с 4 января — подача воды по семь часов через день в ряде районов юга и запада страны
+  dup: nothing new ()
+Skipped duplicate (L'Express): [In focus] 2026 in Retrospect: Navigating the storms toward brighter horizons == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
+LLM usage this run: 5 requests, 6258 tokens
