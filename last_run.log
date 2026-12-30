@@ -32,3 +32,14 @@ Posted (Defimedia): Невыплаченная новогодняя премия
   dup: nothing new ()
 Skipped duplicate (Defimedia): Funérailles de Serge Clair : l’ultime adieu de Rodrigues à l’artisan de son autonomie == [Видео] Последнее прощание с Serge Clair
 LLM usage this run: 6 requests, 7430 tokens
+### check 4/5 at 02:10
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Funérailles de Serge Clair : Navin Ramgoolam salue le parcours d’un « grand homme » == [Видео] Последнее прощание с Serge Clair
+  dup check: new (Объявлены конкретные даты (4 и 5 января) и место регистрации партий для региональных выборов на Родригесе; указаны часы приёма документов и порядок по)
+  proofread: 
+Posted (Defimedia): Региональные выборы на Rodrigues: партии и альянсы должны зарегистрироваться 4 и 5 января
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): SAINT-PIERRE : Ivre sur un scooter, elle agresse un sergent de police == В Saint-Pierre 21-летняя мотоциклистка ударила полицейского шлемом и была арестована
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Смертельное нападение на Chiranjeevi Ramadoo: трое свидетелей участвуют в реконструкции событий
+LLM usage this run: 7 requests, 10990 tokens
