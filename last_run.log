@@ -1,60 +1,13 @@
-### check 1/5 at 23:53
-  dup: nothing new (Paul Bérenger dénonce l’action militaire américaine contre Cuba et évoque le dossier Chagos; il exprime ses préoccupations sur Facebook.)
-Skipped duplicate (Defimedia): Paul Bérenger dénonce l’action militaire américaine contre Cuba et évoque le dossier Chago == Narendranath Gopee: «Одних речей уже недостаточно перед лицом климатической угрозы»
-  not news (portrait/lifestyle): Safari Adventures : un lion blessé au visage lors d’un affrontement avec un congénère
-Skipped foreign news (Defimedia): Safari Adventures : un lion blessé au visage lors d’un affrontement avec un congénère
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Prévisions météo : jusqu’à 37 °C à Maurice et 33 °C à Rodrigues pour le Nouvel An == Погода: до 35 °C на побережье и волны высотой два метра ожидаются за рифами
-  dup check: new (Молодая женщина на мотоцикле напала с шлемом на сержанта полиции в Сент-Пьере 28 декабря; она отказалась от проверки и была агрессивна после задержани)
-  proofread: «Центр-де-Флак» → «Центр-де-Флак» (обязательное написание); "permis de conduire" → «права на вождение»; "détention de Moka" → «центр содержания Мока»
-Posted (Defimedia): В Saint-Pierre 21-летняя мотоциклистка ударила полицейского шлемом и была арестована
-LLM usage this run: 6 requests, 9592 tokens
-### check 2/5 at 23:57
+### check 1/5 at 05:13
+  dup check: new (Смерть бывшей депутатки и ведущей Субхасни Лучмун Рой; её политическая карьера (депутат от округа №4, PPS с 2023 года), биографические детали и вклад )
   proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Нехватка воды: ночи, когда приходится наполнять вёдра
+  foreign words left: экс-Parliamentary, Nord
+  leftovers fixed by GigaChat-3-Pro; still left: экс-Parliamentary, Nord
+Posted (Defimedia): Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+  same headline as #49: Obituaire : décès de l’ancienne députée, PPS et animatrice Subhasnee Luchmun Roy
+Skipped duplicate (Le Mauricien): NÉCROLOGIE – L’ancienne PPS Subhasnee Luchmun Roy n’est plus == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+  dup check: new (В статье говорится о резком снижении импорта фейерверков и петард на 68% за период с января по ноябрь 2026 года (с 763,4 тонн до 242,6 тонн), а также )
+Posted (Defimedia): Петарды и фейерверки: импорт упал на 68%
   dup: nothing new ()
-Skipped duplicate (Defimedia): Décédé à 86 ans : Serge Clair, l’infatigable artisan de l’émancipation de Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup check: new (Инцидент с 41-летним мужчиной на пляже Péreybère: он был спасён из воды в тяжёлом состоянии и госпитализирован; происшествие случилось вчера днём, муж)
-  proofread: 
-Posted (Defimedia): Péreybère: 41-летний мужчина в тяжёлом состоянии после спасения на море
-  dup check: new ()
-Bad LLM answer from GigaChat-3-Ultra: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Как и любая языковая модель, GigaChat не обладает собственным мнением и не транслирует мнение своих разработчиков. Ответ сгенерирован нейросетевой моделью, обученной на открытых данных, в которых может содержаться неточная или ошибочная информация. Во избежание неп
-Bad LLM answer from GigaChat-2-Max: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"Генеративные языковые модели не обладают собственным мнением — их ответы являются обобщением информации, находящейся в открытом доступе. Чтобы избежать ошибок и неправильного толкования, разговоры на чувствительные темы могут быть ограничены.","role":"assistant"},"
-Bad LLM answer from GigaChat-3-Pro: 'NoneType' object has no attribute 'get'; raw: {"choices":[{"message":{"content":"К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.","ro
-  written by qwen/qwen3.8-27b
-Posted (Wazaa): Пассажирка задержана в Plaisance после изъятия кокаина на 13,6 млн рупий
-LLM usage this run: 12 requests, 18351 tokens
-### check 3/5 at 00:01
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Décès de Serge Clair : Franceau Grandcourt rend hommage à un homme dévoué à Rodrigues == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-GigaChat balance: GigaChat 249,589,075, GigaChat-Ultra 41,481,122, GigaChat-Pro 33,114,451, GigaChat-Max 23,819,087; 294 days to go
-  dup check: new (В статье впервые приводятся официальные данные за 2025 год: инфекционные заболевания стали главной причиной смертности среди госпитализированных на Ма)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Здравоохранение: инфекционные заболевания вышли на первое место среди причин больничной смертности на Маврикии
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Содружество наций: Маврикий добился своего, саммит 2028 года примет Кения
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Real Garments : les employés devront attendre jusqu'à ce mercredi pour toucher leur salair == Текстиль: сотрудники Real Garments получат зарплату во вторник
-LLM usage this run: 7 requests, 11120 tokens
-### check 4/5 at 00:05
-  dup check: new (Статья содержит экспертное мнение ветеринара Dr Priya Ragoonath о влиянии взрывов петард на домашних животных и физиологических реакциях у них. Это но)
-  not news (portrait/lifestyle): Dr Priya Ragoonath, médecin vétérinaire : «Le danger ne vient pas seulement du pétard»
-Skipped foreign news (Defimedia): Dr Priya Ragoonath, médecin vétérinaire : «Le danger ne vient pas seulement du pétard»
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Rodrigues : une île en deuil après la mort de Serge Clair, les arrivées officielles s’ench == Rodrigues в трауре — умер Serge Clair: жизнь, посвящённая своему острову и его автономии
-  dup: nothing new ()
-Skipped duplicate (Inside News): Beau-Bassin : placé en cellule à 19 ans pour le vol présumé d’un melon d’eau de Rs 600 == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Petits hôtels :  un taux d’occupation de 80% attendu jusqu’à fin janvier == Туризм: Маврикий преодолел отметку в 1,39 млн прибытий на 15 декабря
-LLM usage this run: 5 requests, 7906 tokens
-### check 5/5 at 00:09
-  dup check: new ()
-  proofread: в офисе в Palma → из офиса Palma
-Posted (Defimedia): Пропажа в Port-Louis: ищут инкассатора и 5 миллионов рупий
-  dup check: new (Курс рупии Маврикия к доллару и евро в ноябре 2026 года (47,80 Rs за $1 и 52,80 Rs за €), предупреждение CareEdge Ratings о двух рисках для восстановл)
-Posted (Wazaa): Маврикийская рупия достигла 47,80 рупий за доллар: CareEdge Ratings предупреждает о двух рисках
-Posted (Le Mauricien): PEREYBÈRE — Тяжёлые ожоги: каникулы обернулись кошмаром для матери и дочери
-  dup check: new (Нападение на 32-летнего мужчину в Dagotière с использованием ножа и сабли, ограбление на сумму Rs 1000, жертва госпитализирована и выписана домой.)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Dagotière: 32-летнего мужчину ограбили двое вооружённых нападавших
-LLM usage this run: 11 requests, 15981 tokens
+Skipped duplicate (Le Mauricien): Décès de Subhasnee Luchmun Roy – Pravind Jugnauth : « Zamais li fine baisse les bras » == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+LLM usage this run: 8 requests, 10535 tokens
