@@ -21,3 +21,13 @@ Skipped duplicate (Le Mauricien): Palme d’Or 2026 de la saleté et de l’inci
   dup: nothing new ()
 Skipped duplicate (Defimedia): Pétarades – Rajesh Bhagwan : «Une fête ne doit pas être le cauchemar d’autrui» == Петарды: министр Rajesh Bhagwan призывает к празднованиям с уважением ко всем
 LLM usage this run: 6 requests, 6726 tokens
+### check 3/5 at 12:09
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Météo Maurice – Quelques averses attendues cet après-midi == Погода: до 35 °C на побережье и волны высотой два метра ожидаются за рифами
+  proofread: в Casernes centrales → в штабе полиции; DSP Suhail Lidialam, du Police Press Office → заместитель пресс-секретаря полиции Suhail Lidialam; Central Criminal Investigation Division (CCID) → Отдел по расследованию уголовных преступлений центрального округа
+Posted (Defimedia): Сбор средств: сотрудники World Knits всё ещё ждут разрешения полиции
+  not about Mauritius: Frappes américaines contre Cuba : Lula dénonce l’« inaction » du Conseil de sécurité de l’ONU
+Skipped foreign news (Defimedia): Frappes américaines contre Cuba : Lula dénonce l’« inaction » du Conseil de sécurité de l’ONU
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Décès de Natacha Finette-Constantin, la soprano mauricienne qui faisait rayonner l’opéra à == Скончалась оперная певица Natacha Finette-Constantin
+LLM usage this run: 5 requests, 7592 tokens
