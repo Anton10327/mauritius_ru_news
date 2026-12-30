@@ -9,3 +9,17 @@ Skipped duplicate (Defimedia): Hommage - Subhasnee Luchmun Roy : de la voix de R
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): ÉDUCATION — Décision de la Cour : Le Saint Bartholomew’s College ne fermera pas pour le mo == После Saint Bartholomew’s College — отзыв субсидий: Alpha College обращается в Верховный с
 LLM usage this run: 4 requests, 4044 tokens
+### check 2/5 at 20:04
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Hommage - Subhasnee Luchmun Roy : Ses anciens collègues saluent son engagement et sa force == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Saint-Gabriel
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Defimedia): [Видео] Последнее прощание с Serge Clair
+  dup check: new (Заявление Kreepalloo Sunghoon о сокращении или прекращении производства овощей мелкими фермерами из-за засухи и жары; прогноз новой волны жары с 2 янв)
+  proofread: «Certains légumes se vendront plus cher d’ici fin janvier» → «некоторые овощи к концу января подорожают»
+Posted (Defimedia): Водный кризис — Kreepalloo Sunghoon: «Некоторые овощи к концу января подорожают»
+  dup check: new ()
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Борьба с оргпреступностью и отмыванием денег — Vallée-des-Prêtres | СКАНДАЛЬНЫЙ ОБЫСК: арестованы 6 полицейских, в центре расследования о коррупции — 7 млн рупий
+LLM usage this run: 10 requests, 12941 tokens
