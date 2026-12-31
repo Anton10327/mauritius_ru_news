@@ -29,3 +29,14 @@ Skipped foreign news (Defimedia): [Blog] Food on the Plate: A New Year Resolutio
   dup check: new (Арестован 52-летний водитель такси из Grand-Baie по подозрению в мошенничестве с тремя людьми (включая случай с 18-летним юношей и суммой около Rs 250)
 Posted (Defimedia): Grand-Baie: 52-летнего таксиста подозревают в обмане трёх человек
 LLM usage this run: 7 requests, 13226 tokens
+### check 4/5 at 13:56
+  proofread: ПЕТИТ-РИВЬЕР → Петит-Ривьер; житель Петит-Ривьер → жительница Петит-Ривьера; подана жалоба на мошенничество в Facebook → подала в полицию жалобу на мошенничество в Facebook
+Posted (Le Mauricien): Petite-Rivière: её фотографию использовали без согласия для незаконного сбора денег
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Blog] L’eau : entre droit de propriété et intérêt collectif == Хранение лекарств: Anil Bachoo объявил о новых инфраструктурных объектах
+  dup check: new (В статье сообщается о необычно высоких температурах на Маврикии (до 36°C) и сложных условиях в море с рекомендацией избегать выходов в море. Это новая)
+  proofread: выходов в море → выходов в открытое море
+Posted (Wazaa): Маврикий: температура на 3 °C выше нормы и неспокойное море, выходы в море не рекомендуются
+  not about Mauritius: Réveillon gourmand : des millefeuilles de pommes de terre au fromage
+Skipped foreign news (Le Mauricien): Réveillon gourmand : des millefeuilles de pommes de terre au fromage
+LLM usage this run: 7 requests, 10708 tokens
