@@ -28,3 +28,16 @@ Skipped foreign news (Defimedia): Dr H. Shibchurn : «Un coup de chaleur peut tu
   leftovers fixed by GigaChat-3-Pro; still left: Airbus, Uzbekistan, Airways, Aviation
 Posted (Le Mauricien): AIR Mauritius — стратегия флота — A350, предназначавшийся для Маврикия, отправился в Узбекистан
 LLM usage this run: 6 requests, 9405 tokens
+### check 3/5 at 21:40
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Парламентский письменный ответ: 1,25 млн рупий на миссию Jyoti Jeetun в Великобритании и Германии
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): EAU : préoccupations de l’année 2026 == В Saint-Pierre 21-летняя мотоциклистка ударила полицейского шлемом и была арестована
+  dup: nothing new ()
+Skipped duplicate (Wazaa): Mumpara blessée au visage après l’affrontement entre deux lions au Casela Nature Parks == CASELA: лев ранен в схватке с сородичем
+  dup check: new (Министр спорта Маврикия Deven Nagalingum рассказывает о новых инициативах в спорте с ноября 2024 года: акцент на спортсменах, возрождение школьного сп)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: National
+  leftovers fixed by GigaChat-3-Pro; still left: National
+Posted (Defimedia): Deven Nagalingum, министр спорта: «Создать более инклюзивную систему, в большей степени ориентированную на спортсмена»
+LLM usage this run: 8 requests, 11156 tokens
