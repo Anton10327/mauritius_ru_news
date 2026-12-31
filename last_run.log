@@ -50,3 +50,13 @@ Skipped foreign news (Defimedia): Leur année 2026 : entre victoires, épreuves 
   not news (portrait/lifestyle): Questions à l Dr Vinesh Teeluck : «La prévention reste le meilleur moyen d’éviter les accidents et d
 Skipped foreign news (L'Express): Questions à l Dr Vinesh Teeluck : «La prévention reste le meilleur moyen d’éviter les accidents et d
 LLM usage this run: 8 requests, 12744 tokens
+### check 5/5 at 03:06
+Posted (L'Express): Financial Crimes Commission: розыск «грязных денег» выходит за рубеж
+  dup: nothing new ()
+Skipped duplicate (L'Express): Réveillon : À Flic-en-Flac, on «bar plas» pour 2027 == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Réveillon 2026 — Souvenirs d’enfance, traditions et vœux : Confidences avant le grand soir == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+  dup check: new (Un nouveau décès dans un accident de la route à Saint-Pierre impliquant une voiture et une motocyclette; le conducteur de moto est mort sur place.)
+  proofread: L'Avenir → район L'Avenir; Beau-Bois → из Beau-Bois
+Posted (Defimedia): Столкновение в Saint-Pierre: 46-летний мотоциклист погиб
+LLM usage this run: 7 requests, 9793 tokens
