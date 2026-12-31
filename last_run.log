@@ -20,3 +20,12 @@ Skipped foreign news (Le Mauricien): Météo Maurice – Quelques averses à l�
   dup check: new (Арест 27-летнего мужчины в Mare-Tabac после обнаружения у него похищенных предметов (холодильник, духовка и др.), признание им своей вины и продолжени)
 Posted (Defimedia): Mare-Tabac: 27-летнего мужчину арестовали после обнаружения похищенных предметов в его доме
 LLM usage this run: 8 requests, 12947 tokens
+### check 3/5 at 13:52
+  not about Mauritius: Brésil – Diógenes, le gardien de Santos, meurt dans un accident de bateau avec trois membres de sa f
+Skipped foreign news (Le Mauricien): Brésil – Diógenes, le gardien de Santos, meurt dans un accident de bateau avec trois membres de sa f
+Posted (Le Mauricien): CASELA: лев ранен в схватке с сородичем
+  not news (portrait/lifestyle): [Blog] Food on the Plate: A New Year Resolution for Society in 2027
+Skipped foreign news (Defimedia): [Blog] Food on the Plate: A New Year Resolution for Society in 2027
+  dup check: new (Арестован 52-летний водитель такси из Grand-Baie по подозрению в мошенничестве с тремя людьми (включая случай с 18-летним юношей и суммой около Rs 250)
+Posted (Defimedia): Grand-Baie: 52-летнего таксиста подозревают в обмане трёх человек
+LLM usage this run: 7 requests, 13226 tokens
