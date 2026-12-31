@@ -1,56 +1,10 @@
-### check 1/5 at 01:58
-GigaChat balance: GigaChat-Ultra 41,380,101, GigaChat-Pro 33,041,603, GigaChat-Max 23,816,748, GigaChat 249,589,075; 293 days to go
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Проект отеля И смарт-сити В le Bouchon — Eco-Sud отклонена, но дюну придётся защитить
+### check 1/5 at 06:25
   dup: nothing new ()
-Skipped duplicate (Defimedia): [Blog] WHEN WORLD LEADERS BOW TO POWER: HAS DIPLOMACY LOST ITS MORAL COURAGE? == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
+Skipped duplicate (L'Express): Analyse : Les grands chantiers de 2027 == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
+  proofread: «вандализма» → «вандализма»; «постановку „вандализма“» → «инсценировку акта вандализма»; «Cybercrime Unit CCID» → «Cybercrime Unit CCID» (оставлено как есть); «предварительное обвинение» → «предварительное обвинение» (корректно); «вышел под залог» → «вышел под залог» (корректно); "Curepipe" → "Курпи
+Posted (Le Mauricien): Phoenix — Фальшивый вандализм: рекламная кампания привела предпринимателя в суд
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): [Вечерний выпуск]: «Мы проложили себе путь лбами»
   dup check: new ()
-  proofread: 
-Posted (Defimedia): Валютный рынок: Банк Маврикия провёл 14 интервенций на 200 млн долларов
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Décès de Subhasnee Luchmun Roy : un dernier hommage empreint d’émotion à Cottage == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
-LLM usage this run: 7 requests, 10467 tokens
-### check 2/5 at 02:02
-  dup check: new ()
-  proofread: 
-Posted (Defimedia): Цены на топливо: Маврикий в десятке африканских стран с самым дорогим бензином
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Idées de sorties réveillon — Et si on fêtait 2027 autrement ? == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Lesjongard, Ganoo et des membres du gouvernement rendent un dernier hommage à Subhasnee Lu == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Manger sans culpabilité pendant les fêtes == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-LLM usage this run: 6 requests, 5664 tokens
-### check 3/5 at 02:06
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Intoxications alimentaires : le risque redouté des repas de fête == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): 100 ans d’Omnicane — Jérémie Brousse de Gersigny : « Le travail et le résultat de ceux qui == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  dup check: new (97 жалоб на невыплату бонуса к концу года зарегистрировано в Министерстве труда; 10 из них уже урегулированы, 2 отозваны, 85 остаются на рассмотрении.)
-  proofread: 
-Posted (Defimedia): Невыплаченная новогодняя премия: в министерство труда подано 97 жалоб
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Funérailles de Serge Clair : l’ultime adieu de Rodrigues à l’artisan de son autonomie == [Видео] Последнее прощание с Serge Clair
-LLM usage this run: 6 requests, 7430 tokens
-### check 4/5 at 02:10
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Funérailles de Serge Clair : Navin Ramgoolam salue le parcours d’un « grand homme » == [Видео] Последнее прощание с Serge Clair
-  dup check: new (Объявлены конкретные даты (4 и 5 января) и место регистрации партий для региональных выборов на Родригесе; указаны часы приёма документов и порядок по)
-  proofread: 
-Posted (Defimedia): Региональные выборы на Rodrigues: партии и альянсы должны зарегистрироваться 4 и 5 января
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): SAINT-PIERRE : Ivre sur un scooter, elle agresse un sergent de police == В Saint-Pierre 21-летняя мотоциклистка ударила полицейского шлемом и была арестована
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Смертельное нападение на Chiranjeevi Ramadoo: трое свидетелей участвуют в реконструкции событий
-LLM usage this run: 7 requests, 10990 tokens
-### check 5/5 at 02:14
-  same headline as #49: Affaire Élodie Thomas : quatre policiers inculpés devant la Cour intermédiaire
-Skipped duplicate (Wazaa): Quatre policiers inculpés devant le tribunal intermédiaire dans l’affaire du tir visant Él == Дело Élodie Thomas: четверо полицейских обвинены в Промежуточном суде
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Océan Indien — Décolonisation et souveraineté — CHOGM : Maurice barre la route aux Maldive == Содружество наций: Маврикий добился своего, саммит 2028 года примет Кения
-  dup check: new (Объявлены новые ограничения: с 4 января в ряде регионов Юга и Запада страны будет введено водоснабжение по семь часов через день. Указаны конкретные р)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Кризис водоснабжения: с 4 января — подача воды по семь часов через день в ряде районов юга и запада страны
-  dup: nothing new ()
-Skipped duplicate (L'Express): [In focus] 2026 in Retrospect: Navigating the storms toward brighter horizons == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-LLM usage this run: 5 requests, 6258 tokens
+Posted (Defimedia): Loto и Loto Plus: нет крупных победителей в среду, 30 декабря
+LLM usage this run: 8 requests, 12303 tokens
