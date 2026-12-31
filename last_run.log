@@ -10,3 +10,16 @@ Skipped duplicate (Le Mauricien): Pétards et feux d’artifice — La tradition
   proofread: edit rejected (changed numbers, names or length)
 Posted (Inside News): Африканский интернет: AFRINIC ждёт нового генерального директора Mike Silber, несмотря на судебный процесс
 LLM usage this run: 6 requests, 8896 tokens
+### check 2/5 at 02:54
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Coup de feu à Camp-Levieux : les avocats d’Élodie Thomas saluent le travail de l’IPCC == Дело Élodie Thomas: четверо полицейских обвинены в Промежуточном суде
+  dup check: new (В статье представлен новый рейтинг стран для цифровых кочевников на 2026 год, где Маврикий занимает первое место среди африканских стран и входит в пе)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Маврикий — лидер среди африканских направлений для цифровых кочевников в 2026 году
+  dup check: new (Статья сообщает о результатах Маврикийской команды на Meeting de l’océan Indien 2026: участие в региональных соревнованиях с 18 по 20 декабря, успехи )
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): ПЛАВАНИЕ — Встреча Индийского океана 2026: успешная операция для CAMO на Реюньоне
+  dup check: new (В статье впервые упоминается лидер Reform Party Roshi Bhadain и его новогоднее обращение с акцентом на вызовы 2026 года (вода, электричество, наркотик)
+  proofread: 
+Posted (Defimedia): Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанных с искусственным интеллектом
+LLM usage this run: 10 requests, 15811 tokens
