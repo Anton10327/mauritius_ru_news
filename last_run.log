@@ -37,3 +37,16 @@ Posted (L'Express): Искусственный интеллект: саммит 
   not about Mauritius: Le 31 décembre 1999, le Panama prend en main son canal
 Skipped foreign news (Inside News): Le 31 décembre 1999, le Panama prend en main son canal
 LLM usage this run: 9 requests, 15699 tokens
+### check 4/5 at 03:02
+  dup: nothing new ()
+Skipped duplicate (L'Express): Pénurie d’eau à  L’Espérance,  Quartier-Militaire : Des mois de galère et toujours pas de  == [Видео] Водный кризис в L’Espérance: жители на пределе, к CWA обращаются с вопросами
+  dup check: new (Маврикий примет участие в первых World Girmitiya Games 2027 (3–5 января) с делегацией из 24 спортсменов и официальных лиц; заявлены три дисциплины — л)
+  foreign words left: Belize, Fidji, Malaisie, Sainte-Lucie, Suriname, Tobago
+  leftovers fixed by GigaChat-3-Pro; still left: Belize, Fidji, Malaisie, Sainte-Lucie, Suriname, Tobago
+Posted (Le Mauricien): Маврикий на первых World Girmitiya Games 2027 под эгидой Mauritius-India Friendship Unit
+  dup check: new (Статья рассказывает о новой персоне — Poorvisha Singh Awotar, 24-летней женщине-адвокате, которая впервые выступает в Верховном суде Маврикия. Это нов)
+  not news (portrait/lifestyle): Leur année 2026 : entre victoires, épreuves et nouveaux départs
+Skipped foreign news (Defimedia): Leur année 2026 : entre victoires, épreuves et nouveaux départs
+  not news (portrait/lifestyle): Questions à l Dr Vinesh Teeluck : «La prévention reste le meilleur moyen d’éviter les accidents et d
+Skipped foreign news (L'Express): Questions à l Dr Vinesh Teeluck : «La prévention reste le meilleur moyen d’éviter les accidents et d
+LLM usage this run: 8 requests, 12744 tokens
