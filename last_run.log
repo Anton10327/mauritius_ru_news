@@ -1,66 +1,12 @@
-### check 1/5 at 21:32
-Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='ngw.devices.sberbank.ru', port=9443): Read timed out. (read timeout=30)
-  dup check: new (Rejet de la demande de la Fédération mauricienne de volley-ball par la Beach Authority pour l'utilisation de la plage de Flic-en-Flac, entraînement de)
-Proofreading GigaChat-3-Pro failed: Unterminated string starting at: line 1 column 1047 (char 1046)
-  proofread by qwen/qwen3.8-27b
+### check 1/5 at 02:50
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Utilisation des pétards : le ministère de l’Environnement travaille sur une nouvelle régle == Петарды: министр Rajesh Bhagwan призывает к празднованиям с уважением ко всем
+GigaChat balance: GigaChat-Pro 32,957,873, GigaChat-Max 23,816,748, GigaChat 249,589,075, GigaChat-Ultra 41,271,063; 292 days to go
+  dup: nothing new (Статья рассказывает о личных историях жителей Маврикия (Yassin Furjully и Shrouti Lakshmi Ramchurn Swambar), их подходах к работе и доходам, но не сод)
+Skipped duplicate (Defimedia): Maurice et ses paradoxes : le prix des choix == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Pétards et feux d’artifice — La tradition pas remise en question… mais == Петарды и фейерверки: импорт упал на 68%
+  dup check: new (Назначен новый директор AFRINIC Майк Сильбер с 1 января 2027 года; продолжается судебная процедура и подан апелляционный иск Cloud Innovation Ltd., чт)
   proofread: edit rejected (changed numbers, names or length)
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: wrong type of the web page content"}), uploading it
-Posted (Le Mauricien): Пляжный волейбол: подготовка к Играм островов Индийского океана 2027 года под угрозой — начало тренировок сборной Маврикия под вопросом
-  dup check: new (В статье приведены новые официальные данные о смертности на дорогах за 2026 год: 157 погибших в 151 аварии (рост с 124 в 2025 году), что составляет ув)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): (НЕ)БЕЗОПАСНОСТЬ — Мигающий красный: дорога всех опасностей с 157 жертвами в 2026 году
-  dup check: new (Статья рассказывает о влиянии сильной жары на работу уличного продавца цветов в Порт-Луи и его потерях из-за быстрой порчи товара. В опубликованных ма)
-  not news (portrait/lifestyle): Fortes chaleurs : travailler malgré la chaleur, un défi au quotidien
-Skipped foreign news (Defimedia): Fortes chaleurs : travailler malgré la chaleur, un défi au quotidien
-  not news (portrait/lifestyle): Saint-Sylvestre — Le menu du réveillon à la sauce mauricienne
-Skipped foreign news (Le Mauricien): Saint-Sylvestre — Le menu du réveillon à la sauce mauricienne
-LLM usage this run: 10 requests, 20072 tokens
-### check 2/5 at 21:36
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Nouvel an sous une chaleur intense : jusqu’à 37 °C prévus == Маврикий: температура на 3 °C выше нормы и неспокойное море, выходы в море не рекомендуютс
-  same headline as #23: Collecte de fonds : les employés de World Knits attendent toujours le feu vert d
-Skipped duplicate (Defimedia): World Knits : feu vert de la police pour une collecte de fonds en faveur des employés == Сбор средств: сотрудники World Knits всё ещё ждут разрешения полиции
-  dup check: new ()
-  not news (portrait/lifestyle): Dr H. Shibchurn : «Un coup de chaleur peut tuer en quelques heures»
-Skipped foreign news (Defimedia): Dr H. Shibchurn : «Un coup de chaleur peut tuer en quelques heures»
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Airbus, Uzbekistan, Airways, Aviation
-  leftovers fixed by GigaChat-3-Pro; still left: Airbus, Uzbekistan, Airways, Aviation
-Posted (Le Mauricien): AIR Mauritius — стратегия флота — A350, предназначавшийся для Маврикия, отправился в Узбекистан
-LLM usage this run: 6 requests, 9405 tokens
-### check 3/5 at 21:40
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Парламентский письменный ответ: 1,25 млн рупий на миссию Jyoti Jeetun в Великобритании и Германии
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): EAU : préoccupations de l’année 2026 == В Saint-Pierre 21-летняя мотоциклистка ударила полицейского шлемом и была арестована
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Mumpara blessée au visage après l’affrontement entre deux lions au Casela Nature Parks == CASELA: лев ранен в схватке с сородичем
-  dup check: new (Министр спорта Маврикия Deven Nagalingum рассказывает о новых инициативах в спорте с ноября 2024 года: акцент на спортсменах, возрождение школьного сп)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: National
-  leftovers fixed by GigaChat-3-Pro; still left: National
-Posted (Defimedia): Deven Nagalingum, министр спорта: «Создать более инклюзивную систему, в большей степени ориентированную на спортсмена»
-LLM usage this run: 8 requests, 11156 tokens
-### check 4/5 at 21:44
-  dup: nothing new (В статье приведены новые ключевые цифры по сектору торговых центров Маврикия: общий оборот 13 операторов составил 6,3 млрд рупий, а прибыль до налогоо)
-Skipped duplicate (Defimedia): Centres commerciaux : un secteur qui brasse Rs 6,3 milliards == В Saint-Pierre 21-летняя мотоциклистка ударила полицейского шлемом и была арестована
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): RÉVEILLON DANS LES HÔTELS : Le Nouvel An les pieds dans le sable et sous le signe de la fê == В Saint-Pierre 21-летняя мотоциклистка ударила полицейского шлемом и была арестована
-  dup check: new (Операция по усиленному контролю за продуктами питания в Порт-Луи 31 декабря под руководством Mohammad Khaleck Jafferkhan; количество проверок и выданн)
-Posted (Defimedia): Пищевой контроль: усиленные проверки в ряде заведений Port-Louis
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [En images] Midlands Dam, Bagatelle Dam, Piton-du-Milieu : des niveaux d’eau toujours préo == Кризис водоснабжения: с 4 января — подача воды по семь часов через день в ряде районов юга
-LLM usage this run: 6 requests, 8016 tokens
-### check 5/5 at 21:48
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Réveillon et Nouvel An : des idées déco simples et pas chères == В Saint-Pierre 21-летняя мотоциклистка ударила полицейского шлемом и была арестована
-  dup check: new (Объявлен новый конкурс Caudan Shorts — первая серия пятнадцатиминутных сценических выступлений в CAC 30 января 2027 года; приём заявок до 17 января. У)
-  proofread: «La scène à l’épreuve du chronomètre» → «сцена на испытание временем»; «Que peut-on raconter, exprimer ou transmettre en quinze minutes sur scène?» → «Что можно рассказать, выразить или передать за пятнадцать минут на сцене?»; «Les candidatures sont ouvertes jusqu’au dimanche 17 janvier à minuit.» →
-  foreign words left: People’s
-  leftovers fixed by GigaChat-3-Pro; still left: People’s
-Posted (Le Mauricien): Искусство сцены — В ближайшую субботу в CAC: Caudan Shorts — сцена на испытание временем
-  dup: nothing new ()
-Skipped duplicate (Inside News): Crise de l’eau : les réserves mauriciennes reculent encore avant le Nouvel An == Кризис водоснабжения: с 4 января — подача воды по семь часов через день в ряде районов юга
-  not about Mauritius: Au moins 60 personnes mortes après une avalanche massive dans le Cachemire administré par l’Inde
-Skipped foreign news (Defimedia): Au moins 60 personnes mortes après une avalanche massive dans le Cachemire administré par l’Inde
-LLM usage this run: 7 requests, 8675 tokens
+Posted (Inside News): Африканский интернет: AFRINIC ждёт нового генерального директора Mike Silber, несмотря на судебный процесс
+LLM usage this run: 6 requests, 8896 tokens
