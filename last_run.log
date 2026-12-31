@@ -40,3 +40,14 @@ Posted (Wazaa): Маврикий: температура на 3 °C выше н�
   not about Mauritius: Réveillon gourmand : des millefeuilles de pommes de terre au fromage
 Skipped foreign news (Le Mauricien): Réveillon gourmand : des millefeuilles de pommes de terre au fromage
 LLM usage this run: 7 requests, 10708 tokens
+### check 5/5 at 14:00
+Posted (Defimedia): PSAC 2026: результаты пересдачи объявят 6 января
+  dup check: new ()
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Кьюрпайп: индиец, пришедший за партией наркотиков на 4,5 млн рупий, задержан
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Adieu 2026, bonjour 2027 : bons plans pour le réveillon et la première semaine de l’année == Хранение лекарств: Anil Bachoo объявил о новых инфраструктурных объектах
+  dup check: new (В статье сообщается о 15-летнем подростке Hans F., который после аварии на мотоцикле 15 декабря всё ещё находится в реанимации. Его спутник Ryan Pothi)
+  proofread: в Аржи → в Арги; "Li pa ti conscian. Li ti pe ronfle. Mo ti bizin rant dan lanbilans avek li. Mo ti pe bouz li pou pa les li dormi" → "Он был без сознания. Он тяжело дышал. Мне пришлось залезть в машину вместе с ним. Я тряс его, чтобы он не заснул"; "«Li azite boukou», indique son père." → "«Ему оче
+Posted (Defimedia): ДТП в Argy: 15-летний Hans F. по-прежнему в реанимации
+LLM usage this run: 9 requests, 12434 tokens
