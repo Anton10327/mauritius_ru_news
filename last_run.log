@@ -33,3 +33,13 @@ Posted (L'Express): В школах | Смартфоны запрещены: и�
   dup: nothing new ()
 Skipped duplicate (L'Express): Les grands titres de l'express de ce jeudi 31 décembre 2026 == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
 LLM usage this run: 8 requests, 10164 tokens
+### check 4/5 at 06:37
+Posted (L'Express): Образование: ученик на Маврикии всё ещё ждёт адаптированного сопровождения
+  dup: nothing new ()
+Skipped duplicate (L'Express): Personnalités 2026 | Veekram Bhunjun : vision bien huilée == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
+  dup check: new (Расширение Price Stabilization Fund (PSF) на новые продукты: консервы из рыбы, подгузники для взрослых и некоторые лекарства с января.)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Борьба с высокой стоимостью жизни на Маврикии: меры Минторга и защиты потребителей под давлением цен
+  dup: nothing new ()
+Skipped duplicate (L'Express): Navin Ramgoolam : «Serge Clair voulait que Rodrigues reste une île naturelle» == [Видео] Последнее прощание с Serge Clair
+LLM usage this run: 7 requests, 9709 tokens
