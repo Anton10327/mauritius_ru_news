@@ -15,3 +15,16 @@ Skipped foreign news (Defimedia): Fortes chaleurs : travailler malgré la chaleu
   not news (portrait/lifestyle): Saint-Sylvestre — Le menu du réveillon à la sauce mauricienne
 Skipped foreign news (Le Mauricien): Saint-Sylvestre — Le menu du réveillon à la sauce mauricienne
 LLM usage this run: 10 requests, 20072 tokens
+### check 2/5 at 21:36
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Nouvel an sous une chaleur intense : jusqu’à 37 °C prévus == Маврикий: температура на 3 °C выше нормы и неспокойное море, выходы в море не рекомендуютс
+  same headline as #23: Collecte de fonds : les employés de World Knits attendent toujours le feu vert d
+Skipped duplicate (Defimedia): World Knits : feu vert de la police pour une collecte de fonds en faveur des employés == Сбор средств: сотрудники World Knits всё ещё ждут разрешения полиции
+  dup check: new ()
+  not news (portrait/lifestyle): Dr H. Shibchurn : «Un coup de chaleur peut tuer en quelques heures»
+Skipped foreign news (Defimedia): Dr H. Shibchurn : «Un coup de chaleur peut tuer en quelques heures»
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Airbus, Uzbekistan, Airways, Aviation
+  leftovers fixed by GigaChat-3-Pro; still left: Airbus, Uzbekistan, Airways, Aviation
+Posted (Le Mauricien): AIR Mauritius — стратегия флота — A350, предназначавшийся для Маврикия, отправился в Узбекистан
+LLM usage this run: 6 requests, 9405 tokens
