@@ -1,53 +1,17 @@
-### check 1/5 at 13:44
-New source Inside News: skipped backlog, posting newest only
-  dup check: new (В статье приведены новые данные о результатах усиленных проверок на дорогах: 34 водителя с положительным тестом на алкоголь и 10 — на наркотики за пят)
-Posted (Defimedia): Контроль на дорогах: за пять дней 34 водителя с положительным тестом на алкоголь и 10 — на наркотики
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : jusqu’à 36 °C attendus sur les régions côtières == Погода: до 35 °C на побережье и волны высотой два метра ожидаются за рифами
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Réserves d'eau : La Ferme et Mare-aux-Vacoas se rapprochent du seuil critique == Питьевая вода: уровень в Mare-aux-Vacoas опустился ниже 30%
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Visite surprise : Le ministre des Transports exige des améliorations immédiates à la NLTA == NLTA: около десяти мер для улучшения обслуживания пользователей
-LLM usage this run: 6 requests, 7613 tokens
-### check 2/5 at 13:48
+### check 1/5 at 21:32
+Duplicate check GigaChat-3-Pro failed: HTTPSConnectionPool(host='ngw.devices.sberbank.ru', port=9443): Read timed out. (read timeout=30)
+  dup check: new (Rejet de la demande de la Fédération mauricienne de volley-ball par la Beach Authority pour l'utilisation de la plage de Flic-en-Flac, entraînement de)
+Proofreading GigaChat-3-Pro failed: Unterminated string starting at: line 1 column 1047 (char 1046)
+  proofread by qwen/qwen3.8-27b
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Central Water Authority: 2000 кубометров кораллового песка для станций водоподготовки
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Meurtre de Chiranjeevi Ramadoo - Les témoins : « Vishal Shibchurn sème la terreur dans le  == Смертельное нападение на Chiranjeevi Ramadoo: трое свидетелей участвуют в реконструкции со
-  dup check: new ()
-  not news (portrait/lifestyle): Météo Maurice – Quelques averses à l’ouest cet après-midi
-Skipped foreign news (Le Mauricien): Météo Maurice – Quelques averses à l’ouest cet après-midi
-  dup check: new (Арест 27-летнего мужчины в Mare-Tabac после обнаружения у него похищенных предметов (холодильник, духовка и др.), признание им своей вины и продолжени)
-Posted (Defimedia): Mare-Tabac: 27-летнего мужчину арестовали после обнаружения похищенных предметов в его доме
-LLM usage this run: 8 requests, 12947 tokens
-### check 3/5 at 13:52
-  not about Mauritius: Brésil – Diógenes, le gardien de Santos, meurt dans un accident de bateau avec trois membres de sa f
-Skipped foreign news (Le Mauricien): Brésil – Diógenes, le gardien de Santos, meurt dans un accident de bateau avec trois membres de sa f
-Posted (Le Mauricien): CASELA: лев ранен в схватке с сородичем
-  not news (portrait/lifestyle): [Blog] Food on the Plate: A New Year Resolution for Society in 2027
-Skipped foreign news (Defimedia): [Blog] Food on the Plate: A New Year Resolution for Society in 2027
-  dup check: new (Арестован 52-летний водитель такси из Grand-Baie по подозрению в мошенничестве с тремя людьми (включая случай с 18-летним юношей и суммой около Rs 250)
-Posted (Defimedia): Grand-Baie: 52-летнего таксиста подозревают в обмане трёх человек
-LLM usage this run: 7 requests, 13226 tokens
-### check 4/5 at 13:56
-  proofread: ПЕТИТ-РИВЬЕР → Петит-Ривьер; житель Петит-Ривьер → жительница Петит-Ривьера; подана жалоба на мошенничество в Facebook → подала в полицию жалобу на мошенничество в Facebook
-Posted (Le Mauricien): Petite-Rivière: её фотографию использовали без согласия для незаконного сбора денег
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Blog] L’eau : entre droit de propriété et intérêt collectif == Хранение лекарств: Anil Bachoo объявил о новых инфраструктурных объектах
-  dup check: new (В статье сообщается о необычно высоких температурах на Маврикии (до 36°C) и сложных условиях в море с рекомендацией избегать выходов в море. Это новая)
-  proofread: выходов в море → выходов в открытое море
-Posted (Wazaa): Маврикий: температура на 3 °C выше нормы и неспокойное море, выходы в море не рекомендуются
-  not about Mauritius: Réveillon gourmand : des millefeuilles de pommes de terre au fromage
-Skipped foreign news (Le Mauricien): Réveillon gourmand : des millefeuilles de pommes de terre au fromage
-LLM usage this run: 7 requests, 10708 tokens
-### check 5/5 at 14:00
-Posted (Defimedia): PSAC 2026: результаты пересдачи объявят 6 января
-  dup check: new ()
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: wrong type of the web page content"}), uploading it
+Posted (Le Mauricien): Пляжный волейбол: подготовка к Играм островов Индийского океана 2027 года под угрозой — начало тренировок сборной Маврикия под вопросом
+  dup check: new (В статье приведены новые официальные данные о смертности на дорогах за 2026 год: 157 погибших в 151 аварии (рост с 124 в 2025 году), что составляет ув)
   proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Кьюрпайп: индиец, пришедший за партией наркотиков на 4,5 млн рупий, задержан
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Adieu 2026, bonjour 2027 : bons plans pour le réveillon et la première semaine de l’année == Хранение лекарств: Anil Bachoo объявил о новых инфраструктурных объектах
-  dup check: new (В статье сообщается о 15-летнем подростке Hans F., который после аварии на мотоцикле 15 декабря всё ещё находится в реанимации. Его спутник Ryan Pothi)
-  proofread: в Аржи → в Арги; "Li pa ti conscian. Li ti pe ronfle. Mo ti bizin rant dan lanbilans avek li. Mo ti pe bouz li pou pa les li dormi" → "Он был без сознания. Он тяжело дышал. Мне пришлось залезть в машину вместе с ним. Я тряс его, чтобы он не заснул"; "«Li azite boukou», indique son père." → "«Ему оче
-Posted (Defimedia): ДТП в Argy: 15-летний Hans F. по-прежнему в реанимации
-LLM usage this run: 9 requests, 12434 tokens
+Posted (Le Mauricien): (НЕ)БЕЗОПАСНОСТЬ — Мигающий красный: дорога всех опасностей с 157 жертвами в 2026 году
+  dup check: new (Статья рассказывает о влиянии сильной жары на работу уличного продавца цветов в Порт-Луи и его потерях из-за быстрой порчи товара. В опубликованных ма)
+  not news (portrait/lifestyle): Fortes chaleurs : travailler malgré la chaleur, un défi au quotidien
+Skipped foreign news (Defimedia): Fortes chaleurs : travailler malgré la chaleur, un défi au quotidien
+  not news (portrait/lifestyle): Saint-Sylvestre — Le menu du réveillon à la sauce mauricienne
+Skipped foreign news (Le Mauricien): Saint-Sylvestre — Le menu du réveillon à la sauce mauricienne
+LLM usage this run: 10 requests, 20072 tokens
