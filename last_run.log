@@ -1,56 +1,11 @@
-### check 1/5 at 06:25
+### check 1/5 at 13:44
+New source Inside News: skipped backlog, posting newest only
+  dup check: new (В статье приведены новые данные о результатах усиленных проверок на дорогах: 34 водителя с положительным тестом на алкоголь и 10 — на наркотики за пят)
+Posted (Defimedia): Контроль на дорогах: за пять дней 34 водителя с положительным тестом на алкоголь и 10 — на наркотики
   dup: nothing new ()
-Skipped duplicate (L'Express): Analyse : Les grands chantiers de 2027 == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  proofread: «вандализма» → «вандализма»; «постановку „вандализма“» → «инсценировку акта вандализма»; «Cybercrime Unit CCID» → «Cybercrime Unit CCID» (оставлено как есть); «предварительное обвинение» → «предварительное обвинение» (корректно); «вышел под залог» → «вышел под залог» (корректно); "Curepipe" → "Курпи
-Posted (Le Mauricien): Phoenix — Фальшивый вандализм: рекламная кампания привела предпринимателя в суд
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): [Вечерний выпуск]: «Мы проложили себе путь лбами»
-  dup check: new ()
-Posted (Defimedia): Loto и Loto Plus: нет крупных победителей в среду, 30 декабря
-LLM usage this run: 8 requests, 12303 tokens
-### check 2/5 at 06:29
+Skipped duplicate (Defimedia): Météo : jusqu’à 36 °C attendus sur les régions côtières == Погода: до 35 °C на побережье и волны высотой два метра ожидаются за рифами
   dup: nothing new ()
-Skipped duplicate (L'Express): Chaleur, soins, budget | Animaux : L’amour ne suffit pas == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
+Skipped duplicate (Defimedia): Réserves d'eau : La Ferme et Mare-aux-Vacoas se rapprochent du seuil critique == Питьевая вода: уровень в Mare-aux-Vacoas опустился ниже 30%
   dup: nothing new ()
-Skipped duplicate (Defimedia): [Blog] Manchester United v Sunderland: Here we go!!! == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  not about Mauritius: Marie-Alice Regnard : «Aucun aliment n’est à bannir d’une alimentation équilibrée»
-Skipped foreign news (L'Express): Marie-Alice Regnard : «Aucun aliment n’est à bannir d’une alimentation équilibrée»
-  dup: nothing new ()
-Skipped duplicate (Wazaa): Mare-aux-Vacoas chute en dessous de 30 % alors que des coupures d’eau plus longues se prof == Питьевая вода: уровень в Mare-aux-Vacoas опустился ниже 30%
-LLM usage this run: 4 requests, 5697 tokens
-### check 3/5 at 06:33
-  dup check: new (Статья объявляет победителя в номинации «Спортсмен года» на Маврикии за 2026 год — Rémi Feuillet, его золото на Играх Содружества в категории –90 кг и)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Абиджанe
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Личности 2026 | Спорт: подиум года
-  same headline as #55: Boni de fin d’année impayé : 97 plaintes enregistrées auprès du ministère du Tra
-Skipped duplicate (L'Express): Boni de fin d’année : 97 plaintes enregistrées == Невыплаченная новогодняя премия: в министерство труда подано 97 жалоб
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Union
-  leftovers fixed by GigaChat-3-Pro; still left: Union
-Posted (L'Express): В школах | Смартфоны запрещены: итоги положительные, но правила требуют унификации
-  dup: nothing new ()
-Skipped duplicate (L'Express): Les grands titres de l'express de ce jeudi 31 décembre 2026 == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
-LLM usage this run: 8 requests, 10164 tokens
-### check 4/5 at 06:37
-Posted (L'Express): Образование: ученик на Маврикии всё ещё ждёт адаптированного сопровождения
-  dup: nothing new ()
-Skipped duplicate (L'Express): Personnalités 2026 | Veekram Bhunjun : vision bien huilée == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  dup check: new (Расширение Price Stabilization Fund (PSF) на новые продукты: консервы из рыбы, подгузники для взрослых и некоторые лекарства с января.)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Борьба с высокой стоимостью жизни на Маврикии: меры Минторга и защиты потребителей под давлением цен
-  dup: nothing new ()
-Skipped duplicate (L'Express): Navin Ramgoolam : «Serge Clair voulait que Rodrigues reste une île naturelle» == [Видео] Последнее прощание с Serge Clair
-LLM usage this run: 7 requests, 9709 tokens
-### check 5/5 at 06:41
-  dup: nothing new ()
-Skipped duplicate (L'Express): Fléau social : Nous n’avons qu’une vie, pourquoi la laisser gâcher par la drogue ? == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  dup: nothing new ()
-Skipped duplicate (L'Express): BLACK-OUT : Gérer l'énergie au quotidien == Beau-Bassin: 19-летнего молодого человека арестовали по подозрению в краже арбуза
-  dup check: new (Статья описывает художественный мастер-класс с участием детей 9–14 лет и президента республики в Réduit; это новое событие, не упомянутое ранее.)
-  not news (portrait/lifestyle): [En images] Atelier artistique : la créativité à l’honneur au Réduit
-Skipped foreign news (L'Express): [En images] Atelier artistique : la créativité à l’honneur au Réduit
-  same headline as #45: [Vidéo] Dernier adieu à Serge Clair
-Skipped duplicate (L'Express): L'adieu à Serge Clair == [Видео] Последнее прощание с Serge Clair
-LLM usage this run: 4 requests, 4293 tokens
+Skipped duplicate (Defimedia): Visite surprise : Le ministre des Transports exige des améliorations immédiates à la NLTA == NLTA: около десяти мер для улучшения обслуживания пользователей
+LLM usage this run: 6 requests, 7613 tokens
