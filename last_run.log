@@ -46,3 +46,14 @@ Skipped duplicate (Defimedia): Albion : un homme de 41 ans meurt après avoir br
   dup check: new (Devesh Dukhira назначен исполнительным директором Международной организации сахара (ISO) с 1 января 2027 года на четырёхлетний срок; ранее он возглавл)
 Posted (Inside News): Devesh Dukhira возглавил Международную организацию по сахару: что это значит для Маврикия?
 LLM usage this run: 6 requests, 6956 tokens
+### check 5/5 at 23:22
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Vœux 2027 : Pravind Jugnauth souhaite un «retour de la sérénité» == Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанн
+  dup: nothing new ()
+Skipped duplicate (Defimedia): [Info Soirée] : « UN DÉPART SUR LES CHAPEAUX DE… BERCEAUX » == Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
+  not news (portrait/lifestyle): Rétrospective | Dessins de POV : 2026 a mauvaise mine
+Skipped foreign news (L'Express): Rétrospective | Dessins de POV : 2026 a mauvaise mine
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Message du Nouvel An : Suivez le discours du Premier ministre == Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанн
+LLM usage this run: 4 requests, 4984 tokens
