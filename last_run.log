@@ -1,61 +1,12 @@
-### check 1/5 at 07:34
-  dup check: new (Объявлено о модернизации Citizen Support Portal в 2027 году и переходе к обязательству по результатам рассмотрения жалоб граждан. Это новое решение/ин)
-  proofread: Assemblée nationale → Национальное собрание
-  foreign words left: Portal, Assemblée, nationale, Citizens
-  leftovers fixed by GigaChat-3-Pro; still left: Portal, Assemblée, nationale, Citizens
-Posted (L'Express): «Служба поддержки граждан»: переход к обязательности результатов при рассмотрении обращений
+### check 1/5 at 15:49
   dup: nothing new ()
-Skipped duplicate (L'Express): Crise hydrique : la CWA passe à une distribution d’eau un jour sur deux dans l’Ouest et le == Кризис водоснабжения: с 4 января — подача воды по семь часов через день в ряде районов юга
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : : « PETAR PA PE TRO VANDE, TOU ZAFER INN MONTE » == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
-  dup: nothing new ()
-Skipped duplicate (L'Express): Interview croisée l MTPA : Maurice, bien plus qu'une carte postale == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
-LLM usage this run: 7 requests, 9403 tokens
-### check 2/5 at 07:38
-  dup: nothing new ()
-Skipped duplicate (L'Express): 2026 : Le grand désenchantement politique == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
+Skipped duplicate (Defimedia): Repas de fêtes - Nouvel An : la table tropicale et vive de Kobashni Pillay == [Видео] Последнее прощание с Serge Clair
+  dup check: new (Французское правительство объявило о планах ускорить защиту государственных IT-систем после серии кибератак на публичные учреждения, включая Националь)
+  not about Mauritius: France : une vague de cyberattaques frappe les institutions publiques
+Skipped foreign news (Inside News): France : une vague de cyberattaques frappe les institutions publiques
+  dup: nothing new (В статье говорится о реформе французского налогового режима для компаний: с 1 января 2027 года предприятия на упрощённой системе НДС переходят на обыч)
+Skipped duplicate (Inside News): France : la TVA des entreprises change dès le 1er janvier 2027 == [Видео] Последнее прощание с Serge Clair
   dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Туризм в 2026 году: за рамками прибытий и доходов — вопрос рентабельности для малых операторов
-  not about Mauritius: Souveraineté sur les Chagos :  Les revendications historiques des Maldives à l’épreuve du droit inte
-Skipped foreign news (L'Express): Souveraineté sur les Chagos :  Les revendications historiques des Maldives à l’épreuve du droit inte
-  dup check: new (Île aux Cerfs Golf Club вошёл в мировой рейтинг Golf World Top 100 X-Factor Courses 2026 и занял 59-е место, став лучшим гольф-полем Маврикия по этому)
-  proofread: в остров Серф → на острове Серф; "C'est une grande fierté pour Ãle aux Cerfs Golf Club et pour le groupe Sunlife" → "Это признание является источником большой гордости для Île aux Cerfs Golf Club и для группы Sunlife"; "Je tiens à saluer l'ensemble des équipes qui ont contribué à ce succès" → "Я хоч
-  foreign words left: Golf
-  leftovers fixed by GigaChat-3-Pro; still left: Golf
-Posted (Le Mauricien): Гольф – Международные отличия – Île aux Cerfs Golf Club занял 59-е место в мире
-LLM usage this run: 9 requests, 15007 tokens
-### check 3/5 at 07:42
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Заключительный доклад Комиссии экспертов | Pensions реформа: последний шанс
-  dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): 2026: политический раскол и гражданский подъём!
-  dup: nothing new ()
-Skipped duplicate (L'Express): Servir son pays ou se servir du pays ? == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
-  dup: nothing new ()
-Skipped duplicate (L'Express): Les grands titres de l'express de ce vendredi 1ᵉʳ janvier 2027 == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
-LLM usage this run: 7 requests, 9682 tokens
-### check 4/5 at 07:46
-  dup check: new (Победа Кимберли Ле Курт-Пьенар в общем зачёте на Tour de Grande-Bretagne и её новая победа на этапе Tour de France Femmes в 2026 году.)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Велоспорт: 2026 год — подтверждение непрерывного подъёма
-  dup check: new (В статье говорится о том, что Ananda Devi вошла в первоначальный список номинантов на премию Гонкур за 2026 год с романом «Chronique d’un royaume perd)
-  not news (portrait/lifestyle): Personnalités 2026 | Ananda Devi : Écrire comme on respire
-Skipped foreign news (L'Express): Personnalités 2026 | Ananda Devi : Écrire comme on respire
-  dup: nothing new ()
-Skipped duplicate (L'Express): Boissons : les «mocktails» à la fête == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
-  same headline as #56: Tourisme en 2026 : Au-delà des arrivées et des recettes, la rentabilité en quest
-Skipped duplicate (L'Express): Tourisme en 2026 : Au-delà des arrivées et des recettes, la rentabilité en question pour l == Туризм в 2026 году: за рамками прибытий и доходов — вопрос рентабельности для малых операт
-LLM usage this run: 6 requests, 9043 tokens
-### check 5/5 at 07:50
-  dup: nothing new (Смерть женщины 60 лет после падения с лестницы в Flacq; дата и время происшествия и смерти.)
-Skipped duplicate (L'Express): Flacq : une sexagénaire décède après une chute dans les escaliers == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
-  dup: nothing new (В статье описывается новый инцидент: две женщины получили тяжёлые ожоги в результате пожара на кухне арендованного жилья в Grand-Baie. Это отдельное п)
-Skipped duplicate (L'Express): Grand-Baie : Deux femmes grièvement brûlées après un incendie dans la cuisine d’un apparte == Grand-Baie: 52-летнего таксиста подозревают в обмане трёх человек
-  not news (portrait/lifestyle): «Nou Lar Nou Lamizik» : Ces rencontres qui ont marqué...
-Skipped foreign news (L'Express): «Nou Lar Nou Lamizik» : Ces rencontres qui ont marqué...
-  dup check: new (В статье сообщается о новом событии: 28-летний мужчина тяжело ранен саблей в результате ссоры в магазине на дороге Royale в Bel-Air-Rivière-Sèche вече)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Bel-Air-Rivière-Sèche: 28-летний мужчина тяжело ранен саблей
-LLM usage this run: 6 requests, 9397 tokens
+  not about Mauritius: Grippe en France : l’épidémie se poursuit dans toutes les régions de l’Hexagone
+Skipped foreign news (Inside News): Grippe en France : l’épidémie se poursuit dans toutes les régions de l’Hexagone
+LLM usage this run: 6 requests, 8937 tokens
