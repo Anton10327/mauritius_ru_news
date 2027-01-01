@@ -11,3 +11,17 @@ Skipped duplicate (Defimedia): [Info Soirée] : : « PETAR PA PE TRO VANDE, TOU 
   dup: nothing new ()
 Skipped duplicate (L'Express): Interview croisée l MTPA : Maurice, bien plus qu'une carte postale == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
 LLM usage this run: 7 requests, 9403 tokens
+### check 2/5 at 07:38
+  dup: nothing new ()
+Skipped duplicate (L'Express): 2026 : Le grand désenchantement politique == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
+  dup check: new ()
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Туризм в 2026 году: за рамками прибытий и доходов — вопрос рентабельности для малых операторов
+  not about Mauritius: Souveraineté sur les Chagos :  Les revendications historiques des Maldives à l’épreuve du droit inte
+Skipped foreign news (L'Express): Souveraineté sur les Chagos :  Les revendications historiques des Maldives à l’épreuve du droit inte
+  dup check: new (Île aux Cerfs Golf Club вошёл в мировой рейтинг Golf World Top 100 X-Factor Courses 2026 и занял 59-е место, став лучшим гольф-полем Маврикия по этому)
+  proofread: в остров Серф → на острове Серф; "C'est une grande fierté pour Ãle aux Cerfs Golf Club et pour le groupe Sunlife" → "Это признание является источником большой гордости для Île aux Cerfs Golf Club и для группы Sunlife"; "Je tiens à saluer l'ensemble des équipes qui ont contribué à ce succès" → "Я хоч
+  foreign words left: Golf
+  leftovers fixed by GigaChat-3-Pro; still left: Golf
+Posted (Le Mauricien): Гольф – Международные отличия – Île aux Cerfs Golf Club занял 59-е место в мире
+LLM usage this run: 9 requests, 15007 tokens
