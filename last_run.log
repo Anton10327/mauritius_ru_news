@@ -25,3 +25,14 @@ Skipped foreign news (L'Express): Souveraineté sur les Chagos :  Les revendicat
   leftovers fixed by GigaChat-3-Pro; still left: Golf
 Posted (Le Mauricien): Гольф – Международные отличия – Île aux Cerfs Golf Club занял 59-е место в мире
 LLM usage this run: 9 requests, 15007 tokens
+### check 3/5 at 07:42
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Заключительный доклад Комиссии экспертов | Pensions реформа: последний шанс
+  dup check: new ()
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): 2026: политический раскол и гражданский подъём!
+  dup: nothing new ()
+Skipped duplicate (L'Express): Servir son pays ou se servir du pays ? == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
+  dup: nothing new ()
+Skipped duplicate (L'Express): Les grands titres de l'express de ce vendredi 1ᵉʳ janvier 2027 == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
+LLM usage this run: 7 requests, 9682 tokens
