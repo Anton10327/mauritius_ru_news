@@ -48,3 +48,14 @@ Skipped duplicate (L'Express): Boissons : les «mocktails» à la fête == По�
   same headline as #56: Tourisme en 2026 : Au-delà des arrivées et des recettes, la rentabilité en quest
 Skipped duplicate (L'Express): Tourisme en 2026 : Au-delà des arrivées et des recettes, la rentabilité en question pour l == Туризм в 2026 году: за рамками прибытий и доходов — вопрос рентабельности для малых операт
 LLM usage this run: 6 requests, 9043 tokens
+### check 5/5 at 07:50
+  dup: nothing new (Смерть женщины 60 лет после падения с лестницы в Flacq; дата и время происшествия и смерти.)
+Skipped duplicate (L'Express): Flacq : une sexagénaire décède après une chute dans les escaliers == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
+  dup: nothing new (В статье описывается новый инцидент: две женщины получили тяжёлые ожоги в результате пожара на кухне арендованного жилья в Grand-Baie. Это отдельное п)
+Skipped duplicate (L'Express): Grand-Baie : Deux femmes grièvement brûlées après un incendie dans la cuisine d’un apparte == Grand-Baie: 52-летнего таксиста подозревают в обмане трёх человек
+  not news (portrait/lifestyle): «Nou Lar Nou Lamizik» : Ces rencontres qui ont marqué...
+Skipped foreign news (L'Express): «Nou Lar Nou Lamizik» : Ces rencontres qui ont marqué...
+  dup check: new (В статье сообщается о новом событии: 28-летний мужчина тяжело ранен саблей в результате ссоры в магазине на дороге Royale в Bel-Air-Rivière-Sèche вече)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (L'Express): Bel-Air-Rivière-Sèche: 28-летний мужчина тяжело ранен саблей
+LLM usage this run: 6 requests, 9397 tokens
