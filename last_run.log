@@ -10,3 +10,15 @@ Skipped duplicate (Defimedia): Bébés de 2027 : les premiers cris résonnent à
   dup check: new (Смерть 41-летнего мужчины в Albion и начало расследования полицией; ранее не публиковалось о смерти или расследовании в этом месте.)
 Posted (Defimedia): Albion: 41-летнего мужчину нашли мёртвым в его доме
 LLM usage this run: 6 requests, 9567 tokens
+### check 2/5 at 23:10
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup check: new (Пропал гражданин Непала после падения в море на юге Маврикия; ведётся крупная поисковая операция с участием вертолётной эскадрильи полиции и береговой)
+Posted (Defimedia): Юг Маврикия: гражданин Непала пропал после падения в море
+  dup check: new (В Великобритании с 1 января 2009 года введён пожизненный запрет на продажу табака лицам, родившимся после этой даты (Tobacco and Vapes Act 2026).)
+  not about Mauritius: Le Royaume-Uni instaure une interdiction à vie de vente de tabac aux personnes nées à partir de 2009
+Skipped foreign news (Defimedia): Le Royaume-Uni instaure une interdiction à vie de vente de tabac aux personnes nées à partir de 2009
+  dup check: new (В статье впервые упоминается свидетельство Элоизы Томас, пострадавшей от огнестрельного ранения в Camp-Levieux в октябре прошлого года. Это новый факт)
+Posted (Defimedia): Месса 1 января: епископ Jean Michaël Durhône призвал провести год под знаком мира
+  same subject as #56: messe du 1er janvier
+Skipped duplicate (Defimedia): Messe du 1er janvier : Élodie Thomas exprime sa gratitude après l’épreuve == Месса 1 января: епископ Jean Michaël Durhône призвал провести год под знаком мира
+LLM usage this run: 8 requests, 12009 tokens
