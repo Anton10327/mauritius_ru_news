@@ -22,3 +22,16 @@ Posted (Defimedia): Месса 1 января: епископ Jean Michaël Durh
   same subject as #56: messe du 1er janvier
 Skipped duplicate (Defimedia): Messe du 1er janvier : Élodie Thomas exprime sa gratitude après l’épreuve == Месса 1 января: епископ Jean Michaël Durhône призвал провести год под знаком мира
 LLM usage this run: 8 requests, 12009 tokens
+### check 3/5 at 23:14
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Pont Naturel : un Népalais emporté par une vague – les selfies sur les rochers exposés aux == Юг Маврикия: гражданин Непала пропал после падения в море
+  same subject as #52: nouvel an 2027
+Skipped duplicate (Defimedia): Nouvel An 2027 : traditions et partage au cœur des célébrations == Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
+  dup check: new (Смерть трёхмесячного младенца в Camp-de-Masque 1 января; полиция рассматривает версию несчастного случая с участием отца ребёнка.)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Camp-de-Masque: трёхмесячный младенец погиб, приоритетна версия несчастного случая
+  dup check: new (Смерть пятилетнего ребёнка после нападения собаки в Écroignard 1 января; собака — ротвейлер отца мальчика.)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Defimedia): Экрёньяр, Flacq: 5-летний ребёнок погиб после нападения ротвейлера своего отца
+LLM usage this run: 7 requests, 7807 tokens
