@@ -1,62 +1,13 @@
-### check 1/5 at 02:50
+### check 1/5 at 07:34
+  dup check: new (Объявлено о модернизации Citizen Support Portal в 2027 году и переходе к обязательству по результатам рассмотрения жалоб граждан. Это новое решение/ин)
+  proofread: Assemblée nationale → Национальное собрание
+  foreign words left: Portal, Assemblée, nationale, Citizens
+  leftovers fixed by GigaChat-3-Pro; still left: Portal, Assemblée, nationale, Citizens
+Posted (L'Express): «Служба поддержки граждан»: переход к обязательности результатов при рассмотрении обращений
   dup: nothing new ()
-Skipped duplicate (Defimedia): Utilisation des pétards : le ministère de l’Environnement travaille sur une nouvelle régle == Петарды: министр Rajesh Bhagwan призывает к празднованиям с уважением ко всем
-GigaChat balance: GigaChat-Pro 32,957,873, GigaChat-Max 23,816,748, GigaChat 249,589,075, GigaChat-Ultra 41,271,063; 292 days to go
-  dup: nothing new (Статья рассказывает о личных историях жителей Маврикия (Yassin Furjully и Shrouti Lakshmi Ramchurn Swambar), их подходах к работе и доходам, но не сод)
-Skipped duplicate (Defimedia): Maurice et ses paradoxes : le prix des choix == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
+Skipped duplicate (L'Express): Crise hydrique : la CWA passe à une distribution d’eau un jour sur deux dans l’Ouest et le == Кризис водоснабжения: с 4 января — подача воды по семь часов через день в ряде районов юга
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): Pétards et feux d’artifice — La tradition pas remise en question… mais == Петарды и фейерверки: импорт упал на 68%
-  dup check: new (Назначен новый директор AFRINIC Майк Сильбер с 1 января 2027 года; продолжается судебная процедура и подан апелляционный иск Cloud Innovation Ltd., чт)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Inside News): Африканский интернет: AFRINIC ждёт нового генерального директора Mike Silber, несмотря на судебный процесс
-LLM usage this run: 6 requests, 8896 tokens
-### check 2/5 at 02:54
+Skipped duplicate (Defimedia): [Info Soirée] : : « PETAR PA PE TRO VANDE, TOU ZAFER INN MONTE » == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
   dup: nothing new ()
-Skipped duplicate (Defimedia): Coup de feu à Camp-Levieux : les avocats d’Élodie Thomas saluent le travail de l’IPCC == Дело Élodie Thomas: четверо полицейских обвинены в Промежуточном суде
-  dup check: new (В статье представлен новый рейтинг стран для цифровых кочевников на 2026 год, где Маврикий занимает первое место среди африканских стран и входит в пе)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Маврикий — лидер среди африканских направлений для цифровых кочевников в 2026 году
-  dup check: new (Статья сообщает о результатах Маврикийской команды на Meeting de l’océan Indien 2026: участие в региональных соревнованиях с 18 по 20 декабря, успехи )
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): ПЛАВАНИЕ — Встреча Индийского океана 2026: успешная операция для CAMO на Реюньоне
-  dup check: new (В статье впервые упоминается лидер Reform Party Roshi Bhadain и его новогоднее обращение с акцентом на вызовы 2026 года (вода, электричество, наркотик)
-  proofread: 
-Posted (Defimedia): Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанных с искусственным интеллектом
-LLM usage this run: 10 requests, 15811 tokens
-### check 3/5 at 02:58
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Wazaa): Министр транспорта приказал провести 5 срочных реформ NLTA после внезапной инспекции штаб-квартиры
-  dup check: new (Статья рассказывает о личной истории Praveena Jugduwoo — работающей матери троих детей в канун Нового года. Это новый факт: ранее не публиковались лич)
-  not news (portrait/lifestyle): Réveillon du Nouvel An : pendant que les autres font la fête, eux sont au travail
-Skipped foreign news (Defimedia): Réveillon du Nouvel An : pendant que les autres font la fête, eux sont au travail
-  dup check: new (В статье анонсировано проведение первого саммита 'Being Human: AI and the Next Chapter of Humanity' на Маврикии 27 января 2027 года с участием междуна)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Being, Human
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Искусственный интеллект: саммит «Быть человеком» на Маврикии обсудит будущее человеческих способностей
-  not about Mauritius: Le 31 décembre 1999, le Panama prend en main son canal
-Skipped foreign news (Inside News): Le 31 décembre 1999, le Panama prend en main son canal
-LLM usage this run: 9 requests, 15699 tokens
-### check 4/5 at 03:02
-  dup: nothing new ()
-Skipped duplicate (L'Express): Pénurie d’eau à  L’Espérance,  Quartier-Militaire : Des mois de galère et toujours pas de  == [Видео] Водный кризис в L’Espérance: жители на пределе, к CWA обращаются с вопросами
-  dup check: new (Маврикий примет участие в первых World Girmitiya Games 2027 (3–5 января) с делегацией из 24 спортсменов и официальных лиц; заявлены три дисциплины — л)
-  foreign words left: Belize, Fidji, Malaisie, Sainte-Lucie, Suriname, Tobago
-  leftovers fixed by GigaChat-3-Pro; still left: Belize, Fidji, Malaisie, Sainte-Lucie, Suriname, Tobago
-Posted (Le Mauricien): Маврикий на первых World Girmitiya Games 2027 под эгидой Mauritius-India Friendship Unit
-  dup check: new (Статья рассказывает о новой персоне — Poorvisha Singh Awotar, 24-летней женщине-адвокате, которая впервые выступает в Верховном суде Маврикия. Это нов)
-  not news (portrait/lifestyle): Leur année 2026 : entre victoires, épreuves et nouveaux départs
-Skipped foreign news (Defimedia): Leur année 2026 : entre victoires, épreuves et nouveaux départs
-  not news (portrait/lifestyle): Questions à l Dr Vinesh Teeluck : «La prévention reste le meilleur moyen d’éviter les accidents et d
-Skipped foreign news (L'Express): Questions à l Dr Vinesh Teeluck : «La prévention reste le meilleur moyen d’éviter les accidents et d
-LLM usage this run: 8 requests, 12744 tokens
-### check 5/5 at 03:06
-Posted (L'Express): Financial Crimes Commission: розыск «грязных денег» выходит за рубеж
-  dup: nothing new ()
-Skipped duplicate (L'Express): Réveillon : À Flic-en-Flac, on «bar plas» pour 2027 == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Réveillon 2026 — Souvenirs d’enfance, traditions et vœux : Confidences avant le grand soir == Некролог: скончалась бывший депутат, PPS и ведущая Subhasnee Luchmun Roy
-  dup check: new (Un nouveau décès dans un accident de la route à Saint-Pierre impliquant une voiture et une motocyclette; le conducteur de moto est mort sur place.)
-  proofread: L'Avenir → район L'Avenir; Beau-Bois → из Beau-Bois
-Posted (Defimedia): Столкновение в Saint-Pierre: 46-летний мотоциклист погиб
-LLM usage this run: 7 requests, 9793 tokens
+Skipped duplicate (L'Express): Interview croisée l MTPA : Maurice, bien plus qu'une carte postale == Полиция разыскивает 36-летнего охранника и 5 миллионов рупий после обнаружения брошенного 
+LLM usage this run: 7 requests, 9403 tokens
