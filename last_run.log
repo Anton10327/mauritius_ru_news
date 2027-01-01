@@ -1,63 +1,12 @@
-### check 1/5 at 15:49
+### check 1/5 at 23:06
+Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
+  dup check: new (В статье сообщается о 30 погибших и 26 пропавших без вести в результате схода лавины в индийском Кашмире, а также о спасении 107 человек. Это новое со)
+  not about Mauritius: Cachemire, Inde : au moins 30 morts dans une avalanche, 26 personnes toujours portées disparues
+Skipped foreign news (Defimedia): Cachemire, Inde : au moins 30 morts dans une avalanche, 26 personnes toujours portées disparues
   dup: nothing new ()
-Skipped duplicate (Defimedia): Repas de fêtes - Nouvel An : la table tropicale et vive de Kobashni Pillay == [Видео] Последнее прощание с Serge Clair
-  dup check: new (Французское правительство объявило о планах ускорить защиту государственных IT-систем после серии кибератак на публичные учреждения, включая Националь)
-  not about Mauritius: France : une vague de cyberattaques frappe les institutions publiques
-Skipped foreign news (Inside News): France : une vague de cyberattaques frappe les institutions publiques
-  dup: nothing new (В статье говорится о реформе французского налогового режима для компаний: с 1 января 2027 года предприятия на упрощённой системе НДС переходят на обыч)
-Skipped duplicate (Inside News): France : la TVA des entreprises change dès le 1er janvier 2027 == [Видео] Последнее прощание с Serge Clair
-  dup check: new ()
-  not about Mauritius: Grippe en France : l’épidémie se poursuit dans toutes les régions de l’Hexagone
-Skipped foreign news (Inside News): Grippe en France : l’épidémie se poursuit dans toutes les régions de l’Hexagone
-LLM usage this run: 6 requests, 8937 tokens
-### check 2/5 at 15:53
-  dup check: new (Объявлена гуманитарная пауза на месяц в восточной части ДР Конго между правительством и FRN для прекращения боевых действий и облегчения доставки помо)
-  not about Mauritius: Est de la RDC : une pause humanitaire d’un mois annoncée, plus de 665 000 déplacés
-Skipped foreign news (Inside News): Est de la RDC : une pause humanitaire d’un mois annoncée, plus de 665 000 déplacés
-  dup check: new (В статье сообщается о гибели по меньшей мере 65 человек в результате схода лавины в деревне GG Sheikh (долина Гурез, индийский Кашмир), подтверждённой)
-  not about Mauritius: Cachemire : au moins 65 morts dans une avalanche, les secours ralentis par la neige
-Skipped foreign news (Inside News): Cachemire : au moins 65 morts dans une avalanche, les secours ralentis par la neige
-  dup: nothing new ()
-Skipped duplicate (Inside News): Météo du 1er janvier à Maurice : beau temps et chaleur avant la hausse de samedi == Маврикий: температура на 3 °C выше нормы и неспокойное море, выходы в море не рекомендуютс
-  dup check: new ()
-Posted (Defimedia): Погода: до 36 °C ожидается на прибрежных районах в начале 2027 года
-LLM usage this run: 8 requests, 13443 tokens
-### check 3/5 at 15:57
-  dup check: new (В Газе 5200 детей ожидают эвакуации для получения медицинской помощи за границей; семьи призывают международное сообщество открыть пропускные пункты.)
-  not about Mauritius: Gaza : 5 200 enfants attendent une évacuation pour recevoir des soins à l’étranger
-Skipped foreign news (Defimedia): Gaza : 5 200 enfants attendent une évacuation pour recevoir des soins à l’étranger
-  proofread: Ashok Subron → Ашок Суброн
-  foreign words left: Allowance
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): СИНДИКАЛИЗМ: GWF требует пересмотра прожиточного минимума
-  dup check: new (Вводится налог 5% на некоторые страховые премии с 1 января 2027 года (Insurance Premium Tax) для общего страхования; требуется проверка деталей при пр)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Inside News): 1 января на Маврикии: что меняется для вашей страховки, водительских прав и зарплаты
-  dup check: new (США увеличили пошлины на канадские автомобили до 35%, заменив прежние 25%. Это новый уровень пошлин и новая дата вступления в силу (через неделю после)
-  not about Mauritius: États-Unis : Donald Trump porte à 35 % les droits de douane sur les véhicules canadiens
-Skipped foreign news (Defimedia): États-Unis : Donald Trump porte à 35 % les droits de douane sur les véhicules canadiens
-LLM usage this run: 10 requests, 17347 tokens
-### check 4/5 at 16:01
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Assurances : la taxe de 5 % entre en vigueur ce 1er janvier == 1 января на Маврикии: что меняется для вашей страховки, водительских прав и зарплаты
-  dup check: new (В статье говорится о девяти новых брендах, присоединившихся к программе Made in Moris в 2026 году, и общем количестве брендов (38), получивших сертифи)
-  foreign words left: in
-  leftovers fixed by GigaChat-3-Pro; still left: in
-Posted (Le Mauricien): ПРОМЫШЛЕННОСТЬ — Made in Moris: местные компетенции на подъёме!
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Permis de conduire : les photocopies ne sont plus acceptées lors des contrôles routiers == 1 января на Маврикии: что меняется для вашей страховки, водительских прав и зарплаты
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Cassis — Accueil et service — NLTA : Osman Mahomed exige des mesures immédiates == Министр транспорта приказал провести 5 срочных реформ NLTA после внезапной инспекции штаб-
-LLM usage this run: 7 requests, 8506 tokens
-### check 5/5 at 16:05
-  dup check: new (Имена первых родившихся в 2027 году мальчика и девочки (Tania Jungalia — сын, Marychia Madron — дочь) и время их рождения на Маврикии; ранее не публик)
-Posted (Defimedia): Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Message du leader du FMP : Bérenger évoque des développements importants en 2027 == Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанн
-  dup check: new (Вторая фаза внедрения финансовых рекомендаций PRB 2026 вступает в силу с 1 января 2027 года; подтверждена полная реализация рекомендаций по структуре )
-  proofread: бюджет 2026-2027 → бюджета 2026–2027
-Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
-Posted (Inside News): PRB 2026: новая сетка вступает в силу, что должны проверить госслужащие
-  dup: nothing new ()
-Skipped duplicate (Defimedia): 2027 : des vœux, des rêves et des raisons d’espérer == Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанн
-LLM usage this run: 8 requests, 11204 tokens
+Skipped duplicate (Inside News): Jour férié : banques fermées, commerces au cas par cas — où vérifier avant de sortir == Проект отеля И смарт-сити В le Bouchon — Eco-Sud отклонена, но дюну придётся защитить
+  same headline as #52: Nouvel An 2027 : un garçon et une fille, les deux premiers bébés de l’année à l’
+Skipped duplicate (Defimedia): Bébés de 2027 : les premiers cris résonnent à l’hôpital de Rose-Belle == Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
+  dup check: new (Смерть 41-летнего мужчины в Albion и начало расследования полицией; ранее не публиковалось о смерти или расследовании в этом месте.)
+Posted (Defimedia): Albion: 41-летнего мужчину нашли мёртвым в его доме
+LLM usage this run: 6 requests, 9567 tokens
