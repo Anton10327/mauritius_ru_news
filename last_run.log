@@ -22,3 +22,18 @@ Skipped duplicate (Inside News): Météo du 1er janvier à Maurice : beau temps 
   dup check: new ()
 Posted (Defimedia): Погода: до 36 °C ожидается на прибрежных районах в начале 2027 года
 LLM usage this run: 8 requests, 13443 tokens
+### check 3/5 at 15:57
+  dup check: new (В Газе 5200 детей ожидают эвакуации для получения медицинской помощи за границей; семьи призывают международное сообщество открыть пропускные пункты.)
+  not about Mauritius: Gaza : 5 200 enfants attendent une évacuation pour recevoir des soins à l’étranger
+Skipped foreign news (Defimedia): Gaza : 5 200 enfants attendent une évacuation pour recevoir des soins à l’étranger
+  proofread: Ashok Subron → Ашок Суброн
+  foreign words left: Allowance
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): СИНДИКАЛИЗМ: GWF требует пересмотра прожиточного минимума
+  dup check: new (Вводится налог 5% на некоторые страховые премии с 1 января 2027 года (Insurance Premium Tax) для общего страхования; требуется проверка деталей при пр)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Inside News): 1 января на Маврикии: что меняется для вашей страховки, водительских прав и зарплаты
+  dup check: new (США увеличили пошлины на канадские автомобили до 35%, заменив прежние 25%. Это новый уровень пошлин и новая дата вступления в силу (через неделю после)
+  not about Mauritius: États-Unis : Donald Trump porte à 35 % les droits de douane sur les véhicules canadiens
+Skipped foreign news (Defimedia): États-Unis : Donald Trump porte à 35 % les droits de douane sur les véhicules canadiens
+LLM usage this run: 10 requests, 17347 tokens
