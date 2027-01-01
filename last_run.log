@@ -49,3 +49,15 @@ Skipped duplicate (Defimedia): Permis de conduire : les photocopies ne sont plus
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Cassis — Accueil et service — NLTA : Osman Mahomed exige des mesures immédiates == Министр транспорта приказал провести 5 срочных реформ NLTA после внезапной инспекции штаб-
 LLM usage this run: 7 requests, 8506 tokens
+### check 5/5 at 16:05
+  dup check: new (Имена первых родившихся в 2027 году мальчика и девочки (Tania Jungalia — сын, Marychia Madron — дочь) и время их рождения на Маврикии; ранее не публик)
+Posted (Defimedia): Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Message du leader du FMP : Bérenger évoque des développements importants en 2027 == Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанн
+  dup check: new (Вторая фаза внедрения финансовых рекомендаций PRB 2026 вступает в силу с 1 января 2027 года; подтверждена полная реализация рекомендаций по структуре )
+  proofread: бюджет 2026-2027 → бюджета 2026–2027
+Telegram couldn't fetch the photo ({"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}), uploading it
+Posted (Inside News): PRB 2026: новая сетка вступает в силу, что должны проверить госслужащие
+  dup: nothing new ()
+Skipped duplicate (Defimedia): 2027 : des vœux, des rêves et des raisons d’espérer == Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанн
+LLM usage this run: 8 requests, 11204 tokens
