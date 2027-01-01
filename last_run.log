@@ -10,3 +10,15 @@ Skipped duplicate (Inside News): France : la TVA des entreprises change dès le 
   not about Mauritius: Grippe en France : l’épidémie se poursuit dans toutes les régions de l’Hexagone
 Skipped foreign news (Inside News): Grippe en France : l’épidémie se poursuit dans toutes les régions de l’Hexagone
 LLM usage this run: 6 requests, 8937 tokens
+### check 2/5 at 15:53
+  dup check: new (Объявлена гуманитарная пауза на месяц в восточной части ДР Конго между правительством и FRN для прекращения боевых действий и облегчения доставки помо)
+  not about Mauritius: Est de la RDC : une pause humanitaire d’un mois annoncée, plus de 665 000 déplacés
+Skipped foreign news (Inside News): Est de la RDC : une pause humanitaire d’un mois annoncée, plus de 665 000 déplacés
+  dup check: new (В статье сообщается о гибели по меньшей мере 65 человек в результате схода лавины в деревне GG Sheikh (долина Гурез, индийский Кашмир), подтверждённой)
+  not about Mauritius: Cachemire : au moins 65 morts dans une avalanche, les secours ralentis par la neige
+Skipped foreign news (Inside News): Cachemire : au moins 65 morts dans une avalanche, les secours ralentis par la neige
+  dup: nothing new ()
+Skipped duplicate (Inside News): Météo du 1er janvier à Maurice : beau temps et chaleur avant la hausse de samedi == Маврикий: температура на 3 °C выше нормы и неспокойное море, выходы в море не рекомендуютс
+  dup check: new ()
+Posted (Defimedia): Погода: до 36 °C ожидается на прибрежных районах в начале 2027 года
+LLM usage this run: 8 requests, 13443 tokens
