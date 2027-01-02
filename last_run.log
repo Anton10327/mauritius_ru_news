@@ -1,59 +1,11 @@
-### check 1/5 at 04:40
-  dup check: new (В статье сообщается о новых обвинениях против трёх полицейских по делу Elodie Thomas в Camp-Levieux; ранее публиковалась только информация об одном се)
-GigaChat balance: GigaChat-Max 23,816,748, GigaChat 249,589,075, GigaChat-Ultra 41,149,341, GigaChat-Pro 32,864,342; 291 days to go
-  proofread: Элодия Томас → Элоди Томас
-Posted (Le Mauricien): Camp-Levieux — «полиция с пальцем на курке»: по делу Elodie Thomas выдвинуто 3 обвинения против сержанта Taukoor
+### check 1/5 at 11:12
   dup: nothing new ()
-Skipped duplicate (L'Express): Vœux 2027 : Et si on s’écoutait ? == Phoenix — Фальшивый вандализм: рекламная кампания привела предпринимателя в суд
-  dup check: new (Официальный запуск обратного отсчёта до JIOI 2027 на Коморах (13 декабря) и церемония в ORTC с участием властей; ранее публиковались только новости о )
-  not about Mauritius: JIOI 2027 – Les Comores donnent le coup d’envoi du compte à rebours
-Skipped foreign news (Le Mauricien): JIOI 2027 – Les Comores donnent le coup d’envoi du compte à rebours
-  not news (portrait/lifestyle): Vient de paraître — « Le centenaire d’Omnicane »
-Skipped foreign news (Le Mauricien): Vient de paraître — « Le centenaire d’Omnicane »
-LLM usage this run: 7 requests, 14987 tokens
-### check 2/5 at 04:44
-  not news (portrait/lifestyle): Priyadarshini Gupta Quedou-Ramjeeawon, Gender, Youth and Labour Migration Coordinator au MTUC : « No
-Skipped foreign news (Le Mauricien): Priyadarshini Gupta Quedou-Ramjeeawon, Gender, Youth and Labour Migration Coordinator au MTUC : « No
-  not news (portrait/lifestyle): PASSION : Kaartik Sahaye, collectionneur de drapeaux à six ans
-Skipped foreign news (Le Mauricien): PASSION : Kaartik Sahaye, collectionneur de drapeaux à six ans
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Потребление домохозяйств: 607 млрд рупий в 2026 году, двигатель роста под давлением
-  not news (portrait/lifestyle): Hôtellerie à Flic-en-Flac — Villas Caroline monte en gamme sans renier son identité
-Skipped foreign news (Le Mauricien): Hôtellerie à Flic-en-Flac — Villas Caroline monte en gamme sans renier son identité
-LLM usage this run: 5 requests, 13028 tokens
-### check 3/5 at 04:48
-  dup check: new (В статье представлен новый важный факт: министр высшего образования, науки и исследований Кавирадж Сукон перечислил три невыполненных обязательства св)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (L'Express): Отчёт министерств: достижения и незавершённые задачи
-  dup check: new (В статье сообщается о прибытии 85 новых лошадей в Маврикий с сентября для сезона 2027 года и ещё 7 лошадей, импортированных для сезона 2026, которые п)
-  proofread: «Шан де Марс» → «Шан де Марс»; ЮАР → ЮАР
-Posted (Le Mauricien): Ипподром — сезон 2027: 85 новых лошадей для пополнения поголовья на «Шан де Марс»
-  dup check: new (Объявлено о 48-часовом перемирии между Россией и Украиной на Новый год с обменом 350 военнопленных с каждой стороны; всего за неделю было обменяно 140)
-  not about Mauritius: Trêve du Nouvel An en Ukraine : 1 400 prisonniers échangés, accusations de violations
-Skipped foreign news (Inside News): Trêve du Nouvel An en Ukraine : 1 400 prisonniers échangés, accusations de violations
+Skipped duplicate (Inside News): Drame du Nouvel An à Écroignard : un enfant perd la vie après l’attaque d’un rottweiler == Экрёньяр, Flacq: 5-летний ребёнок погиб после нападения ротвейлера своего отца
   dup: nothing new ()
-Skipped duplicate (Le Mauricien): Pont Naturel – Un ressortissant népalais porté disparu en mer après avoir été emporté par  == Юг Маврикия: гражданин Непала пропал после падения в море
-LLM usage this run: 9 requests, 16407 tokens
-### check 4/5 at 04:52
+Skipped duplicate (Inside News): Police à Maurice : un congé vire au conflit, un surintendant met sa hiérarchie en cause == Полицейский суперинтендант подал жалобу на своего начальника за унизительные высказывания
+  dup check: new (Осуждённый на 12 лет за наркоторговлю Mouez Kattoursi освобождён из-за превышения срока принятия решения судом и объявлен в розыск; ранее о нём не соо)
+  not about Mauritius: France : condamné à 12 ans de prison, libéré pour deux jours de retard, il est recherché
+Skipped foreign news (Inside News): France : condamné à 12 ans de prison, libéré pour deux jours de retard, il est recherché
   dup: nothing new ()
-Skipped duplicate (L'Express): Nouvel an : Quand le monde entier célèbre à sa façon == Phoenix — Фальшивый вандализм: рекламная кампания привела предпринимателя в суд
-  dup check: new (В новой статье сообщается о другом инциденте: 4-летний ребёнок предположительно утонул в бассейне в Roches-Noires. Это новое событие с другими обстоят)
-Posted (L'Express): Roches-Noires: четырёхлетний ребёнок стал предполагаемой жертвой утопления в бассейне
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Noyade présumée dans une piscine : décès tragique d’un troisième enfant en ce jour de l’An == Roches-Noires: четырёхлетний ребёнок стал предполагаемой жертвой утопления в бассейне
-Posted (L'Express): Безработица: уровень снизился до 5,3 %, но молодёжь остаётся уязвимой
-LLM usage this run: 7 requests, 9296 tokens
-### check 5/5 at 04:56
-  dup: nothing new ()
-Skipped duplicate (L'Express): Pont-Naturel : Un homme emporté par une vague alors qu’il prenait un selfie == Юг Маврикия: гражданин Непала пропал после падения в море
-  dup check: new (Статья рассказывает о визите Энди Коула на Маврикий и его впечатлениях от поездки, включая плавание с дельфинами. Это не связано ни с одним из ранее о)
-  not news (portrait/lifestyle): Andy Cole, une éclaircie dans une année difficile pour les fans de United
-Skipped foreign news (L'Express): Andy Cole, une éclaircie dans une année difficile pour les fans de United
-  dup check: new ()
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: To, pa, vo, enn, gard, twa
-  leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (L'Express): Полицейский суперинтендант подал жалобу на своего начальника за унизительные высказывания
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Ramgoolam : «2027 bizin anfin lane cot bann zefor ki nou finn fer komans tradir en rezilta == Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанн
-LLM usage this run: 8 requests, 10649 tokens
+Skipped duplicate (Inside News): Météo à Maurice : jusqu’à 37 °C ce samedi, des nuits à 29 °C à Port-Louis == Погода: до 36 °C ожидается на прибрежных районах в начале 2027 года
+LLM usage this run: 5 requests, 8617 tokens
