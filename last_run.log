@@ -1,59 +1,13 @@
-### check 1/5 at 23:06
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup check: new (В статье сообщается о 30 погибших и 26 пропавших без вести в результате схода лавины в индийском Кашмире, а также о спасении 107 человек. Это новое со)
-  not about Mauritius: Cachemire, Inde : au moins 30 morts dans une avalanche, 26 personnes toujours portées disparues
-Skipped foreign news (Defimedia): Cachemire, Inde : au moins 30 morts dans une avalanche, 26 personnes toujours portées disparues
+### check 1/5 at 04:40
+  dup check: new (В статье сообщается о новых обвинениях против трёх полицейских по делу Elodie Thomas в Camp-Levieux; ранее публиковалась только информация об одном се)
+GigaChat balance: GigaChat-Max 23,816,748, GigaChat 249,589,075, GigaChat-Ultra 41,149,341, GigaChat-Pro 32,864,342; 291 days to go
+  proofread: Элодия Томас → Элоди Томас
+Posted (Le Mauricien): Camp-Levieux — «полиция с пальцем на курке»: по делу Elodie Thomas выдвинуто 3 обвинения против сержанта Taukoor
   dup: nothing new ()
-Skipped duplicate (Inside News): Jour férié : banques fermées, commerces au cas par cas — où vérifier avant de sortir == Проект отеля И смарт-сити В le Bouchon — Eco-Sud отклонена, но дюну придётся защитить
-  same headline as #52: Nouvel An 2027 : un garçon et une fille, les deux premiers bébés de l’année à l’
-Skipped duplicate (Defimedia): Bébés de 2027 : les premiers cris résonnent à l’hôpital de Rose-Belle == Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
-  dup check: new (Смерть 41-летнего мужчины в Albion и начало расследования полицией; ранее не публиковалось о смерти или расследовании в этом месте.)
-Posted (Defimedia): Albion: 41-летнего мужчину нашли мёртвым в его доме
-LLM usage this run: 6 requests, 9567 tokens
-### check 2/5 at 23:10
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup check: new (Пропал гражданин Непала после падения в море на юге Маврикия; ведётся крупная поисковая операция с участием вертолётной эскадрильи полиции и береговой)
-Posted (Defimedia): Юг Маврикия: гражданин Непала пропал после падения в море
-  dup check: new (В Великобритании с 1 января 2009 года введён пожизненный запрет на продажу табака лицам, родившимся после этой даты (Tobacco and Vapes Act 2026).)
-  not about Mauritius: Le Royaume-Uni instaure une interdiction à vie de vente de tabac aux personnes nées à partir de 2009
-Skipped foreign news (Defimedia): Le Royaume-Uni instaure une interdiction à vie de vente de tabac aux personnes nées à partir de 2009
-  dup check: new (В статье впервые упоминается свидетельство Элоизы Томас, пострадавшей от огнестрельного ранения в Camp-Levieux в октябре прошлого года. Это новый факт)
-Posted (Defimedia): Месса 1 января: епископ Jean Michaël Durhône призвал провести год под знаком мира
-  same subject as #56: messe du 1er janvier
-Skipped duplicate (Defimedia): Messe du 1er janvier : Élodie Thomas exprime sa gratitude après l’épreuve == Месса 1 января: епископ Jean Michaël Durhône призвал провести год под знаком мира
-LLM usage this run: 8 requests, 12009 tokens
-### check 3/5 at 23:14
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Pont Naturel : un Népalais emporté par une vague – les selfies sur les rochers exposés aux == Юг Маврикия: гражданин Непала пропал после падения в море
-  same subject as #52: nouvel an 2027
-Skipped duplicate (Defimedia): Nouvel An 2027 : traditions et partage au cœur des célébrations == Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
-  dup check: new (Смерть трёхмесячного младенца в Camp-de-Masque 1 января; полиция рассматривает версию несчастного случая с участием отца ребёнка.)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Camp-de-Masque: трёхмесячный младенец погиб, приоритетна версия несчастного случая
-  dup check: new (Смерть пятилетнего ребёнка после нападения собаки в Écroignard 1 января; собака — ротвейлер отца мальчика.)
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Defimedia): Экрёньяр, Flacq: 5-летний ребёнок погиб после нападения ротвейлера своего отца
-LLM usage this run: 7 requests, 7807 tokens
-### check 4/5 at 23:18
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Camp-de-Masque : un bébé de trois mois aurait été accidentellement écrasé par son père dur == Camp-de-Masque: трёхмесячный младенец погиб, приоритетна версия несчастного случая
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Deux drames dans l’Est : deux enfants perdent la vie dans des circonstances tragiques en c == Camp-de-Masque: трёхмесячный младенец погиб, приоритетна версия несчастного случая
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Albion : un homme de 41 ans meurt après avoir brisé des vitres à la suite d’une dispute == Albion: 41-летнего мужчину нашли мёртвым в его доме
-  dup check: new (Devesh Dukhira назначен исполнительным директором Международной организации сахара (ISO) с 1 января 2027 года на четырёхлетний срок; ранее он возглавл)
-Posted (Inside News): Devesh Dukhira возглавил Международную организацию по сахару: что это значит для Маврикия?
-LLM usage this run: 6 requests, 6956 tokens
-### check 5/5 at 23:22
-Could not read Le Mauricien: JSONDecodeError Expecting value: line 1 column 1 (char 0)
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Vœux 2027 : Pravind Jugnauth souhaite un «retour de la sérénité» == Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанн
-  dup: nothing new ()
-Skipped duplicate (Defimedia): [Info Soirée] : « UN DÉPART SUR LES CHAPEAUX DE… BERCEAUX » == Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
-  not news (portrait/lifestyle): Rétrospective | Dessins de POV : 2026 a mauvaise mine
-Skipped foreign news (L'Express): Rétrospective | Dessins de POV : 2026 a mauvaise mine
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Message du Nouvel An : Suivez le discours du Premier ministre == Новогоднее обращение 2027 года: Roshi Bhadain говорит о вызовах страны и вопросах, связанн
-LLM usage this run: 4 requests, 4984 tokens
+Skipped duplicate (L'Express): Vœux 2027 : Et si on s’écoutait ? == Phoenix — Фальшивый вандализм: рекламная кампания привела предпринимателя в суд
+  dup check: new (Официальный запуск обратного отсчёта до JIOI 2027 на Коморах (13 декабря) и церемония в ORTC с участием властей; ранее публиковались только новости о )
+  not about Mauritius: JIOI 2027 – Les Comores donnent le coup d’envoi du compte à rebours
+Skipped foreign news (Le Mauricien): JIOI 2027 – Les Comores donnent le coup d’envoi du compte à rebours
+  not news (portrait/lifestyle): Vient de paraître — « Le centenaire d’Omnicane »
+Skipped foreign news (Le Mauricien): Vient de paraître — « Le centenaire d’Omnicane »
+LLM usage this run: 7 requests, 14987 tokens
