@@ -29,3 +29,16 @@ Posted (Le Mauricien): Программа продовольственной б�
   dup check: new (Объявлены конкретные даты и время (6–7 января 2027 года с 9:00 до 15:00) для подачи заявлений о переводе в академию или получении места в Grade 10 на )
 Posted (Inside News): Маврикий: только два дня на подачу заявления о переводе в другую академию для 10-го класса
 LLM usage this run: 9 requests, 14118 tokens
+### check 4/5 at 11:24
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Météo Maurice – Chaleur persistante et averses localisées cet après-midi == Погода: до 36 °C ожидается на прибрежных районах в начале 2027 года
+  dup check: new (Демократы США пообещали внести законопроект о прекращении войны с Ираном в начале следующей недели; это связано с предстоящим переходом контроля над о)
+  not about Mauritius: Guerre contre l’Iran : les démocrates américains promettent un texte de loi contraignant pour mettre
+Skipped foreign news (Defimedia): Guerre contre l’Iran : les démocrates américains promettent un texte de loi contraignant pour mettre
+  dup check: new (Новые удары США и Израиля по Ирану вечером 1 января 2027 года; подтверждение участия президента США Дональда Трампа; заявления армии Израиля о целях у)
+  not about Mauritius: Moyen-Orient – Nouvelles frappes américaines et israéliennes contre l’Iran dans la soirée du 1er jan
+Skipped foreign news (Le Mauricien): Moyen-Orient – Nouvelles frappes américaines et israéliennes contre l’Iran dans la soirée du 1er jan
+  dup check: new (Папа Лев XIV заявил 1 января, что ни власть, ни технологический прогресс не могут гарантировать спасение и мир. Это первое публичное заявление понтифи)
+  not about Mauritius: Pape Léon XIV : ni le pouvoir ni le progrès technologique ne peuvent garantir le salut et la paix
+Skipped foreign news (Defimedia): Pape Léon XIV : ni le pouvoir ni le progrès technologique ne peuvent garantir le salut et la paix
+LLM usage this run: 7 requests, 11009 tokens
