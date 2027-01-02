@@ -33,3 +33,18 @@ Posted (Defimedia): Перспективы 2027: к полиции 2.0
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Patrick Belcourt, leader d’En Avant Moris : « Que 2027 soit l’année de nouvelles solidarit == Пляжный волейбол: подготовка к Играм островов Индийского океана 2027 года под угрозой — на
 LLM usage this run: 6 requests, 9156 tokens
+### check 4/5 at 18:51
+Bad LLM answer from GigaChat-3-Ultra: Expecting ',' delimiter: line 64 column 6 (char 1054); raw: {"choices":[{"message":{"content":"{\n  \"mauritius\": false,\n  \"news\": true,\n  \"names\": [\n    {\n      \"orig\": \"Donald Trump\",\n      \"type\": \"person\",\n      \"ru\": \"\"\n    },\n    {\n      \"orig\": \"Téhéran\",\n      \"type\": \"foreign\",\n      \"ru\": \"Тегеран\"\n    },\n 
+  written by GigaChat-2-Max
+  not about Mauritius: Trump partage une carte faisant état de frappes contre 159 cibles réparties sur 27 sites en Iran
+Skipped foreign news (Defimedia): Trump partage une carte faisant état de frappes contre 159 cibles réparties sur 27 sites en Iran
+  dup check: new (Объявлен план полного развертывания системы e-Health во всех государственных медучреждениях к концу 2027 года; названа дата окончания пилотной стабили)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: E-Health, e-Health
+  leftovers fixed by GigaChat-3-Pro; still left: E-Health
+Posted (Defimedia): E-Health: 2027, год модернизации службы здравоохранения
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Devesh Dukhira, directeur exécutif sortant du Mauritius Sugar Syndicate : « La sécurité én == Devesh Dukhira возглавил Международную организацию по сахару: что это значит для Маврикия?
+  dup: nothing new (Xavier-Luc Duval критикует два года правительства за упущенные возможности и предупреждает о риске острой экономической кризиса; перечисляет меры (бор)
+Skipped duplicate (Defimedia): Message du Nouvel An : Xavier-Luc Duval met en garde contre le risque d’une crise économiq == Пляжный волейбол: подготовка к Играм островов Индийского океана 2027 года под угрозой — на
+LLM usage this run: 8 requests, 12947 tokens
