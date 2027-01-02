@@ -23,3 +23,13 @@ Skipped duplicate (Defimedia): Moyen-Orient : l’ambassade de Maurice en Arabie
   not news (portrait/lifestyle): L’envers du progrès : ces réalités qui dérangent
 Skipped foreign news (Defimedia): L’envers du progrès : ces réalités qui dérangent
 LLM usage this run: 7 requests, 11273 tokens
+### check 3/5 at 18:47
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Trafic aérien : des perturbations sur les liaisons entre Dubaï et Maurice == Обострение на Ближнем Востоке: маврикийцам настоятельно рекомендуют отложить поездки в ОАЭ
+  not news (portrait/lifestyle): Forte chaleur : le paréo, l’allié incontournable de l’été mauricien
+Skipped foreign news (Le Mauricien): Forte chaleur : le paréo, l’allié incontournable de l’été mauricien
+  dup check: new (Статья анонсирует планы правительства по трансформации полиции к 2027 году и упоминает уже существующий Strategic Plan 2026-2028 Mauritius Police Forc)
+Posted (Defimedia): Перспективы 2027: к полиции 2.0
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Patrick Belcourt, leader d’En Avant Moris : « Que 2027 soit l’année de nouvelles solidarit == Пляжный волейбол: подготовка к Играм островов Индийского океана 2027 года под угрозой — на
+LLM usage this run: 6 requests, 9156 tokens
