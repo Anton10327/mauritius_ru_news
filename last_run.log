@@ -42,3 +42,17 @@ Skipped foreign news (Le Mauricien): Moyen-Orient – Nouvelles frappes américa
   not about Mauritius: Pape Léon XIV : ni le pouvoir ni le progrès technologique ne peuvent garantir le salut et la paix
 Skipped foreign news (Defimedia): Pape Léon XIV : ni le pouvoir ni le progrès technologique ne peuvent garantir le salut et la paix
 LLM usage this run: 7 requests, 11009 tokens
+### check 5/5 at 11:28
+  dup: nothing new ()
+Skipped duplicate (L'Express): Les premiers nés de 2027 : L’hôpital Jawaharlal Nehru a accueilli un garçon et une fille d == Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
+  dup check: new (В новой статье сообщается о таинственном исчезновении Rs 5 миллионов во время миссии по перевозке средств между MauBank и Mauritius Post, а также об о)
+  proofread: edit rejected (changed numbers, names or length)
+  foreign words left: Rose-Hill
+  leftovers fixed by GigaChat-3-Pro; still left: none
+Posted (Le Mauricien): La-Chaumière: миссия по сопровождению оборачивается исчезновением 5 млн рупий
+  dup check: new (В Индии в национальном парке Kuno 1 января родилась пятерня гепардов — это второй помет самки по имени Veera и важный шаг программы реинтродукции вида)
+  not about Mauritius: Inde : cinq bébés guépards voient le jour, un nouvel espoir pour le retour de l’espèce
+Skipped foreign news (Le Mauricien): Inde : cinq bébés guépards voient le jour, un nouvel espoir pour le retour de l’espèce
+  not about Mauritius: Regain de tensions au Moyen-Orient : Emirates suspend temporairement l’enregistrement des passagers 
+Skipped foreign news (Defimedia): Regain de tensions au Moyen-Orient : Emirates suspend temporairement l’enregistrement des passagers 
+LLM usage this run: 8 requests, 13205 tokens
