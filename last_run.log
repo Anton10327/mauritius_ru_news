@@ -18,3 +18,14 @@ Skipped duplicate (Inside News): 37 °C à Maurice : comment garder votre maison
 Skipped duplicate (Defimedia): Météo : jusqu’à 37 °C attendus sur le littoral ce samedi == Погода: до 36 °C ожидается на прибрежных районах в начале 2027 года
 Posted (Le Mauricien): ПРАВОСУДИЕ — Нарушение Sulakshna о государственной тайне: на допросах Lilram Deal не будет иностранных следователей
 LLM usage this run: 5 requests, 7774 tokens
+### check 3/5 at 11:20
+  dup: nothing new ()
+Skipped duplicate (L'Express): Manière de voir | Hommage de fin d’année ? : Maurice, un pays (presque) unique au monde == Контроль на дорогах: за пять дней 34 водителя с положительным тестом на алкоголь и 10 — на
+  dup check: new (В статье впервые упоминается о распределении воды по районам с 4 января 2027 года и приводятся новые цифры: Rs 2,4 milliards de contrats et 61 % d’eau)
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Inside News): Кризис водоснабжения на Маврикии: контракты на 2,4 млрд рупий, 61% воды без выручки
+  proofread: edit rejected (changed numbers, names or length)
+Posted (Le Mauricien): Программа продовольственной безопасности: Eco-Sud призывает к стратегии на основе агроэкологии
+  dup check: new (Объявлены конкретные даты и время (6–7 января 2027 года с 9:00 до 15:00) для подачи заявлений о переводе в академию или получении места в Grade 10 на )
+Posted (Inside News): Маврикий: только два дня на подачу заявления о переводе в другую академию для 10-го класса
+LLM usage this run: 9 requests, 14118 tokens
