@@ -34,3 +34,12 @@ Skipped foreign news (Inside News): Trêve du Nouvel An en Ukraine : 1 400 priso
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Pont Naturel – Un ressortissant népalais porté disparu en mer après avoir été emporté par  == Юг Маврикия: гражданин Непала пропал после падения в море
 LLM usage this run: 9 requests, 16407 tokens
+### check 4/5 at 04:52
+  dup: nothing new ()
+Skipped duplicate (L'Express): Nouvel an : Quand le monde entier célèbre à sa façon == Phoenix — Фальшивый вандализм: рекламная кампания привела предпринимателя в суд
+  dup check: new (В новой статье сообщается о другом инциденте: 4-летний ребёнок предположительно утонул в бассейне в Roches-Noires. Это новое событие с другими обстоят)
+Posted (L'Express): Roches-Noires: четырёхлетний ребёнок стал предполагаемой жертвой утопления в бассейне
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Noyade présumée dans une piscine : décès tragique d’un troisième enfant en ce jour de l’An == Roches-Noires: четырёхлетний ребёнок стал предполагаемой жертвой утопления в бассейне
+Posted (L'Express): Безработица: уровень снизился до 5,3 %, но молодёжь остаётся уязвимой
+LLM usage this run: 7 requests, 9296 tokens
