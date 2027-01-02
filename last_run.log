@@ -1,58 +1,14 @@
-### check 1/5 at 11:12
-  dup: nothing new ()
-Skipped duplicate (Inside News): Drame du Nouvel An à Écroignard : un enfant perd la vie après l’attaque d’un rottweiler == Экрёньяр, Flacq: 5-летний ребёнок погиб после нападения ротвейлера своего отца
-  dup: nothing new ()
-Skipped duplicate (Inside News): Police à Maurice : un congé vire au conflit, un surintendant met sa hiérarchie en cause == Полицейский суперинтендант подал жалобу на своего начальника за унизительные высказывания
-  dup check: new (Осуждённый на 12 лет за наркоторговлю Mouez Kattoursi освобождён из-за превышения срока принятия решения судом и объявлен в розыск; ранее о нём не соо)
-  not about Mauritius: France : condamné à 12 ans de prison, libéré pour deux jours de retard, il est recherché
-Skipped foreign news (Inside News): France : condamné à 12 ans de prison, libéré pour deux jours de retard, il est recherché
-  dup: nothing new ()
-Skipped duplicate (Inside News): Météo à Maurice : jusqu’à 37 °C ce samedi, des nuits à 29 °C à Port-Louis == Погода: до 36 °C ожидается на прибрежных районах в начале 2027 года
-LLM usage this run: 5 requests, 8617 tokens
-### check 2/5 at 11:16
-  dup: nothing new ()
-Skipped duplicate (L'Express): En couverture : Les grands titres de l'express de ce samedi 02 janvier 2026 == Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
-  dup: nothing new ()
-Skipped duplicate (Inside News): 37 °C à Maurice : comment garder votre maison plus fraîche sans laisser la climatisation t == Контроль на дорогах: за пять дней 34 водителя с положительным тестом на алкоголь и 10 — на
-  dup: nothing new ()
-Skipped duplicate (Defimedia): Météo : jusqu’à 37 °C attendus sur le littoral ce samedi == Погода: до 36 °C ожидается на прибрежных районах в начале 2027 года
-Posted (Le Mauricien): ПРАВОСУДИЕ — Нарушение Sulakshna о государственной тайне: на допросах Lilram Deal не будет иностранных следователей
-LLM usage this run: 5 requests, 7774 tokens
-### check 3/5 at 11:20
-  dup: nothing new ()
-Skipped duplicate (L'Express): Manière de voir | Hommage de fin d’année ? : Maurice, un pays (presque) unique au monde == Контроль на дорогах: за пять дней 34 водителя с положительным тестом на алкоголь и 10 — на
-  dup check: new (В статье впервые упоминается о распределении воды по районам с 4 января 2027 года и приводятся новые цифры: Rs 2,4 milliards de contrats et 61 % d’eau)
+### check 1/5 at 18:39
+New source Inside News: skipped backlog, posting newest only
+  dup check: new (В статье сообщается о возобновлении военных ударов США и Израиля по Ирану 1 января после периода относительного затишья; говорится об атаках на нескол)
+  not about Mauritius: [EXPLAINER] Frappes américaines et israéliennes contre l’Iran : ce que l’on sait à ce stade
+Skipped foreign news (Defimedia): [EXPLAINER] Frappes américaines et israéliennes contre l’Iran : ce que l’on sait à ce stade
   proofread: edit rejected (changed numbers, names or length)
-Posted (Inside News): Кризис водоснабжения на Маврикии: контракты на 2,4 млрд рупий, 61% воды без выручки
-  proofread: edit rejected (changed numbers, names or length)
-Posted (Le Mauricien): Программа продовольственной безопасности: Eco-Sud призывает к стратегии на основе агроэкологии
-  dup check: new (Объявлены конкретные даты и время (6–7 января 2027 года с 9:00 до 15:00) для подачи заявлений о переводе в академию или получении места в Grade 10 на )
-Posted (Inside News): Маврикий: только два дня на подачу заявления о переводе в другую академию для 10-го класса
-LLM usage this run: 9 requests, 14118 tokens
-### check 4/5 at 11:24
-  dup: nothing new ()
-Skipped duplicate (Le Mauricien): Météo Maurice – Chaleur persistante et averses localisées cet après-midi == Погода: до 36 °C ожидается на прибрежных районах в начале 2027 года
-  dup check: new (Демократы США пообещали внести законопроект о прекращении войны с Ираном в начале следующей недели; это связано с предстоящим переходом контроля над о)
-  not about Mauritius: Guerre contre l’Iran : les démocrates américains promettent un texte de loi contraignant pour mettre
-Skipped foreign news (Defimedia): Guerre contre l’Iran : les démocrates américains promettent un texte de loi contraignant pour mettre
-  dup check: new (Новые удары США и Израиля по Ирану вечером 1 января 2027 года; подтверждение участия президента США Дональда Трампа; заявления армии Израиля о целях у)
-  not about Mauritius: Moyen-Orient – Nouvelles frappes américaines et israéliennes contre l’Iran dans la soirée du 1er jan
-Skipped foreign news (Le Mauricien): Moyen-Orient – Nouvelles frappes américaines et israéliennes contre l’Iran dans la soirée du 1er jan
-  dup check: new (Папа Лев XIV заявил 1 января, что ни власть, ни технологический прогресс не могут гарантировать спасение и мир. Это первое публичное заявление понтифи)
-  not about Mauritius: Pape Léon XIV : ni le pouvoir ni le progrès technologique ne peuvent garantir le salut et la paix
-Skipped foreign news (Defimedia): Pape Léon XIV : ni le pouvoir ni le progrès technologique ne peuvent garantir le salut et la paix
-LLM usage this run: 7 requests, 11009 tokens
-### check 5/5 at 11:28
-  dup: nothing new ()
-Skipped duplicate (L'Express): Les premiers nés de 2027 : L’hôpital Jawaharlal Nehru a accueilli un garçon et une fille d == Новый год 2027: мальчик и девочка — первые два младенца года в больнице Rose-Belle
-  dup check: new (В новой статье сообщается о таинственном исчезновении Rs 5 миллионов во время миссии по перевозке средств между MauBank и Mauritius Post, а также об о)
-  proofread: edit rejected (changed numbers, names or length)
-  foreign words left: Rose-Hill
+Posted (Le Mauricien): La-Marie: Обычная проверка на дороге выявила предполагаемую продажу каннабиса
+  dup check: new (Министерство иностранных дел Маврикия настоятельно рекомендует гражданам отложить поездки в ОАЭ и другие страны Персидского залива из-за напряжённой с)
+  foreign words left: Iran
   leftovers fixed by GigaChat-3-Pro; still left: none
-Posted (Le Mauricien): La-Chaumière: миссия по сопровождению оборачивается исчезновением 5 млн рупий
-  dup check: new (В Индии в национальном парке Kuno 1 января родилась пятерня гепардов — это второй помет самки по имени Veera и важный шаг программы реинтродукции вида)
-  not about Mauritius: Inde : cinq bébés guépards voient le jour, un nouvel espoir pour le retour de l’espèce
-Skipped foreign news (Le Mauricien): Inde : cinq bébés guépards voient le jour, un nouvel espoir pour le retour de l’espèce
-  not about Mauritius: Regain de tensions au Moyen-Orient : Emirates suspend temporairement l’enregistrement des passagers 
-Skipped foreign news (Defimedia): Regain de tensions au Moyen-Orient : Emirates suspend temporairement l’enregistrement des passagers 
-LLM usage this run: 8 requests, 13205 tokens
+Posted (Defimedia): Обострение на Ближнем Востоке: маврикийцам настоятельно рекомендуют отложить поездки в ОАЭ и страны Персидского залива
+  dup: nothing new ()
+Skipped duplicate (Le Mauricien): Tensions dans le Golfe -Maurice déconseille les déplacements vers les Émirats arabes unis  == Обострение на Ближнем Востоке: маврикийцам настоятельно рекомендуют отложить поездки в ОАЭ
+LLM usage this run: 9 requests, 15126 tokens
