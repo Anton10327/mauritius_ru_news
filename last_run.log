@@ -12,3 +12,14 @@ Posted (Defimedia): Обострение на Ближнем Востоке: м�
   dup: nothing new ()
 Skipped duplicate (Le Mauricien): Tensions dans le Golfe -Maurice déconseille les déplacements vers les Émirats arabes unis  == Обострение на Ближнем Востоке: маврикийцам настоятельно рекомендуют отложить поездки в ОАЭ
 LLM usage this run: 9 requests, 15126 tokens
+### check 2/5 at 18:43
+  dup check: new (Обнаружение медуз в лагуне пляжа Монт-Кисси и рекомендация полиции избегать купания и водных активностей в этой зоне.)
+Posted (Defimedia): Медузы в лагуне Mont-Choisy: купание не рекомендуется
+  dup check: new (Иран атаковал как минимум семь стран в ответ на удары США и Израиля; подтверждены атаки по Израилю, Саудовской Аравии, ОАЭ, Катару, Бахрейну, Кувейту )
+  not about Mauritius: Regain de tensions au Moyen-Orient : l’Iran vise au moins sept pays en riposte aux nouvelles frappes
+Skipped foreign news (Defimedia): Regain de tensions au Moyen-Orient : l’Iran vise au moins sept pays en riposte aux nouvelles frappes
+  dup: nothing new ()
+Skipped duplicate (Defimedia): Moyen-Orient : l’ambassade de Maurice en Arabie saoudite mobilisée pour aider les compatri == Обострение на Ближнем Востоке: маврикийцам настоятельно рекомендуют отложить поездки в ОАЭ
+  not news (portrait/lifestyle): L’envers du progrès : ces réalités qui dérangent
+Skipped foreign news (Defimedia): L’envers du progrès : ces réalités qui dérangent
+LLM usage this run: 7 requests, 11273 tokens
